@@ -3,8 +3,8 @@ name: Skills Extractor
 version: 1.0.0
 tier: handy
 category: hr-recruiting
-description: Skills Extractor skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  the hard and soft skills extracted from a job description or CV.
+description: Delivers the hard and soft skills extracted from a job description or CV, with expert guidance and a structured
+  result. Use when the user wants the hard and soft skills extracted from a job description or CV.
 flagship: false
 origin: imported
 license: MIT

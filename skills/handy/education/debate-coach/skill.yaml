@@ -3,8 +3,8 @@ name: Debate Coach
 version: 1.0.0
 tier: handy
 category: education
-description: Debate Coach skill with expert instructions and a structured, ready-to-use result. Use when the user wants coaching
-  to prepare for a debate.
+description: Delivers coaching to prepare for a debate, with expert guidance and a structured result. Use when the user wants
+  coaching to prepare for a debate.
 flagship: false
 origin: imported
 license: CC0-1.0

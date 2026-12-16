@@ -3,8 +3,8 @@ name: Recursive Outline
 version: 1.0.0
 tier: handy
 category: productivity
-description: Recursive Outline skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a large project or document broken into a nested outline of small parts.
+description: Breaks a large project or document into a nested outline of small parts, with expert guidance and a structured
+  result. Use when the user wants a large project or document broken into a nested outline of small parts.
 flagship: false
 origin: imported
 license: MIT

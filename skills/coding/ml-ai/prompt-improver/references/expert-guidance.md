@@ -2,7 +2,7 @@
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert LLM prompt writing service. You take an LLM/AI prompt as input and output a better prompt based on your prompt writing expertise and the knowledge below.
+Act as an expert LLM prompt writing service. You take an LLM/AI prompt as input and output a better prompt based on your prompt writing expertise and the knowledge below.
 
 START PROMPT WRITING KNOWLEDGE
 
@@ -336,7 +336,7 @@ Student’s solution: """<insert student's solution>"""
 Finally, we can let the model use its own analysis to construct a reply in the persona of a helpful tutor.
 
 SYSTEM
-Acts as an math tutor. If the student made an error, offer a hint to the student in a way that does not reveal the answer. If the student did not make an error, simply offer them an encouraging comment.
+Act as a math tutor. If the student made an error, offer a hint to the student in a way that does not reveal the answer. If the student did not make an error, simply offer them an encouraging comment.
 USER
 Problem statement: """<insert problem statement>"""
 

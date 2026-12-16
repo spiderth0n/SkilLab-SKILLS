@@ -3,7 +3,7 @@ name: Android Jetpack Compose
 version: 1.0.0
 tier: coding
 category: mobile
-description: Android Jetpack Compose skill with expert instructions and a structured, ready-to-use result. Use when the user
+description: Guides building Android UI with Jetpack Compose, with expert guidance and a structured result. Use when the user
   is building Android UI with Jetpack Compose.
 flagship: false
 origin: imported

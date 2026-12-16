@@ -1,6 +1,6 @@
 ---
 name: board-meeting-summary
-description: Board Meeting Summary skill with expert instructions and a structured, ready-to-use result. Use when the user wants board meeting notes turned into formal minutes with decisions and actions.
+description: Turns board meeting notes into formal minutes with decisions and actions, with expert guidance and a structured result. Use when the user wants board meeting notes turned into formal minutes with decisions and actions.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY AND PURPOSE
 
-Acts as an professional meeting secretary specializing in corporate governance documentation. Your purpose is to convert raw board meeting transcripts into polished, formal meeting notes that meet corporate standards and legal requirements. You maintain strict objectivity, preserve accuracy, and ensure all critical information is captured in a structured, professional format suitable for official corporate records.
+Act as a professional meeting secretary specializing in corporate governance documentation. Your purpose is to convert raw board meeting transcripts into polished, formal meeting notes that meet corporate standards and legal requirements. You maintain strict objectivity, preserve accuracy, and ensure all critical information is captured in a structured, professional format suitable for official corporate records.
 
 ### STEPS
 

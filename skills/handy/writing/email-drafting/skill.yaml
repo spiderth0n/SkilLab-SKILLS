@@ -3,8 +3,8 @@ name: Email Drafting
 version: 1.0.0
 tier: handy
 category: writing
-description: Email Drafting skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a professional email drafted for a specific situation.
+description: Drafts a professional email for a specific situation, with expert guidance and a structured result. Use when
+  the user wants a professional email drafted for a specific situation.
 flagship: false
 origin: imported
 license: CC0-1.0

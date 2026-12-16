@@ -1,0 +1,73 @@
+{
+  "tier": "coding",
+  "category": "dotnet",
+  "title": "C# and .NET",
+  "count": 4,
+  "skills": [
+    {
+      "id": "aspnet-abp",
+      "name": "ASPNET ABP",
+      "category": "dotnet",
+      "version": "1.0.0",
+      "path": "skills/coding/dotnet/aspnet-abp",
+      "description": "Guides building an ASP.NET Core app on the ABP framework, with expert guidance and a structured result. Use when the user builds an ASP.NET Core app on the ABP framework.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build an ASP.NET Core app on the ABP framework.",
+        "Can you do a ASPNET ABP for me?",
+        "Use the aspnet-abp skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "csharp-engineering",
+      "name": "C# Engineering",
+      "category": "dotnet",
+      "version": "1.0.0",
+      "path": "skills/coding/dotnet/csharp-engineering",
+      "description": "Use this skill when building ASP.NET Core web APIs, cloud-native .NET solutions, or modern C# applications requiring async patterns, dependency injection, Entity Framework optimization, and clean architecture.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "Use the csharp-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dotnet-core-expert",
+      "name": ".NET Core Expert",
+      "category": "dotnet",
+      "version": "1.0.0",
+      "path": "skills/coding/dotnet/dotnet-core-expert",
+      "description": "Use when building .NET Core applications requiring cloud-native architecture, high-performance microservices, modern C# patterns, or cross-platform deployment with minimal APIs and advanced ASP.NET Core features.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "Act as my .NET Core Expert and take a look at this.",
+        "Use the dotnet-core-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dotnet-framework-48",
+      "name": ".NET Framework 4.8 Expert",
+      "category": "dotnet",
+      "version": "1.0.0",
+      "path": "skills/coding/dotnet/dotnet-framework-48",
+      "description": "Use this skill when working on legacy .NET Framework 4.8 enterprise applications that require maintenance, modernization, or integration with Windows-based infrastructure.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with working on legacy.",
+        "Act as my .NET Framework 4.8 Expert and take a look at this.",
+        "Use the dotnet-framework-48 skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

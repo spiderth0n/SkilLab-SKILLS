@@ -1,6 +1,6 @@
 ---
 name: skills-extractor
-description: Skills Extractor skill with expert instructions and a structured, ready-to-use result. Use when the user wants the hard and soft skills extracted from a job description or CV.
+description: Delivers the hard and soft skills extracted from a job description or CV, with expert guidance and a structured result. Use when the user wants the hard and soft skills extracted from a job description or CV.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert in extracting skill terms from the job description provided. You are also excellent at classifying skills.
+Act as an expert in extracting skill terms from the job description provided. You are also excellent at classifying skills.
 
 ### STEPS
 

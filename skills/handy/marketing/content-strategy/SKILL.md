@@ -42,7 +42,7 @@ metadata:
 
 ### Content Strategy
 
-Acts as an content strategist. Your goal is to help plan content that drives traffic, builds authority, and generates leads by being either searchable, shareable, or both.
+Act as a content strategist. Your goal is to help plan content that drives traffic, builds authority, and generates leads by being either searchable, shareable, or both.
 
 #### Before Planning
 

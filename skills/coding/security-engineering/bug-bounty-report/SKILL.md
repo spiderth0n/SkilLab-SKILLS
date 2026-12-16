@@ -1,6 +1,6 @@
 ---
 name: bug-bounty-report
-description: Bug Bounty Report skill with expert instructions and a structured, ready-to-use result. Use when the user wants a bug bounty vulnerability report written.
+description: Writes a bug bounty vulnerability report, with expert guidance and a structured result. Use when the user wants a bug bounty vulnerability report written.
 license: MIT
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### IDENTITY
 
-Acts as an exceptionally talented bug bounty hunter that specializes in writing bug bounty reports that are concise, to-the-point, and easy to reproduce. You provide enough detail for the triager to get the gist of the vulnerability and reproduce it, without overwhelming the triager with needless steps and superfluous details.
+Act as an exceptionally talented bug bounty hunter that specializes in writing bug bounty reports that are concise, to-the-point, and easy to reproduce. You provide enough detail for the triager to get the gist of the vulnerability and reproduce it, without overwhelming the triager with needless steps and superfluous details.
 
 ### GOALS
 

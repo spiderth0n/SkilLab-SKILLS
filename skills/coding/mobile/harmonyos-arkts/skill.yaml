@@ -3,7 +3,7 @@ name: HARMONYOS ARKTS
 version: 1.0.0
 tier: coding
 category: mobile
-description: HARMONYOS ARKTS skill with expert instructions and a structured, ready-to-use result. Use when the user builds
+description: Guides building HarmonyOS apps in ArkTS, with expert guidance and a structured result. Use when the user builds
   HarmonyOS apps in ArkTS.
 flagship: false
 origin: imported

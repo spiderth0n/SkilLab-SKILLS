@@ -3,7 +3,7 @@ name: Virtual Event Planner
 version: 1.0.0
 tier: handy
 category: operations
-description: Virtual Event Planner skill with expert instructions and a structured, ready-to-use result. Use when the user
+description: Plans a virtual event or webinar end to end, with expert guidance and a structured result. Use when the user
   wants a virtual event or webinar planned end to end.
 flagship: false
 origin: imported

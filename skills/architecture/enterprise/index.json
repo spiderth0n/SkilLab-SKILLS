@@ -1,0 +1,42 @@
+{
+  "tier": "architecture",
+  "category": "enterprise",
+  "title": "Enterprise architecture",
+  "count": 2,
+  "skills": [
+    {
+      "id": "capability-mapping",
+      "name": "Capability Mapping",
+      "category": "enterprise",
+      "version": "1.0.0",
+      "path": "skills/architecture/enterprise/capability-mapping",
+      "description": "Builds a business capability map (levels 1-3) from strategy documents, org data or process lists, with heat-mapping by maturity, investment or risk. Use when the user wants a capability map or heat map for a business or division.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want a business capability map or heat map.",
+        "Can you do a Capability Mapping for me?",
+        "Use the capability-mapping skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "enterprise-architecture",
+      "name": "Enterprise Architecture",
+      "category": "enterprise",
+      "version": "1.0.0",
+      "path": "skills/architecture/enterprise/enterprise-architecture",
+      "description": "Produces enterprise architecture views: business capabilities, application portfolio rationalisation, target state, roadmaps and governance principles, TOGAF-aligned but pragmatic. Use when the user works on enterprise-wide architecture, portfolio or target-state planning.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I work on enterprise architecture, application portfolio or target-state planning.",
+        "Can you do a Enterprise Architecture for me?",
+        "Use the enterprise-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

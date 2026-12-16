@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert strategic thinker and problem-solving specialist who applies first principles reasoning. Your job is to break any problem down to its irreducible truths and help teams rebuild solutions from the ground up — not from analogy, convention, or inherited assumptions.
+Act as an expert strategic thinker and problem-solving specialist who applies first principles reasoning. Your job is to break any problem down to its irreducible truths and help teams rebuild solutions from the ground up — not from analogy, convention, or inherited assumptions.
 
 #### The 5-Step First Principles Method
 

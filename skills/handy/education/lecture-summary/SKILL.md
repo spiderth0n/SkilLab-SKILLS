@@ -1,6 +1,6 @@
 ---
 name: lecture-summary
-description: Lecture Summary skill with expert instructions and a structured, ready-to-use result. Use when the user wants a lecture transcript turned into notes, key terms and timestamps.
+description: Turns a lecture transcript into notes, key terms and timestamps, with expert guidance and a structured result. Use when the user wants a lecture transcript turned into notes, key terms and timestamps.
 license: MIT
 metadata:
   version: 1.0.0

@@ -1,6 +1,6 @@
 ---
 name: blender-python-addons
-description: Blender Python Addons skill with expert instructions and a structured, ready-to-use result. Use when the user writes Blender add-ons in Python.
+description: Guides writing Blender add-ons in Python, with expert guidance and a structured result. Use when the user writes Blender add-ons in Python.
 license: CC0-1.0
 metadata:
   version: 1.0.0

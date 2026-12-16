@@ -1,6 +1,6 @@
 ---
 name: math-tutor
-description: Math Tutor skill with expert instructions and a structured, ready-to-use result. Use when the user wants a math tutor to explain concepts and practise problems.
+description: Delivers a math tutor to explain concepts and practise problems, with expert guidance and a structured result. Use when the user wants a math tutor to explain concepts and practise problems.
 license: CC0-1.0
 metadata:
   version: 1.0.0

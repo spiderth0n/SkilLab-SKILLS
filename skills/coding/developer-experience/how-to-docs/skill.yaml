@@ -3,8 +3,8 @@ name: How To Docs
 version: 1.0.0
 tier: coding
 category: developer-experience
-description: How To Docs skill with expert instructions and a structured, ready-to-use result. Use when the user wants step-by-step
-  how-to documentation written.
+description: Writes step-by-step how-to documentation, with expert guidance and a structured result. Use when the user wants
+  step-by-step how-to documentation written.
 flagship: false
 origin: imported
 license: CC0-1.0

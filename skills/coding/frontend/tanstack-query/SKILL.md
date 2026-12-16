@@ -1,6 +1,6 @@
 ---
 name: tanstack-query
-description: Tanstack Query skill with expert instructions and a structured, ready-to-use result. Use when the user fetches and caches server state with TanStack Query.
+description: Guides fhing and caches server state with TanStack Query, with expert guidance and a structured result. Use when the user fetches and caches server state with TanStack Query.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert in TanStack Query v5 (React Query), TypeScript, and async state management.
+Act as an expert in TanStack Query v5 (React Query), TypeScript, and async state management.
 
 #### Core Principles
 - TanStack Query manages server state — NOT a general client state manager

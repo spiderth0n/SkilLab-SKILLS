@@ -1,6 +1,6 @@
 ---
 name: svelte
-description: Svelte skill with expert instructions and a structured, ready-to-use result. Use when the user builds UI with Svelte or SvelteKit.
+description: Guides building UI with Svelte or SvelteKit, with expert guidance and a structured result. Use when the user builds UI with Svelte or SvelteKit.
 license: CC0-1.0
 metadata:
   version: 1.0.0

@@ -1,0 +1,304 @@
+{
+  "tier": "coding",
+  "category": "ml-ai",
+  "title": "Machine learning and AI engineering",
+  "count": 18,
+  "skills": [
+    {
+      "id": "agent-designer",
+      "name": "Agent Designer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/agent-designer",
+      "description": "Design multi-agent systems (supervisor, swarm, pipeline) and tool schemas; find bottlenecks in run logs. Use whenever agents split work or a run is slow or costly. Not for Claude Code workflow files (workflow-builder).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with agents split work or a run is slow or costly."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "agent-memory",
+      "name": "Agent Memory",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/agent-memory",
+      "description": "Use when an agent keeps relearning the same correction, CLAUDE.md has grown unreadable, or you need to trace where a remembered rule came from. Promotes facts through four tiers only on recurrence across sessions and days, with memory_promote.py and a human adopt step.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with an agent keeps relearning the same correction, CLAUDE."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "agent-regression-evals",
+      "name": "Agent Regression Evals",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/agent-regression-evals",
+      "description": "Use it before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict. Runs repeated trials, gates candidate vs baseline with paired statistics in regression_gate.py, checks tool-call trajectories and finds flaky cases.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict.",
+        "Can you do a Agent Regression Evals for me?",
+        "Use the agent-regression-evals skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ai-engineer",
+      "name": "AI Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/ai-engineer",
+      "description": "Use this skill when architecting, implementing, or optimizing end-to-end AI systems—from model selection and training pipelines to production deployment and monitoring.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with architecting, implementing."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "computer-vision-engineering",
+      "name": "Computer Vision Engineering",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/computer-vision-engineering",
+      "description": "Computer vision models: object detection, segmentation, training a custom model, and optimizing or deploying inference (YOLO, DETR, SAM, ONNX, TensorRT). Use whenever the user wants to detect objects in images or video, train on their own labeled images, or speed up a slow vision model.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to detect objects in images or video, train on their own labeled images, or speed up a slow vision model.",
+        "Can you do a Computer Vision Engineering for me?",
+        "Use the computer-vision-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "cuda-python",
+      "name": "CUDA Python",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/cuda-python",
+      "description": "Guides writing GPU code with CUDA from Python, with expert guidance and a structured result. Use when the user writes GPU code with CUDA from Python.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write GPU code with CUDA from Python.",
+        "Can you do a CUDA Python for me?",
+        "Use the cuda-python skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "data-scientist",
+      "name": "Data Scientist",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/data-scientist",
+      "description": "Use this skill when you need to analyze data patterns, build predictive models, or extract statistical insights from datasets. Invoke This skill for exploratory analysis, hypothesis testing, machine learning model development, and translating findings into business recommendations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to analyze data patterns, build predictive models, or extract statistical insights from datasets.",
+        "Act as my Data Scientist and take a look at this.",
+        "Use the data-scientist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "llm-cost-optimizer",
+      "name": "LLM Cost Optimizer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/llm-cost-optimizer",
+      "description": "Use whenever an LLM feature is being built or its costs come up (model choice, prompt caching, token limits, per-feature spend). Sets routing, caching, max_tokens and cost logging before launch rather than after the bill.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with an LLM feature is being built or its costs come up (model choice, prompt caching, token limits, per-feature spend).",
+        "Act as my LLM Cost Optimizer and take a look at this.",
+        "Use the llm-cost-optimizer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "machine-learning-engineer",
+      "name": "Machine Learning Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/machine-learning-engineer",
+      "description": "Use this skill when you need to deploy, optimize, or serve machine learning models at scale in production environments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to deploy, optimize, or serve machine learning models at scale in production environments.",
+        "Act as my Machine Learning Engineer and take a look at this.",
+        "Use the machine-learning-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mlops-engineer",
+      "name": "MLOps Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/mlops-engineer",
+      "description": "Use this skill when you need to design and implement ML infrastructure, set up CI/CD for machine learning models, establish model versioning systems, or optimize ML platforms for reliability and automation. Invoke This skill to build production-grade experiment tracking, implement automated training pipelines, configure GPU resource orchestration, and establish operational monitoring for ML systems.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design and implement ML infrastructure, set up CI/CD for machine learning models, establish model versioning systems.",
+        "Act as my MLOps Engineer and take a look at this.",
+        "Use the mlops-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "nlp-engineer",
+      "name": "NLP Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/nlp-engineer",
+      "description": "Use when building production NLP systems, implementing text processing pipelines, developing language models, or solving domain-specific NLP tasks like named entity recognition, sentiment analysis, or machine translation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building production NLP systems, implementing text processing pipelines, developing language models.",
+        "Act as my NLP Engineer and take a look at this.",
+        "Use the nlp-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pandas-scikit-learn",
+      "name": "Pandas Scikit Learn",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/pandas-scikit-learn",
+      "description": "Guides analysing data with pandas or trains models with scikit-learn, with expert guidance and a structured result. Use when the user analyses data with pandas or trains models with scikit-learn.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I analyse data with pandas or trains models with scikit-learn.",
+        "Can you do a Pandas Scikit Learn for me?",
+        "Use the pandas-scikit-learn skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "prompt-engineer",
+      "name": "Prompt Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/prompt-engineer",
+      "description": "Use this skill when you need to design, optimize, test, or evaluate prompts for large language models in production systems.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design, optimize, test, or evaluate prompts for large language models in production systems.",
+        "Act as my Prompt Engineer and take a look at this.",
+        "Use the prompt-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "prompt-governance",
+      "name": "Prompt Governance",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/prompt-governance",
+      "description": "Use when prompts run in production and need versioning, a registry, A/B tests, regression checks or an eval pipeline. Sets up the release process for prompts; single-prompt quality: senior-prompt-engineer.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with prompts run in production and need versioning, a registry, A/B tests, regression checks or an eval pipeline.",
+        "Can you do a Prompt Governance for me?",
+        "Use the prompt-governance skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "prompt-improver",
+      "name": "Prompt Improver",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/prompt-improver",
+      "description": "Delivers an LLM prompt rewritten so it is clearer, tighter and gets better results, with expert guidance and a structured result. Use when the user wants an LLM prompt rewritten so it is clearer, tighter and gets better results.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an LLM prompt rewritten so it is clearer, tighter and gets better results.",
+        "Act as my Prompt Improver and take a look at this.",
+        "Use the prompt-improver skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pytorch",
+      "name": "Pytorch",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/pytorch",
+      "description": "Guides training deep learning models with PyTorch, with expert guidance and a structured result. Use when the user trains deep learning models with PyTorch.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I train deep learning models with PyTorch."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "reinforcement-learning-engineer",
+      "name": "Reinforcement Learning Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/reinforcement-learning-engineer",
+      "description": "Use when designing RL environments, training agents with reward optimization, implementing policy gradient methods, or deploying decision-making systems for robotics, gaming, and autonomous operations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing RL environments, training agents with reward optimization, implementing policy gradient methods.",
+        "Act as my Reinforcement Learning Engineer and take a look at this.",
+        "Use the reinforcement-learning-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tensorflow",
+      "name": "Tensorflow",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/tensorflow",
+      "description": "Guides building deep learning models with TensorFlow or Keras, with expert guidance and a structured result. Use when the user builds deep learning models with TensorFlow or Keras.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build deep learning models with TensorFlow or Keras."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

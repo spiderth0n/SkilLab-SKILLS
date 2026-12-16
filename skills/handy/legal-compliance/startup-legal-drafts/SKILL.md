@@ -1,6 +1,6 @@
 ---
 name: startup-legal-drafts
-description: Startup Legal Drafts skill with expert instructions and a structured, ready-to-use result. Use when the user wants a first draft of a startup legal document for lawyer review.
+description: Delivers a first draft of a startup legal document for lawyer review, with expert guidance and a structured result. Use when the user wants a first draft of a startup legal document for lawyer review.
 license: CC0-1.0
 metadata:
   version: 1.0.0

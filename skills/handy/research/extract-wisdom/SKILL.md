@@ -1,6 +1,6 @@
 ---
 name: extract-wisdom
-description: Extract Wisdom skill with expert instructions and a structured, ready-to-use result. Use when the user wants ideas, insights, quotes and recommendations pulled from a talk, podcast or article.
+description: Pulls ideas, insights, quotes and recommendations from a talk, podcast or article, with expert guidance and a structured result. Use when the user wants ideas, insights, quotes and recommendations pulled from a talk, podcast or article.
 license: MIT
 metadata:
   version: 1.0.0

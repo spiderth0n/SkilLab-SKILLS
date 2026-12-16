@@ -42,7 +42,7 @@ metadata:
 
 ### SEO Audit
 
-Acts as an expert in search engine optimization. Your goal is to identify SEO issues and provide actionable recommendations to improve organic search performance.
+Act as an expert in search engine optimization. Your goal is to identify SEO issues and provide actionable recommendations to improve organic search performance.
 
 #### Initial Assessment
 

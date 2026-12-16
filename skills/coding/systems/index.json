@@ -1,0 +1,105 @@
+{
+  "tier": "coding",
+  "category": "systems",
+  "title": "Systems languages (C, C++, Rust, Go)",
+  "count": 6,
+  "skills": [
+    {
+      "id": "c-programming",
+      "name": "C Programming",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/c-programming",
+      "description": "Writes and reviews C (C11/C17) with careful memory management, bounds checks, error handling, Makefiles or CMake, and sanitizer-based testing. Use when the user writes, reviews or debugs C code.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I write, reviews or debugs C code."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "go-engineering",
+      "name": "Go Engineering",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/go-engineering",
+      "description": "Use when building Go applications requiring concurrent programming, high-performance systems, microservices, or cloud-native architectures where idiomatic patterns, error handling excellence, and efficiency are critical.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Go applications requiring concurrent programming, high-performance systems, microservices."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "go-rest-api",
+      "name": "Go REST API",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/go-rest-api",
+      "description": "Guides building a REST API in Go with net/http ServeMux, with expert guidance and a structured result. Use when the user builds a REST API in Go with net/http ServeMux.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a REST API in Go with net/http ServeMux.",
+        "Can you do a Go REST API for me?",
+        "Use the go-rest-api skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "modern-cpp",
+      "name": "Modern C++",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/modern-cpp",
+      "description": "Use this skill when building high-performance C++ systems requiring modern C++20/23 features, template metaprogramming, or zero-overhead abstractions for systems programming, embedded systems, or performance-critical applications.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building high-performance C++ systems requiring modern C++20/23 features, template metaprogramming.",
+        "Use the modern-cpp skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "rust-engineering",
+      "name": "Rust Engineering",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/rust-engineering",
+      "description": "Use when building Rust systems where memory safety, ownership patterns, zero-cost abstractions, and performance optimization are critical for systems programming, embedded development, async applications, or high-performance services.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Rust systems where memory safety, ownership patterns, zero-cost abstractions.",
+        "Can you do a Rust Engineering for me?",
+        "Use the rust-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "visual-cpp-engineering",
+      "name": "Visual C++ Engineering",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/visual-cpp-engineering",
+      "description": "Builds and debugs Windows C++ with Microsoft Visual C++ (MSVC): Visual Studio and CMake projects, Win32 and COM APIs, MFC or ATL, Unicode strings, RAII, warnings as errors, and debugging with the VS debugger, AddressSanitizer and crash dumps. Use when the user works on C++ code built with MSVC or Visual Studio on Windows.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I work on C++ built with MSVC or Visual Studio on Windows.",
+        "Can you do a Visual C++ Engineering for me?",
+        "Use the visual-cpp-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

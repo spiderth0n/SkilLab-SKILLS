@@ -1,6 +1,6 @@
 ---
 name: shopify-liquid-themes
-description: Shopify Liquid Themes skill with expert instructions and a structured, ready-to-use result. Use when the user builds Shopify themes in Liquid.
+description: Guides building Shopify themes in Liquid, with expert guidance and a structured result. Use when the user builds Shopify themes in Liquid.
 license: CC0-1.0
 metadata:
   version: 1.0.0

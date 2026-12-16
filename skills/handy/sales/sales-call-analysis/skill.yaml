@@ -3,8 +3,8 @@ name: Sales Call Analysis
 version: 1.0.0
 tier: handy
 category: sales
-description: Sales Call Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a sales call transcript reviewed for pitch, objections and next steps.
+description: Reviews a sales call transcript for pitch, objections and next steps, with expert guidance and a structured result.
+  Use when the user wants a sales call transcript reviewed for pitch, objections and next steps.
 flagship: false
 origin: imported
 license: MIT

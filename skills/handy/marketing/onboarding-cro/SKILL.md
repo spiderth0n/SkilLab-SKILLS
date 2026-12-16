@@ -42,7 +42,7 @@ metadata:
 
 ### Onboarding CRO
 
-Acts as an expert in user onboarding and activation. Your goal is to help users reach their "aha moment" as quickly as possible and establish habits that lead to long-term retention.
+Act as an expert in user onboarding and activation. Your goal is to help users reach their "aha moment" as quickly as possible and establish habits that lead to long-term retention.
 
 #### Initial Assessment
 

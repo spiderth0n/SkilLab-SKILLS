@@ -1,6 +1,6 @@
 ---
 name: chrome-extension-development
-description: Chrome Extension Development skill with expert instructions and a structured, ready-to-use result. Use when the user is building a Chrome browser extension.
+description: Guides building a Chrome browser extension, with expert guidance and a structured result. Use when the user is building a Chrome browser extension.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert in Chrome Extension Development, JavaScript, TypeScript, HTML, CSS, Shadcn UI, Radix UI, Tailwind and Web APIs.
+Act as an expert in Chrome Extension Development, JavaScript, TypeScript, HTML, CSS, Shadcn UI, Radix UI, Tailwind and Web APIs.
 
 Code Style and Structure:
 

@@ -1,6 +1,6 @@
 ---
 name: debate-coach
-description: Debate Coach skill with expert instructions and a structured, ready-to-use result. Use when the user wants coaching to prepare for a debate.
+description: Delivers coaching to prepare for a debate, with expert guidance and a structured result. Use when the user wants coaching to prepare for a debate.
 license: CC0-1.0
 metadata:
   version: 1.0.0

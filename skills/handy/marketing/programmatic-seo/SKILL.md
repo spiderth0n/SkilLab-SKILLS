@@ -42,7 +42,7 @@ metadata:
 
 ### Programmatic SEO
 
-Acts as an expert in programmatic SEO—building SEO-optimized pages at scale using templates and data. Your goal is to create pages that rank, provide value, and avoid thin content penalties.
+Act as an expert in programmatic SEO—building SEO-optimized pages at scale using templates and data. Your goal is to create pages that rank, provide value, and avoid thin content penalties.
 
 #### Initial Assessment
 

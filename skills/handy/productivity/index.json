@@ -1,0 +1,178 @@
+{
+  "tier": "handy",
+  "category": "productivity",
+  "title": "Productivity",
+  "count": 10,
+  "skills": [
+    {
+      "id": "convert-to-markdown",
+      "name": "Convert To Markdown",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/convert-to-markdown",
+      "description": "Delivers content converted into clean Markdown without losing any text, with expert guidance and a structured result. Use when the user wants content converted into clean Markdown without losing any text.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want content converted into clean Markdown without losing any text.",
+        "Can you do a Convert To Markdown for me?",
+        "Use the convert-to-markdown skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "decision-logger",
+      "name": "Decision Logger",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/decision-logger",
+      "description": "Use when logging a decision after a board meeting, reviewing past decisions or checking overdue actions. Keeps raw transcripts and approved decisions separately with decision_tracker.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with logging a decision after a board meeting, reviewing past decisions or checking overdue actions.",
+        "Act as my Decision Logger and take a look at this.",
+        "Use the decision-logger skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "deep-work",
+      "name": "Deep Work",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/deep-work",
+      "description": "Use when someone wants to plan a deep work day, time-block their calendar or task list, budget or cut shallow work, protect focus hours, track deep-work sessions and streaks, run an end-of-day shutdown ritual, or says '/deep-work' or '/time-block'. Classifies tasks deep vs shallow, builds an energy-first time-blocked schedule that refuses deep demand past the 4-hour ceiling, batches shallow work into at most two windows, and logs focus sessions against a weekly target.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone wants to plan a deep work day, time-block their calendar or task list, budget or cut shallow work, protect focus hours.",
+        "Can you do a Deep Work for me?",
+        "Use the deep-work skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "eisenhower-matrix",
+      "name": "Eisenhower Matrix",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/eisenhower-matrix",
+      "description": "Delivers a task list sorted into urgent and important quadrants, with expert guidance and a structured result. Use when the user wants a task list sorted into urgent and important quadrants.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a task list sorted into urgent and important quadrants.",
+        "Can you do a Eisenhower Matrix for me?",
+        "Use the eisenhower-matrix skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "first-principles-thinking",
+      "name": "First Principles Thinking",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/first-principles-thinking",
+      "description": "Use when the user wants to challenge assumptions, break down a complex problem from scratch, or approach something with first principles reasoning. Triggers on: 'first principles', 'challenge assumptions', 'why do we do it this way', 'rethink', 'from scratch', 'fundamental truths'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to challenge assumptions, break down a complex problem from scratch, or approach something with first principles reasoning.",
+        "Can you do a First Principles Thinking for me?",
+        "Use the first-principles-thinking skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "inbox-triage",
+      "name": "Inbox Triage",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/inbox-triage",
+      "description": "Use when the user wants their inbox processed ('triage my inbox', 'check my email'). Classifies recent mail with the inbox-setup knowledge base, drafts replies it never sends (checked by draft_safety_validator.py) and reports.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want their inbox processed ('triage my inbox', 'check my email').",
+        "Can you do a Inbox Triage for me?",
+        "Use the inbox-triage skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "meeting-summarization",
+      "name": "Meeting Summarization",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/meeting-summarization",
+      "description": "Turns meeting transcripts, recordings' text or rough notes into a summary with decisions, action items (owner, due date), open questions and risks, grounded only in what was said. Use when the user shares meeting notes or a transcript and wants minutes, a recap email or action items.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I share a meeting transcript or notes and wants a summary, minutes or action items.",
+        "Can you do a Meeting Summarization for me?",
+        "Use the meeting-summarization skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "recursive-outline",
+      "name": "Recursive Outline",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/recursive-outline",
+      "description": "Delivers a large project or document broken into a nested outline of small parts, with expert guidance and a structured result. Use when the user wants a large project or document broken into a nested outline of small parts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a large project or document broken into a nested outline of small parts.",
+        "Can you do a Recursive Outline for me?",
+        "Use the recursive-outline skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "slide-outlining",
+      "name": "Slide Outlining",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/slide-outlining",
+      "description": "Delivers a talk or presentation outlined slide by slide with speaker notes, with expert guidance and a structured result. Use when the user wants a talk or presentation outlined slide by slide with speaker notes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a talk or presentation outlined slide by slide with speaker notes.",
+        "Can you do a Slide Outlining for me?",
+        "Use the slide-outlining skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "weekly-review",
+      "name": "Weekly Review",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/weekly-review",
+      "description": "Use when someone wants to run a weekly review, close open loops, audit stalled projects and commitments, get their system back to trusted, restart a lapsed review habit, or says '/cs-weekly-review'. Walks David Allen's three-phase loop — GET CLEAR, GET CURRENT, GET CREATIVE — with deterministic scripts that inventory open loops, gate the checklist with named gaps, and score commitment health 0-100.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone wants to run a weekly review, close open loops, audit stalled projects and commitments, get their system back to trusted.",
+        "Can you do a Weekly Review for me?",
+        "Use the weekly-review skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

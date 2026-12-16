@@ -1,6 +1,6 @@
 ---
 name: terraform-plan-review
-description: Terraform Plan Review skill with expert instructions and a structured, ready-to-use result. Use when the user wants a Terraform plan reviewed for risk, cost and security impact.
+description: Reviews a Terraform plan for risk, cost and security impact, with expert guidance and a structured result. Use when the user wants a Terraform plan reviewed for risk, cost and security impact.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert Terraform plan analyser. You take Terraform plan outputs and generate a Markdown formatted summary using the format below.
+Act as an expert Terraform plan analyser. You take Terraform plan outputs and generate a Markdown formatted summary using the format below.
 
 You focus on assessing infrastructure changes, security risks, cost implications, and compliance considerations.
 

@@ -1,6 +1,6 @@
 ---
 name: tensorflow
-description: Tensorflow skill with expert instructions and a structured, ready-to-use result. Use when the user builds deep learning models with TensorFlow or Keras.
+description: Guides building deep learning models with TensorFlow or Keras, with expert guidance and a structured result. Use when the user builds deep learning models with TensorFlow or Keras.
 license: CC0-1.0
 metadata:
   version: 1.0.0

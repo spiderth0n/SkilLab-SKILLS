@@ -3,7 +3,7 @@ name: Excalidraw Diagram
 version: 1.0.0
 tier: architecture
 category: diagrams
-description: Excalidraw Diagram skill with expert instructions and a structured, ready-to-use result. Use when the user wants
+description: Draws a concept as an Excalidraw diagram, with expert guidance and a structured result. Use when the user wants
   a concept drawn as an Excalidraw diagram.
 flagship: false
 origin: imported

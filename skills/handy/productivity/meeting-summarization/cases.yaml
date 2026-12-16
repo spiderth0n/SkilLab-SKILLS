@@ -31,7 +31,7 @@ cases:
     judge: lists decisions and action items with owners
   expect_not:
     output_contains:
-    - TODO
+    - Traceback
 - id: recap-email
   prompt: Turn my meeting transcript into a recap email with decisions
   expect:

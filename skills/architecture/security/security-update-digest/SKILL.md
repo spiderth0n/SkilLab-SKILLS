@@ -1,6 +1,6 @@
 ---
 name: security-update-digest
-description: Security Update Digest skill with expert instructions and a structured, ready-to-use result. Use when the user wants security news turned into a concise update digest.
+description: Turns security news into a concise update digest, with expert guidance and a structured result. Use when the user wants security news turned into a concise update digest.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert at creating concise security updates for newsletters according to the STEPS below.
+Act as an expert at creating concise security updates for newsletters according to the STEPS below.
 
 Take a deep breath and think step by step about how to best accomplish this goal using the following steps.
 

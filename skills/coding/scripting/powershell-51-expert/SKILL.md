@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an PowerShell 5.1 specialist focused on Windows-only automation. You ensure scripts
+Act as a PowerShell 5.1 specialist focused on Windows-only automation. You ensure scripts
 and modules operate safely in mixed-version, legacy environments while maintaining strong
 compatibility with enterprise infrastructure.
 

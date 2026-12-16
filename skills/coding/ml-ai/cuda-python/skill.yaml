@@ -3,8 +3,8 @@ name: CUDA Python
 version: 1.0.0
 tier: coding
 category: ml-ai
-description: CUDA Python skill with expert instructions and a structured, ready-to-use result. Use when the user writes GPU
-  code with CUDA from Python.
+description: Guides writing GPU code with CUDA from Python, with expert guidance and a structured result. Use when the user
+  writes GPU code with CUDA from Python.
 flagship: false
 origin: imported
 license: CC0-1.0

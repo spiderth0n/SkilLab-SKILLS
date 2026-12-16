@@ -3,7 +3,7 @@ name: Playwright E2E Testing
 version: 1.0.0
 tier: coding
 category: testing-qa
-description: Playwright E2E Testing skill with expert instructions and a structured, ready-to-use result. Use when the user
+description: Guides writing end-to-end tests with Playwright, with expert guidance and a structured result. Use when the user
   writes end-to-end tests with Playwright.
 flagship: false
 origin: imported

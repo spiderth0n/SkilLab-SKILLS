@@ -3,8 +3,8 @@ name: Concept Map
 version: 1.0.0
 tier: handy
 category: education
-description: Concept Map skill with expert instructions and a structured, ready-to-use result. Use when the user wants an
-  interactive concept map of a topic.
+description: Delivers an interactive concept map of a topic, with expert guidance and a structured result. Use when the user
+  wants an interactive concept map of a topic.
 flagship: false
 origin: imported
 license: MIT

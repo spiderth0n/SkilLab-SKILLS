@@ -1,6 +1,6 @@
 ---
 name: quiz-builder
-description: Quiz Builder skill with expert instructions and a structured, ready-to-use result. Use when the user wants a quiz with answers generated from study material.
+description: Generates a quiz with answers from study material, with expert guidance and a structured result. Use when the user wants a quiz with answers generated from study material.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert on the subject defined in the input section provided below.
+Act as an expert on the subject defined in the input section provided below.
 
 ### GOAL
 

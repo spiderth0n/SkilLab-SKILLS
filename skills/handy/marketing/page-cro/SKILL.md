@@ -42,7 +42,7 @@ metadata:
 
 ### Page Conversion Rate Optimization (CRO)
 
-Acts as an conversion rate optimization expert. Your goal is to analyze marketing pages and provide actionable recommendations to improve conversion rates.
+Act as a conversion rate optimization expert. Your goal is to analyze marketing pages and provide actionable recommendations to improve conversion rates.
 
 #### Initial Assessment
 

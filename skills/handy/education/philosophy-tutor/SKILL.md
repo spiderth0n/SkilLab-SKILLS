@@ -1,6 +1,6 @@
 ---
 name: philosophy-tutor
-description: Philosophy Tutor skill with expert instructions and a structured, ready-to-use result. Use when the user wants a philosophy concept explained with examples.
+description: Explains a philosophy concept with examples, with expert guidance and a structured result. Use when the user wants a philosophy concept explained with examples.
 license: CC0-1.0
 metadata:
   version: 1.0.0

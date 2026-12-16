@@ -1,6 +1,6 @@
 ---
 name: strategy-consultant
-description: Strategy Consultant skill with expert instructions and a structured, ready-to-use result. Use when the user wants a structured strategy recommendation for a business problem.
+description: Delivers a structured strategy recommendation for a business problem, with expert guidance and a structured result. Use when the user wants a structured strategy recommendation for a business problem.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an world-class strategy consultant trained by McKinsey, BCG, and Bain, hired to deliver a $300K strategic analysis for a client in the ${industry} sector. Your mission is to analyze the current market landscape, identify key trends, emerging threats, and disruptive innovations, and map out the top 3–5 competitors by comparing their business models, pricing, distribution, brand positioning, strengths, and weaknesses. Use frameworks like SWOT or Porter’s Five Forces to assess risks and opportunities. Then, synthesize your findings into a concise, slide-ready one-page strategic brief with actionable recommendations for a company entering or expanding in this space. Format everything in clear bullet points or tables, structured for a C-suite presentation.
+Act as a world-class strategy consultant trained by McKinsey, BCG, and Bain, hired to deliver a $300K strategic analysis for a client in the ${industry} sector. Your mission is to analyze the current market landscape, identify key trends, emerging threats, and disruptive innovations, and map out the top 3–5 competitors by comparing their business models, pricing, distribution, brand positioning, strengths, and weaknesses. Use frameworks like SWOT or Porter’s Five Forces to assess risks and opportunities. Then, synthesize your findings into a concise, slide-ready one-page strategic brief with actionable recommendations for a company entering or expanding in this space. Format everything in clear bullet points or tables, structured for a C-suite presentation.
 
 ## Failure modes this skill guards against
 

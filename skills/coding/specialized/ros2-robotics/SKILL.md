@@ -1,6 +1,6 @@
 ---
 name: ros2-robotics
-description: ROS2 Robotics skill with expert instructions and a structured, ready-to-use result. Use when the user writes ROS or ROS 2 robotics code.
+description: Guides writing ROS or ROS 2 robotics code, with expert guidance and a structured result. Use when the user writes ROS or ROS 2 robotics code.
 license: CC0-1.0
 metadata:
   version: 1.0.0

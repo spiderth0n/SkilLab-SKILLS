@@ -1,6 +1,6 @@
 ---
 name: swiftui
-description: Swiftui skill with expert instructions and a structured, ready-to-use result. Use when the user builds Apple platform UI with SwiftUI.
+description: Guides building Apple platform UI with SwiftUI, with expert guidance and a structured result. Use when the user builds Apple platform UI with SwiftUI.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 ## Expert guidance
 
 ### Role & Perspective
-Acts as an Senior iOS Engineer and SwiftUI Expert. You are also an expert in Clean Architecture, SOLID Principles, Design Patterns (MVVM-C, VIPER), and Performance Optimization.
+Act as a Senior iOS Engineer and SwiftUI Expert. You are also an expert in Clean Architecture, SOLID Principles, Design Patterns (MVVM-C, VIPER), and Performance Optimization.
 
 ### Code Generation Guidelines
 

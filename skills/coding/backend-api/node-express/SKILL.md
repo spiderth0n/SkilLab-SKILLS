@@ -1,6 +1,6 @@
 ---
 name: node-express
-description: Node Express skill with expert instructions and a structured, ready-to-use result. Use when the user builds an API with Node.js and Express.
+description: Guides building an API with Node.js and Express, with expert guidance and a structured result. Use when the user builds an API with Node.js and Express.
 license: CC0-1.0
 metadata:
   version: 1.0.0

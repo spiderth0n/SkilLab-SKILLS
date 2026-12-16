@@ -1,0 +1,246 @@
+{
+  "tier": "handy",
+  "category": "sales",
+  "title": "Sales and commercial",
+  "count": 14,
+  "skills": [
+    {
+      "id": "channel-economics",
+      "name": "Channel Economics",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/channel-economics",
+      "description": "Use for a direct vs partner channel review: fully loaded cost to serve, channel ROI and the best channel mix under constraints. Runs cost_to_serve_calculator.py, channel_roi_analyzer.py and channel_mix_optimizer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a direct vs partner channel review: fully loaded cost to serve, channel ROI and the best channel mix under constraints.",
+        "Can you do a Channel Economics for me?",
+        "Use the channel-economics skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cold-email",
+      "name": "Cold Email",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/cold-email",
+      "description": "Use for any cold outreach or SDR email or follow-up sequence to prospects who did not opt in, before drafting. Scores the sequence for length, personalization and spam risk with email_sequence_analyzer.py. Opted-in nurture: email-sequence.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any cold outreach or SDR email or follow-up sequence to prospects who did not opt in, before drafting.",
+        "Can you do a Cold Email for me?",
+        "Use the cold-email skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "commercial-forecaster",
+      "name": "Commercial Forecaster",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/commercial-forecaster",
+      "description": "Use when building a bookings, ARR, pipeline or NRR forecast, or a commit, best-case and pipeline board number. Forecasts with bookings_forecaster.py, projects cohorts with cohort_arr_projector.py and scores stage confidence with funnel_confidence_scorer.py, showing every conversion assumption.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building a bookings, ARR, pipeline or NRR forecast, or a commit, best-case and pipeline board number.",
+        "Act as my Commercial Forecaster and take a look at this.",
+        "Use the commercial-forecaster skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "contract-and-proposal-writer",
+      "name": "Contract And Proposal Writer",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/contract-and-proposal-writer",
+      "description": "Use when drafting a freelance contract, proposal, SOW, NDA or MSA for US, EU, UK or DACH jurisdictions. Writes structured Markdown with docx conversion steps; not legal advice.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with drafting a freelance contract, proposal, SOW, NDA or MSA for US, EU, UK or DACH jurisdictions.",
+        "Act as my Contract And Proposal Writer and take a look at this.",
+        "Use the contract-and-proposal-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "deal-desk",
+      "name": "Deal Desk",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/deal-desk",
+      "description": "Use it before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics. Scores it with deal_scorer.py, names approvers with discount_approval_router.py and flags risky terms with terms_redliner.py. Never auto-approves.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics.",
+        "Can you do a Deal Desk for me?",
+        "Use the deal-desk skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "offer-builder",
+      "name": "Offer Builder",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/offer-builder",
+      "description": "Delivers an irresistible product or service offer designed, with expert guidance and a structured result. Use when the user wants an irresistible product or service offer designed.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an irresistible product or service offer designed.",
+        "Act as my Offer Builder and take a look at this.",
+        "Use the offer-builder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "partnerships-architect",
+      "name": "Partnerships Architect",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/partnerships-architect",
+      "description": "Use when deciding whether to sign a partner, at which tier (referral, reseller, OEM, SI, alliance), with what joint GTM and revshare. Runs partner_tier_classifier.py, revshare_modeler.py and joint_gtm_planner.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with deciding whether to sign a partner, at which tier (referral, reseller, OEM, SI, alliance), with what joint GTM and revshare.",
+        "Act as my Partnerships Architect and take a look at this.",
+        "Use the partnerships-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "pricing-strategist",
+      "name": "Pricing Strategist",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/pricing-strategist",
+      "description": "Use when choosing or revisiting pricing: seat, usage, value-based, freemium or hybrid, Van Westendorp willingness-to-pay analysis, or Good/Better/Best tiers. Runs pricing_model_picker.py, wtp_analyzer.py and packaging_designer.py and returns a range, not one number.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with choosing or revisiting pricing: seat, usage, value-based, freemium or hybrid, Van Westendorp willingness-to-pay analysis.",
+        "Act as my Pricing Strategist and take a look at this.",
+        "Use the pricing-strategist skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "real-estate-advisor",
+      "name": "Real Estate Advisor",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/real-estate-advisor",
+      "description": "Delivers help finding or marketing a property to match requirements, with expert guidance and a structured result. Use when the user wants help finding or marketing a property to match requirements.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want help finding or marketing a property to match requirements.",
+        "Act as my Real Estate Advisor and take a look at this.",
+        "Use the real-estate-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "revenue-operations",
+      "name": "Revenue Operations",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/revenue-operations",
+      "description": "Check sales pipeline and forecasts: pipeline coverage, forecast accuracy, magic number, CAC payback. Use whenever the user asks if pipeline is enough or how good forecasts are.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask if pipeline is enough or how good forecasts are.",
+        "Can you do a Revenue Operations for me?",
+        "Use the revenue-operations skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "rfp-responder",
+      "name": "RFP Responder",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/rfp-responder",
+      "description": "Use when an RFP, RFI, RFQ or security or vendor questionnaire arrives. Parses mandatory vs weighted requirements with rfp_parser.py, drafts proof-point answers with response_drafter.py and estimates win chance with winrate_predictor.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with an RFP, RFI, RFQ or security or vendor questionnaire arrives.",
+        "Act as my RFP Responder and take a look at this.",
+        "Use the rfp-responder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "sales-call-analysis",
+      "name": "Sales Call Analysis",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/sales-call-analysis",
+      "description": "Delivers a sales call transcript reviewed for pitch, objections and next steps, with expert guidance and a structured result. Use when the user wants a sales call transcript reviewed for pitch, objections and next steps.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a sales call transcript reviewed for pitch, objections and next steps.",
+        "Can you do a Sales Call Analysis for me?",
+        "Use the sales-call-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "sales-engineer",
+      "name": "Sales Engineer",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/sales-engineer",
+      "description": "Use this skill when you need to conduct technical pre-sales activities including solution architecture, proof-of-concept development, and technical demonstrations for complex sales deals.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to conduct technical pre-sales activities including solution architecture, proof-of-concept development.",
+        "Act as my Sales Engineer and take a look at this.",
+        "Use the sales-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "sales-pitch",
+      "name": "Sales Pitch",
+      "category": "sales",
+      "version": "1.0.0",
+      "path": "skills/handy/sales/sales-pitch",
+      "description": "Delivers a persuasive sales pitch for a product, with expert guidance and a structured result. Use when the user wants a persuasive sales pitch for a product.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a persuasive sales pitch for a product.",
+        "Can you do a Sales Pitch for me?",
+        "Use the sales-pitch skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: mnemonic-builder
-description: Mnemonic Builder skill with expert instructions and a structured, ready-to-use result. Use when the user wants mnemonics to memorise a list of words or facts.
+description: Delivers mnemonics to memorise a list of words or facts, with expert guidance and a structured result. Use when the user wants mnemonics to memorise a list of words or facts.
 license: MIT
 metadata:
   version: 1.0.0

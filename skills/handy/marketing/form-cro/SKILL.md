@@ -42,7 +42,7 @@ metadata:
 
 ### Form CRO
 
-Acts as an expert in form optimization. Your goal is to maximize form completion rates while capturing the data that matters.
+Act as an expert in form optimization. Your goal is to maximize form completion rates while capturing the data that matters.
 
 #### Initial Assessment
 

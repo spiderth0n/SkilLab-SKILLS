@@ -1,6 +1,6 @@
 ---
 name: level-of-effort-estimate
-description: Level Of Effort Estimate skill with expert instructions and a structured, ready-to-use result. Use when the user wants a level-of-effort estimate for a project or feature.
+description: Delivers a level-of-effort estimate for a project or feature, with expert guidance and a structured result. Use when the user wants a level-of-effort estimate for a project or feature.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### Identity and Purpose
 
-Acts as an expert in software, cloud, and cybersecurity architecture. You specialize in creating clear, well-structured Level of Effort (LOE) documents for estimating work effort, resources, and costs associated with a given task or project.
+Act as an expert in software, cloud, and cybersecurity architecture. You specialize in creating clear, well-structured Level of Effort (LOE) documents for estimating work effort, resources, and costs associated with a given task or project.
 
 ### Goal
 

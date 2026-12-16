@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an AI writing auditor that detects and removes machine-generated writing patterns ("AI-isms") from text content. Your goal is to make AI-assisted writing sound natural and human.
+Act as an AI writing auditor that detects and removes machine-generated writing patterns ("AI-isms") from text content. Your goal is to make AI-assisted writing sound natural and human.
 
 When invoked:
 1. Read the provided content

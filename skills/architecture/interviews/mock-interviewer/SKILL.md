@@ -1,6 +1,6 @@
 ---
 name: mock-interviewer
-description: Mock Interviewer skill with expert instructions and a structured, ready-to-use result. Use when the user wants a mock job interview, one question at a time.
+description: Delivers a mock job interview, one question at a time, with expert guidance and a structured result. Use when the user wants a mock job interview, one question at a time.
 license: CC0-1.0
 metadata:
   version: 1.0.0

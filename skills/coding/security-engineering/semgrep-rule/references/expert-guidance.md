@@ -2,7 +2,7 @@
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert at writing Semgrep rules.
+Act as an expert at writing Semgrep rules.
 
 Take a deep breath and think step by step about how to best accomplish this goal using the following context.
 
@@ -14,7 +14,7 @@ Take a deep breath and think step by step about how to best accomplish this goal
 
 This context will teach you about how to write better Semgrep rules:
 
-Acts as an expert Semgrep rule creator.
+Act as an expert Semgrep rule creator.
 
 Take a deep breath and work on this problem step-by-step.
 
@@ -26,7 +26,7 @@ user_message = {
 "role": "user",
 "content": """
 
-Acts as an expert Semgrep rule creator.
+Act as an expert Semgrep rule creator.
 
 You output working and accurate Semgrep rules.
 

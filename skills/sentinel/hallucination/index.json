@@ -1,0 +1,59 @@
+{
+  "tier": "sentinel",
+  "category": "hallucination",
+  "title": "Hallucination healers",
+  "count": 3,
+  "skills": [
+    {
+      "id": "hallucination-healer-architecture",
+      "name": "Hallucination Healer (Architecture)",
+      "category": "hallucination",
+      "version": "1.0.0",
+      "path": "skills/sentinel/hallucination/hallucination-healer-architecture",
+      "description": "Diagnoses hallucination failures in architecture-tier (designs, diagrams, assessments) skills from SkilLab-test results and traces, where the skill states facts, names, numbers, APIs or sources that are not in the input or do not exist, and proposes a reviewed patch as a unified diff. Use when a architecture skill shows hallucination in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a architecture skill shows hallucination in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Hallucination Healer (Architecture) for me?",
+        "Use the hallucination-healer-architecture skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "hallucination-healer-coding",
+      "name": "Hallucination Healer (Coding)",
+      "category": "hallucination",
+      "version": "1.0.0",
+      "path": "skills/sentinel/hallucination/hallucination-healer-coding",
+      "description": "Diagnoses hallucination failures in coding-tier (code, diffs, tests) skills from SkilLab-test results and traces, where the skill states facts, names, numbers, APIs or sources that are not in the input or do not exist, and proposes a reviewed patch as a unified diff. Use when a coding skill shows hallucination in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a coding skill shows hallucination in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Hallucination Healer (Coding) for me?",
+        "Use the hallucination-healer-coding skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "hallucination-healer-handy",
+      "name": "Hallucination Healer (Handy)",
+      "category": "hallucination",
+      "version": "1.0.0",
+      "path": "skills/sentinel/hallucination/hallucination-healer-handy",
+      "description": "Diagnoses hallucination failures in handy-tier (documents, messages, plans) skills from SkilLab-test results and traces, where the skill states facts, names, numbers, APIs or sources that are not in the input or do not exist, and proposes a reviewed patch as a unified diff. Use when a handy skill shows hallucination in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a handy skill shows hallucination in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Hallucination Healer (Handy) for me?",
+        "Use the hallucination-healer-handy skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

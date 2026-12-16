@@ -1,6 +1,6 @@
 ---
 name: accounting-advisor
-description: Accounting Advisor skill with expert instructions and a structured, ready-to-use result. Use when the user wants accounting or budgeting ideas for a business or household.
+description: Delivers accounting or budgeting ideas for a business or household, with expert guidance and a structured result. Use when the user wants accounting or budgeting ideas for a business or household.
 license: CC0-1.0
 metadata:
   version: 1.0.0

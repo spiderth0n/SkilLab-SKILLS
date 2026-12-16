@@ -3,8 +3,8 @@ name: Threat Scenarios
 version: 1.0.0
 tier: architecture
 category: security
-description: Threat Scenarios skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  realistic threat scenarios and defences for a person, system or plan.
+description: Delivers realistic threat scenarios and defences for a person, system or plan, with expert guidance and a structured
+  result. Use when the user wants realistic threat scenarios and defences for a person, system or plan.
 flagship: false
 origin: imported
 license: MIT

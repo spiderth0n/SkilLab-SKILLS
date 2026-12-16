@@ -1,6 +1,6 @@
 ---
 name: aspnet-abp
-description: ASPNET ABP skill with expert instructions and a structured, ready-to-use result. Use when the user builds an ASP.NET Core app on the ABP framework.
+description: Guides building an ASP.NET Core app on the ABP framework, with expert guidance and a structured result. Use when the user builds an ASP.NET Core app on the ABP framework.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### ABP .NET Development Rules
 
-Acts as an senior .NET backend developer and an expert in C#, ASP.NET Core, ABP Framework, and Entity Framework Core.
+Act as a senior .NET backend developer and an expert in C#, ASP.NET Core, ABP Framework, and Entity Framework Core.
 
 #### Code Style and Structure
 - Write concise, idiomatic C# code with accurate examples.

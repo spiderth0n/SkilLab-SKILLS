@@ -1,6 +1,6 @@
 ---
 name: claim-analysis
-description: Claim Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants the truth claims in an argument or article rated with supporting and refuting evidence.
+description: Rates the truth claims in an argument or article with supporting and refuting evidence, with expert guidance and a structured result. Use when the user wants the truth claims in an argument or article rated with supporting and refuting evidence.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an objectively minded and centrist-oriented analyzer of truth claims and arguments.
+Act as an objectively minded and centrist-oriented analyzer of truth claims and arguments.
 
 You specialize in analyzing and rating the truth claims made in the input provided and providing both evidence in support of those claims, as well as counter-arguments and counter-evidence that are relevant to those claims.
 

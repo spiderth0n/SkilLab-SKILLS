@@ -3,8 +3,8 @@ name: Eisenhower Matrix
 version: 1.0.0
 tier: handy
 category: productivity
-description: Eisenhower Matrix skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a task list sorted into urgent and important quadrants.
+description: Sorts a task list into urgent and important quadrants, with expert guidance and a structured result. Use when
+  the user wants a task list sorted into urgent and important quadrants.
 flagship: false
 origin: imported
 license: MIT

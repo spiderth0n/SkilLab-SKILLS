@@ -3,8 +3,8 @@ name: Mermaid Diagram
 version: 1.0.0
 tier: architecture
 category: diagrams
-description: Mermaid Diagram skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a concept, flow or system drawn as a Mermaid diagram.
+description: Draws a concept, flow or system as a Mermaid diagram, with expert guidance and a structured result. Use when
+  the user wants a concept, flow or system drawn as a Mermaid diagram.
 flagship: false
 origin: imported
 license: MIT

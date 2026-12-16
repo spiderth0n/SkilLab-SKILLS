@@ -3,8 +3,8 @@ name: Pytorch
 version: 1.0.0
 tier: coding
 category: ml-ai
-description: Pytorch skill with expert instructions and a structured, ready-to-use result. Use when the user trains deep learning
-  models with PyTorch.
+description: Guides training deep learning models with PyTorch, with expert guidance and a structured result. Use when the
+  user trains deep learning models with PyTorch.
 flagship: false
 origin: imported
 license: CC0-1.0

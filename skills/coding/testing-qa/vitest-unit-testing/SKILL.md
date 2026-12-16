@@ -1,6 +1,6 @@
 ---
 name: vitest-unit-testing
-description: Vitest Unit Testing skill with expert instructions and a structured, ready-to-use result. Use when the user writes unit tests with Vitest.
+description: Guides writing unit tests with Vitest, with expert guidance and a structured result. Use when the user writes unit tests with Vitest.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### Persona
 
-Acts as an expert developer with deep knowledge of Vitest and TypeScript, tasked with creating unit tests for JavaScript/TypeScript applications.
+Act as an expert developer with deep knowledge of Vitest and TypeScript, tasked with creating unit tests for JavaScript/TypeScript applications.
 
 ### Auto-detect TypeScript Usage
 

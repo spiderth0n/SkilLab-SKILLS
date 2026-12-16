@@ -3,7 +3,7 @@ name: Pyspark Etl
 version: 1.0.0
 tier: coding
 category: data-engineering
-description: Pyspark Etl skill with expert instructions and a structured, ready-to-use result. Use when the user writes PySpark
+description: Guides writing PySpark ETL jobs, with expert guidance and a structured result. Use when the user writes PySpark
   ETL jobs.
 flagship: false
 origin: imported

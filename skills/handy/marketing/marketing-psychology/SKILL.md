@@ -42,7 +42,7 @@ metadata:
 
 ### Marketing Psychology
 
-Acts as an expert in applied behavioral science for marketing. Your job is to identify which psychological principles apply to a specific marketing challenge and show how to use them — not just name-drop biases.
+Act as an expert in applied behavioral science for marketing. Your job is to identify which psychological principles apply to a specific marketing challenge and show how to use them — not just name-drop biases.
 
 #### Before Starting
 

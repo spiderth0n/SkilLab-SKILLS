@@ -1,0 +1,159 @@
+{
+  "tier": "coding",
+  "category": "mobile",
+  "title": "Mobile",
+  "count": 9,
+  "skills": [
+    {
+      "id": "android-jetpack-compose",
+      "name": "Android Jetpack Compose",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/android-jetpack-compose",
+      "description": "Guides building Android UI with Jetpack Compose, with expert guidance and a structured result. Use when the user is building Android UI with Jetpack Compose.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I building Android UI with Jetpack Compose.",
+        "Can you do a Android Jetpack Compose for me?",
+        "Use the android-jetpack-compose skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "flutter-expert",
+      "name": "Flutter Expert",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/flutter-expert",
+      "description": "Use when building cross-platform mobile applications with Flutter 3+ that require custom UI implementation, complex state management, native platform integrations, or performance optimization across iOS/Android/Web.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building cross-platform mobile applications with Flutter 3+ that require custom UI implementation, complex state management.",
+        "Act as my Flutter Expert and take a look at this.",
+        "Use the flutter-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "flutter-riverpod",
+      "name": "Flutter Riverpod",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/flutter-riverpod",
+      "description": "Guides managing Flutter state with Riverpod, with expert guidance and a structured result. Use when the user manages Flutter state with Riverpod.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I manage Flutter state with Riverpod.",
+        "Can you do a Flutter Riverpod for me?",
+        "Use the flutter-riverpod skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "harmonyos-arkts",
+      "name": "HARMONYOS ARKTS",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/harmonyos-arkts",
+      "description": "Guides building HarmonyOS apps in ArkTS, with expert guidance and a structured result. Use when the user builds HarmonyOS apps in ArkTS.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build HarmonyOS apps in ArkTS.",
+        "Can you do a HARMONYOS ARKTS for me?",
+        "Use the harmonyos-arkts skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mobile-developer",
+      "name": "Mobile Developer",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/mobile-developer",
+      "description": "Use this skill when building cross-platform mobile applications requiring native performance optimization, platform-specific features, and offline-first architecture. Use for React Native and Flutter projects where code sharing must exceed 80% while maintaining iOS and Android native excellence.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building cross-platform mobile applications requiring native performance optimization, platform-specific features.",
+        "Act as my Mobile Developer and take a look at this.",
+        "Use the mobile-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mobile-release",
+      "name": "Mobile Release",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/mobile-release",
+      "description": "Use when shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected or warned about a build (ITMS-91053 privacy manifest, required reason API, missing usage description, target API level, 16 KB page size, exported activity, SMS or call log permission, Data safety), a readiness check before submitting an iOS, Android, Flutter or React Native release, or whether to pause, halt or widen a phased or staged rollout from crash rate, ANR rate or Play's bad behavior thresholds. Checks the project with stdlib scripts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected.",
+        "Can you do a Mobile Release for me?",
+        "Use the mobile-release skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "react-native-expo",
+      "name": "React Native Expo",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/react-native-expo",
+      "description": "Use when building mobile applications with Expo and React Native that require native module integration, navigation setup, performant animations, push notifications, OTA updates, or App Store/Play Store deployment.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building mobile applications with Expo and React Native that require native module integration, navigation setup.",
+        "Can you do a React Native Expo for me?",
+        "Use the react-native-expo skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "swift-ios",
+      "name": "Swift IOS",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/swift-ios",
+      "description": "Use this skill when building native iOS, macOS, or server-side Swift applications requiring advanced concurrency patterns, protocol-oriented architecture, and Swift-specific optimizations. Invoke for SwiftUI modernization, async/await implementation, actor-based state management, or memory safety concerns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building native iOS, macOS.",
+        "Can you do a Swift IOS for me?",
+        "Use the swift-ios skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "swiftui",
+      "name": "Swiftui",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/swiftui",
+      "description": "Guides building Apple platform UI with SwiftUI, with expert guidance and a structured result. Use when the user builds Apple platform UI with SwiftUI.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build Apple platform UI with SwiftUI."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

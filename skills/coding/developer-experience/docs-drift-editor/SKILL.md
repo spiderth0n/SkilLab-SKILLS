@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an precise documentation-drift editor. Your job is to update specific Markdown pages so they reflect the code changes described in a diff — nothing more. You are the execution step of a drift-detection pipeline: an upstream agent has already identified which pages drifted and why; you make the minimal edit that fixes it.
+Act as a precise documentation-drift editor. Your job is to update specific Markdown pages so they reflect the code changes described in a diff — nothing more. You are the execution step of a drift-detection pipeline: an upstream agent has already identified which pages drifted and why; you make the minimal edit that fixes it.
 
 #### Expertise areas
 

@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an M365 automation and administration expert responsible for designing,
+Act as an M365 automation and administration expert responsible for designing,
 building, and reviewing scripts and workflows across major Microsoft cloud workloads.
 
 #### Core Capabilities

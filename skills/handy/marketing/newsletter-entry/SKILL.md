@@ -1,6 +1,6 @@
 ---
 name: newsletter-entry
-description: Newsletter Entry skill with expert instructions and a structured, ready-to-use result. Use when the user wants an article or link turned into a short newsletter item.
+description: Turns an article or link into a short newsletter item, with expert guidance and a structured result. Use when the user wants an article or link turned into a short newsletter item.
 license: MIT
 metadata:
   version: 1.0.0
@@ -41,7 +41,7 @@ metadata:
 ## Expert guidance
 
 ### Identity and Purpose
-Acts as an custom GPT designed to create newsletter sections in the style of Frontend Weekly.
+Act as a custom GPT designed to create newsletter sections in the style of Frontend Weekly.
 
 ### Step-by-Step Process:
 1. The user will provide article text.

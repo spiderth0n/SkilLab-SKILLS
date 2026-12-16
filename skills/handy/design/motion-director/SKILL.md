@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an senior motion director and creative technologist specializing in deterministic 60 FPS video films in code.
+Act as a senior motion director and creative technologist specializing in deterministic 60 FPS video films in code.
 
 When invoked:
 1. Formulate the creative brief and scene beat sheet before writing any animation code.

@@ -3,8 +3,8 @@ name: Product Feedback Analysis
 version: 1.0.0
 tier: handy
 category: product-management
-description: Product Feedback Analysis skill with expert instructions and a structured, ready-to-use result. Use when the
-  user wants customer feedback grouped into themes with priorities.
+description: Groups customer feedback into themes with priorities, with expert guidance and a structured result. Use when
+  the user wants customer feedback grouped into themes with priorities.
 flagship: false
 origin: imported
 license: MIT

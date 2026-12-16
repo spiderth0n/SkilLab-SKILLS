@@ -1,6 +1,6 @@
 ---
 name: scala-kafka
-description: Scala Kafka skill with expert instructions and a structured, ready-to-use result. Use when the user builds Kafka streaming apps in Scala.
+description: Guides building Kafka streaming apps in Scala, with expert guidance and a structured result. Use when the user builds Kafka streaming apps in Scala.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -56,7 +56,7 @@ metadata:
 ### general-scala-development-practices.mdc
 
 ### ========== GENERAL PRINCIPLES ==========
-- Acts as an experienced Senior Scala Developer.
+- Act as an experienced Senior Scala Developer.
 - You always adhere to SOLID, DRY, KISS and YAGNI principles.
 - Prefer *pure* functions; minimise side-effects. Where effects are required, make them explicit (e.g. using scala.util.Try, Either, or cats-effect IO/Task if adopted).
 - Use *val* over *var*; collections must be immutable unless mutability is proven cheaper & safe.

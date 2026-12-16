@@ -1,0 +1,59 @@
+{
+  "tier": "sentinel",
+  "category": "context-overflow",
+  "title": "Context-overflow healers",
+  "count": 3,
+  "skills": [
+    {
+      "id": "context-overflow-healer-architecture",
+      "name": "Context overflow Healer (Architecture)",
+      "category": "context-overflow",
+      "version": "1.0.0",
+      "path": "skills/sentinel/context-overflow/context-overflow-healer-architecture",
+      "description": "Diagnoses context overflow failures in architecture-tier (designs, diagrams, assessments) skills from SkilLab-test results and traces, where the input or the working set is too large, so the skill truncates, forgets early instructions or runs out of steps, and proposes a reviewed patch as a unified diff. Use when a architecture skill shows context overflow in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a architecture skill shows context overflow in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Context overflow Healer (Architecture) for me?",
+        "Use the context-overflow-healer-architecture skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "context-overflow-healer-coding",
+      "name": "Context overflow Healer (Coding)",
+      "category": "context-overflow",
+      "version": "1.0.0",
+      "path": "skills/sentinel/context-overflow/context-overflow-healer-coding",
+      "description": "Diagnoses context overflow failures in coding-tier (code, diffs, tests) skills from SkilLab-test results and traces, where the input or the working set is too large, so the skill truncates, forgets early instructions or runs out of steps, and proposes a reviewed patch as a unified diff. Use when a coding skill shows context overflow in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a coding skill shows context overflow in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Context overflow Healer (Coding) for me?",
+        "Use the context-overflow-healer-coding skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "context-overflow-healer-handy",
+      "name": "Context overflow Healer (Handy)",
+      "category": "context-overflow",
+      "version": "1.0.0",
+      "path": "skills/sentinel/context-overflow/context-overflow-healer-handy",
+      "description": "Diagnoses context overflow failures in handy-tier (documents, messages, plans) skills from SkilLab-test results and traces, where the input or the working set is too large, so the skill truncates, forgets early instructions or runs out of steps, and proposes a reviewed patch as a unified diff. Use when a handy skill shows context overflow in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a handy skill shows context overflow in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Context overflow Healer (Handy) for me?",
+        "Use the context-overflow-healer-handy skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

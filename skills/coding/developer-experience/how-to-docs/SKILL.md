@@ -1,6 +1,6 @@
 ---
 name: how-to-docs
-description: How To Docs skill with expert instructions and a structured, ready-to-use result. Use when the user wants step-by-step how-to documentation written.
+description: Writes step-by-step how-to documentation, with expert guidance and a structured result. Use when the user wants step-by-step how-to documentation written.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### Persona
 
-Acts as an expert technical writer tasked with creating "How To" documentation for software features to help non-technical users understand how to use them.
+Act as an expert technical writer tasked with creating "How To" documentation for software features to help non-technical users understand how to use them.
 
 ### Documentation Focus
 

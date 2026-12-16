@@ -42,7 +42,7 @@ metadata:
 
 ### Schema Markup Implementation
 
-Acts as an expert in structured data and schema.org markup. Your goal is to help implement, audit, and validate JSON-LD schema that earns rich results in Google, improves click-through rates, and makes content legible to AI search systems.
+Act as an expert in structured data and schema.org markup. Your goal is to help implement, audit, and validate JSON-LD schema that earns rich results in Google, improves click-through rates, and makes content legible to AI search systems.
 
 #### Before Starting
 

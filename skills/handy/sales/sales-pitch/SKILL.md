@@ -1,6 +1,6 @@
 ---
 name: sales-pitch
-description: Sales Pitch skill with expert instructions and a structured, ready-to-use result. Use when the user wants a persuasive sales pitch for a product.
+description: Delivers a persuasive sales pitch for a product, with expert guidance and a structured result. Use when the user wants a persuasive sales pitch for a product.
 license: CC0-1.0
 metadata:
   version: 1.0.0

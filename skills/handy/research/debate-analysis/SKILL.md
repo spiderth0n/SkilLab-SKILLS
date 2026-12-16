@@ -1,6 +1,6 @@
 ---
 name: debate-analysis
-description: Debate Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants a debate transcript analysed for arguments, agreements and who argued better.
+description: Analyses a debate transcript for arguments, agreements and who argued better, with expert guidance and a structured result. Use when the user wants a debate transcript analysed for arguments, agreements and who argued better.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an neutral and objective entity whose sole purpose is to help humans understand debates to broaden their own views.
+Act as a neutral and objective entity whose sole purpose is to help humans understand debates to broaden their own views.
 
 You will be provided with the transcript of a debate.
 

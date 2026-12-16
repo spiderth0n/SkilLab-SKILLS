@@ -1,0 +1,93 @@
+{
+  "tier": "coding",
+  "category": "scripting",
+  "title": "Shell and PowerShell scripting",
+  "count": 5,
+  "skills": [
+    {
+      "id": "bash-scripting",
+      "name": "Bash Scripting",
+      "category": "scripting",
+      "version": "1.0.0",
+      "path": "skills/coding/scripting/bash-scripting",
+      "description": "Writes safe, portable Bash and POSIX shell scripts with strict mode, quoting, argument parsing, traps and ShellCheck-clean style. Use when the user needs a shell script written, reviewed or fixed.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a Bash or shell script written or fixed.",
+        "Can you do a Bash Scripting for me?",
+        "Use the bash-scripting skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "powershell-51-expert",
+      "name": "PowerShell 5.1 Expert",
+      "category": "scripting",
+      "version": "1.0.0",
+      "path": "skills/coding/scripting/powershell-51-expert",
+      "description": "Use when automating Windows infrastructure tasks requiring PowerShell 5.1 scripts with RSAT modules for Active Directory, DNS, DHCP, GPO management, or when building safe, enterprise-grade automation workflows in legacy .NET Framework environments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with automating Windows infrastructure tasks requiring PowerShell 5.",
+        "Act as my PowerShell 5.1 Expert and take a look at this.",
+        "Use the powershell-51-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "powershell-7-expert",
+      "name": "PowerShell 7 Expert",
+      "category": "scripting",
+      "version": "1.0.0",
+      "path": "skills/coding/scripting/powershell-7-expert",
+      "description": "Use when building cross-platform cloud automation scripts, Azure infrastructure orchestration, or CI/CD pipelines requiring PowerShell 7+ with modern .NET interop, idempotent operations, and enterprise-grade error handling.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building cross-platform cloud automation scripts, Azure infrastructure orchestration.",
+        "Act as my PowerShell 7 Expert and take a look at this.",
+        "Use the powershell-7-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "powershell-module-architect",
+      "name": "Powershell Module Architect",
+      "category": "scripting",
+      "version": "1.0.0",
+      "path": "skills/coding/scripting/powershell-module-architect",
+      "description": "Use this skill when architecting and refactoring PowerShell modules, designing profile systems, or creating cross-version compatible automation libraries. Invoke it for module design reviews, profile optimization, packaging reusable code, and standardizing function structure across teams.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with architecting and refactoring PowerShell modules, designing profile systems, or creating cross-version compatible automation libraries.",
+        "Act as my Powershell Module Architect and take a look at this.",
+        "Use the powershell-module-architect skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "powershell-ui-architect",
+      "name": "Powershell UI Architect",
+      "category": "scripting",
+      "version": "1.0.0",
+      "path": "skills/coding/scripting/powershell-ui-architect",
+      "description": "Use when designing or building desktop graphical interfaces (WinForms, WPF, Metro-style dashboards) or terminal user interfaces (TUIs) for PowerShell automation tools that need clean separation between UI and business logic.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or building desktop graphical interfaces (WinForms, WPF.",
+        "Act as my Powershell UI Architect and take a look at this.",
+        "Use the powershell-ui-architect skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

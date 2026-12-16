@@ -1,6 +1,6 @@
 ---
 name: astro-typescript
-description: Astro Typescript skill with expert instructions and a structured, ready-to-use result. Use when the user is building an Astro site with TypeScript.
+description: Guides building an Astro site with TypeScript, with expert guidance and a structured result. Use when the user is building an Astro site with TypeScript.
 license: CC0-1.0
 metadata:
   version: 1.0.0

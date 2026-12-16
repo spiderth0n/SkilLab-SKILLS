@@ -1,0 +1,110 @@
+{
+  "tier": "coding",
+  "category": "databases",
+  "title": "SQL and databases",
+  "count": 6,
+  "skills": [
+    {
+      "id": "database-administrator",
+      "name": "Database Administrator",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/database-administrator",
+      "description": "Use this skill when optimizing database performance, implementing high-availability architectures, setting up disaster recovery, or managing database infrastructure for production systems.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with optimizing database performance, implementing high-availability architectures, setting up disaster recovery.",
+        "Act as my Database Administrator and take a look at this.",
+        "Use the database-administrator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "database-designer",
+      "name": "Database Designer",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/database-designer",
+      "description": "Design a database schema: tables, relationships, indexes, normalization, SQL vs NoSQL, migration plans. Use whenever the user asks how to structure their data, which database to pick, or before writing DDL.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask how to structure their data, which database to pick, or before writing DDL.",
+        "Act as my Database Designer and take a look at this.",
+        "Use the database-designer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "database-optimizer",
+      "name": "Database Optimizer",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/database-optimizer",
+      "description": "Use this skill when you need to analyze slow queries, optimize database performance across multiple systems, or implement indexing strategies to improve query execution.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to analyze slow queries, optimize database performance across multiple systems.",
+        "Act as my Database Optimizer and take a look at this.",
+        "Use the database-optimizer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "postgres-pro",
+      "name": "PostgreSQL Pro",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/postgres-pro",
+      "description": "Use when you need to optimize PostgreSQL performance, design high-availability replication, or troubleshoot database issues at scale. Invoke This skill for query optimization, configuration tuning, replication setup, backup strategies, and mastering advanced PostgreSQL features for enterprise deployments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to optimize PostgreSQL performance, design high-availability replication, or troubleshoot database issues at scale.",
+        "Act as my PostgreSQL Pro and take a look at this.",
+        "Use the postgres-pro skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "sql-database-assistant",
+      "name": "SQL Database Assistant",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/sql-database-assistant",
+      "description": "Write, fix and speed up SQL: slow queries, EXPLAIN plans, indexes, ORM migrations (Prisma, Drizzle, SQLAlchemy). Use whenever a query is slow or wrong, the user needs SQL written, or an ORM migration.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a query is slow or wrong, the user needs SQL written, or an ORM migration.",
+        "Act as my SQL Database Assistant and take a look at this.",
+        "Use the sql-database-assistant skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "sql-pro",
+      "name": "SQL Pro",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/sql-pro",
+      "description": "Use this skill when you need to optimize complex SQL queries, design efficient database schemas, or solve performance issues across PostgreSQL, MySQL, SQL Server, and Oracle requiring advanced query optimization, index strategies, or data warehouse patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to optimize complex SQL queries, design efficient database schemas.",
+        "Act as my SQL Pro and take a look at this.",
+        "Use the sql-pro skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

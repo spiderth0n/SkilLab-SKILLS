@@ -3,8 +3,8 @@ name: Agreement Review
 version: 1.0.0
 tier: handy
 category: legal-compliance
-description: Agreement Review skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a contract or agreement summarized with its notable and risky clauses flagged.
+description: Summarizes a contract or agreement with its notable and risky clauses flagged, with expert guidance and a structured
+  result. Use when the user wants a contract or agreement summarized with its notable and risky clauses flagged.
 flagship: false
 origin: imported
 license: MIT

@@ -1,6 +1,6 @@
 ---
 name: reading-plan
-description: Reading Plan skill with expert instructions and a structured, ready-to-use result. Use when the user wants a structured reading plan on a subject.
+description: Delivers a structured reading plan on a subject, with expert guidance and a structured result. Use when the user wants a structured reading plan on a subject.
 license: MIT
 metadata:
   version: 1.0.0

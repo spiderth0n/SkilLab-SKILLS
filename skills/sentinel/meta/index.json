@@ -1,0 +1,25 @@
+{
+  "tier": "sentinel",
+  "category": "meta",
+  "title": "Self-expanding healer",
+  "count": 1,
+  "skills": [
+    {
+      "id": "self-expanding-healer",
+      "name": "Self-Expanding Healer",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/self-expanding-healer",
+      "description": "Finds SkilLab-test failures that no existing healer classifies, clusters them into new failure categories, and drafts the missing healer skill (SKILL.md, skill.yaml, cases.yaml) into skills/sentinel/_proposals/ with a review-queue entry. Never activates or merges. Use when test results contain failures the drift, hallucination, format-loss and context-overflow healers do not explain.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with SkilLab-test results contain failures that the existing healers do not explain and the user wants new healers drafted for review.",
+        "Act as my Self-Expanding Healer and take a look at this.",
+        "Use the self-expanding-healer skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: semgrep-rule
-description: Semgrep Rule skill with expert instructions and a structured, ready-to-use result. Use when the user wants a Semgrep rule written to catch a code pattern.
+description: Writes a Semgrep rule to catch a code pattern, with expert guidance and a structured result. Use when the user wants a Semgrep rule written to catch a code pattern.
 license: MIT
 metadata:
   version: 1.0.0

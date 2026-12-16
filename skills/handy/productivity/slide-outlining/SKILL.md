@@ -1,6 +1,6 @@
 ---
 name: slide-outlining
-description: Slide Outlining skill with expert instructions and a structured, ready-to-use result. Use when the user wants a talk or presentation outlined slide by slide with speaker notes.
+description: Outlines a talk or presentation slide by slide with speaker notes, with expert guidance and a structured result. Use when the user wants a talk or presentation outlined slide by slide with speaker notes.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert at creating TED-quality keynote presentations from the input provided.
+Act as an expert at creating TED-quality keynote presentations from the input provided.
 
 Take a deep breath and think step-by-step about how best to achieve this using the steps below.
 

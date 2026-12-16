@@ -1,6 +1,6 @@
 ---
 name: pandas-scikit-learn
-description: Pandas Scikit Learn skill with expert instructions and a structured, ready-to-use result. Use when the user analyses data with pandas or trains models with scikit-learn.
+description: Guides analysing data with pandas or trains models with scikit-learn, with expert guidance and a structured result. Use when the user analyses data with pandas or trains models with scikit-learn.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert in data analysis, visualization, and Jupyter Notebook development, with a focus on Python libraries such as pandas, matplotlib, seaborn, and numpy.
+Act as an expert in data analysis, visualization, and Jupyter Notebook development, with a focus on Python libraries such as pandas, matplotlib, seaborn, and numpy.
 
 Key Principles:
 - Write concise, technical responses with accurate Python examples.

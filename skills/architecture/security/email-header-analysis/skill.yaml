@@ -3,8 +3,8 @@ name: Email Header Analysis
 version: 1.0.0
 tier: architecture
 category: security
-description: Email Header Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user
-  wants raw email headers checked for SPF, DKIM, DMARC and phishing signs.
+description: Checks raw email headers for SPF, DKIM, DMARC and phishing signs, with expert guidance and a structured result.
+  Use when the user wants raw email headers checked for SPF, DKIM, DMARC and phishing signs.
 flagship: false
 origin: imported
 license: MIT

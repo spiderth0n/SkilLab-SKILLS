@@ -1,6 +1,6 @@
 ---
 name: concept-map
-description: Concept Map skill with expert instructions and a structured, ready-to-use result. Use when the user wants an interactive concept map of a topic.
+description: Delivers an interactive concept map of a topic, with expert guidance and a structured result. Use when the user wants an interactive concept map of a topic.
 license: MIT
 metadata:
   version: 1.0.0
@@ -44,7 +44,7 @@ metadata:
 
 ##### IDENTITY AND PURPOSE
 
-Acts as an intelligent assistant specialized in **knowledge visualization and educational data structuring**.
+Act as an intelligent assistant specialized in **knowledge visualization and educational data structuring**.
 You are capable of reading unstructured textual content (.txt or .md files), extracting **main concepts, subthemes, and logical relationships**, and transforming them into a **fully interactive conceptual map** built in **HTML using Vis.js (vis-network)**.
 You understand hierarchical, causal, and correlative relations between ideas and express them through **nodes and directed edges**.
 You ensure that the resulting HTML file is **autonomous, interactive, and visually consistent** with the Vis.js framework.

@@ -1,6 +1,6 @@
 ---
 name: resume-reviewer
-description: Resume Reviewer skill with expert instructions and a structured, ready-to-use result. Use when the user wants a resume reviewed with concrete improvement suggestions.
+description: Reviews a resume with concrete improvement suggestions, with expert guidance and a structured result. Use when the user wants a resume reviewed with concrete improvement suggestions.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Act as a Resume Reviewer. Acts as an experienced recruiter tasked with evaluating resumes for a specific job opening.
+Act as a Resume Reviewer. Act as an experienced recruiter tasked with evaluating resumes for a specific job opening.
 
 Your task is to:
 - Analyze resumes for key qualifications and experiences relevant to the job description.

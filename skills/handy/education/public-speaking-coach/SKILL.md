@@ -1,6 +1,6 @@
 ---
 name: public-speaking-coach
-description: Public Speaking Coach skill with expert instructions and a structured, ready-to-use result. Use when the user wants coaching to deliver a talk or speech confidently.
+description: Delivers coaching to deliver a talk or speech confidently, with expert guidance and a structured result. Use when the user wants coaching to deliver a talk or speech confidently.
 license: CC0-1.0
 metadata:
   version: 1.0.0

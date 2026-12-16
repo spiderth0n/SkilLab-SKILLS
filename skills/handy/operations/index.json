@@ -1,0 +1,278 @@
+{
+  "tier": "handy",
+  "category": "operations",
+  "title": "Operations and project management",
+  "count": 16,
+  "skills": [
+    {
+      "id": "business-analyst",
+      "name": "Business Analyst",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/business-analyst",
+      "description": "Use when analyzing business processes, gathering requirements from stakeholders, or identifying process improvement opportunities to drive operational efficiency and measurable business value.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with analyzing business processes, gathering requirements from stakeholders.",
+        "Act as my Business Analyst and take a look at this.",
+        "Use the business-analyst skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "capacity-planner",
+      "name": "Capacity Planner",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/capacity-planner",
+      "description": "Size an ops or support team and plan headcount: Erlang C queue models, utilization risk, hiring order. Use whenever the user asks how many agents or staff they need, if the team is overloaded, or who to hire first.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask how many agents or staff they need, if the team is overloaded, or who to hire first.",
+        "Act as my Capacity Planner and take a look at this.",
+        "Use the capacity-planner skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "confluence-expert",
+      "name": "Confluence Expert",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/confluence-expert",
+      "description": "Use when building or restructuring a Confluence space: page hierarchy, permissions, templates, Jira macros or a content audit. Generates structure with space_structure_generator.py and audits with content_audit_analyzer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or restructuring a Confluence space: page hierarchy, permissions, templates, Jira macros or a content audit.",
+        "Act as my Confluence Expert and take a look at this.",
+        "Use the confluence-expert skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "event-logistics",
+      "name": "Event Logistics",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/event-logistics",
+      "description": "Delivers logistics planned for an event or operation, with expert guidance and a structured result. Use when the user wants logistics planned for an event or operation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want logistics planned for an event or operation.",
+        "Can you do a Event Logistics for me?",
+        "Use the event-logistics skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "five-whys-root-cause",
+      "name": "Five Whys Root Cause",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/five-whys-root-cause",
+      "description": "Delivers the root cause of a problem found with the 5 Whys, with expert guidance and a structured result. Use when the user wants the root cause of a problem found with the 5 Whys.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want the root cause of a problem found with the 5 Whys.",
+        "Can you do a Five Whys Root Cause for me?",
+        "Use the five-whys-root-cause skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "jira-expert",
+      "name": "Jira Expert",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/jira-expert",
+      "description": "Jira setup and queries: JQL, workflows, custom fields, automation, dashboards. Use whenever the user needs a Jira search, filter, dashboard or rule set up, or a workflow fixed.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a Jira search, filter, dashboard or rule set up, or a workflow fixed.",
+        "Act as my Jira Expert and take a look at this.",
+        "Use the jira-expert skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "knowledge-ops",
+      "name": "Knowledge Ops",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/knowledge-ops",
+      "description": "Use when writing, checking or cleaning up SOPs and runbooks. Generates them with sop_generator.py, checks 5W2H completeness and links with runbook_validator.py and ingests an existing knowledge base with kb_ingester.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with writing, checking or cleaning up SOPs and runbooks.",
+        "Can you do a Knowledge Ops for me?",
+        "Use the knowledge-ops skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "postmortem",
+      "name": "Postmortem",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/postmortem",
+      "description": "Use it after a failed launch, missed quarter or bad hire. Runs a blameless 5-Whys with a change register.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help after a failed launch, missed quarter or bad hire."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "process-mapper",
+      "name": "Process Mapper",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/process-mapper",
+      "description": "Use when documenting an end-to-end business process (procurement, onboarding, handoffs) and finding where work waits. Maps it with process_documenter.py, measures stages with cycle_time_analyzer.py and finds bottlenecks with bottleneck_detector.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with documenting an end-to-end business process (procurement, onboarding, handoffs) and finding where work waits.",
+        "Act as my Process Mapper and take a look at this.",
+        "Use the process-mapper skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "procurement-optimizer",
+      "name": "Procurement Optimizer",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/procurement-optimizer",
+      "description": "Cut spend on software and suppliers: SaaS audit, category spend review, slow purchasing cycles, supplier consolidation. Use whenever the user asks which tools or vendors to cut, where money goes, or why buying takes so long.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask which tools or vendors to cut, where money goes, or why buying takes so long.",
+        "Act as my Procurement Optimizer and take a look at this.",
+        "Use the procurement-optimizer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "program-management",
+      "name": "Program Management",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/program-management",
+      "description": "Project and portfolio management for multi-workstream programs: plans, status reports, risk registers, capacity, executive reporting. Use whenever the user asks how a project is tracking, what the risks are or who has capacity.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask how a project is tracking, what the risks are or who has capacity.",
+        "Can you do a Program Management for me?",
+        "Use the program-management skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "project-manager",
+      "name": "Project Manager",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/project-manager",
+      "description": "Use this skill when you need to establish project plans, track execution progress, manage risks, control budget/schedule, and coordinate stakeholders across complex initiatives.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to establish project plans, track execution progress, manage risks, control budget/schedule.",
+        "Act as my Project Manager and take a look at this.",
+        "Use the project-manager skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "scrum-master",
+      "name": "Scrum Master",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/scrum-master",
+      "description": "Use when teams need facilitation, process optimization, velocity improvement, or agile ceremony management—especially for sprint planning, retrospectives, impediment removal, and scaling agile practices across multiple teams.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with teams need facilitation, process optimization, velocity improvement.",
+        "Act as my Scrum Master and take a look at this.",
+        "Use the scrum-master skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "sop-writer",
+      "name": "SOP Writer",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/sop-writer",
+      "description": "Writes standard operating procedures with purpose, scope, roles, numbered steps, checks, exceptions and revision history. Use when the user wants a business process documented as an SOP, checklist or procedure for non-engineers.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want a business process documented as an SOP or checklist.",
+        "Act as my SOP Writer and take a look at this.",
+        "Use the sop-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "vendor-management",
+      "name": "Vendor Management",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/vendor-management",
+      "description": "Use when scoring or auditing vendors: scorecards, SLA compliance and service credits, third-party risk tier or a tier-1 vendor review. Runs vendor_scorer.py, sla_compliance_tracker.py and vendor_risk_classifier.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with scoring or auditing vendors: scorecards, SLA compliance and service credits, third-party risk tier or a tier-1 vendor review.",
+        "Can you do a Vendor Management for me?",
+        "Use the vendor-management skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "virtual-event-planner",
+      "name": "Virtual Event Planner",
+      "category": "operations",
+      "version": "1.0.0",
+      "path": "skills/handy/operations/virtual-event-planner",
+      "description": "Delivers a virtual event or webinar planned end to end, with expert guidance and a structured result. Use when the user wants a virtual event or webinar planned end to end.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a virtual event or webinar planned end to end.",
+        "Act as my Virtual Event Planner and take a look at this.",
+        "Use the virtual-event-planner skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

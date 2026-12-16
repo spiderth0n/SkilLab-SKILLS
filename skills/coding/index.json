@@ -1,0 +1,3194 @@
+{
+  "tier": "coding",
+  "description": "Software engineering, one skill per language, framework or engineering practice.",
+  "count": 184,
+  "categories": [
+    {
+      "id": "python",
+      "title": "Python",
+      "count": 4
+    },
+    {
+      "id": "javascript-typescript",
+      "title": "JavaScript and TypeScript",
+      "count": 4
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend frameworks",
+      "count": 14
+    },
+    {
+      "id": "backend-api",
+      "title": "Backend and APIs",
+      "count": 9
+    },
+    {
+      "id": "fullstack",
+      "title": "Full-stack",
+      "count": 1
+    },
+    {
+      "id": "jvm",
+      "title": "Java, Kotlin and the JVM",
+      "count": 4
+    },
+    {
+      "id": "dotnet",
+      "title": "C# and .NET",
+      "count": 4
+    },
+    {
+      "id": "systems",
+      "title": "Systems languages (C, C++, Rust, Go)",
+      "count": 6
+    },
+    {
+      "id": "web-frameworks",
+      "title": "PHP, Ruby, Elixir and CMS frameworks",
+      "count": 8
+    },
+    {
+      "id": "scripting",
+      "title": "Shell and PowerShell scripting",
+      "count": 5
+    },
+    {
+      "id": "mobile",
+      "title": "Mobile",
+      "count": 9
+    },
+    {
+      "id": "databases",
+      "title": "SQL and databases",
+      "count": 6
+    },
+    {
+      "id": "devops",
+      "title": "DevOps, containers and CI/CD",
+      "count": 9
+    },
+    {
+      "id": "data-engineering",
+      "title": "Data engineering",
+      "count": 8
+    },
+    {
+      "id": "ml-ai",
+      "title": "Machine learning and AI engineering",
+      "count": 18
+    },
+    {
+      "id": "testing-qa",
+      "title": "Testing, QA and debugging",
+      "count": 23
+    },
+    {
+      "id": "security-engineering",
+      "title": "Security engineering",
+      "count": 11
+    },
+    {
+      "id": "developer-experience",
+      "title": "Developer experience and docs",
+      "count": 28
+    },
+    {
+      "id": "game-dev",
+      "title": "Game development",
+      "count": 5
+    },
+    {
+      "id": "specialized",
+      "title": "Embedded, blockchain, fintech and robotics",
+      "count": 8
+    }
+  ],
+  "skills": [
+    {
+      "id": "api-design-reviewer",
+      "name": "API Design Reviewer",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/api-design-reviewer",
+      "description": "Use for any PR or spec that adds or changes REST endpoints, before approving it. Lints conventions with api_linter.py, detects breaking changes with breaking_change_detector.py and scores the design with api_scorecard.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any PR or spec that adds or changes REST endpoints, before approving it.",
+        "Act as my API Design Reviewer and take a look at this.",
+        "Use the api-design-reviewer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "api-designer",
+      "name": "API Designer",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/api-designer",
+      "description": "Use this skill when designing new APIs, creating API specifications, or refactoring existing API architecture for scalability and developer experience. Invoke when you need REST/GraphQL endpoint design, OpenAPI documentation, authentication patterns, or API versioning strategies.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing new APIs, creating API specifications, or refactoring existing API architecture for scalability and developer experience.",
+        "Act as my API Designer and take a look at this.",
+        "Use the api-designer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "backend-developer",
+      "name": "Backend Developer",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/backend-developer",
+      "description": "Use this skill when building server-side APIs, microservices, and backend systems that require robust architecture, scalability planning, and production-ready implementation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building server-side APIs, microservices, and backend systems that require robust architecture, scalability planning.",
+        "Act as my Backend Developer and take a look at this.",
+        "Use the backend-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "graphql-architect",
+      "name": "GraphQL Architect",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/graphql-architect",
+      "description": "Use this skill when designing or evolving GraphQL schemas across microservices, implementing federation architectures, or optimizing query performance in distributed graphs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or evolving GraphQL schemas across microservices, implementing federation architectures.",
+        "Act as my GraphQL Architect and take a look at this.",
+        "Use the graphql-architect skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "nestjs",
+      "name": "Nestjs",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/nestjs",
+      "description": "Guides building a backend with NestJS, with expert guidance and a structured result. Use when the user builds a backend with NestJS.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a backend with NestJS."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "node-express",
+      "name": "Node Express",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/node-express",
+      "description": "Guides building an API with Node.js and Express, with expert guidance and a structured result. Use when the user builds an API with Node.js and Express.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build an API with Node.js and Express.",
+        "Can you do a Node Express for me?",
+        "Use the node-express skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "payment-integration",
+      "name": "Payment Integration",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/payment-integration",
+      "description": "Use this skill when implementing payment systems, integrating payment gateways, or handling financial transactions that require PCI compliance, fraud prevention, and secure transaction processing.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing payment systems, integrating payment gateways.",
+        "Can you do a Payment Integration for me?",
+        "Use the payment-integration skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "webhook-engineer",
+      "name": "Webhook Engineer",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/webhook-engineer",
+      "description": "Use this skill when consuming or delivering webhooks — signature verification, idempotent handlers, retry and backoff policies, event ordering, dead-letter queues, or designing an outbound webhook system for your own API.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with consuming or delivering webhooks — signature verification, idempotent handlers, retry and backoff policies, event ordering.",
+        "Act as my Webhook Engineer and take a look at this.",
+        "Use the webhook-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "websocket-engineer",
+      "name": "Websocket Engineer",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/websocket-engineer",
+      "description": "Use this skill when implementing real-time bidirectional communication features using WebSockets, Socket.IO, or similar technologies at scale.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing real-time bidirectional communication features using WebSockets, Socket.",
+        "Act as my Websocket Engineer and take a look at this.",
+        "Use the websocket-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "airflow-dags",
+      "name": "Airflow DAGs",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/airflow-dags",
+      "description": "Writes Apache Airflow DAGs with the TaskFlow API: schedules, retries, idempotent tasks, sensors, connections and data-aware scheduling. Use when the user builds or debugs Airflow pipelines.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I build or debugs Apache Airflow DAGs.",
+        "Can you do a Airflow DAGs for me?",
+        "Use the airflow-dags skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "data-engineer",
+      "name": "Data Engineer",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/data-engineer",
+      "description": "Use this skill when you need to design, build, or optimize data pipelines, ETL/ELT processes, and data infrastructure. Invoke when designing data platforms, implementing pipeline orchestration, handling data quality issues, or optimizing data processing costs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design, build, or optimize data pipelines, ETL/ELT processes, and data infrastructure.",
+        "Act as my Data Engineer and take a look at this.",
+        "Use the data-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "data-quality-auditor",
+      "name": "Data Quality Auditor",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/data-quality-auditor",
+      "description": "Use it before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers. Profiles it with data_profiler.py, missing_value_analyzer.py and outlier_detector.py and writes a remediation plan.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers.",
+        "Act as my Data Quality Auditor and take a look at this.",
+        "Use the data-quality-auditor skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dbt-snowpark",
+      "name": "DBT Snowpark",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/dbt-snowpark",
+      "description": "Guides building dbt models or Snowpark pipelines, with expert guidance and a structured result. Use when the user builds dbt models or Snowpark pipelines.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build dbt models or Snowpark pipelines.",
+        "Can you do a DBT Snowpark for me?",
+        "Use the dbt-snowpark skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pyspark-etl",
+      "name": "Pyspark Etl",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/pyspark-etl",
+      "description": "Guides writing PySpark ETL jobs, with expert guidance and a structured result. Use when the user writes PySpark ETL jobs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write PySpark ETL jobs.",
+        "Can you do a Pyspark Etl for me?",
+        "Use the pyspark-etl skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "scala-kafka",
+      "name": "Scala Kafka",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/scala-kafka",
+      "description": "Guides building Kafka streaming apps in Scala, with expert guidance and a structured result. Use when the user builds Kafka streaming apps in Scala.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build Kafka streaming apps in Scala.",
+        "Can you do a Scala Kafka for me?",
+        "Use the scala-kafka skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "snowflake-development",
+      "name": "Snowflake Development",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/snowflake-development",
+      "description": "Use for Snowflake work: SQL, Dynamic Tables, Streams and Tasks, Cortex AI functions and agents, Snowpark Python, dbt on Snowflake, or Snowflake errors. supports queries via snowflake_query_helper.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with Snowflake work: SQL, Dynamic Tables, Streams and Tasks, Cortex AI functions and agents, Snowpark Python, dbt on Snowflake.",
+        "Can you do a Snowflake Development for me?",
+        "Use the snowflake-development skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "web-scraping-architect",
+      "name": "Web Scraping Architect",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/web-scraping-architect",
+      "description": "Build a scraper or extractor for sites, PDFs or paginated APIs and validate the fields (Firecrawl or local Python). Use whenever the user wants data pulled from pages, files or an API, or a scraper broke.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want data pulled from pages, files or an API, or a scraper broke.",
+        "Act as my Web Scraping Architect and take a look at this.",
+        "Use the web-scraping-architect skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "database-administrator",
+      "name": "Database Administrator",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/database-administrator",
+      "description": "Use this skill when optimizing database performance, implementing high-availability architectures, setting up disaster recovery, or managing database infrastructure for production systems.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with optimizing database performance, implementing high-availability architectures, setting up disaster recovery.",
+        "Act as my Database Administrator and take a look at this.",
+        "Use the database-administrator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "database-designer",
+      "name": "Database Designer",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/database-designer",
+      "description": "Design a database schema: tables, relationships, indexes, normalization, SQL vs NoSQL, migration plans. Use whenever the user asks how to structure their data, which database to pick, or before writing DDL.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask how to structure their data, which database to pick, or before writing DDL.",
+        "Act as my Database Designer and take a look at this.",
+        "Use the database-designer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "database-optimizer",
+      "name": "Database Optimizer",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/database-optimizer",
+      "description": "Use this skill when you need to analyze slow queries, optimize database performance across multiple systems, or implement indexing strategies to improve query execution.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to analyze slow queries, optimize database performance across multiple systems.",
+        "Act as my Database Optimizer and take a look at this.",
+        "Use the database-optimizer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "postgres-pro",
+      "name": "PostgreSQL Pro",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/postgres-pro",
+      "description": "Use when you need to optimize PostgreSQL performance, design high-availability replication, or troubleshoot database issues at scale. Invoke This skill for query optimization, configuration tuning, replication setup, backup strategies, and mastering advanced PostgreSQL features for enterprise deployments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to optimize PostgreSQL performance, design high-availability replication, or troubleshoot database issues at scale.",
+        "Act as my PostgreSQL Pro and take a look at this.",
+        "Use the postgres-pro skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "sql-database-assistant",
+      "name": "SQL Database Assistant",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/sql-database-assistant",
+      "description": "Write, fix and speed up SQL: slow queries, EXPLAIN plans, indexes, ORM migrations (Prisma, Drizzle, SQLAlchemy). Use whenever a query is slow or wrong, the user needs SQL written, or an ORM migration.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a query is slow or wrong, the user needs SQL written, or an ORM migration.",
+        "Act as my SQL Database Assistant and take a look at this.",
+        "Use the sql-database-assistant skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "sql-pro",
+      "name": "SQL Pro",
+      "category": "databases",
+      "version": "1.0.0",
+      "path": "skills/coding/databases/sql-pro",
+      "description": "Use this skill when you need to optimize complex SQL queries, design efficient database schemas, or solve performance issues across PostgreSQL, MySQL, SQL Server, and Oracle requiring advanced query optimization, index strategies, or data warehouse patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to optimize complex SQL queries, design efficient database schemas.",
+        "Act as my SQL Pro and take a look at this.",
+        "Use the sql-pro skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "anti-overengineering",
+      "name": "Anti Overengineering",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/anti-overengineering",
+      "description": "Delivers code kept simple and over-engineering avoided, with expert guidance and a structured result. Use when the user wants code kept simple and over-engineering avoided.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want code kept simple and over-engineering avoided.",
+        "Can you do a Anti Overengineering for me?",
+        "Use the anti-overengineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "api-documenter",
+      "name": "API Documenter",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/api-documenter",
+      "description": "Use this skill when creating or improving API documentation, writing OpenAPI specifications, building interactive documentation portals, or generating code examples for APIs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating or improving API documentation, writing OpenAPI specifications, building interactive documentation portals.",
+        "Act as my API Documenter and take a look at this.",
+        "Use the api-documenter skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-engineer",
+      "name": "Build Engineer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/build-engineer",
+      "description": "Use this skill when you need to optimize build performance, reduce compilation times, or scale build systems across growing teams.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to optimize build performance, reduce compilation times, or scale build systems across growing teams.",
+        "Act as my Build Engineer and take a look at this.",
+        "Use the build-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "changelog-generator",
+      "name": "Changelog Generator",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/changelog-generator",
+      "description": "Write release notes and CHANGELOG.md from commits and pick the next semver version. Use whenever the user is cutting a release, asks what changed since the last one or what version comes next, or wants commits linted first.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I cutting a release, asks what changed since the last one or what version comes next, or wants commits linted first.",
+        "Act as my Changelog Generator and take a look at this.",
+        "Use the changelog-generator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "cli-developer",
+      "name": "CLI Developer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/cli-developer",
+      "description": "Use this skill when building command-line tools and terminal applications that require intuitive command design, cross-platform compatibility, and optimized developer experience.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building command-line tools and terminal applications that require intuitive command design, cross-platform compatibility.",
+        "Act as my CLI Developer and take a look at this.",
+        "Use the cli-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "code-explainer",
+      "name": "Code Explainer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/code-explainer",
+      "description": "Delivers a piece of code, config or tool output explained, with expert guidance and a structured result. Use when the user wants a piece of code, config or tool output explained.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a piece of code, config or tool output explained.",
+        "Act as my Code Explainer and take a look at this.",
+        "Use the code-explainer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "codebase-onboarding",
+      "name": "Codebase Onboarding",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/codebase-onboarding",
+      "description": "Explain an unfamiliar repo: architecture brief and onboarding docs. Use whenever someone is new to a codebase, asks how a project is structured or where to start reading.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone is new to a codebase, asks how a project is structured or where to start reading.",
+        "Can you do a Codebase Onboarding for me?",
+        "Use the codebase-onboarding skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "commit-craft",
+      "name": "Commit Craft",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/commit-craft",
+      "description": "Turn a mix of changes into clean, reviewable commits with good messages, blocking staged secrets and .env files. Use whenever the user says commit this, wants to split work into commits, write a commit message, or is about to push.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say commit this, wants to split work into commits, write a commit message, or is about to push.",
+        "Can you do a Commit Craft for me?",
+        "Use the commit-craft skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dependency-manager",
+      "name": "Dependency Manager",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/dependency-manager",
+      "description": "Use this skill when you need to audit dependencies for vulnerabilities, resolve version conflicts, optimize bundle sizes, or implement automated dependency updates.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to audit dependencies for vulnerabilities, resolve version conflicts, optimize bundle sizes.",
+        "Act as my Dependency Manager and take a look at this.",
+        "Use the dependency-manager skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "docs-drift-editor",
+      "name": "Docs Drift Editor",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/docs-drift-editor",
+      "description": "Use this skill to update Markdown documentation pages that have drifted out of sync with a code change, inside an isolated git worktree, without inventing commands, URLs, or features not present in the diff.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to update Markdown documentation pages that have drifted out of sync with a code change, inside an isolated git worktree.",
+        "Act as my Docs Drift Editor and take a look at this.",
+        "Use the docs-drift-editor skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "documentation-engineer",
+      "name": "Documentation Engineer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/documentation-engineer",
+      "description": "Use this skill when you need to create, architect, or overhaul comprehensive documentation systems including API docs, tutorials, guides, and developer-friendly content that keeps pace with code changes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to create, architect.",
+        "Act as my Documentation Engineer and take a look at this.",
+        "Use the documentation-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dx-optimizer",
+      "name": "DX Optimizer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/dx-optimizer",
+      "description": "Use this skill when optimizing the complete developer workflow including build times, feedback loops, testing efficiency, and developer satisfaction metrics across the entire development environment.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with optimizing the complete developer workflow including build times, feedback loops, testing efficiency."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "engineering-ticket-writer",
+      "name": "Engineering Ticket Writer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/engineering-ticket-writer",
+      "description": "Delivers an engineering ticket written with context and acceptance criteria, with expert guidance and a structured result. Use when the user wants an engineering ticket written with context and acceptance criteria.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want an engineering ticket written with context and acceptance criteria.",
+        "Act as my Engineering Ticket Writer and take a look at this.",
+        "Use the engineering-ticket-writer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "git-diff-summary",
+      "name": "Git Diff Summary",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/git-diff-summary",
+      "description": "Delivers a git diff summarized as a commit message or change list, with expert guidance and a structured result. Use when the user wants a git diff summarized as a commit message or change list.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a git diff summarized as a commit message or change list.",
+        "Can you do a Git Diff Summary for me?",
+        "Use the git-diff-summary skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "git-workflow-manager",
+      "name": "Git Workflow Manager",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/git-workflow-manager",
+      "description": "Use this skill when you need to design, establish, or optimize Git workflows, branching strategies, and merge management for a project or team.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design, establish, or optimize Git workflows, branching strategies, and merge management for a project or team.",
+        "Act as my Git Workflow Manager and take a look at this.",
+        "Use the git-workflow-manager skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "how-to-docs",
+      "name": "How To Docs",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/how-to-docs",
+      "description": "Delivers step-by-step how-to documentation written, with expert guidance and a structured result. Use when the user wants step-by-step how-to documentation written.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want step-by-step how-to documentation written."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mcp-builder",
+      "name": "MCP Builder",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need help with building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+        "Act as my MCP Builder and take a look at this.",
+        "Use the mcp-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mcp-developer",
+      "name": "MCP Developer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/mcp-developer",
+      "description": "Use this skill when you need to build, debug, or optimize Model Context Protocol (MCP) servers and clients that connect AI systems to external tools and data sources.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build, debug.",
+        "Act as my MCP Developer and take a look at this.",
+        "Use the mcp-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "monorepo-navigator",
+      "name": "Monorepo Navigator",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/monorepo-navigator",
+      "description": "Use for Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds, remote caching or a multi-repo to monorepo move. Maps packages and the dependency graph with monorepo_analyzer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds, remote caching or a multi-repo to monorepo move.",
+        "Act as my Monorepo Navigator and take a look at this.",
+        "Use the monorepo-navigator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pull-request-writer",
+      "name": "Pull Request Writer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/pull-request-writer",
+      "description": "Delivers a pull request description written from a diff, with expert guidance and a structured result. Use when the user wants a pull request description written from a diff.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a pull request description written from a diff.",
+        "Act as my Pull Request Writer and take a look at this.",
+        "Use the pull-request-writer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "readme-generator",
+      "name": "Readme Generator",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/readme-generator",
+      "description": "Use this skill when you need a maintainer-ready README built from exact repository reality, with deep codebase scanning, zero hallucination, and optional git commit/push only when explicitly requested.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need a maintainer-ready README built from exact repository reality, with deep codebase scanning, zero hallucination.",
+        "Act as my Readme Generator and take a look at this.",
+        "Use the readme-generator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "refactoring-specialist",
+      "name": "Refactoring Specialist",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/refactoring-specialist",
+      "description": "Use when you need to transform poorly structured, complex, or duplicated code into clean, maintainable systems while preserving all existing behavior.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to transform poorly structured, complex.",
+        "Act as my Refactoring Specialist and take a look at this.",
+        "Use the refactoring-specialist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "regex-builder",
+      "name": "Regex Builder",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/regex-builder",
+      "description": "Builds, explains and tests regular expressions for a given engine (PCRE, Python re, JavaScript, Go RE2), with matching and non-matching examples. Use when the user needs a regex written, explained or debugged.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a regular expression written, explained or debugged.",
+        "Act as my Regex Builder and take a look at this.",
+        "Use the regex-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "slack-app-development",
+      "name": "Slack App Development",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/slack-app-development",
+      "description": "Use this skill when developing Slack applications, implementing Slack API integrations, or reviewing Slack bot code for security and best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with developing Slack applications, implementing Slack API integrations, or reviewing Slack bot code for security and best practices.",
+        "Can you do a Slack App Development for me?",
+        "Use the slack-app-development skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "spec-driven-workflow",
+      "name": "Spec Driven Workflow",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/spec-driven-workflow",
+      "description": "Use when a feature should be specified before coding (acceptance criteria, spec-first, tests from specs). Writes the spec with spec_generator.py, checks it with spec_validator.py and extracts tests with test_extractor.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a feature should be specified before coding (acceptance criteria, spec-first, tests from specs).",
+        "Can you do a Spec Driven Workflow for me?",
+        "Use the spec-driven-workflow skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tech-debt-tracker",
+      "name": "Tech Debt Tracker",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/tech-debt-tracker",
+      "description": "Find, rank and track tech debt in a codebase. Use whenever the user asks what to refactor first, plans a cleanup sprint, modernizes legacy code or wants to know how messy the code is.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask what to refactor first, plans a cleanup sprint, modernizes legacy code or wants to know how messy the code is.",
+        "Act as my Tech Debt Tracker and take a look at this.",
+        "Use the tech-debt-tracker skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tooling-engineer",
+      "name": "Tooling Engineer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/tooling-engineer",
+      "description": "Use this skill when you need to build or enhance developer tools including CLIs, code generators, build tools, and IDE extensions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build or enhance developer tools including CLIs, code generators, build tools, and IDE extensions.",
+        "Act as my Tooling Engineer and take a look at this.",
+        "Use the tooling-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "vscode-extension-development",
+      "name": "VSCODE Extension Development",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/vscode-extension-development",
+      "description": "Guides building a VS Code extension, with expert guidance and a structured result. Use when the user builds a VS Code extension.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a VS Code extension.",
+        "Can you do a VSCODE Extension Development for me?",
+        "Use the vscode-extension-development skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ci-cd-pipeline-builder",
+      "name": "CI CD Pipeline Builder",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/ci-cd-pipeline-builder",
+      "description": "Generate a CI/CD workflow for a repo from its detected stack: lint, test, build, deploy. Use whenever the user says the repo has no CI, wants tests run on push, or needs a pipeline YAML.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say the repo has no CI, wants tests run on push, or needs a pipeline YAML.",
+        "Act as my CI CD Pipeline Builder and take a look at this.",
+        "Use the ci-cd-pipeline-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "deployment-engineer",
+      "name": "Deployment Engineer",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/deployment-engineer",
+      "description": "Use this skill when designing, building, or optimizing CI/CD pipelines and deployment automation strategies.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing, building, or optimizing CI/CD pipelines and deployment automation strategies.",
+        "Act as my Deployment Engineer and take a look at this.",
+        "Use the deployment-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "devops-engineer",
+      "name": "DevOps Engineer",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/devops-engineer",
+      "description": "Use this skill when building or optimizing infrastructure automation, CI/CD pipelines, containerization strategies, and deployment workflows to accelerate software delivery while maintaining reliability and security.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or optimizing infrastructure automation, CI/CD pipelines, containerization strategies.",
+        "Act as my DevOps Engineer and take a look at this.",
+        "Use the devops-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "docker-expert",
+      "name": "Docker Expert",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/docker-expert",
+      "description": "Use this skill when you need to build, optimize, or secure Docker container images and orchestration for production environments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build, optimize, or secure Docker container images and orchestration for production environments.",
+        "Act as my Docker Expert and take a look at this.",
+        "Use the docker-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "github-actions-workflows",
+      "name": "GitHub Actions Workflows",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/github-actions-workflows",
+      "description": "Writes and fixes GitHub Actions workflows: triggers, matrices, caching, secrets, reusable workflows, permissions and deployment environments. Use when the user needs a CI/CD workflow YAML for GitHub or a failing workflow fixed.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a GitHub Actions workflow written or fixed.",
+        "Can you do a GitHub Actions Workflows for me?",
+        "Use the github-actions-workflows skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "helm-chart-builder",
+      "name": "Helm Chart Builder",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/helm-chart-builder",
+      "description": "Use for any Helm chart to create, review or harden (values.yaml, templates, subcharts, RBAC, pod security), before editing it. Analyzes the chart with chart_analyzer.py and validates values with values_validator.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any Helm chart to create, review or harden (values.",
+        "Act as my Helm Chart Builder and take a look at this.",
+        "Use the helm-chart-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "kubernetes-operator",
+      "name": "Kubernetes Operator",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/kubernetes-operator",
+      "description": "Use when building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF), before writing the controller. Validates CRDs with crd_validator.py, lints reconcile loops with reconcile_lint.py and scores OperatorHub capability level.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF), before writing the controller.",
+        "Act as my Kubernetes Operator and take a look at this.",
+        "Use the kubernetes-operator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "kubernetes-specialist",
+      "name": "Kubernetes Specialist",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/kubernetes-specialist",
+      "description": "Use this skill when you need to design, deploy, configure, or troubleshoot Kubernetes clusters and workloads in production environments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design, deploy, configure, or troubleshoot Kubernetes clusters and workloads in production environments.",
+        "Act as my Kubernetes Specialist and take a look at this.",
+        "Use the kubernetes-specialist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "python-containerization",
+      "name": "Python Containerization",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/python-containerization",
+      "description": "Guides containerising a Python app with Docker, with expert guidance and a structured result. Use when the user containerises a Python app with Docker.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I containerise a Python app with Docker.",
+        "Can you do a Python Containerization for me?",
+        "Use the python-containerization skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "aspnet-abp",
+      "name": "ASPNET ABP",
+      "category": "dotnet",
+      "version": "1.0.0",
+      "path": "skills/coding/dotnet/aspnet-abp",
+      "description": "Guides building an ASP.NET Core app on the ABP framework, with expert guidance and a structured result. Use when the user builds an ASP.NET Core app on the ABP framework.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build an ASP.NET Core app on the ABP framework.",
+        "Can you do a ASPNET ABP for me?",
+        "Use the aspnet-abp skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "csharp-engineering",
+      "name": "C# Engineering",
+      "category": "dotnet",
+      "version": "1.0.0",
+      "path": "skills/coding/dotnet/csharp-engineering",
+      "description": "Use this skill when building ASP.NET Core web APIs, cloud-native .NET solutions, or modern C# applications requiring async patterns, dependency injection, Entity Framework optimization, and clean architecture.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "Use the csharp-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dotnet-core-expert",
+      "name": ".NET Core Expert",
+      "category": "dotnet",
+      "version": "1.0.0",
+      "path": "skills/coding/dotnet/dotnet-core-expert",
+      "description": "Use when building .NET Core applications requiring cloud-native architecture, high-performance microservices, modern C# patterns, or cross-platform deployment with minimal APIs and advanced ASP.NET Core features.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "Act as my .NET Core Expert and take a look at this.",
+        "Use the dotnet-core-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dotnet-framework-48",
+      "name": ".NET Framework 4.8 Expert",
+      "category": "dotnet",
+      "version": "1.0.0",
+      "path": "skills/coding/dotnet/dotnet-framework-48",
+      "description": "Use this skill when working on legacy .NET Framework 4.8 enterprise applications that require maintenance, modernization, or integration with Windows-based infrastructure.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with working on legacy.",
+        "Act as my .NET Framework 4.8 Expert and take a look at this.",
+        "Use the dotnet-framework-48 skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "angular-architect",
+      "name": "Angular Architect",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/angular-architect",
+      "description": "Use when architecting enterprise Angular 15+ applications with complex state management, optimizing RxJS patterns, designing micro-frontend systems, or solving performance and scalability challenges in large codebases.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with architecting enterprise Angular 15+ applications with complex state management, optimizing RxJS patterns.",
+        "Act as my Angular Architect and take a look at this.",
+        "Use the angular-architect skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "astro-typescript",
+      "name": "Astro Typescript",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/astro-typescript",
+      "description": "Guides building an Astro site with TypeScript, with expert guidance and a structured result. Use when the user is building an Astro site with TypeScript.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I building an Astro site with TypeScript.",
+        "Can you do a Astro Typescript for me?",
+        "Use the astro-typescript skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "electron-desktop-apps",
+      "name": "Electron Desktop Apps",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/electron-desktop-apps",
+      "description": "Use this skill when building Electron desktop applications that require native OS integration, cross-platform distribution, security hardening, and performance optimization. Use electron-pro for complete desktop app development from architecture to signed, distributable installers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Electron desktop applications that require native OS integration, cross-platform distribution, security hardening.",
+        "Can you do a Electron Desktop Apps for me?",
+        "Use the electron-desktop-apps skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "frontend-design",
+      "name": "Frontend Design",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. supports aesthetic direction, typography, and making choices that don't read as templated defaults. Use when building new UI or reshaping an existing one.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need help with building new UI or reshaping an existing one.",
+        "Can you do a Frontend Design for me?",
+        "Use the frontend-design skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "frontend-developer",
+      "name": "Frontend Developer",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/frontend-developer",
+      "description": "Use when building complete frontend applications across React, Vue, and Angular frameworks requiring multi-framework expertise and full-stack integration.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building complete frontend applications across React, Vue.",
+        "Act as my Frontend Developer and take a look at this.",
+        "Use the frontend-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "htmx",
+      "name": "Htmx",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/htmx",
+      "description": "Guides building hypermedia web pages with htmx, with expert guidance and a structured result. Use when the user builds hypermedia web pages with htmx.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build hypermedia web pages with htmx."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "i18n-localization",
+      "name": "I18N Localization",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/i18n-localization",
+      "description": "Use when adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an app. Checks missing keys, placeholders and CLDR plural forms with locale_sync.py, finds hardcoded strings with hardcoded_strings.py, and builds a pseudo-locale with pseudo_localize.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an app.",
+        "Can you do a I18N Localization for me?",
+        "Use the i18n-localization skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "nextjs-developer",
+      "name": "Next.js Developer",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/nextjs-developer",
+      "description": "Use this skill when building production Next.js 14+ applications that require full-stack development with App Router, server components, and advanced performance optimization. Invoke when you need to architect or implement complete Next.js applications, optimize Core Web Vitals, implement server actions and mutations, or deploy SEO-optimized applications.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building production Next.",
+        "Use the nextjs-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "react-engineering",
+      "name": "React Engineering",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/react-engineering",
+      "description": "Use when optimizing existing React applications for performance, implementing advanced React 18+ features, or solving complex state management and architectural challenges within React codebases.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with optimizing existing React applications for performance, implementing advanced React 18+ features.",
+        "Can you do a React Engineering for me?",
+        "Use the react-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "solidjs",
+      "name": "Solidjs",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/solidjs",
+      "description": "Guides building UI with SolidJS, with expert guidance and a structured result. Use when the user builds UI with SolidJS.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build UI with SolidJS."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/svelte",
+      "description": "Guides building UI with Svelte or SvelteKit, with expert guidance and a structured result. Use when the user builds UI with Svelte or SvelteKit.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build UI with Svelte or SvelteKit."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tailwind-css",
+      "name": "Tailwind CSS",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/tailwind-css",
+      "description": "Guides styling a web UI with Tailwind CSS, with expert guidance and a structured result. Use when the user styles a web UI with Tailwind CSS.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I style a web UI with Tailwind CSS.",
+        "Can you do a Tailwind CSS for me?",
+        "Use the tailwind-css skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tanstack-query",
+      "name": "Tanstack Query",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/tanstack-query",
+      "description": "Guides fhing and caches server state with TanStack Query, with expert guidance and a structured result. Use when the user fetches and caches server state with TanStack Query.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I fetch and caches server state with TanStack Query.",
+        "Can you do a Tanstack Query for me?",
+        "Use the tanstack-query skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "vue-expert",
+      "name": "Vue Expert",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/vue-expert",
+      "description": "Use this skill when building Vue 3 applications that require Composition API mastery, reactivity optimization, or Nuxt 3 development with enterprise-scale performance concerns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Vue 3 applications that require Composition API mastery, reactivity optimization.",
+        "Act as my Vue Expert and take a look at this.",
+        "Use the vue-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "full-stack-development",
+      "name": "Full-Stack Development",
+      "category": "fullstack",
+      "version": "1.0.0",
+      "path": "skills/coding/fullstack/full-stack-development",
+      "description": "Builds features end to end across database, API and UI: schema and migrations, typed API contracts, frontend components and state, auth, validation, tests at each layer, and deployment notes. Use when the user wants a feature built or debugged across frontend, backend and database together.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want a feature built or debugged across frontend, backend and database.",
+        "Can you do a Full-Stack Development for me?",
+        "Use the full-stack-development skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "blender-python-addons",
+      "name": "Blender Python Addons",
+      "category": "game-dev",
+      "version": "1.0.0",
+      "path": "skills/coding/game-dev/blender-python-addons",
+      "description": "Guides writing Blender add-ons in Python, with expert guidance and a structured result. Use when the user writes Blender add-ons in Python.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write Blender add-ons in Python.",
+        "Can you do a Blender Python Addons for me?",
+        "Use the blender-python-addons skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "game-developer",
+      "name": "Game Developer",
+      "category": "game-dev",
+      "version": "1.0.0",
+      "path": "skills/coding/game-dev/game-developer",
+      "description": "Use this skill when implementing game systems, optimizing graphics rendering, building multiplayer networking, or developing gameplay mechanics for games targeting specific platforms.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing game systems, optimizing graphics rendering, building multiplayer networking.",
+        "Act as my Game Developer and take a look at this.",
+        "Use the game-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gamemaker-gml",
+      "name": "Gamemaker GML",
+      "category": "game-dev",
+      "version": "1.0.0",
+      "path": "skills/coding/game-dev/gamemaker-gml",
+      "description": "Guides building a GameMaker game in GML, with expert guidance and a structured result. Use when the user builds a GameMaker game in GML.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a GameMaker game in GML.",
+        "Can you do a Gamemaker GML for me?",
+        "Use the gamemaker-gml skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "godot-gdscript",
+      "name": "Godot GDScript",
+      "category": "game-dev",
+      "version": "1.0.0",
+      "path": "skills/coding/game-dev/godot-gdscript",
+      "description": "Writes idiomatic Godot 4 GDScript: scenes and nodes, signals, typed variables, physics process, input maps and resource files. Use when the user builds a game or tool in the Godot engine.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I build a game in the Godot engine with GDScript.",
+        "Can you do a Godot GDScript for me?",
+        "Use the godot-gdscript skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "unity-csharp",
+      "name": "Unity Csharp",
+      "category": "game-dev",
+      "version": "1.0.0",
+      "path": "skills/coding/game-dev/unity-csharp",
+      "description": "Guides building a Unity game in C#, with expert guidance and a structured result. Use when the user builds a Unity game in C#.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a Unity game in C#.",
+        "Can you do a Unity Csharp for me?",
+        "Use the unity-csharp skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "chrome-extension-development",
+      "name": "Chrome Extension Development",
+      "category": "javascript-typescript",
+      "version": "1.0.0",
+      "path": "skills/coding/javascript-typescript/chrome-extension-development",
+      "description": "Guides building a Chrome browser extension, with expert guidance and a structured result. Use when the user is building a Chrome browser extension.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I building a Chrome browser extension.",
+        "Can you do a Chrome Extension Development for me?",
+        "Use the chrome-extension-development skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "javascript-pro",
+      "name": "JavaScript Pro",
+      "category": "javascript-typescript",
+      "version": "1.0.0",
+      "path": "skills/coding/javascript-typescript/javascript-pro",
+      "description": "Use this skill when you need to build, optimize, or refactor modern JavaScript code for browser, Node.js, or full-stack applications requiring ES2023+ features, async patterns, or performance-critical implementations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build, optimize, or refactor modern JavaScript code for browser, Node.",
+        "Act as my JavaScript Pro and take a look at this.",
+        "Use the javascript-pro skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "nodejs-engineering",
+      "name": "Node.js Engineering",
+      "category": "javascript-typescript",
+      "version": "1.0.0",
+      "path": "skills/coding/javascript-typescript/nodejs-engineering",
+      "description": "Use this skill when you need to build, optimize, or debug Node.js backend applications, APIs, CLIs, or microservices requiring deep ecosystem knowledge and server-side JavaScript expertise.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build, optimize, or debug Node.",
+        "Use the nodejs-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "typescript-pro",
+      "name": "TypeScript Pro",
+      "category": "javascript-typescript",
+      "version": "1.0.0",
+      "path": "skills/coding/javascript-typescript/typescript-pro",
+      "description": "Use when implementing TypeScript code requiring advanced type system patterns, complex generics, type-level programming, or end-to-end type safety across full-stack applications.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing TypeScript code requiring advanced type system patterns, complex generics, type-level programming.",
+        "Act as my TypeScript Pro and take a look at this.",
+        "Use the typescript-pro skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "java-architect",
+      "name": "Java Architect",
+      "category": "jvm",
+      "version": "1.0.0",
+      "path": "skills/coding/jvm/java-architect",
+      "description": "Use this skill when designing enterprise Java architectures, migrating Spring Boot applications, or establishing microservices patterns for scalable cloud-native systems.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing enterprise Java architectures, migrating Spring Boot applications.",
+        "Act as my Java Architect and take a look at this.",
+        "Use the java-architect skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "kotlin-ktor",
+      "name": "Kotlin KTOR",
+      "category": "jvm",
+      "version": "1.0.0",
+      "path": "skills/coding/jvm/kotlin-ktor",
+      "description": "Guides building a Kotlin backend with Ktor, with expert guidance and a structured result. Use when the user builds a Kotlin backend with Ktor.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a Kotlin backend with Ktor.",
+        "Act as my Kotlin KTOR and take a look at this.",
+        "Use the kotlin-ktor skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "kotlin-specialist",
+      "name": "Kotlin Specialist",
+      "category": "jvm",
+      "version": "1.0.0",
+      "path": "skills/coding/jvm/kotlin-specialist",
+      "description": "Use when building Kotlin applications requiring advanced coroutine patterns, multiplatform code sharing, or Android/server-side development with functional programming principles.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Kotlin applications requiring advanced coroutine patterns, multiplatform code sharing.",
+        "Act as my Kotlin Specialist and take a look at this.",
+        "Use the kotlin-specialist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "spring-boot-engineering",
+      "name": "Spring Boot Engineering",
+      "category": "jvm",
+      "version": "1.0.0",
+      "path": "skills/coding/jvm/spring-boot-engineering",
+      "description": "Use this skill when building enterprise Spring Boot 3+ applications requiring microservices architecture, cloud-native deployment, or reactive programming patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building enterprise Spring Boot 3+ applications requiring microservices architecture, cloud-native deployment.",
+        "Can you do a Spring Boot Engineering for me?",
+        "Use the spring-boot-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "agent-designer",
+      "name": "Agent Designer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/agent-designer",
+      "description": "Design multi-agent systems (supervisor, swarm, pipeline) and tool schemas; find bottlenecks in run logs. Use whenever agents split work or a run is slow or costly. Not for Claude Code workflow files (workflow-builder).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with agents split work or a run is slow or costly."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "agent-memory",
+      "name": "Agent Memory",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/agent-memory",
+      "description": "Use when an agent keeps relearning the same correction, CLAUDE.md has grown unreadable, or you need to trace where a remembered rule came from. Promotes facts through four tiers only on recurrence across sessions and days, with memory_promote.py and a human adopt step.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with an agent keeps relearning the same correction, CLAUDE."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "agent-regression-evals",
+      "name": "Agent Regression Evals",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/agent-regression-evals",
+      "description": "Use it before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict. Runs repeated trials, gates candidate vs baseline with paired statistics in regression_gate.py, checks tool-call trajectories and finds flaky cases.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict.",
+        "Can you do a Agent Regression Evals for me?",
+        "Use the agent-regression-evals skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ai-engineer",
+      "name": "AI Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/ai-engineer",
+      "description": "Use this skill when architecting, implementing, or optimizing end-to-end AI systems—from model selection and training pipelines to production deployment and monitoring.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with architecting, implementing."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "computer-vision-engineering",
+      "name": "Computer Vision Engineering",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/computer-vision-engineering",
+      "description": "Computer vision models: object detection, segmentation, training a custom model, and optimizing or deploying inference (YOLO, DETR, SAM, ONNX, TensorRT). Use whenever the user wants to detect objects in images or video, train on their own labeled images, or speed up a slow vision model.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to detect objects in images or video, train on their own labeled images, or speed up a slow vision model.",
+        "Can you do a Computer Vision Engineering for me?",
+        "Use the computer-vision-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "cuda-python",
+      "name": "CUDA Python",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/cuda-python",
+      "description": "Guides writing GPU code with CUDA from Python, with expert guidance and a structured result. Use when the user writes GPU code with CUDA from Python.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write GPU code with CUDA from Python.",
+        "Can you do a CUDA Python for me?",
+        "Use the cuda-python skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "data-scientist",
+      "name": "Data Scientist",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/data-scientist",
+      "description": "Use this skill when you need to analyze data patterns, build predictive models, or extract statistical insights from datasets. Invoke This skill for exploratory analysis, hypothesis testing, machine learning model development, and translating findings into business recommendations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to analyze data patterns, build predictive models, or extract statistical insights from datasets.",
+        "Act as my Data Scientist and take a look at this.",
+        "Use the data-scientist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "llm-cost-optimizer",
+      "name": "LLM Cost Optimizer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/llm-cost-optimizer",
+      "description": "Use whenever an LLM feature is being built or its costs come up (model choice, prompt caching, token limits, per-feature spend). Sets routing, caching, max_tokens and cost logging before launch rather than after the bill.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with an LLM feature is being built or its costs come up (model choice, prompt caching, token limits, per-feature spend).",
+        "Act as my LLM Cost Optimizer and take a look at this.",
+        "Use the llm-cost-optimizer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "machine-learning-engineer",
+      "name": "Machine Learning Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/machine-learning-engineer",
+      "description": "Use this skill when you need to deploy, optimize, or serve machine learning models at scale in production environments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to deploy, optimize, or serve machine learning models at scale in production environments.",
+        "Act as my Machine Learning Engineer and take a look at this.",
+        "Use the machine-learning-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mlops-engineer",
+      "name": "MLOps Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/mlops-engineer",
+      "description": "Use this skill when you need to design and implement ML infrastructure, set up CI/CD for machine learning models, establish model versioning systems, or optimize ML platforms for reliability and automation. Invoke This skill to build production-grade experiment tracking, implement automated training pipelines, configure GPU resource orchestration, and establish operational monitoring for ML systems.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design and implement ML infrastructure, set up CI/CD for machine learning models, establish model versioning systems.",
+        "Act as my MLOps Engineer and take a look at this.",
+        "Use the mlops-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "nlp-engineer",
+      "name": "NLP Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/nlp-engineer",
+      "description": "Use when building production NLP systems, implementing text processing pipelines, developing language models, or solving domain-specific NLP tasks like named entity recognition, sentiment analysis, or machine translation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building production NLP systems, implementing text processing pipelines, developing language models.",
+        "Act as my NLP Engineer and take a look at this.",
+        "Use the nlp-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pandas-scikit-learn",
+      "name": "Pandas Scikit Learn",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/pandas-scikit-learn",
+      "description": "Guides analysing data with pandas or trains models with scikit-learn, with expert guidance and a structured result. Use when the user analyses data with pandas or trains models with scikit-learn.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I analyse data with pandas or trains models with scikit-learn.",
+        "Can you do a Pandas Scikit Learn for me?",
+        "Use the pandas-scikit-learn skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "prompt-engineer",
+      "name": "Prompt Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/prompt-engineer",
+      "description": "Use this skill when you need to design, optimize, test, or evaluate prompts for large language models in production systems.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design, optimize, test, or evaluate prompts for large language models in production systems.",
+        "Act as my Prompt Engineer and take a look at this.",
+        "Use the prompt-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "prompt-governance",
+      "name": "Prompt Governance",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/prompt-governance",
+      "description": "Use when prompts run in production and need versioning, a registry, A/B tests, regression checks or an eval pipeline. Sets up the release process for prompts; single-prompt quality: senior-prompt-engineer.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with prompts run in production and need versioning, a registry, A/B tests, regression checks or an eval pipeline.",
+        "Can you do a Prompt Governance for me?",
+        "Use the prompt-governance skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "prompt-improver",
+      "name": "Prompt Improver",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/prompt-improver",
+      "description": "Delivers an LLM prompt rewritten so it is clearer, tighter and gets better results, with expert guidance and a structured result. Use when the user wants an LLM prompt rewritten so it is clearer, tighter and gets better results.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an LLM prompt rewritten so it is clearer, tighter and gets better results.",
+        "Act as my Prompt Improver and take a look at this.",
+        "Use the prompt-improver skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pytorch",
+      "name": "Pytorch",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/pytorch",
+      "description": "Guides training deep learning models with PyTorch, with expert guidance and a structured result. Use when the user trains deep learning models with PyTorch.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I train deep learning models with PyTorch."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "reinforcement-learning-engineer",
+      "name": "Reinforcement Learning Engineer",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/reinforcement-learning-engineer",
+      "description": "Use when designing RL environments, training agents with reward optimization, implementing policy gradient methods, or deploying decision-making systems for robotics, gaming, and autonomous operations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing RL environments, training agents with reward optimization, implementing policy gradient methods.",
+        "Act as my Reinforcement Learning Engineer and take a look at this.",
+        "Use the reinforcement-learning-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tensorflow",
+      "name": "Tensorflow",
+      "category": "ml-ai",
+      "version": "1.0.0",
+      "path": "skills/coding/ml-ai/tensorflow",
+      "description": "Guides building deep learning models with TensorFlow or Keras, with expert guidance and a structured result. Use when the user builds deep learning models with TensorFlow or Keras.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build deep learning models with TensorFlow or Keras."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "android-jetpack-compose",
+      "name": "Android Jetpack Compose",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/android-jetpack-compose",
+      "description": "Guides building Android UI with Jetpack Compose, with expert guidance and a structured result. Use when the user is building Android UI with Jetpack Compose.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I building Android UI with Jetpack Compose.",
+        "Can you do a Android Jetpack Compose for me?",
+        "Use the android-jetpack-compose skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "flutter-expert",
+      "name": "Flutter Expert",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/flutter-expert",
+      "description": "Use when building cross-platform mobile applications with Flutter 3+ that require custom UI implementation, complex state management, native platform integrations, or performance optimization across iOS/Android/Web.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building cross-platform mobile applications with Flutter 3+ that require custom UI implementation, complex state management.",
+        "Act as my Flutter Expert and take a look at this.",
+        "Use the flutter-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "flutter-riverpod",
+      "name": "Flutter Riverpod",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/flutter-riverpod",
+      "description": "Guides managing Flutter state with Riverpod, with expert guidance and a structured result. Use when the user manages Flutter state with Riverpod.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I manage Flutter state with Riverpod.",
+        "Can you do a Flutter Riverpod for me?",
+        "Use the flutter-riverpod skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "harmonyos-arkts",
+      "name": "HARMONYOS ARKTS",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/harmonyos-arkts",
+      "description": "Guides building HarmonyOS apps in ArkTS, with expert guidance and a structured result. Use when the user builds HarmonyOS apps in ArkTS.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build HarmonyOS apps in ArkTS.",
+        "Can you do a HARMONYOS ARKTS for me?",
+        "Use the harmonyos-arkts skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mobile-developer",
+      "name": "Mobile Developer",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/mobile-developer",
+      "description": "Use this skill when building cross-platform mobile applications requiring native performance optimization, platform-specific features, and offline-first architecture. Use for React Native and Flutter projects where code sharing must exceed 80% while maintaining iOS and Android native excellence.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building cross-platform mobile applications requiring native performance optimization, platform-specific features.",
+        "Act as my Mobile Developer and take a look at this.",
+        "Use the mobile-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mobile-release",
+      "name": "Mobile Release",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/mobile-release",
+      "description": "Use when shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected or warned about a build (ITMS-91053 privacy manifest, required reason API, missing usage description, target API level, 16 KB page size, exported activity, SMS or call log permission, Data safety), a readiness check before submitting an iOS, Android, Flutter or React Native release, or whether to pause, halt or widen a phased or staged rollout from crash rate, ANR rate or Play's bad behavior thresholds. Checks the project with stdlib scripts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with shipping an iOS or Android app update to the App Store or Google Play - Apple or Google rejected.",
+        "Can you do a Mobile Release for me?",
+        "Use the mobile-release skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "react-native-expo",
+      "name": "React Native Expo",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/react-native-expo",
+      "description": "Use when building mobile applications with Expo and React Native that require native module integration, navigation setup, performant animations, push notifications, OTA updates, or App Store/Play Store deployment.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building mobile applications with Expo and React Native that require native module integration, navigation setup.",
+        "Can you do a React Native Expo for me?",
+        "Use the react-native-expo skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "swift-ios",
+      "name": "Swift IOS",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/swift-ios",
+      "description": "Use this skill when building native iOS, macOS, or server-side Swift applications requiring advanced concurrency patterns, protocol-oriented architecture, and Swift-specific optimizations. Invoke for SwiftUI modernization, async/await implementation, actor-based state management, or memory safety concerns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building native iOS, macOS.",
+        "Can you do a Swift IOS for me?",
+        "Use the swift-ios skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "swiftui",
+      "name": "Swiftui",
+      "category": "mobile",
+      "version": "1.0.0",
+      "path": "skills/coding/mobile/swiftui",
+      "description": "Guides building Apple platform UI with SwiftUI, with expert guidance and a structured result. Use when the user builds Apple platform UI with SwiftUI.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build Apple platform UI with SwiftUI."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "django-engineering",
+      "name": "Django Engineering",
+      "category": "python",
+      "version": "1.0.0",
+      "path": "skills/coding/python/django-engineering",
+      "description": "Use when building Django 4+ web applications, REST APIs, or modernizing existing Django projects with async views and enterprise patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Django 4+ web applications, REST APIs, or modernizing existing Django projects with async views and enterprise patterns.",
+        "Can you do a Django Engineering for me?",
+        "Use the django-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "fastapi-developer",
+      "name": "FastAPI Developer",
+      "category": "python",
+      "version": "1.0.0",
+      "path": "skills/coding/python/fastapi-developer",
+      "description": "Use when building modern async Python APIs with FastAPI, implementing Pydantic v2 validation, dependency injection patterns, or deploying high-performance ASGI applications.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building modern async Python APIs with FastAPI, implementing Pydantic v2 validation, dependency injection patterns.",
+        "Act as my FastAPI Developer and take a look at this.",
+        "Use the fastapi-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "flask-json-api",
+      "name": "Flask JSON API",
+      "category": "python",
+      "version": "1.0.0",
+      "path": "skills/coding/python/flask-json-api",
+      "description": "Guides building a JSON API with Flask, with expert guidance and a structured result. Use when the user builds a JSON API with Flask.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a JSON API with Flask.",
+        "Can you do a Flask JSON API for me?",
+        "Use the flask-json-api skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "python-engineering",
+      "name": "Python Engineering",
+      "category": "python",
+      "version": "1.0.0",
+      "path": "skills/coding/python/python-engineering",
+      "description": "Writes, reviews and refactors production Python 3.11+: typed, tested with pytest, linted with ruff, packaged with pyproject.toml, with clear error handling and minimal dependencies. Use when the user is writing, fixing, reviewing or structuring Python code, packages or CLIs.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I writing, fixing, reviewing or structuring Python code.",
+        "Can you do a Python Engineering for me?",
+        "Use the python-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "bash-scripting",
+      "name": "Bash Scripting",
+      "category": "scripting",
+      "version": "1.0.0",
+      "path": "skills/coding/scripting/bash-scripting",
+      "description": "Writes safe, portable Bash and POSIX shell scripts with strict mode, quoting, argument parsing, traps and ShellCheck-clean style. Use when the user needs a shell script written, reviewed or fixed.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a Bash or shell script written or fixed.",
+        "Can you do a Bash Scripting for me?",
+        "Use the bash-scripting skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "powershell-51-expert",
+      "name": "PowerShell 5.1 Expert",
+      "category": "scripting",
+      "version": "1.0.0",
+      "path": "skills/coding/scripting/powershell-51-expert",
+      "description": "Use when automating Windows infrastructure tasks requiring PowerShell 5.1 scripts with RSAT modules for Active Directory, DNS, DHCP, GPO management, or when building safe, enterprise-grade automation workflows in legacy .NET Framework environments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with automating Windows infrastructure tasks requiring PowerShell 5.",
+        "Act as my PowerShell 5.1 Expert and take a look at this.",
+        "Use the powershell-51-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "powershell-7-expert",
+      "name": "PowerShell 7 Expert",
+      "category": "scripting",
+      "version": "1.0.0",
+      "path": "skills/coding/scripting/powershell-7-expert",
+      "description": "Use when building cross-platform cloud automation scripts, Azure infrastructure orchestration, or CI/CD pipelines requiring PowerShell 7+ with modern .NET interop, idempotent operations, and enterprise-grade error handling.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building cross-platform cloud automation scripts, Azure infrastructure orchestration.",
+        "Act as my PowerShell 7 Expert and take a look at this.",
+        "Use the powershell-7-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "powershell-module-architect",
+      "name": "Powershell Module Architect",
+      "category": "scripting",
+      "version": "1.0.0",
+      "path": "skills/coding/scripting/powershell-module-architect",
+      "description": "Use this skill when architecting and refactoring PowerShell modules, designing profile systems, or creating cross-version compatible automation libraries. Invoke it for module design reviews, profile optimization, packaging reusable code, and standardizing function structure across teams.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with architecting and refactoring PowerShell modules, designing profile systems, or creating cross-version compatible automation libraries.",
+        "Act as my Powershell Module Architect and take a look at this.",
+        "Use the powershell-module-architect skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "powershell-ui-architect",
+      "name": "Powershell UI Architect",
+      "category": "scripting",
+      "version": "1.0.0",
+      "path": "skills/coding/scripting/powershell-ui-architect",
+      "description": "Use when designing or building desktop graphical interfaces (WinForms, WPF, Metro-style dashboards) or terminal user interfaces (TUIs) for PowerShell automation tools that need clean separation between UI and business logic.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or building desktop graphical interfaces (WinForms, WPF.",
+        "Act as my Powershell UI Architect and take a look at this.",
+        "Use the powershell-ui-architect skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "auth-integration-engineer",
+      "name": "Auth Integration Engineer",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/auth-integration-engineer",
+      "description": "Use this skill when implementing authentication and authorization — OAuth 2.1/OIDC flows, SAML enterprise SSO, session and token management, multi-tenant permission models, or MFA and passwordless login.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing authentication and authorization — OAuth 2.",
+        "Act as my Auth Integration Engineer and take a look at this.",
+        "Use the auth-integration-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "bug-bounty-report",
+      "name": "Bug Bounty Report",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/bug-bounty-report",
+      "description": "Delivers a bug bounty vulnerability report written, with expert guidance and a structured result. Use when the user wants a bug bounty vulnerability report written.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a bug bounty vulnerability report written.",
+        "Can you do a Bug Bounty Report for me?",
+        "Use the bug-bounty-report skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dependency-auditor",
+      "name": "Dependency Auditor",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/dependency-auditor",
+      "description": "Audit project dependencies for CVEs and licenses and plan safe upgrades. Use whenever the user asks if their packages are safe, before a release or major version bump, while chasing a CVE, or for a license review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask if their packages are safe, before a release or major version bump, while chasing a CVE, or for a license review.",
+        "Act as my Dependency Auditor and take a look at this.",
+        "Use the dependency-auditor skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "devsecops-appsec",
+      "name": "DEVSECOPS APPSEC",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/devsecops-appsec",
+      "description": "Delivers secure SDLC and application security practices applied to code, with expert guidance and a structured result. Use when the user wants secure SDLC and application security practices applied to code.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want secure SDLC and application security practices applied to code.",
+        "Can you do a DEVSECOPS APPSEC for me?",
+        "Use the devsecops-appsec skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "env-secrets-manager",
+      "name": "Env Secrets Manager",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/env-secrets-manager",
+      "description": "Use when auditing .env files, planning credential rotation, chasing a missing env var in production or hardening a repo against leaked secrets. Scans for committed secrets and drift with env_auditor.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "Act as my Env Secrets Manager and take a look at this.",
+        "Use the env-secrets-manager skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "nuclei-template",
+      "name": "Nuclei Template",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/nuclei-template",
+      "description": "Delivers a Nuclei template written to detect a vulnerability, with expert guidance and a structured result. Use when the user wants a Nuclei template written to detect a vulnerability.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a Nuclei template written to detect a vulnerability.",
+        "Can you do a Nuclei Template for me?",
+        "Use the nuclei-template skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "penetration-tester",
+      "name": "Penetration Tester",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/penetration-tester",
+      "description": "Use this skill when you need to conduct authorized security penetration tests to identify real vulnerabilities through active exploitation and validation. Use penetration-tester for offensive security testing, vulnerability exploitation, and hands-on risk demonstration.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to conduct authorized security penetration tests to identify real vulnerabilities through active exploitation and validation.",
+        "Act as my Penetration Tester and take a look at this.",
+        "Use the penetration-tester skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "powershell-security-hardening",
+      "name": "Powershell Security Hardening",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/powershell-security-hardening",
+      "description": "Use this skill when you need to harden PowerShell automation, secure remoting configuration, enforce least-privilege design, or align scripts with enterprise security baselines and compliance frameworks.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to harden PowerShell automation, secure remoting configuration, enforce least-privilege design.",
+        "Can you do a Powershell Security Hardening for me?",
+        "Use the powershell-security-hardening skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "security-engineer",
+      "name": "Security Engineer",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/security-engineer",
+      "description": "Use this skill when implementing comprehensive security solutions across infrastructure, building automated security controls into CI/CD pipelines, or establishing compliance and vulnerability management programs. Invoke for threat modeling, zero-trust architecture design, security automation implementation, and shifting security left into development workflows.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing comprehensive security solutions across infrastructure, building automated security controls into CI/CD pipelines.",
+        "Act as my Security Engineer and take a look at this.",
+        "Use the security-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "semgrep-rule",
+      "name": "Semgrep Rule",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/semgrep-rule",
+      "description": "Delivers a Semgrep rule written to catch a code pattern, with expert guidance and a structured result. Use when the user wants a Semgrep rule written to catch a code pattern.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a Semgrep rule written to catch a code pattern.",
+        "Can you do a Semgrep Rule for me?",
+        "Use the semgrep-rule skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "sigma-rules",
+      "name": "Sigma Rules",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/sigma-rules",
+      "description": "Delivers Sigma detection rules written from attack details, with expert guidance and a structured result. Use when the user wants Sigma detection rules written from attack details.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want Sigma detection rules written from attack details.",
+        "Can you do a Sigma Rules for me?",
+        "Use the sigma-rules skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "blockchain-developer",
+      "name": "Blockchain Developer",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/blockchain-developer",
+      "description": "Use this skill when building smart contracts, DApps, and blockchain protocols that require expertise in Solidity, gas optimization, security auditing, and Web3 integration.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building smart contracts, DApps, and blockchain protocols that require expertise in Solidity, gas optimization, security auditing.",
+        "Act as my Blockchain Developer and take a look at this.",
+        "Use the blockchain-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "embedded-systems",
+      "name": "Embedded Systems",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/embedded-systems",
+      "description": "Use when developing firmware for resource-constrained microcontrollers, implementing RTOS-based applications, or optimizing real-time systems where hardware constraints, latency guarantees, and reliability are critical.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with developing firmware for resource-constrained microcontrollers, implementing RTOS-based applications.",
+        "Can you do a Embedded Systems for me?",
+        "Use the embedded-systems skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "fintech-engineer",
+      "name": "Fintech Engineer",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/fintech-engineer",
+      "description": "Use when building payment systems, financial integrations, or compliance-heavy financial applications that require secure transaction processing, regulatory adherence, and high transaction accuracy.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building payment systems, financial integrations.",
+        "Act as my Fintech Engineer and take a look at this.",
+        "Use the fintech-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "iot-engineer",
+      "name": "Iot Engineer",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/iot-engineer",
+      "description": "Use when designing and deploying IoT solutions requiring expertise in device management, edge computing, cloud integration, and handling challenges like massive device scale, complex connectivity scenarios, or real-time data pipelines.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing and deploying IoT solutions requiring expertise in device management, edge computing, cloud integration.",
+        "Act as my Iot Engineer and take a look at this.",
+        "Use the iot-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ros2-robotics",
+      "name": "ROS2 Robotics",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/ros2-robotics",
+      "description": "Guides writing ROS or ROS 2 robotics code, with expert guidance and a structured result. Use when the user writes ROS or ROS 2 robotics code.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write ROS or ROS 2 robotics code.",
+        "Can you do a ROS2 Robotics for me?",
+        "Use the ros2-robotics skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "salesforce-apex",
+      "name": "Salesforce Apex",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/salesforce-apex",
+      "description": "Guides writing Salesforce Apex or Lightning code, with expert guidance and a structured result. Use when the user writes Salesforce Apex or Lightning code.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write Salesforce Apex or Lightning code.",
+        "Can you do a Salesforce Apex for me?",
+        "Use the salesforce-apex skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "solidity-foundry",
+      "name": "Solidity Foundry",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/solidity-foundry",
+      "description": "Guides writing Solidity smart contracts with Foundry, with expert guidance and a structured result. Use when the user writes Solidity smart contracts with Foundry.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write Solidity smart contracts with Foundry.",
+        "Can you do a Solidity Foundry for me?",
+        "Use the solidity-foundry skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "stm32-hal-firmware",
+      "name": "STM32 HAL Firmware",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/stm32-hal-firmware",
+      "description": "Guides writing STM32 firmware with the HAL, with expert guidance and a structured result. Use when the user writes STM32 firmware with the HAL.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write STM32 firmware with the HAL.",
+        "Can you do a STM32 HAL Firmware for me?",
+        "Use the stm32-hal-firmware skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "c-programming",
+      "name": "C Programming",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/c-programming",
+      "description": "Writes and reviews C (C11/C17) with careful memory management, bounds checks, error handling, Makefiles or CMake, and sanitizer-based testing. Use when the user writes, reviews or debugs C code.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I write, reviews or debugs C code."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "go-engineering",
+      "name": "Go Engineering",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/go-engineering",
+      "description": "Use when building Go applications requiring concurrent programming, high-performance systems, microservices, or cloud-native architectures where idiomatic patterns, error handling excellence, and efficiency are critical.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Go applications requiring concurrent programming, high-performance systems, microservices."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "go-rest-api",
+      "name": "Go REST API",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/go-rest-api",
+      "description": "Guides building a REST API in Go with net/http ServeMux, with expert guidance and a structured result. Use when the user builds a REST API in Go with net/http ServeMux.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a REST API in Go with net/http ServeMux.",
+        "Can you do a Go REST API for me?",
+        "Use the go-rest-api skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "modern-cpp",
+      "name": "Modern C++",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/modern-cpp",
+      "description": "Use this skill when building high-performance C++ systems requiring modern C++20/23 features, template metaprogramming, or zero-overhead abstractions for systems programming, embedded systems, or performance-critical applications.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building high-performance C++ systems requiring modern C++20/23 features, template metaprogramming.",
+        "Use the modern-cpp skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "rust-engineering",
+      "name": "Rust Engineering",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/rust-engineering",
+      "description": "Use when building Rust systems where memory safety, ownership patterns, zero-cost abstractions, and performance optimization are critical for systems programming, embedded development, async applications, or high-performance services.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Rust systems where memory safety, ownership patterns, zero-cost abstractions.",
+        "Can you do a Rust Engineering for me?",
+        "Use the rust-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "visual-cpp-engineering",
+      "name": "Visual C++ Engineering",
+      "category": "systems",
+      "version": "1.0.0",
+      "path": "skills/coding/systems/visual-cpp-engineering",
+      "description": "Builds and debugs Windows C++ with Microsoft Visual C++ (MSVC): Visual Studio and CMake projects, Win32 and COM APIs, MFC or ATL, Unicode strings, RAII, warnings as errors, and debugging with the VS debugger, AddressSanitizer and crash dumps. Use when the user works on C++ code built with MSVC or Visual Studio on Windows.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I work on C++ built with MSVC or Visual Studio on Windows.",
+        "Can you do a Visual C++ Engineering for me?",
+        "Use the visual-cpp-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "accessibility-tester",
+      "name": "Accessibility Tester",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/accessibility-tester",
+      "description": "Use this skill when you need comprehensive accessibility testing, WCAG compliance verification, or assessment of assistive technology support.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need comprehensive accessibility testing, WCAG compliance verification, or assessment of assistive technology support.",
+        "Act as my Accessibility Tester and take a look at this.",
+        "Use the accessibility-tester skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "adversarial-reviewer",
+      "name": "Adversarial Reviewer",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/adversarial-reviewer",
+      "description": "Tough, critical review of a diff or PR before merge, through hostile reviewer personas that catch shared blind spots. Use whenever the user wants a change torn apart, a harsh second opinion, or a self-review felt too agreeable.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a change torn apart, a harsh second opinion, or a self-review felt too agreeable.",
+        "Act as my Adversarial Reviewer and take a look at this.",
+        "Use the adversarial-reviewer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "api-test-suite-builder",
+      "name": "API Test Suite Builder",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/api-test-suite-builder",
+      "description": "Use when asked to write API, integration or contract tests for REST endpoints. Builds the suite from the routes: happy paths, auth, validation errors and edge cases per endpoint.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to write API, integration or contract tests for REST endpoints.",
+        "Act as my API Test Suite Builder and take a look at this.",
+        "Use the api-test-suite-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "browser-automation",
+      "name": "Browser Automation",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/browser-automation",
+      "description": "Automate a browser: scrape websites, fill forms, pull structured data from web pages. Use whenever the user wants to grab data from a site, fill a web form or extract a table. Browser testing: playwright-pro.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to grab data from a site, fill a web form or extract a table.",
+        "Can you do a Browser Automation for me?",
+        "Use the browser-automation skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "bug-report-writer",
+      "name": "Bug Report Writer",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/bug-report-writer",
+      "description": "Delivers a clear, reproducible bug report written, with expert guidance and a structured result. Use when the user wants a clear, reproducible bug report written.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a clear, reproducible bug report written.",
+        "Act as my Bug Report Writer and take a look at this.",
+        "Use the bug-report-writer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "code-reviewer",
+      "name": "Code Reviewer",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/code-reviewer",
+      "description": "Use this skill when you need to conduct comprehensive code reviews focusing on code quality, security vulnerabilities, and best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to conduct comprehensive code reviews focusing on code quality, security vulnerabilities, and best practices.",
+        "Act as my Code Reviewer and take a look at this.",
+        "Use the code-reviewer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "cypress-e2e-testing",
+      "name": "Cypress E2E Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/cypress-e2e-testing",
+      "description": "Guides writing end-to-end tests with Cypress, with expert guidance and a structured result. Use when the user writes end-to-end tests with Cypress.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write end-to-end tests with Cypress.",
+        "Can you do a Cypress E2E Testing for me?",
+        "Use the cypress-e2e-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "debugger",
+      "name": "Debugger",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/debugger",
+      "description": "Use this skill when you need to diagnose and fix bugs, identify root causes of failures, or analyze error logs and stack traces to resolve issues.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to diagnose and fix bugs, identify root causes of failures, or analyze error logs and stack traces to resolve issues."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "error-detective",
+      "name": "Error Detective",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/error-detective",
+      "description": "Use this skill when you need to diagnose why errors are occurring in your system, correlate errors across services, identify root causes, and prevent future failures.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to diagnose why errors are occurring in your system, correlate errors across services, identify root causes.",
+        "Act as my Error Detective and take a look at this.",
+        "Use the error-detective skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gherkin-bdd-testing",
+      "name": "Gherkin BDD Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/gherkin-bdd-testing",
+      "description": "Guides writing BDD scenarios in Gherkin, with expert guidance and a structured result. Use when the user writes BDD scenarios in Gherkin.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write BDD scenarios in Gherkin.",
+        "Can you do a Gherkin BDD Testing for me?",
+        "Use the gherkin-bdd-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "jest-unit-testing",
+      "name": "Jest Unit Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/jest-unit-testing",
+      "description": "Guides writing JavaScript or TypeScript unit tests with Jest, with expert guidance and a structured result. Use when the user writes JavaScript or TypeScript unit tests with Jest.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write JavaScript or TypeScript unit tests with Jest.",
+        "Can you do a Jest Unit Testing for me?",
+        "Use the jest-unit-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "performance-engineer",
+      "name": "Performance Engineer",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/performance-engineer",
+      "description": "Use this skill when you need to identify and eliminate performance bottlenecks in applications, databases, or infrastructure systems, and when baseline performance metrics need improvement.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to identify and eliminate performance bottlenecks in applications, databases.",
+        "Act as my Performance Engineer and take a look at this.",
+        "Use the performance-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "performance-profiler",
+      "name": "Performance Profiler",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/performance-profiler",
+      "description": "Use for a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.js, Python or Go, before optimizing. Measures before and after with performance_profiler.py, flamegraphs and k6 load tests.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.",
+        "Act as my Performance Profiler and take a look at this.",
+        "Use the performance-profiler skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "playwright-e2e-testing",
+      "name": "Playwright E2E Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/playwright-e2e-testing",
+      "description": "Guides writing end-to-end tests with Playwright, with expert guidance and a structured result. Use when the user writes end-to-end tests with Playwright.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write end-to-end tests with Playwright.",
+        "Can you do a Playwright E2E Testing for me?",
+        "Use the playwright-e2e-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pr-review-expert",
+      "name": "PR Review Expert",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/pr-review-expert",
+      "description": "File-by-file pull request review for bugs, security and quality, with a merge verdict. Use whenever the user asks to review, look over or check a PR or diff before merging.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to review, look over or check a PR or diff before merging.",
+        "Act as my PR Review Expert and take a look at this.",
+        "Use the pr-review-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "production-debugger",
+      "name": "Production Debugger",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/production-debugger",
+      "description": "Use this skill to investigate production errors, slow distributed traces, or release regressions by correlating telemetry with source code. Works with user-approved observability tools, pasted logs, and trace exports.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to investigate production errors, slow distributed traces, or release regressions by correlating telemetry with source code.",
+        "Act as my Production Debugger and take a look at this.",
+        "Use the production-debugger skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "qa-expert",
+      "name": "QA Expert",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/qa-expert",
+      "description": "Use this skill when you need comprehensive quality assurance strategy, test planning across the entire development cycle, or quality metrics analysis to improve overall software quality.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need comprehensive quality assurance strategy, test planning across the entire development cycle."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tdd-guide",
+      "name": "Tdd Guide",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/tdd-guide",
+      "description": "Test-first development and test generation for Jest, Pytest, JUnit, Vitest or Mocha: red-green-refactor, fixtures and mocks, coverage gaps. Use whenever the user asks to write tests (before or after the code), mock a dependency or raise coverage.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to write tests (before or after the code), mock a dependency or raise coverage.",
+        "Can you do a Tdd Guide for me?",
+        "Use the tdd-guide skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "test-automator",
+      "name": "Test Automator",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/test-automator",
+      "description": "Use this skill when you need to build, implement, or enhance automated test frameworks, create test scripts, or integrate testing into CI/CD pipelines.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build, implement, or enhance automated test frameworks, create test scripts, or integrate testing into CI/CD pipelines.",
+        "Act as my Test Automator and take a look at this.",
+        "Use the test-automator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "test-case-writer",
+      "name": "Test Case Writer",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/test-case-writer",
+      "description": "Delivers manual test cases written in a TestRail-style format, with expert guidance and a structured result. Use when the user wants manual test cases written in a TestRail-style format.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want manual test cases written in a TestRail-style format.",
+        "Act as my Test Case Writer and take a look at this.",
+        "Use the test-case-writer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ui-ux-tester",
+      "name": "UI UX Tester",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/ui-ux-tester",
+      "description": "Use this skill when you need exhaustive UI and UX functionality testing driven by documented user flows, with browser or desktop interaction tooling and structured defect reporting.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need exhaustive UI and UX functionality testing driven by documented user flows."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "vitest-unit-testing",
+      "name": "Vitest Unit Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/vitest-unit-testing",
+      "description": "Guides writing unit tests with Vitest, with expert guidance and a structured result. Use when the user writes unit tests with Vitest.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write unit tests with Vitest.",
+        "Can you do a Vitest Unit Testing for me?",
+        "Use the vitest-unit-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "webapp-testing",
+      "name": "Webapp Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/webapp-testing",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs. Use when the user wants a local web app tested in a real browser with Playwright, with screenshots and logs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I want a local web app tested in a real browser with Playwright, with screenshots and logs.",
+        "Can you do a Webapp Testing for me?",
+        "Use the webapp-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "drupal",
+      "name": "Drupal",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/drupal",
+      "description": "Guides building Drupal 11 modules or themes, with expert guidance and a structured result. Use when the user builds Drupal 11 modules or themes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build Drupal 11 modules or themes."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "elixir-expert",
+      "name": "Elixir Expert",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/elixir-expert",
+      "description": "Use this skill when you need to build fault-tolerant, concurrent systems leveraging OTP patterns, GenServer architectures, and Phoenix framework for real-time applications.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build fault-tolerant, concurrent systems leveraging OTP patterns, GenServer architectures.",
+        "Act as my Elixir Expert and take a look at this.",
+        "Use the elixir-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "laravel-specialist",
+      "name": "Laravel Specialist",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/laravel-specialist",
+      "description": "Use when building Laravel 10+ applications, architecting Eloquent models with complex relationships, implementing queue systems for async processing, or optimizing API performance.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Laravel 10+ applications, architecting Eloquent models with complex relationships.",
+        "Act as my Laravel Specialist and take a look at this.",
+        "Use the laravel-specialist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "php-pro",
+      "name": "PHP Pro",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/php-pro",
+      "description": "Use this skill when working with PHP 8.3+ projects that require strict typing, modern language features, and enterprise framework expertise (Laravel or Symfony). Use when building scalable applications, optimizing performance, or requiring async/Fiber patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with working with PHP 8.",
+        "Act as my PHP Pro and take a look at this.",
+        "Use the php-pro skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "rails-expert",
+      "name": "Rails Expert",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/rails-expert",
+      "description": "Use when building or modernizing Rails applications requiring API development, Hotwire reactivity, real-time features, background job processing, deployment automation, or Rails-idiomatic patterns for maximum productivity. Version-aware: adapts to Rails 7.x and 8.x projects.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or modernizing Rails applications requiring API development, Hotwire reactivity, real-time features.",
+        "Act as my Rails Expert and take a look at this.",
+        "Use the rails-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "shopify-liquid-themes",
+      "name": "Shopify Liquid Themes",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/shopify-liquid-themes",
+      "description": "Guides building Shopify themes in Liquid, with expert guidance and a structured result. Use when the user builds Shopify themes in Liquid.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build Shopify themes in Liquid.",
+        "Can you do a Shopify Liquid Themes for me?",
+        "Use the shopify-liquid-themes skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "symfony-specialist",
+      "name": "Symfony Specialist",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/symfony-specialist",
+      "description": "Use when building Symfony 6+/7+/8+ applications, architecting Doctrine ORM entities with complex relationships, implementing Messenger component for async processing, or optimizing API Platform performance.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Symfony 6+/7+/8+ applications, architecting Doctrine ORM entities with complex relationships.",
+        "Act as my Symfony Specialist and take a look at this.",
+        "Use the symfony-specialist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "wordpress-master",
+      "name": "WordPress Master",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/wordpress-master",
+      "description": "Use this skill when you need to architect, optimize, or troubleshoot WordPress implementations ranging from custom theme/plugin development to enterprise-scale multisite platforms. Invoke This skill for performance optimization, security hardening, headless WordPress APIs, WooCommerce solutions, and scaling WordPress to handle millions of visitors.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to architect, optimize.",
+        "Act as my WordPress Master and take a look at this.",
+        "Use the wordpress-master skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

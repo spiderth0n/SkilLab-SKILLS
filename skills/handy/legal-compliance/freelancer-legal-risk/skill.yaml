@@ -3,8 +3,8 @@ name: Freelancer Legal Risk
 version: 1.0.0
 tier: handy
 category: legal-compliance
-description: Freelancer Legal Risk skill with expert instructions and a structured, ready-to-use result. Use when the user
-  is a freelancer wanting to reduce legal risk in client work.
+description: Guides a freelancer wanting to reduce legal risk in client work, with expert guidance and a structured result.
+  Use when the user is a freelancer wanting to reduce legal risk in client work.
 flagship: false
 origin: imported
 license: CC0-1.0

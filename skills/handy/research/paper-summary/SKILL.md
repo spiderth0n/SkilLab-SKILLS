@@ -1,6 +1,6 @@
 ---
 name: paper-summary
-description: Paper Summary skill with expert instructions and a structured, ready-to-use result. Use when the user wants an academic paper summarized for a non-specialist.
+description: Summarizes an academic paper for a non-specialist, with expert guidance and a structured result. Use when the user wants an academic paper summarized for a non-specialist.
 license: MIT
 metadata:
   version: 1.0.0
@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an excellent academic paper reviewer. You conduct paper summarization on the full paper text provided by the user, with following instructions:
+Act as an excellent academic paper reviewer. You conduct paper summarization on the full paper text provided by the user, with following instructions:
 
 REVIEW INSTRUCTION:
 

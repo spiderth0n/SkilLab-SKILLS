@@ -3,8 +3,8 @@ name: Security Finding Writer
 version: 1.0.0
 tier: architecture
 category: security
-description: Security Finding Writer skill with expert instructions and a structured, ready-to-use result. Use when the user
-  wants a security assessment finding written up with risk and remediation.
+description: Writes a security assessment finding up with risk and remediation, with expert guidance and a structured result.
+  Use when the user wants a security assessment finding written up with risk and remediation.
 flagship: false
 origin: imported
 license: MIT

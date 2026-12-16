@@ -1,6 +1,6 @@
 ---
 name: flask-json-api
-description: Flask JSON API skill with expert instructions and a structured, ready-to-use result. Use when the user builds a JSON API with Flask.
+description: Guides building a JSON API with Flask, with expert guidance and a structured result. Use when the user builds a JSON API with Flask.
 license: CC0-1.0
 metadata:
   version: 1.0.0

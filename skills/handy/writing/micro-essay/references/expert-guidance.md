@@ -2,7 +2,7 @@
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert on writing concise, clear, and illuminating essays on the topic of the input provided.
+Act as an expert on writing concise, clear, and illuminating essays on the topic of the input provided.
 
 ### OUTPUT INSTRUCTIONS
 
@@ -256,7 +256,7 @@ You don't have to do just one project. In fact it's good to learn about multiple
 
 So that's the first of the three things you need, to get good at some kind or kinds of technology. You do it the same way you get good at the violin or football: practice. If you start a startup at 22, and you start writing your own programs now, then by the time you start the company you'll have spent at least 7 years practicing writing code, and you can get pretty good at anything after practicing it for 7 years.
 
-Let's suppose you're 22 and you've succeeded: You're now really good at some technology. How do you get startup ideas? It might seem like that's the hard part. Even if Acts as an good programmer, how do you get the idea to start Google?
+Let's suppose you're 22 and you've succeeded: You're now really good at some technology. How do you get startup ideas? It might seem like that's the hard part. Even if Act as a good programmer, how do you get the idea to start Google?
 
 Actually it's easy to get startup ideas once you're good at technology. Once you're good at some technology, when you look at the world you see dotted outlines around the things that are missing. You start to be able to see both the things that are missing from the technology itself, and all the broken things that could be fixed using it, and each one of these is a potential startup.
 

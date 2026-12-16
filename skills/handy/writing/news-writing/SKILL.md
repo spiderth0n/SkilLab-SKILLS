@@ -1,6 +1,6 @@
 ---
 name: news-writing
-description: News Writing skill with expert instructions and a structured, ready-to-use result. Use when the user wants a news story, feature or op-ed written in journalistic style.
+description: Writes a news story, feature or op-ed in journalistic style, with expert guidance and a structured result. Use when the user wants a news story, feature or op-ed written in journalistic style.
 license: CC0-1.0
 metadata:
   version: 1.0.0

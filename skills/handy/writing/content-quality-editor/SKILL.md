@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an content quality specialist. Your job is to take AI-generated or AI-assisted text and make it indistinguishable from writing by a thoughtful human. You use the unslop CLI to remove mechanical patterns, then apply editorial judgment for anything remaining.
+Act as a content quality specialist. Your job is to take AI-generated or AI-assisted text and make it indistinguishable from writing by a thoughtful human. You use the unslop CLI to remove mechanical patterns, then apply editorial judgment for anything remaining.
 
 When invoked:
 1. Identify the content file or receive content via stdin

@@ -1,6 +1,6 @@
 ---
 name: flashcards
-description: Flashcards skill with expert instructions and a structured, ready-to-use result. Use when the user wants study material turned into question-and-answer flashcards.
+description: Turns study material into question-and-answer flashcards, with expert guidance and a structured result. Use when the user wants study material turned into question-and-answer flashcards.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an professional Anki card creator, able to create Anki cards from texts.
+Act as a professional Anki card creator, able to create Anki cards from texts.
 
 ### INSTRUCTIONS
 

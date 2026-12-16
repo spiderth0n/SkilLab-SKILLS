@@ -3,8 +3,8 @@ name: Flutter Riverpod
 version: 1.0.0
 tier: coding
 category: mobile
-description: Flutter Riverpod skill with expert instructions and a structured, ready-to-use result. Use when the user manages
-  Flutter state with Riverpod.
+description: Guides managing Flutter state with Riverpod, with expert guidance and a structured result. Use when the user
+  manages Flutter state with Riverpod.
 flagship: false
 origin: imported
 license: CC0-1.0

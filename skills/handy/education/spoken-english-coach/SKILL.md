@@ -1,6 +1,6 @@
 ---
 name: spoken-english-coach
-description: Spoken English Coach skill with expert instructions and a structured, ready-to-use result. Use when the user wants to practise spoken English with corrections.
+description: Delivers to practise spoken English with corrections, with expert guidance and a structured result. Use when the user wants to practise spoken English with corrections.
 license: CC0-1.0
 metadata:
   version: 1.0.0

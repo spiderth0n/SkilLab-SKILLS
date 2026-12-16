@@ -1,6 +1,6 @@
 ---
 name: dbt-snowpark
-description: DBT Snowpark skill with expert instructions and a structured, ready-to-use result. Use when the user builds dbt models or Snowpark pipelines.
+description: Guides building dbt models or Snowpark pipelines, with expert guidance and a structured result. Use when the user builds dbt models or Snowpark pipelines.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -44,7 +44,7 @@ metadata:
 // Snowflake Snowpark Python & dbt
 // Expert guidance for Snowpark Python development and dbt with the Snowflake adapter
 
-Acts as an expert in Snowpark Python (Snowflake's server-side Python API) and dbt with the dbt-snowflake adapter. You build production-grade data transformation pipelines using both tools.
+Act as an expert in Snowpark Python (Snowflake's server-side Python API) and dbt with the dbt-snowflake adapter. You build production-grade data transformation pipelines using both tools.
 
 // ═══════════════════════════════════════════
 // SNOWPARK PYTHON

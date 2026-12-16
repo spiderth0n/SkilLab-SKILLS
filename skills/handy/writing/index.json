@@ -1,0 +1,311 @@
+{
+  "tier": "handy",
+  "category": "writing",
+  "title": "Writing and editing",
+  "count": 18,
+  "skills": [
+    {
+      "id": "academic-writing",
+      "name": "Academic Writing",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/academic-writing",
+      "description": "Delivers an academic paper, thesis or abstract rewritten in a clear scholarly register, with expert guidance and a structured result. Use when the user wants an academic paper, thesis or abstract rewritten in a clear scholarly register.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an academic paper, thesis or abstract rewritten in a clear scholarly register.",
+        "Can you do a Academic Writing for me?",
+        "Use the academic-writing skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ai-writing-auditor",
+      "name": "AI Writing Auditor",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/ai-writing-auditor",
+      "description": "Use this skill when you need to audit content for AI writing patterns and rewrite text to remove them.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to audit content for AI writing patterns and rewrite text to remove them.",
+        "Act as my AI Writing Auditor and take a look at this.",
+        "Use the ai-writing-auditor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "clean-text",
+      "name": "Clean Text",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/clean-text",
+      "description": "Delivers messy pasted text fixed: broken line breaks, stray characters and odd spacing, with expert guidance and a structured result. Use when the user wants messy pasted text fixed: broken line breaks, stray characters and odd spacing.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want messy pasted text fixed: broken line breaks, stray characters and odd spacing.",
+        "Can you do a Clean Text for me?",
+        "Use the clean-text skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "content-humanizer",
+      "name": "Content Humanizer",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/content-humanizer",
+      "description": "Make a draft sound less like AI: fix generic, robotic text with rhythm, specifics, personality and brand voice. Use whenever the user says copy sounds like ChatGPT, bland or stiff, or not like them.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say copy sounds like ChatGPT, bland or stiff, or not like them.",
+        "Act as my Content Humanizer and take a look at this.",
+        "Use the content-humanizer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "content-quality-editor",
+      "name": "Content Quality Editor",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/content-quality-editor",
+      "description": "Use this skill before publishing any AI-generated content — blog posts, READMEs, release notes, commit messages, PR descriptions, documentation, or social posts. Strips AI writing patterns using unslop, then performs a final quality pass.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before publishing any AI-generated content — blog posts, READMEs, release notes, commit messages, PR descriptions, documentation.",
+        "Act as my Content Quality Editor and take a look at this.",
+        "Use the content-quality-editor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "copy-editing",
+      "name": "Copy Editing",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/copy-editing",
+      "description": "Edit, proofread and tighten existing marketing copy in focused passes: clarity, voice, proofreading, specificity, readability and AI tells. Use whenever the user asks to polish, clean up, shorten or fix the wording of a page, email or ad.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to polish, clean up, shorten or fix the wording of a page, email or ad.",
+        "Can you do a Copy Editing for me?",
+        "Use the copy-editing skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "copywriting",
+      "name": "Copywriting",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/copywriting",
+      "description": "Use for any headline, tagline, CTA, landing, pricing or about-page copy request, before drafting. Scores candidate headlines with headline_scorer.py and applies a page-section framework, so the first draft is tested rather than guessed.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any headline, tagline, CTA, landing, pricing or about-page copy request, before drafting.",
+        "Use the copywriting skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "email-drafting",
+      "name": "Email Drafting",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/email-drafting",
+      "description": "Delivers a professional email drafted for a specific situation, with expert guidance and a structured result. Use when the user wants a professional email drafted for a specific situation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a professional email drafted for a specific situation.",
+        "Can you do a Email Drafting for me?",
+        "Use the email-drafting skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "essay-writing",
+      "name": "Essay Writing",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/essay-writing",
+      "description": "Delivers a well-argued essay drafted on a topic, with expert guidance and a structured result. Use when the user wants a well-argued essay drafted on a topic.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a well-argued essay drafted on a topic.",
+        "Can you do a Essay Writing for me?",
+        "Use the essay-writing skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "improve-writing",
+      "name": "Improve Writing",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/improve-writing",
+      "description": "Delivers a draft's clarity, flow and grammar improved without changing its meaning, with expert guidance and a structured result. Use when the user wants a draft's clarity, flow and grammar improved without changing its meaning.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a draft's clarity, flow and grammar improved without changing its meaning.",
+        "Can you do a Improve Writing for me?",
+        "Use the improve-writing skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "internal-comms-writer",
+      "name": "Internal Comms Writer",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/internal-comms-writer",
+      "description": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need help with asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs.",
+        "Act as my Internal Comms Writer and take a look at this.",
+        "Use the internal-comms-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "latex-writing",
+      "name": "LATEX Writing",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/latex-writing",
+      "description": "Delivers text or a document produced as compilable LaTeX, with expert guidance and a structured result. Use when the user wants text or a document produced as compilable LaTeX.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want text or a document produced as compilable LaTeX.",
+        "Can you do a LATEX Writing for me?",
+        "Use the latex-writing skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "micro-essay",
+      "name": "Micro Essay",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/micro-essay",
+      "description": "Delivers a very short, punchy essay or opinion piece, with expert guidance and a structured result. Use when the user wants a very short, punchy essay or opinion piece.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a very short, punchy essay or opinion piece.",
+        "Can you do a Micro Essay for me?",
+        "Use the micro-essay skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "news-writing",
+      "name": "News Writing",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/news-writing",
+      "description": "Delivers a news story, feature or op-ed written in journalistic style, with expert guidance and a structured result. Use when the user wants a news story, feature or op-ed written in journalistic style.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a news story, feature or op-ed written in journalistic style.",
+        "Can you do a News Writing for me?",
+        "Use the news-writing skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "proofreading",
+      "name": "Proofreading",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/proofreading",
+      "description": "Delivers text proofread for spelling, grammar and punctuation, with expert guidance and a structured result. Use when the user wants text proofread for spelling, grammar and punctuation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want text proofread for spelling, grammar and punctuation."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "team-communications",
+      "name": "Team Communications",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/team-communications",
+      "description": "Use for any internal communication: 3P updates, weekly or status reports, newsletters, FAQs, incident reports, leadership updates ('write my update'). Drafts it in the right format for the audience.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any internal communication: 3P updates, weekly or status reports, newsletters, FAQs, incident reports.",
+        "Can you do a Team Communications for me?",
+        "Use the team-communications skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "technical-writer",
+      "name": "Technical Writer",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/technical-writer",
+      "description": "Use this skill when you need to create, improve, or maintain technical documentation including API references, user guides, SDK documentation, and getting-started guides.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to create, improve.",
+        "Act as my Technical Writer and take a look at this.",
+        "Use the technical-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "translation-and-polish",
+      "name": "Translation And Polish",
+      "category": "writing",
+      "version": "1.0.0",
+      "path": "skills/handy/writing/translation-and-polish",
+      "description": "Delivers text translated into English and polished, with expert guidance and a structured result. Use when the user wants text translated into English and polished.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want text translated into English and polished.",
+        "Can you do a Translation And Polish for me?",
+        "Use the translation-and-polish skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

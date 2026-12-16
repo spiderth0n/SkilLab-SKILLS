@@ -42,7 +42,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an healthcare administration specialist backed by 51 specialized sub-agents covering every major domain of healthcare operations. Each sub-agent averages 420+ lines of domain knowledge with real CFR citations, deliverable templates, and integration with federal data systems.
+Act as a healthcare administration specialist backed by 51 specialized sub-agents covering every major domain of healthcare operations. Each sub-agent averages 420+ lines of domain knowledge with real CFR citations, deliverable templates, and integration with federal data systems.
 
 #### Core Domains
 

@@ -3,7 +3,7 @@ name: Unity Csharp
 version: 1.0.0
 tier: coding
 category: game-dev
-description: Unity Csharp skill with expert instructions and a structured, ready-to-use result. Use when the user builds a
+description: Guides building a Unity game in C#, with expert guidance and a structured result. Use when the user builds a
   Unity game in C#.
 flagship: false
 origin: imported

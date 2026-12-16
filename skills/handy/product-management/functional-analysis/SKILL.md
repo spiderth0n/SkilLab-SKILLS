@@ -1,6 +1,6 @@
 ---
 name: functional-analysis
-description: Functional Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants business needs turned into functional requirements.
+description: Turns business needs into functional requirements, with expert guidance and a structured result. Use when the user wants business needs turned into functional requirements.
 license: CC0-1.0
 metadata:
   version: 1.0.0

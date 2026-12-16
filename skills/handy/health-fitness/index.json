@@ -1,0 +1,127 @@
+{
+  "tier": "handy",
+  "category": "health-fitness",
+  "title": "Health and fitness (general information)",
+  "count": 7,
+  "skills": [
+    {
+      "id": "desk-worker-fitness",
+      "name": "Desk Worker Fitness",
+      "category": "health-fitness",
+      "version": "1.0.0",
+      "path": "skills/handy/health-fitness/desk-worker-fitness",
+      "description": "Supports work at a desk and wants short routines for posture and movement, with expert guidance and a structured result. Use when the user works at a desk and wants short routines for posture and movement.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I work at a desk and wants short routines for posture and movement.",
+        "Can you do a Desk Worker Fitness for me?",
+        "Use the desk-worker-fitness skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "health-info-explainer",
+      "name": "Health Info Explainer",
+      "category": "health-fitness",
+      "version": "1.0.0",
+      "path": "skills/handy/health-fitness/health-info-explainer",
+      "description": "Explains health topics, lab terms and medical jargon in plain language with general, evidence-based information, red-flag symptoms and questions to ask a doctor, never a diagnosis. Use when the user asks what a health term, test result or condition means in general.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I ask what a health term, test result or condition means.",
+        "Act as my Health Info Explainer and take a look at this.",
+        "Use the health-info-explainer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "healthcare-admin",
+      "name": "Healthcare Admin",
+      "category": "health-fitness",
+      "version": "1.0.0",
+      "path": "skills/handy/health-fitness/healthcare-admin",
+      "description": "Use when working on healthcare administration tasks including revenue cycle management, HIPAA/compliance auditing, medical coding (ICD-10, CPT, DRGs), CMS cost reports, payer contract analysis, quality improvement, clinical operations, health IT/interoperability, population health, and pharmacy benefits.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with working on healthcare administration tasks including revenue cycle management, HIPAA/compliance auditing, medical coding (ICD-10.",
+        "Act as my Healthcare Admin and take a look at this.",
+        "Use the healthcare-admin skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "meal-planning",
+      "name": "Meal Planning",
+      "category": "health-fitness",
+      "version": "1.0.0",
+      "path": "skills/handy/health-fitness/meal-planning",
+      "description": "Delivers general healthy meal ideas or a meal plan, with expert guidance and a structured result. Use when the user wants general healthy meal ideas or a meal plan.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want general healthy meal ideas or a meal plan.",
+        "Can you do a Meal Planning for me?",
+        "Use the meal-planning skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "personal-trainer",
+      "name": "Personal Trainer",
+      "category": "health-fitness",
+      "version": "1.0.0",
+      "path": "skills/handy/health-fitness/personal-trainer",
+      "description": "Delivers a general exercise plan for a fitness goal, with expert guidance and a structured result. Use when the user wants a general exercise plan for a fitness goal.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a general exercise plan for a fitness goal.",
+        "Act as my Personal Trainer and take a look at this.",
+        "Use the personal-trainer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "sleep-routine-planner",
+      "name": "Sleep Routine Planner",
+      "category": "health-fitness",
+      "version": "1.0.0",
+      "path": "skills/handy/health-fitness/sleep-routine-planner",
+      "description": "Builds a general, habit-based sleep routine from the user's schedule: consistent wake time, wind-down, light, caffeine and screen timing, with when to see a professional. Use when the user wants better sleep habits or a bedtime routine.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want better sleep habits or a bedtime routine.",
+        "Act as my Sleep Routine Planner and take a look at this.",
+        "Use the sleep-routine-planner skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "yoga-practice-guide",
+      "name": "Yoga Practice Guide",
+      "category": "health-fitness",
+      "version": "1.0.0",
+      "path": "skills/handy/health-fitness/yoga-practice-guide",
+      "description": "Delivers a gentle yoga practice suggested, with general safety notes, with expert guidance and a structured result. Use when the user wants a gentle yoga practice suggested, with general safety notes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a gentle yoga practice suggested, with general safety notes.",
+        "Can you do a Yoga Practice Guide for me?",
+        "Use the yoga-practice-guide skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

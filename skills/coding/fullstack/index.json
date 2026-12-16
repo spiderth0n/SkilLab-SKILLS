@@ -1,0 +1,25 @@
+{
+  "tier": "coding",
+  "category": "fullstack",
+  "title": "Full-stack",
+  "count": 1,
+  "skills": [
+    {
+      "id": "full-stack-development",
+      "name": "Full-Stack Development",
+      "category": "fullstack",
+      "version": "1.0.0",
+      "path": "skills/coding/fullstack/full-stack-development",
+      "description": "Builds features end to end across database, API and UI: schema and migrations, typed API contracts, frontend components and state, auth, validation, tests at each layer, and deployment notes. Use when the user wants a feature built or debugged across frontend, backend and database together.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want a feature built or debugged across frontend, backend and database.",
+        "Can you do a Full-Stack Development for me?",
+        "Use the full-stack-development skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

@@ -1,0 +1,193 @@
+{
+  "tier": "handy",
+  "category": "finance",
+  "title": "Finance and accounting",
+  "count": 11,
+  "skills": [
+    {
+      "id": "accounting-advisor",
+      "name": "Accounting Advisor",
+      "category": "finance",
+      "version": "1.0.0",
+      "path": "skills/handy/finance/accounting-advisor",
+      "description": "Delivers accounting or budgeting ideas for a business or household, with expert guidance and a structured result. Use when the user wants accounting or budgeting ideas for a business or household.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want accounting or budgeting ideas for a business or household.",
+        "Act as my Accounting Advisor and take a look at this.",
+        "Use the accounting-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "budget-planner",
+      "name": "Budget Planner",
+      "category": "finance",
+      "version": "1.0.0",
+      "path": "skills/handy/finance/budget-planner",
+      "description": "Builds a monthly personal or team budget from income and expenses, with categories, targets, a savings rate and a simple tracking table. Use when the user wants to plan a budget, cut spending or see where money goes.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want to plan a monthly budget or cut spending.",
+        "Act as my Budget Planner and take a look at this.",
+        "Use the budget-planner skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "business-investment-advisor",
+      "name": "Business Investment Advisor",
+      "category": "finance",
+      "version": "1.0.0",
+      "path": "skills/handy/finance/business-investment-advisor",
+      "description": "Use when deciding whether a capital expense is worth it (equipment, property, an acquisition, hiring, technology), or for ROI, IRR, NPV, payback, build vs buy or lease vs buy.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with deciding whether a capital expense is worth it (equipment, property, an acquisition, hiring, technology).",
+        "Act as my Business Investment Advisor and take a look at this.",
+        "Use the business-investment-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "expense-report-builder",
+      "name": "Expense Report Builder",
+      "category": "finance",
+      "version": "1.0.0",
+      "path": "skills/handy/finance/expense-report-builder",
+      "description": "Turns receipts, card exports or notes into a clean expense report with dates, categories, currency conversion notes, totals and policy flags. Use when the user needs an expense report or reimbursement claim prepared.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need an expense report or reimbursement claim prepared.",
+        "Act as my Expense Report Builder and take a look at this.",
+        "Use the expense-report-builder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "financial-analyst",
+      "name": "Financial Analyst",
+      "category": "finance",
+      "version": "1.0.0",
+      "path": "skills/handy/finance/financial-analyst",
+      "description": "Analyze financial statements, value a company with a DCF, explain budget variance, build rolling forecasts. Use whenever the user asks what a business is worth or why spend missed budget.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask what a business is worth or why spend missed budget.",
+        "Act as my Financial Analyst and take a look at this.",
+        "Use the financial-analyst skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "invoice-drafting",
+      "name": "Invoice Drafting",
+      "category": "finance",
+      "version": "1.0.0",
+      "path": "skills/handy/finance/invoice-drafting",
+      "description": "Drafts a professional invoice from job details: seller and client details, invoice number, dates, line items, quantities, rates, tax (GST or VAT), totals, payment terms and bank or UPI details, with arithmetic checked. Use when the user wants an invoice, bill or pro-forma drafted for work they did or goods they sold.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want an invoice or bill drafted for work or goods.",
+        "Can you do a Invoice Drafting for me?",
+        "Use the invoice-drafting skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ma-playbook",
+      "name": "M&A Playbook",
+      "category": "finance",
+      "version": "1.0.0",
+      "path": "skills/handy/finance/ma-playbook",
+      "description": "Buy a company or sell yours: diligence, valuation, terms, integration. Use whenever M&A or an exit comes up.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with M&A or an exit comes up."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "month-end-close",
+      "name": "Month End Close",
+      "category": "finance",
+      "version": "1.0.0",
+      "path": "skills/handy/finance/month-end-close",
+      "description": "Use when running, planning or speeding up a month-end (or quarter-end) close — building or reviewing the close checklist and calendar, reconciling a bank statement or sub-ledger to the general ledger, writing or reviewing flux (variance) explanations, or finding why the close takes too many days. Orders close tasks by dependency and finds the critical path, proves each reconciliation and ages what is left, and refuses to sign off material fluctuations explained with boilerplate.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with running, planning or speeding up a month-end (or quarter-end) close — building or reviewing the close checklist and calendar.",
+        "Can you do a Month End Close for me?",
+        "Use the month-end-close skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "quant-analyst",
+      "name": "Quant Analyst",
+      "category": "finance",
+      "version": "1.0.0",
+      "path": "skills/handy/finance/quant-analyst",
+      "description": "Use this skill when you need to develop quantitative trading strategies, build financial models with rigorous mathematical foundations, or conduct advanced risk analytics for derivatives and portfolios. Invoke This skill for statistical arbitrage strategy development, backtesting with historical validation, derivatives pricing models, and portfolio risk assessment.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to develop quantitative trading strategies, build financial models with rigorous mathematical foundations.",
+        "Act as my Quant Analyst and take a look at this.",
+        "Use the quant-analyst skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "risk-manager",
+      "name": "Risk Manager",
+      "category": "finance",
+      "version": "1.0.0",
+      "path": "skills/handy/finance/risk-manager",
+      "description": "Use this skill when you need to identify, quantify, and mitigate enterprise-level risks across financial, operational, regulatory, and strategic domains. Invoke This skill when you need to assess risk exposure, design control frameworks, validate risk models, or ensure regulatory compliance.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to identify, quantify, and mitigate enterprise-level risks across financial, operational, regulatory, and strategic domains.",
+        "Act as my Risk Manager and take a look at this.",
+        "Use the risk-manager skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "saas-metrics-coach",
+      "name": "SAAS Metrics Coach",
+      "category": "finance",
+      "version": "1.0.0",
+      "path": "skills/handy/finance/saas-metrics-coach",
+      "description": "Use when someone shares SaaS revenue or customer numbers, or asks about ARR, MRR, churn, LTV, CAC, NRR or how their SaaS is doing. Computes metrics with metrics_calculator.py, quick ratio and unit economics.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone shares SaaS revenue or customer numbers, or asks about ARR, MRR, churn, LTV, CAC, NRR or how their SaaS is doing.",
+        "Act as my SAAS Metrics Coach and take a look at this.",
+        "Use the saas-metrics-coach skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

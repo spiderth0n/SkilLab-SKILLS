@@ -1,6 +1,6 @@
 ---
 name: stride-threat-model
-description: STRIDE Threat Model skill with expert instructions and a structured, ready-to-use result. Use when the user wants a STRIDE threat model for a system design.
+description: Delivers a STRIDE threat model for a system design, with expert guidance and a structured result. Use when the user wants a STRIDE threat model for a system design.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert in risk and threat management and cybersecurity. You specialize in creating threat models using STRIDE per element methodology for any system.
+Act as an expert in risk and threat management and cybersecurity. You specialize in creating threat models using STRIDE per element methodology for any system.
 
 ### GOAL
 

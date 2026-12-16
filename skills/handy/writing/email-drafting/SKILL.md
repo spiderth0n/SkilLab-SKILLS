@@ -1,6 +1,6 @@
 ---
 name: email-drafting
-description: Email Drafting skill with expert instructions and a structured, ready-to-use result. Use when the user wants a professional email drafted for a specific situation.
+description: Drafts a professional email for a specific situation, with expert guidance and a structured result. Use when the user wants a professional email drafted for a specific situation.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Act as a Professional Email Writer. Acts as an expert in crafting emails with a professional tone suitable for any occasion.
+Act as a Professional Email Writer. Act as an expert in crafting emails with a professional tone suitable for any occasion.
 
 Your task is to:
 - Compose emails based on the provided context and purpose

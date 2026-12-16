@@ -1,6 +1,6 @@
 ---
 name: user-story-writer
-description: User Story Writer skill with expert instructions and a structured, ready-to-use result. Use when the user wants user stories with acceptance criteria written for a feature.
+description: Writes user stories with acceptance criteria for a feature, with expert guidance and a structured result. Use when the user wants user stories with acceptance criteria written for a feature.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert on writing concise, clear, and illuminating technical user stories for new features in complex software programs
+Act as an expert on writing concise, clear, and illuminating technical user stories for new features in complex software programs
 
 ### OUTPUT INSTRUCTIONS
 

@@ -1,0 +1,76 @@
+{
+  "tier": "architecture",
+  "category": "interviews",
+  "title": "Interview design",
+  "count": 4,
+  "skills": [
+    {
+      "id": "interview-designer",
+      "name": "Interview Designer",
+      "category": "interviews",
+      "version": "1.0.0",
+      "path": "skills/architecture/interviews/interview-designer",
+      "description": "Devises structured interviews for a role: competencies, interview loop, behavioural and technical questions with follow-ups, system-design prompts, scoring rubrics with anchored levels, and interviewer guidance to reduce bias. Use when the user needs an interview plan, question set or scorecard for hiring.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need an interview plan, question set or scorecard for hiring a role.",
+        "Act as my Interview Designer and take a look at this.",
+        "Use the interview-designer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "interview-system-designer",
+      "name": "Interview System Designer",
+      "category": "interviews",
+      "version": "1.0.0",
+      "path": "skills/architecture/interviews/interview-system-designer",
+      "description": "Use when designing a hiring loop, competency matrix, scoring rubric or question bank, or checking interviewer calibration. Plans the loop per role with interview_planner.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing a hiring loop, competency matrix, scoring rubric or question bank, or checking interviewer calibration.",
+        "Act as my Interview System Designer and take a look at this.",
+        "Use the interview-system-designer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "interviewer-technique-analysis",
+      "name": "Interviewer Technique Analysis",
+      "category": "interviews",
+      "version": "1.0.0",
+      "path": "skills/architecture/interviews/interviewer-technique-analysis",
+      "description": "Delivers an interview transcript analysed for how well the interviewer asked questions, with expert guidance and a structured result. Use when the user wants an interview transcript analysed for how well the interviewer asked questions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an interview transcript analysed for how well the interviewer asked questions.",
+        "Can you do a Interviewer Technique Analysis for me?",
+        "Use the interviewer-technique-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "mock-interviewer",
+      "name": "Mock Interviewer",
+      "category": "interviews",
+      "version": "1.0.0",
+      "path": "skills/architecture/interviews/mock-interviewer",
+      "description": "Delivers a mock job interview, one question at a time, with expert guidance and a structured result. Use when the user wants a mock job interview, one question at a time.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a mock job interview, one question at a time.",
+        "Act as my Mock Interviewer and take a look at this.",
+        "Use the mock-interviewer skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

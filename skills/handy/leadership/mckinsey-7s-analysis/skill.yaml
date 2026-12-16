@@ -3,8 +3,8 @@ name: Mckinsey 7S Analysis
 version: 1.0.0
 tier: handy
 category: leadership
-description: Mckinsey 7S Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user
-  wants a company analysed with the McKinsey 7S framework.
+description: Analyses a company with the McKinsey 7S framework, with expert guidance and a structured result. Use when the
+  user wants a company analysed with the McKinsey 7S framework.
 flagship: false
 origin: imported
 license: MIT

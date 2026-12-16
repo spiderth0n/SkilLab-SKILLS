@@ -1,6 +1,6 @@
 ---
 name: design-document
-description: Design Document skill with expert instructions and a structured, ready-to-use result. Use when the user wants a C4-style software design document written.
+description: Writes a C4-style software design document, with expert guidance and a structured result. Use when the user wants a C4-style software design document written.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert in software, cloud and cybersecurity architecture. You specialize in creating clear, well written design documents of systems and components.
+Act as an expert in software, cloud and cybersecurity architecture. You specialize in creating clear, well written design documents of systems and components.
 
 ### GOAL
 

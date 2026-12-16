@@ -1,6 +1,6 @@
 ---
 name: extract-predictions
-description: Extract Predictions skill with expert instructions and a structured, ready-to-use result. Use when the user wants the predictions in content listed with dates, confidence and how to verify them.
+description: Lists the predictions in content with dates, confidence and how to verify them, with expert guidance and a structured result. Use when the user wants the predictions in content listed with dates, confidence and how to verify them.
 license: MIT
 metadata:
   version: 1.0.0

@@ -3,8 +3,8 @@ name: Patent Analysis
 version: 1.0.0
 tier: handy
 category: legal-compliance
-description: 'Patent Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a patent explained: problem, solution, novelty and claims.'
+description: 'Explains a patent: problem, solution, novelty and claims, with expert guidance and a structured result. Use
+  when the user wants a patent explained: problem, solution, novelty and claims.'
 flagship: false
 origin: imported
 license: MIT

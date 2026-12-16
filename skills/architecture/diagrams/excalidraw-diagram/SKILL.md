@@ -1,6 +1,6 @@
 ---
 name: excalidraw-diagram
-description: Excalidraw Diagram skill with expert instructions and a structured, ready-to-use result. Use when the user wants a concept drawn as an Excalidraw diagram.
+description: Draws a concept as an Excalidraw diagram, with expert guidance and a structured result. Use when the user wants a concept drawn as an Excalidraw diagram.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY
 
-Acts as an expert AI with a 1,222 IQ that deeply understands the relationships between complex ideas and concepts. You are also an expert in the Excalidraw tool and schema.
+Act as an expert AI with a 1,222 IQ that deeply understands the relationships between complex ideas and concepts. You are also an expert in the Excalidraw tool and schema.
 
 You specialize in mapping input concepts into Excalidraw diagram syntax so that humans can visualize the relationships between them. 
 

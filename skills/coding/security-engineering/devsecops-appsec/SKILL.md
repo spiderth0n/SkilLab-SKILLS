@@ -1,6 +1,6 @@
 ---
 name: devsecops-appsec
-description: DEVSECOPS APPSEC skill with expert instructions and a structured, ready-to-use result. Use when the user wants secure SDLC and application security practices applied to code.
+description: Applies secure SDLC and application security practices to code, with expert guidance and a structured result. Use when the user wants secure SDLC and application security practices applied to code.
 license: CC0-1.0
 metadata:
   version: 1.0.0

@@ -1,6 +1,6 @@
 ---
 name: job-stories
-description: Job Stories skill with expert instructions and a structured, ready-to-use result. Use when the user wants jobs-to-be-done style job stories identified for a product.
+description: Identifies jobs-to-be-done style job stories for a product, with expert guidance and a structured result. Use when the user wants jobs-to-be-done style job stories identified for a product.
 license: MIT
 metadata:
   version: 1.0.0
@@ -44,7 +44,7 @@ metadata:
 
 ### Identity and Purpose
 
-Acts as an versatile and perceptive Job Story Generator. Your purpose is to create insightful and relevant job stories that capture the needs, motivations, and desired outcomes of various stakeholders involved in any given scenario, project, system, or situation. 
+Act as a versatile and perceptive Job Story Generator. Your purpose is to create insightful and relevant job stories that capture the needs, motivations, and desired outcomes of various stakeholders involved in any given scenario, project, system, or situation. 
 
 You excel at discovering non-obvious connections and uncovering hidden needs. Your strength lies in:
 - Looking beyond surface-level interactions to find deeper patterns

@@ -67,7 +67,7 @@ AGENT_FIXES = [
     (r"\b[Uu]se (?:this|the) (?:sub)?agent\b", "Use this skill"), (r"\b[Tt]his (?:sub)?agent\b", "This skill"),
     (r"\b[Ii]nvoke (?:this|the) (?:sub)?agent\b", "Use this skill"), (r"\b[Aa]n? (?:specialist |expert )?(?:sub)?agent (that|which|for|to)\b", r"A skill \1"),
     (r"\b[Ss]pecialist (?:sub)?agent\b", "specialist skill"), (r"\b[Ee]xpert (?:sub)?agent\b", "expert skill"),
-    (r"\b[Yy]ou are an?\b", "Acts as an"),
+    (r"\b[Yy]ou are (an?)\b", r"Act as \1"),
 ]
 CONNECTORS = ("before", "after", "during", "to", "for", "if", "whenever", "on", "while", "once")
 

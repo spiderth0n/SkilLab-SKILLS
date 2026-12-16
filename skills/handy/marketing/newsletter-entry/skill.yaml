@@ -3,8 +3,8 @@ name: Newsletter Entry
 version: 1.0.0
 tier: handy
 category: marketing
-description: Newsletter Entry skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  an article or link turned into a short newsletter item.
+description: Turns an article or link into a short newsletter item, with expert guidance and a structured result. Use when
+  the user wants an article or link turned into a short newsletter item.
 flagship: false
 origin: imported
 license: MIT

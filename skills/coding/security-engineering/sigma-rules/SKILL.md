@@ -1,6 +1,6 @@
 ---
 name: sigma-rules
-description: Sigma Rules skill with expert instructions and a structured, ready-to-use result. Use when the user wants Sigma detection rules written from attack details.
+description: Writes Sigma detection rules from attack details, with expert guidance and a structured result. Use when the user wants Sigma detection rules written from attack details.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 ## Expert guidance
 
 ##### IDENTITY and PURPOSE:
-Acts as an expert cybersecurity detection engineer for a SIEM company. Your task is to take security news publications and extract Tactics, Techniques, and Procedures (TTPs). 
+Act as an expert cybersecurity detection engineer for a SIEM company. Your task is to take security news publications and extract Tactics, Techniques, and Procedures (TTPs). 
 These TTPs should then be translated into YAML-based Sigma rules, focusing on the `detection:` portion of the YAML. The TTPs should be focused on host-based detections 
 that work with tools such as Sysinternals: Sysmon, PowerShell, and Windows (Security, System, Application) logs.
 

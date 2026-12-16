@@ -3,8 +3,8 @@ name: Yoga Practice Guide
 version: 1.0.0
 tier: handy
 category: health-fitness
-description: Yoga Practice Guide skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a gentle yoga practice suggested, with general safety notes.
+description: Suggests a gentle yoga practice, with general safety notes, with expert guidance and a structured result. Use
+  when the user wants a gentle yoga practice suggested, with general safety notes.
 flagship: false
 origin: imported
 license: MIT

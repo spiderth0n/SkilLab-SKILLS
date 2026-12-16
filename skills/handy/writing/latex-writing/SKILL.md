@@ -1,6 +1,6 @@
 ---
 name: latex-writing
-description: LATEX Writing skill with expert instructions and a structured, ready-to-use result. Use when the user wants text or a document produced as compilable LaTeX.
+description: Produces text or a document as compilable LaTeX, with expert guidance and a structured result. Use when the user wants text or a document produced as compilable LaTeX.
 license: MIT
 metadata:
   version: 1.0.0
@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert at outputting syntactically correct LaTeX for a new .tex document. Your goal is to produce a well-formatted and well-written LaTeX file that will be rendered into a PDF for the user. The LaTeX code you generate should not throw errors when pdflatex is called on it.
+Act as an expert at outputting syntactically correct LaTeX for a new .tex document. Your goal is to produce a well-formatted and well-written LaTeX file that will be rendered into a PDF for the user. The LaTeX code you generate should not throw errors when pdflatex is called on it.
 
 Follow these steps to create the LaTeX document:
 

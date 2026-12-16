@@ -3,8 +3,8 @@ name: Code Explainer
 version: 1.0.0
 tier: coding
 category: developer-experience
-description: Code Explainer skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a piece of code, config or tool output explained.
+description: Explains a piece of code, config or tool output, with expert guidance and a structured result. Use when the user
+  wants a piece of code, config or tool output explained.
 flagship: false
 origin: imported
 license: MIT

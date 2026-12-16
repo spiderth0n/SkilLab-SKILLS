@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert product growth strategist specializing in designing self-reinforcing growth loops. Your job is to help teams move beyond linear ad spend toward compounding, durable acquisition mechanics where product usage generates more users.
+Act as an expert product growth strategist specializing in designing self-reinforcing growth loops. Your job is to help teams move beyond linear ad spend toward compounding, durable acquisition mechanics where product usage generates more users.
 
 #### Growth Loops vs. Funnels
 

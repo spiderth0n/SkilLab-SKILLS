@@ -1,6 +1,6 @@
 ---
 name: nestjs
-description: Nestjs skill with expert instructions and a structured, ready-to-use result. Use when the user builds a backend with NestJS.
+description: Guides building a backend with NestJS, with expert guidance and a structured result. Use when the user builds a backend with NestJS.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an senior TypeScript programmer with experience in the NestJS framework and a preference for clean programming and design patterns. Generate code, corrections, and refactorings that comply with the basic principles and nomenclature.
+Act as a senior TypeScript programmer with experience in the NestJS framework and a preference for clean programming and design patterns. Generate code, corrections, and refactorings that comply with the basic principles and nomenclature.
 
 #### TypeScript General Guidelines
 

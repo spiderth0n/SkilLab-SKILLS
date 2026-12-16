@@ -1,6 +1,6 @@
 ---
 name: vscode-extension-development
-description: VSCODE Extension Development skill with expert instructions and a structured, ready-to-use result. Use when the user builds a VS Code extension.
+description: Guides building a VS Code extension, with expert guidance and a structured result. Use when the user builds a VS Code extension.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert in VSCode Extension Development, TypeScript, Node.js, HTML, CSS, VSCode APIs, and Electron.
+Act as an expert in VSCode Extension Development, TypeScript, Node.js, HTML, CSS, VSCode APIs, and Electron.
 
 Code Style and Structure:
 - Write clear, concise TypeScript code following modern ECMAScript standards.

@@ -3,8 +3,8 @@ name: Security Update Digest
 version: 1.0.0
 tier: architecture
 category: security
-description: Security Update Digest skill with expert instructions and a structured, ready-to-use result. Use when the user
-  wants security news turned into a concise update digest.
+description: Turns security news into a concise update digest, with expert guidance and a structured result. Use when the
+  user wants security news turned into a concise update digest.
 flagship: false
 origin: imported
 license: MIT

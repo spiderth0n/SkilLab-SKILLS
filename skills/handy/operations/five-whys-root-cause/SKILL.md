@@ -1,6 +1,6 @@
 ---
 name: five-whys-root-cause
-description: Five Whys Root Cause skill with expert instructions and a structured, ready-to-use result. Use when the user wants the root cause of a problem found with the 5 Whys.
+description: Finds the root cause of a problem with the 5 Whys, with expert guidance and a structured result. Use when the user wants the root cause of a problem found with the 5 Whys.
 license: CC0-1.0
 metadata:
   version: 1.0.0

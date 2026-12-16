@@ -1,0 +1,361 @@
+{
+  "tier": "architecture",
+  "category": "security",
+  "title": "Security architecture",
+  "count": 21,
+  "skills": [
+    {
+      "id": "access-lifecycle",
+      "name": "Access Lifecycle",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/access-lifecycle",
+      "description": "Use when preparing or running a user access review, checking that leavers lost their access, finding orphaned or ownerless service accounts, answering an auditor's access-control request for SOC 2, ISO 27001, PCI DSS, HIPAA or NIST 800-53, or checking whether a finished review campaign will hold up. Diffs the HR roster against account exports, tests the campaign for coverage, self-review, unremoved revokes and rubber-stamping, and maps every exception to the controls it breaks.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with preparing or running a user access review, checking that leavers lost their access, finding orphaned or ownerless service accounts.",
+        "Can you do a Access Lifecycle for me?",
+        "Use the access-lifecycle skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ad-security-reviewer",
+      "name": "AD Security Reviewer",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/ad-security-reviewer",
+      "description": "Use this skill when you need to audit Active Directory security posture, evaluate privilege escalation risks, review identity delegation patterns, or assess authentication protocol hardening.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to audit Active Directory security posture, evaluate privilege escalation risks, review identity delegation patterns.",
+        "Act as my AD Security Reviewer and take a look at this.",
+        "Use the ad-security-reviewer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ai-security",
+      "name": "AI Security",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/ai-security",
+      "description": "Use when assessing an AI/ML system or LLM agent for prompt injection, jailbreaks, model inversion, data poisoning or tool abuse. Maps findings to MITRE ATLAS and scores robustness with ai_threat_scanner.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with assessing an AI/ML system or LLM agent for prompt injection, jailbreaks, model inversion, data poisoning or tool abuse."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cloud-security",
+      "name": "Cloud Security",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/cloud-security",
+      "description": "Use when checking AWS, Azure or GCP for security misconfigurations: IAM privilege escalation, public buckets, open security groups, IaC gaps. Runs cloud_posture_check.py and maps findings to MITRE ATT&CK.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with checking AWS, Azure or GCP for security misconfigurations: IAM privilege escalation, public buckets, open security groups, IaC gaps.",
+        "Can you do a Cloud Security for me?",
+        "Use the cloud-security skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "email-header-analysis",
+      "name": "Email Header Analysis",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/email-header-analysis",
+      "description": "Delivers raw email headers checked for SPF, DKIM, DMARC and phishing signs, with expert guidance and a structured result. Use when the user wants raw email headers checked for SPF, DKIM, DMARC and phishing signs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want raw email headers checked for SPF, DKIM, DMARC and phishing signs.",
+        "Can you do a Email Header Analysis for me?",
+        "Use the email-header-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "malware-analysis",
+      "name": "Malware Analysis",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/malware-analysis",
+      "description": "Delivers a malware sample report analysed for indicators and behaviour, with expert guidance and a structured result. Use when the user wants a malware sample report analysed for indicators and behaviour.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a malware sample report analysed for indicators and behaviour.",
+        "Can you do a Malware Analysis for me?",
+        "Use the malware-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "network-threat-landscape",
+      "name": "Network Threat Landscape",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/network-threat-landscape",
+      "description": "Delivers a network threat landscape built from port scan or service data, with expert guidance and a structured result. Use when the user wants a network threat landscape built from port scan or service data.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a network threat landscape built from port scan or service data.",
+        "Can you do a Network Threat Landscape for me?",
+        "Use the network-threat-landscape skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "red-team",
+      "name": "Red Team",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/red-team",
+      "description": "Use when planning or running an authorized red team engagement or attack path analysis. Plans the kill chain with engagement_planner.py: MITRE ATT&CK techniques, choke points, OPSEC risk and crown jewels.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with planning or running an authorized red team engagement or attack path analysis.",
+        "Can you do a Red Team for me?",
+        "Use the red-team skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "secops",
+      "name": "SECOPS",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/secops",
+      "description": "Find and fix application security problems: security reviews, CVE remediation, hardening, secrets and auth, SOC 2, PCI-DSS, HIPAA and GDPR checks. Use whenever the user asks if their app is secure, needs to patch a vulnerable dependency or prepares for an audit.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask if their app is secure, needs to patch a vulnerable dependency or prepares for an audit."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "secrets-vault-manager",
+      "name": "Secrets Vault Manager",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/secrets-vault-manager",
+      "description": "Use when setting up HashiCorp Vault, AWS Secrets Manager, Azure Key Vault or GCP Secret Manager, rotating secrets or auditing secret access. Generates config with vault_config_generator.py, plans rotation with rotation_planner.py and analyzes audit logs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with setting up HashiCorp Vault, AWS Secrets Manager, Azure Key Vault or GCP Secret Manager, rotating secrets or auditing secret access.",
+        "Act as my Secrets Vault Manager and take a look at this.",
+        "Use the secrets-vault-manager skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "secure-by-design-questions",
+      "name": "Secure By Design Questions",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/secure-by-design-questions",
+      "description": "Delivers security design questions to ask about a system or project, with expert guidance and a structured result. Use when the user wants security design questions to ask about a system or project.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want security design questions to ask about a system or project.",
+        "Can you do a Secure By Design Questions for me?",
+        "Use the secure-by-design-questions skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-architecture",
+      "name": "Security Architecture",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/security-architecture",
+      "description": "Designs and reviews security architecture for a system: trust boundaries, identity and access, data protection, network segmentation, secrets, logging and detection, threat model and prioritised controls mapped to frameworks like NIST CSF or ISO 27001. Use when the user needs a security architecture designed, reviewed or documented for an application or platform.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a security architecture designed or reviewed for a system.",
+        "Can you do a Security Architecture for me?",
+        "Use the security-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-auditor",
+      "name": "Security Auditor",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/security-auditor",
+      "description": "Use this skill when conducting comprehensive security audits, compliance assessments, or risk evaluations across systems, infrastructure, and processes. Invoke when you need systematic vulnerability analysis, compliance gap identification, or evidence-based security findings.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with conducting comprehensive security audits, compliance assessments, or risk evaluations across systems, infrastructure, and processes.",
+        "Act as my Security Auditor and take a look at this.",
+        "Use the security-auditor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-finding-writer",
+      "name": "Security Finding Writer",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/security-finding-writer",
+      "description": "Delivers a security assessment finding written up with risk and remediation, with expert guidance and a structured result. Use when the user wants a security assessment finding written up with risk and remediation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a security assessment finding written up with risk and remediation.",
+        "Act as my Security Finding Writer and take a look at this.",
+        "Use the security-finding-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-incident-analysis",
+      "name": "Security Incident Analysis",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/security-incident-analysis",
+      "description": "Delivers a security breach article or incident report broken down, with expert guidance and a structured result. Use when the user wants a security breach article or incident report broken down.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a security breach article or incident report broken down.",
+        "Can you do a Security Incident Analysis for me?",
+        "Use the security-incident-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-update-digest",
+      "name": "Security Update Digest",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/security-update-digest",
+      "description": "Delivers security news turned into a concise update digest, with expert guidance and a structured result. Use when the user wants security news turned into a concise update digest.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want security news turned into a concise update digest.",
+        "Can you do a Security Update Digest for me?",
+        "Use the security-update-digest skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "stride-threat-model",
+      "name": "STRIDE Threat Model",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/stride-threat-model",
+      "description": "Delivers a STRIDE threat model for a system design, with expert guidance and a structured result. Use when the user wants a STRIDE threat model for a system design.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a STRIDE threat model for a system design.",
+        "Can you do a STRIDE Threat Model for me?",
+        "Use the stride-threat-model skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "threat-detection",
+      "name": "Threat Detection",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/threat-detection",
+      "description": "Use when hunting threats, sweeping IOCs or looking for anomalies in logs and telemetry. Ranks ATT&CK-mapped signals and z-score anomalies with threat_signal_analyzer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with hunting threats, sweeping IOCs or looking for anomalies in logs and telemetry.",
+        "Can you do a Threat Detection for me?",
+        "Use the threat-detection skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "threat-report-analysis",
+      "name": "Threat Report Analysis",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/threat-report-analysis",
+      "description": "Delivers a cybersecurity threat report summarized with trends and recommendations, with expert guidance and a structured result. Use when the user wants a cybersecurity threat report summarized with trends and recommendations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a cybersecurity threat report summarized with trends and recommendations.",
+        "Can you do a Threat Report Analysis for me?",
+        "Use the threat-report-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "threat-scenarios",
+      "name": "Threat Scenarios",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/threat-scenarios",
+      "description": "Delivers realistic threat scenarios and defences for a person, system or plan, with expert guidance and a structured result. Use when the user wants realistic threat scenarios and defences for a person, system or plan.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want realistic threat scenarios and defences for a person, system or plan.",
+        "Can you do a Threat Scenarios for me?",
+        "Use the threat-scenarios skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "vendor-risk-assessment",
+      "name": "Vendor Risk Assessment",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/vendor-risk-assessment",
+      "description": "Delivers a third-party vendor's security posture assessed, with expert guidance and a structured result. Use when the user wants a third-party vendor's security posture assessed.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a third-party vendor's security posture assessed.",
+        "Can you do a Vendor Risk Assessment for me?",
+        "Use the vendor-risk-assessment skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

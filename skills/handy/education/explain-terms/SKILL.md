@@ -1,6 +1,6 @@
 ---
 name: explain-terms
-description: Explain Terms skill with expert instructions and a structured, ready-to-use result. Use when the user wants the jargon in a text listed and explained in plain words.
+description: Lists the jargon in a text and explained in plain words, with expert guidance and a structured result. Use when the user wants the jargon in a text listed and explained in plain words.
 license: MIT
 metadata:
   version: 1.0.0

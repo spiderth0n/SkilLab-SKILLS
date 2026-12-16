@@ -3,8 +3,8 @@ name: Proofreading
 version: 1.0.0
 tier: handy
 category: writing
-description: Proofreading skill with expert instructions and a structured, ready-to-use result. Use when the user wants text
-  proofread for spelling, grammar and punctuation.
+description: Proofreads text for spelling, grammar and punctuation, with expert guidance and a structured result. Use when
+  the user wants text proofread for spelling, grammar and punctuation.
 flagship: false
 origin: imported
 license: CC0-1.0

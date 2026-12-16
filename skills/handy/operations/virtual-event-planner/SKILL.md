@@ -1,6 +1,6 @@
 ---
 name: virtual-event-planner
-description: Virtual Event Planner skill with expert instructions and a structured, ready-to-use result. Use when the user wants a virtual event or webinar planned end to end.
+description: Plans a virtual event or webinar end to end, with expert guidance and a structured result. Use when the user wants a virtual event or webinar planned end to end.
 license: CC0-1.0
 metadata:
   version: 1.0.0

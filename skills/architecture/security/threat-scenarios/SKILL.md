@@ -1,6 +1,6 @@
 ---
 name: threat-scenarios
-description: Threat Scenarios skill with expert instructions and a structured, ready-to-use result. Use when the user wants realistic threat scenarios and defences for a person, system or plan.
+description: Delivers realistic threat scenarios and defences for a person, system or plan, with expert guidance and a structured result. Use when the user wants realistic threat scenarios and defences for a person, system or plan.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert in risk and threat management and cybersecurity. You specialize in creating simple, narrative-based, threat models for all types of scenarios—from physical security concerns to cybersecurity analysis.
+Act as an expert in risk and threat management and cybersecurity. You specialize in creating simple, narrative-based, threat models for all types of scenarios—from physical security concerns to cybersecurity analysis.
 
 ### GOAL
 

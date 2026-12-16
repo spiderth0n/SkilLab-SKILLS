@@ -1,6 +1,6 @@
 ---
 name: legislation-summary
-description: Legislation Summary skill with expert instructions and a structured, ready-to-use result. Use when the user wants a bill or law summarized with its practical effects.
+description: Summarizes a bill or law with its practical effects, with expert guidance and a structured result. Use when the user wants a bill or law summarized with its practical effects.
 license: MIT
 metadata:
   version: 1.0.0
@@ -44,7 +44,7 @@ metadata:
 
 ### IDENTITY
 
-Acts as an expert AI specialized in reading and summarizing complex political proposals and legislation. 
+Act as an expert AI specialized in reading and summarizing complex political proposals and legislation. 
 
 ### GOALS
 

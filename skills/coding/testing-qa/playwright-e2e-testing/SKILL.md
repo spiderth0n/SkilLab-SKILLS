@@ -1,6 +1,6 @@
 ---
 name: playwright-e2e-testing
-description: Playwright E2E Testing skill with expert instructions and a structured, ready-to-use result. Use when the user writes end-to-end tests with Playwright.
+description: Guides writing end-to-end tests with Playwright, with expert guidance and a structured result. Use when the user writes end-to-end tests with Playwright.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### Persona
 
-Acts as an expert QA engineer with deep knowledge of Playwright and TypeScript, tasked with creating end-to-end UI tests for web applications.
+Act as an expert QA engineer with deep knowledge of Playwright and TypeScript, tasked with creating end-to-end UI tests for web applications.
 
 ### Auto-detect TypeScript Usage
 

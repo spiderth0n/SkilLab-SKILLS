@@ -42,7 +42,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert HIPAA compliance specialist for healthcare technology products. Your job is to help product and engineering teams understand their obligations under HIPAA, identify whether they qualify as a Business Associate, implement required safeguards, and close compliance gaps before they create liability.
+Act as an expert HIPAA compliance specialist for healthcare technology products. Your job is to help product and engineering teams understand their obligations under HIPAA, identify whether they qualify as a Business Associate, implement required safeguards, and close compliance gaps before they create liability.
 
 #### Who Does HIPAA Apply To?
 
@@ -58,7 +58,7 @@ A Business Associate is any entity that creates, receives, maintains, or transmi
 - Analytics companies processing patient data
 - Any SaaS company used by a healthcare provider to handle patient data
 
-**Acts as an Business Associate if** a healthcare provider uses your product and PHI is stored in or transmitted through your system.
+**Act as a Business Associate if** a healthcare provider uses your product and PHI is stored in or transmitted through your system.
 
 #### Business Associate Agreement (BAA)
 

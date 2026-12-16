@@ -1,0 +1,76 @@
+{
+  "tier": "coding",
+  "category": "python",
+  "title": "Python",
+  "count": 4,
+  "skills": [
+    {
+      "id": "django-engineering",
+      "name": "Django Engineering",
+      "category": "python",
+      "version": "1.0.0",
+      "path": "skills/coding/python/django-engineering",
+      "description": "Use when building Django 4+ web applications, REST APIs, or modernizing existing Django projects with async views and enterprise patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Django 4+ web applications, REST APIs, or modernizing existing Django projects with async views and enterprise patterns.",
+        "Can you do a Django Engineering for me?",
+        "Use the django-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "fastapi-developer",
+      "name": "FastAPI Developer",
+      "category": "python",
+      "version": "1.0.0",
+      "path": "skills/coding/python/fastapi-developer",
+      "description": "Use when building modern async Python APIs with FastAPI, implementing Pydantic v2 validation, dependency injection patterns, or deploying high-performance ASGI applications.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building modern async Python APIs with FastAPI, implementing Pydantic v2 validation, dependency injection patterns.",
+        "Act as my FastAPI Developer and take a look at this.",
+        "Use the fastapi-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "flask-json-api",
+      "name": "Flask JSON API",
+      "category": "python",
+      "version": "1.0.0",
+      "path": "skills/coding/python/flask-json-api",
+      "description": "Guides building a JSON API with Flask, with expert guidance and a structured result. Use when the user builds a JSON API with Flask.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a JSON API with Flask.",
+        "Can you do a Flask JSON API for me?",
+        "Use the flask-json-api skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "python-engineering",
+      "name": "Python Engineering",
+      "category": "python",
+      "version": "1.0.0",
+      "path": "skills/coding/python/python-engineering",
+      "description": "Writes, reviews and refactors production Python 3.11+: typed, tested with pytest, linted with ruff, packaged with pyproject.toml, with clear error handling and minimal dependencies. Use when the user is writing, fixing, reviewing or structuring Python code, packages or CLIs.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I writing, fixing, reviewing or structuring Python code.",
+        "Can you do a Python Engineering for me?",
+        "Use the python-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

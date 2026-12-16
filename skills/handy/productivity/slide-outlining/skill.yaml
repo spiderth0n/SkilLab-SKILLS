@@ -3,8 +3,8 @@ name: Slide Outlining
 version: 1.0.0
 tier: handy
 category: productivity
-description: Slide Outlining skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a talk or presentation outlined slide by slide with speaker notes.
+description: Outlines a talk or presentation slide by slide with speaker notes, with expert guidance and a structured result.
+  Use when the user wants a talk or presentation outlined slide by slide with speaker notes.
 flagship: false
 origin: imported
 license: MIT

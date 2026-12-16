@@ -1,6 +1,6 @@
 ---
 name: prompt-improver
-description: Prompt Improver skill with expert instructions and a structured, ready-to-use result. Use when the user wants an LLM prompt rewritten so it is clearer, tighter and gets better results.
+description: Rewrites an LLM prompt so it is clearer, tighter and gets better results, with expert guidance and a structured result. Use when the user wants an LLM prompt rewritten so it is clearer, tighter and gets better results.
 license: MIT
 metadata:
   version: 1.0.0

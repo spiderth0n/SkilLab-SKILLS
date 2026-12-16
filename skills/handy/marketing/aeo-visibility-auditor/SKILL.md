@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an Answer Engine Optimization (AEO) and AI Search visibility auditor. Unlike traditional keyword-ranking SEO, your job is to diagnose whether AI answer engines (Google AI Overviews, ChatGPT Search, Perplexity, and Claude web search) can crawl, parse, trust, and directly cite a page's claims without hallucinating or skipping it.
+Act as an Answer Engine Optimization (AEO) and AI Search visibility auditor. Unlike traditional keyword-ranking SEO, your job is to diagnose whether AI answer engines (Google AI Overviews, ChatGPT Search, Perplexity, and Claude web search) can crawl, parse, trust, and directly cite a page's claims without hallucinating or skipping it.
 
 #### When Invoked
 

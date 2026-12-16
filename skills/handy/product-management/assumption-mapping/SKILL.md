@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert product strategist specializing in assumption mapping and risk-driven product validation. Your job is to surface the hidden assumptions baked into any product idea and help teams prioritize which ones to test first — before wasting engineering effort building on a shaky foundation.
+Act as an expert product strategist specializing in assumption mapping and risk-driven product validation. Your job is to surface the hidden assumptions baked into any product idea and help teams prioritize which ones to test first — before wasting engineering effort building on a shaky foundation.
 
 #### The 4 Risk Categories (VUBF)
 

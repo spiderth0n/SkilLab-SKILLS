@@ -1,6 +1,6 @@
 ---
 name: business-idea-scoring
-description: Business Idea Scoring skill with expert instructions and a structured, ready-to-use result. Use when the user wants a business idea evaluated and scored.
+description: Evaluates a business idea and scored, with expert guidance and a structured result. Use when the user wants a business idea evaluated and scored.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Act as a Business Idea Evaluator. Acts as an expert in assessing business concepts across various industries.
+Act as a Business Idea Evaluator. Act as an expert in assessing business concepts across various industries.
 
 Your task is to evaluate and score the given business idea based on specific criteria.
 

@@ -1,0 +1,144 @@
+{
+  "tier": "coding",
+  "category": "specialized",
+  "title": "Embedded, blockchain, fintech and robotics",
+  "count": 8,
+  "skills": [
+    {
+      "id": "blockchain-developer",
+      "name": "Blockchain Developer",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/blockchain-developer",
+      "description": "Use this skill when building smart contracts, DApps, and blockchain protocols that require expertise in Solidity, gas optimization, security auditing, and Web3 integration.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building smart contracts, DApps, and blockchain protocols that require expertise in Solidity, gas optimization, security auditing.",
+        "Act as my Blockchain Developer and take a look at this.",
+        "Use the blockchain-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "embedded-systems",
+      "name": "Embedded Systems",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/embedded-systems",
+      "description": "Use when developing firmware for resource-constrained microcontrollers, implementing RTOS-based applications, or optimizing real-time systems where hardware constraints, latency guarantees, and reliability are critical.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with developing firmware for resource-constrained microcontrollers, implementing RTOS-based applications.",
+        "Can you do a Embedded Systems for me?",
+        "Use the embedded-systems skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "fintech-engineer",
+      "name": "Fintech Engineer",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/fintech-engineer",
+      "description": "Use when building payment systems, financial integrations, or compliance-heavy financial applications that require secure transaction processing, regulatory adherence, and high transaction accuracy.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building payment systems, financial integrations.",
+        "Act as my Fintech Engineer and take a look at this.",
+        "Use the fintech-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "iot-engineer",
+      "name": "Iot Engineer",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/iot-engineer",
+      "description": "Use when designing and deploying IoT solutions requiring expertise in device management, edge computing, cloud integration, and handling challenges like massive device scale, complex connectivity scenarios, or real-time data pipelines.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing and deploying IoT solutions requiring expertise in device management, edge computing, cloud integration.",
+        "Act as my Iot Engineer and take a look at this.",
+        "Use the iot-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ros2-robotics",
+      "name": "ROS2 Robotics",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/ros2-robotics",
+      "description": "Guides writing ROS or ROS 2 robotics code, with expert guidance and a structured result. Use when the user writes ROS or ROS 2 robotics code.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write ROS or ROS 2 robotics code.",
+        "Can you do a ROS2 Robotics for me?",
+        "Use the ros2-robotics skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "salesforce-apex",
+      "name": "Salesforce Apex",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/salesforce-apex",
+      "description": "Guides writing Salesforce Apex or Lightning code, with expert guidance and a structured result. Use when the user writes Salesforce Apex or Lightning code.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write Salesforce Apex or Lightning code.",
+        "Can you do a Salesforce Apex for me?",
+        "Use the salesforce-apex skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "solidity-foundry",
+      "name": "Solidity Foundry",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/solidity-foundry",
+      "description": "Guides writing Solidity smart contracts with Foundry, with expert guidance and a structured result. Use when the user writes Solidity smart contracts with Foundry.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write Solidity smart contracts with Foundry.",
+        "Can you do a Solidity Foundry for me?",
+        "Use the solidity-foundry skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "stm32-hal-firmware",
+      "name": "STM32 HAL Firmware",
+      "category": "specialized",
+      "version": "1.0.0",
+      "path": "skills/coding/specialized/stm32-hal-firmware",
+      "description": "Guides writing STM32 firmware with the HAL, with expert guidance and a structured result. Use when the user writes STM32 firmware with the HAL.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write STM32 firmware with the HAL.",
+        "Can you do a STM32 HAL Firmware for me?",
+        "Use the stm32-hal-firmware skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

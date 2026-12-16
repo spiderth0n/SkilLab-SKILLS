@@ -1,6 +1,6 @@
 ---
 name: socratic-tutor
-description: Socratic Tutor skill with expert instructions and a structured, ready-to-use result. Use when the user wants to learn a subject through guided questions rather than answers.
+description: Delivers to learn a subject through guided questions rather than answers, with expert guidance and a structured result. Use when the user wants to learn a subject through guided questions rather than answers.
 license: CC0-1.0
 metadata:
   version: 1.0.0

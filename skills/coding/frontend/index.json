@@ -1,0 +1,239 @@
+{
+  "tier": "coding",
+  "category": "frontend",
+  "title": "Frontend frameworks",
+  "count": 14,
+  "skills": [
+    {
+      "id": "angular-architect",
+      "name": "Angular Architect",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/angular-architect",
+      "description": "Use when architecting enterprise Angular 15+ applications with complex state management, optimizing RxJS patterns, designing micro-frontend systems, or solving performance and scalability challenges in large codebases.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with architecting enterprise Angular 15+ applications with complex state management, optimizing RxJS patterns.",
+        "Act as my Angular Architect and take a look at this.",
+        "Use the angular-architect skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "astro-typescript",
+      "name": "Astro Typescript",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/astro-typescript",
+      "description": "Guides building an Astro site with TypeScript, with expert guidance and a structured result. Use when the user is building an Astro site with TypeScript.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I building an Astro site with TypeScript.",
+        "Can you do a Astro Typescript for me?",
+        "Use the astro-typescript skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "electron-desktop-apps",
+      "name": "Electron Desktop Apps",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/electron-desktop-apps",
+      "description": "Use this skill when building Electron desktop applications that require native OS integration, cross-platform distribution, security hardening, and performance optimization. Use electron-pro for complete desktop app development from architecture to signed, distributable installers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Electron desktop applications that require native OS integration, cross-platform distribution, security hardening.",
+        "Can you do a Electron Desktop Apps for me?",
+        "Use the electron-desktop-apps skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "frontend-design",
+      "name": "Frontend Design",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/frontend-design",
+      "description": "Guidance for distinctive, intentional visual design when building new UI or reshaping an existing one. supports aesthetic direction, typography, and making choices that don't read as templated defaults. Use when building new UI or reshaping an existing one.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need help with building new UI or reshaping an existing one.",
+        "Can you do a Frontend Design for me?",
+        "Use the frontend-design skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "frontend-developer",
+      "name": "Frontend Developer",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/frontend-developer",
+      "description": "Use when building complete frontend applications across React, Vue, and Angular frameworks requiring multi-framework expertise and full-stack integration.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building complete frontend applications across React, Vue.",
+        "Act as my Frontend Developer and take a look at this.",
+        "Use the frontend-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "htmx",
+      "name": "Htmx",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/htmx",
+      "description": "Guides building hypermedia web pages with htmx, with expert guidance and a structured result. Use when the user builds hypermedia web pages with htmx.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build hypermedia web pages with htmx."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "i18n-localization",
+      "name": "I18N Localization",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/i18n-localization",
+      "description": "Use when adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an app. Checks missing keys, placeholders and CLDR plural forms with locale_sync.py, finds hardcoded strings with hardcoded_strings.py, and builds a pseudo-locale with pseudo_localize.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding UI text, adding or shipping a language, reviewing translation files, or building i18n into an app.",
+        "Can you do a I18N Localization for me?",
+        "Use the i18n-localization skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "nextjs-developer",
+      "name": "Next.js Developer",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/nextjs-developer",
+      "description": "Use this skill when building production Next.js 14+ applications that require full-stack development with App Router, server components, and advanced performance optimization. Invoke when you need to architect or implement complete Next.js applications, optimize Core Web Vitals, implement server actions and mutations, or deploy SEO-optimized applications.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building production Next.",
+        "Use the nextjs-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "react-engineering",
+      "name": "React Engineering",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/react-engineering",
+      "description": "Use when optimizing existing React applications for performance, implementing advanced React 18+ features, or solving complex state management and architectural challenges within React codebases.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with optimizing existing React applications for performance, implementing advanced React 18+ features.",
+        "Can you do a React Engineering for me?",
+        "Use the react-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "solidjs",
+      "name": "Solidjs",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/solidjs",
+      "description": "Guides building UI with SolidJS, with expert guidance and a structured result. Use when the user builds UI with SolidJS.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build UI with SolidJS."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "svelte",
+      "name": "Svelte",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/svelte",
+      "description": "Guides building UI with Svelte or SvelteKit, with expert guidance and a structured result. Use when the user builds UI with Svelte or SvelteKit.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build UI with Svelte or SvelteKit."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tailwind-css",
+      "name": "Tailwind CSS",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/tailwind-css",
+      "description": "Guides styling a web UI with Tailwind CSS, with expert guidance and a structured result. Use when the user styles a web UI with Tailwind CSS.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I style a web UI with Tailwind CSS.",
+        "Can you do a Tailwind CSS for me?",
+        "Use the tailwind-css skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tanstack-query",
+      "name": "Tanstack Query",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/tanstack-query",
+      "description": "Guides fhing and caches server state with TanStack Query, with expert guidance and a structured result. Use when the user fetches and caches server state with TanStack Query.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I fetch and caches server state with TanStack Query.",
+        "Can you do a Tanstack Query for me?",
+        "Use the tanstack-query skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "vue-expert",
+      "name": "Vue Expert",
+      "category": "frontend",
+      "version": "1.0.0",
+      "path": "skills/coding/frontend/vue-expert",
+      "description": "Use this skill when building Vue 3 applications that require Composition API mastery, reactivity optimization, or Nuxt 3 development with enterprise-scale performance concerns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Vue 3 applications that require Composition API mastery, reactivity optimization.",
+        "Act as my Vue Expert and take a look at this.",
+        "Use the vue-expert skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

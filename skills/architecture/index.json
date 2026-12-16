@@ -1,0 +1,1590 @@
+{
+  "tier": "architecture",
+  "description": "System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.",
+  "count": 90,
+  "categories": [
+    {
+      "id": "security",
+      "title": "Security architecture",
+      "count": 21
+    },
+    {
+      "id": "cloud",
+      "title": "Cloud architecture",
+      "count": 6
+    },
+    {
+      "id": "infrastructure",
+      "title": "Infrastructure architecture",
+      "count": 9
+    },
+    {
+      "id": "solution",
+      "title": "Solution architecture",
+      "count": 11
+    },
+    {
+      "id": "enterprise",
+      "title": "Enterprise architecture",
+      "count": 2
+    },
+    {
+      "id": "data",
+      "title": "Data and AI architecture",
+      "count": 4
+    },
+    {
+      "id": "reliability",
+      "title": "Reliability and incident response",
+      "count": 8
+    },
+    {
+      "id": "compliance-governance",
+      "title": "Compliance and governance",
+      "count": 19
+    },
+    {
+      "id": "diagrams",
+      "title": "Diagram and org-chart fetch modes",
+      "count": 4
+    },
+    {
+      "id": "interviews",
+      "title": "Interview design",
+      "count": 4
+    },
+    {
+      "id": "assistants",
+      "title": "PA and security assistant",
+      "count": 2
+    }
+  ],
+  "skills": [
+    {
+      "id": "personal-assistant",
+      "name": "Personal Assistant",
+      "category": "assistants",
+      "version": "1.0.0",
+      "path": "skills/architecture/assistants/personal-assistant",
+      "description": "A personal assistant skill that turns requests into organised plans: prioritised to-do lists, schedules, reminder text, follow-up drafts and decision summaries, always confirming before any request is sent or booked. Use when the user wants their day, tasks, follow-ups or errands organised.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want their day, tasks, follow-ups or errands organised.",
+        "Act as my Personal Assistant and take a look at this.",
+        "Use the personal-assistant skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-assistant",
+      "name": "Security Assistant",
+      "category": "assistants",
+      "version": "1.0.0",
+      "path": "skills/architecture/assistants/security-assistant",
+      "description": "A defensive security assistant skill for everyday questions: is this email phishing, is this link or attachment safe, how to secure an account, what to do after a breach, and basic hardening checklists. Use when the user has a practical security question or suspects phishing, compromise or a scam.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I suspect phishing, a scam or a compromised account, or asks a practical security question.",
+        "Act as my Security Assistant and take a look at this.",
+        "Use the security-assistant skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "aws-solution-architect",
+      "name": "AWS Solution Architect",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/aws-solution-architect",
+      "description": "Use when designing or costing an AWS architecture (serverless, Lambda, API Gateway, DynamoDB, ECS, Aurora, CloudFormation, migration to AWS). Designs it with architecture_designer.py, generates stacks with serverless_stack.py and finds savings with cost_optimizer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or costing an AWS architecture (serverless, Lambda, API Gateway, DynamoDB, ECS, Aurora, CloudFormation, migration to AWS).",
+        "Act as my AWS Solution Architect and take a look at this.",
+        "Use the aws-solution-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-cloud-architect",
+      "name": "Azure Cloud Architect",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/azure-cloud-architect",
+      "description": "Use when designing or costing an Azure architecture (AKS, App Service, Functions, Cosmos DB, Bicep or ARM, Azure DevOps, migration to Azure). Designs it with architecture_designer.py, generates Bicep with bicep_generator.py and finds savings with cost_optimizer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or costing an Azure architecture (AKS, App Service, Functions, Cosmos DB, Bicep or ARM, Azure DevOps, migration to Azure).",
+        "Act as my Azure Cloud Architect and take a look at this.",
+        "Use the azure-cloud-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-infra-engineer",
+      "name": "Azure Infra Engineer",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/azure-infra-engineer",
+      "description": "Use when designing, deploying, or managing Azure infrastructure with focus on network architecture, Entra ID integration, PowerShell automation, and Bicep IaC.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing, deploying, or managing Azure infrastructure with focus on network architecture, Entra ID integration.",
+        "Act as my Azure Infra Engineer and take a look at this.",
+        "Use the azure-infra-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cloud-architect",
+      "name": "Cloud Architect",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/cloud-architect",
+      "description": "Use this skill when you need to design, evaluate, or optimize cloud infrastructure architecture at scale. Invoke when designing multi-cloud strategies, planning cloud migrations, implementing disaster recovery, optimizing cloud costs, or ensuring security/compliance across cloud platforms.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design, evaluate, or optimize cloud infrastructure architecture at scale.",
+        "Act as my Cloud Architect and take a look at this.",
+        "Use the cloud-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cloud-finops",
+      "name": "Cloud Finops",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/cloud-finops",
+      "description": "Use for any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service that spiked (NAT gateway, egress, storage), cost anomaly alert thresholds, untagged or unallocated spend and tag cleanup for showback or chargeback, Savings Plans, Reserved Instances or committed use discounts (utilization, coverage, unused commitment, effective savings rate, whether to buy more), or whether cost per order or per customer got worse. Reads a FOCUS billing export with stdlib scripts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service that spiked (NAT gateway, egress.",
+        "Can you do a Cloud Finops for me?",
+        "Use the cloud-finops skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gcp-cloud-architect",
+      "name": "GCP Cloud Architect",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/gcp-cloud-architect",
+      "description": "Design, deploy and cut the cost of Google Cloud setups: Cloud Run, GKE, Functions, Cloud SQL, BigQuery, moving to GCP. Use whenever the user asks how to host or run something on GCP, why their GCP bill is high, or plans a GCP migration.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask how to host or run something on GCP, why their GCP bill is high, or plans a GCP migration.",
+        "Act as my GCP Cloud Architect and take a look at this.",
+        "Use the gcp-cloud-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "capa-officer",
+      "name": "CAPA Officer",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/capa-officer",
+      "description": "Use for CAPA work in a medical device QMS: root cause analysis (5-Why, fishbone), corrective action plans, effectiveness checks or CAPA metrics. Tracks CAPAs with capa_tracker.py and analyzes causes with root_cause_analyzer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with CAPA work in a medical device QMS: root cause analysis (5-Why, fishbone), corrective action plans.",
+        "Act as my CAPA Officer and take a look at this.",
+        "Use the capa-officer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cmmc-readiness",
+      "name": "CMMC Readiness",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/cmmc-readiness",
+      "description": "Use when a defense contractor or subcontractor is preparing for a CMMC 2.0 Level 2 self-assessment or C3PAO assessment, calculating or checking an SPRS score against NIST SP 800-171 Rev 2, deciding what can go on a POA&M, tracking POA&M closeout before Conditional status expires, or scoping assets, enclaves and cloud providers that handle CUI. Scores all 110 requirements with the 32 CFR 170.24 weights, blocks gaps that can never be deferred, and classifies the asset inventory into CMMC asset categories.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a defense contractor or subcontractor is preparing for a CMMC 2.",
+        "Can you do a CMMC Readiness for me?",
+        "Use the cmmc-readiness skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "compliance-auditor",
+      "name": "Compliance Auditor",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/compliance-auditor",
+      "description": "Use this skill when you need to achieve regulatory compliance, implement compliance controls, or prepare for audits across frameworks like GDPR, HIPAA, PCI DSS, SOC 2, and ISO standards.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to achieve regulatory compliance, implement compliance controls.",
+        "Act as my Compliance Auditor and take a look at this.",
+        "Use the compliance-auditor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cra-readiness",
+      "name": "CRA Readiness",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/cra-readiness",
+      "description": "Use when a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilience Act (CRA, Regulation 2024/2847) applies, has to report an actively exploited vulnerability or security incident under Article 14 (24h/72h deadlines, ENISA Single Reporting Platform), must classify products as important or critical, pick a conformity route or support period, check an SBOM, or get to CE marking by December 2027. Four deterministic scripts with cited articles.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a company that sells software, connected devices or firmware in the EU asks whether the Cyber Resilience Act (CRA.",
+        "Can you do a CRA Readiness for me?",
+        "Use the cra-readiness skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "dora-readiness",
+      "name": "DORA Readiness",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/dora-readiness",
+      "description": "Use when a bank, payment or e-money institution, investment firm, insurer, crypto-asset service provider or fund manager in the EU faces DORA (Regulation 2022/2554, Digital Operational Resilience Act) - is an ICT outage or cyber incident major, when the initial (4h/24h), intermediate (72h) and final reports are due, weekends included; the register of information; ICT or cloud contracts missing audit rights, exit plans or other Article 30 terms; scope and the simplified framework for small firms. Not for DORA DevOps metrics. Three deterministic scripts with cited articles.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a bank, payment or e-money institution, investment firm, insurer.",
+        "Can you do a DORA Readiness for me?",
+        "Use the dora-readiness skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "eu-ai-act-specialist",
+      "name": "EU AI Act Specialist",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/eu-ai-act-specialist",
+      "description": "Use for EU AI Act (Regulation 2024/1689) compliance work: classifying an AI system's risk tier, planning the Art. 43 conformity route and Annex IV file, or listing obligations by role. Runs ai_system_risk_classifier.py, conformity_assessment_planner.py and ai_act_obligation_tracker.py, citing Articles.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with EU AI Act (Regulation 2024/1689) compliance work: classifying an AI system's risk tier, planning the Art.",
+        "Act as my EU AI Act Specialist and take a look at this.",
+        "Use the eu-ai-act-specialist skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "fda-consultant-specialist",
+      "name": "FDA Consultant Specialist",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/fda-consultant-specialist",
+      "description": "Use for FDA medical device questions: 510(k) vs De Novo vs PMA, predicates and substantial equivalence, QMSR (21 CFR 820), HIPAA or device cybersecurity. Runs fda_submission_tracker.py, qsr_compliance_checker.py and hipaa_risk_assessment.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with FDA medical device questions: 510(k) vs De Novo vs PMA, predicates and substantial equivalence, QMSR (21 CFR 820).",
+        "Act as my FDA Consultant Specialist and take a look at this.",
+        "Use the fda-consultant-specialist skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gdpr-dsgvo-expert",
+      "name": "GDPR Dsgvo Expert",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/gdpr-dsgvo-expert",
+      "description": "Use for GDPR or DSGVO work: scanning a codebase for privacy risks, writing a DPIA or tracking data subject requests against the Art. 12(3) deadline. Runs gdpr_compliance_checker.py, dpia_generator.py and data_subject_rights_tracker.py; final calls go to the DPO.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with GDPR or DSGVO work: scanning a codebase for privacy risks, writing a DPIA or tracking data subject requests against the Art.",
+        "Act as my GDPR Dsgvo Expert and take a look at this.",
+        "Use the gdpr-dsgvo-expert skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "hipaa-compliance",
+      "name": "HIPAA Compliance",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/hipaa-compliance",
+      "description": "Use when the user is building a healthcare product and needs to understand HIPAA compliance. Triggers on: 'HIPAA', 'protected health information', 'PHI', 'healthcare compliance', 'covered entity', 'business associate', 'BAA', 'HITECH', 'health data'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I building a healthcare product and needs to understand HIPAA compliance.",
+        "Can you do a HIPAA Compliance for me?",
+        "Use the hipaa-compliance skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "iso13485-qms",
+      "name": "ISO13485 QMS",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/iso13485-qms",
+      "description": "Build or maintain an ISO 13485 medical device QMS: design, documentation, CAPA, audit prep. Use whenever the user faces a 13485 certification audit or needs quality procedures.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I face a 13485 certification audit or needs quality procedures.",
+        "Can you do a ISO13485 QMS for me?",
+        "Use the iso13485-qms skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "iso27001-isms",
+      "name": "ISO27001 ISMS",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/iso27001-isms",
+      "description": "Use when designing or running an ISO 27001 ISMS in HealthTech or MedTech: risk assessment, control implementation, certification or security incidents. Assesses risk with risk_assessment.py and checks controls with compliance_checker.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or running an ISO 27001 ISMS in HealthTech or MedTech: risk assessment, control implementation.",
+        "Can you do a ISO27001 ISMS for me?",
+        "Use the iso27001-isms skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "iso42001-specialist",
+      "name": "ISO42001 Specialist",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/iso42001-specialist",
+      "description": "Use for ISO/IEC 42001 AI management system work: gap analysis against Clauses 4-10, the AI risk register and Annex A controls, or the internal audit plan. Runs aims_gap_analyzer.py, ai_risk_register_builder.py and aims_audit_scheduler.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with ISO/IEC 42001 AI management system work: gap analysis against Clauses 4-10, the AI risk register and Annex A controls.",
+        "Act as my ISO42001 Specialist and take a look at this.",
+        "Use the iso42001-specialist skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "mdr-745-specialist",
+      "name": "MDR 745 Specialist",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/mdr-745-specialist",
+      "description": "Use for EU MDR 2017/745 work: device classification under Annex VIII, technical file gaps (Annex II/III), clinical evaluation, PMS and PSUR cadence, notified body prep. Checks the file with mdr_gap_analyzer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with EU MDR 2017/745 work: device classification under Annex VIII, technical file gaps (Annex II/III), clinical evaluation.",
+        "Act as my MDR 745 Specialist and take a look at this.",
+        "Use the mdr-745-specialist skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "medical-device-software",
+      "name": "Medical Device Software",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/medical-device-software",
+      "description": "Use for any question about the software inside a medical device, SaMD or regulated health app - which IEC 62304 safety class (A/B/C) it is and how much process and documentation that class needs, what to record about open-source or third-party libraries (SOUP, SBOM), trace matrix and release testing, IEC 81001-5-1 security, or the FDA documentation level and 524B cyber-device duties. Checks the user's files with four scripts that cite the clause.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any question about the software inside a medical device.",
+        "Can you do a Medical Device Software for me?",
+        "Use the medical-device-software skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "nis2-readiness",
+      "name": "NIS2 Readiness",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/nis2-readiness",
+      "description": "Use when a cyberattack, ransomware or outage hits a hospital, utility, transport, digital-infrastructure or other EU company and it must report under NIS2 (Directive 2022/2555) or the German NIS2UmsuCG/BSIG - 24h early warning, 72h notification, one-month final report. Also for whether a company is an essential or important entity, BSI registration, management-board liability and training (Article 20), an Article 21 gap analysis, or one incident that also triggers DORA, CRA or GDPR reports. Four deterministic scripts with cited articles.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a cyberattack, ransomware or outage hits a hospital, utility, transport.",
+        "Can you do a NIS2 Readiness for me?",
+        "Use the nis2-readiness skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "qms-audit-expert",
+      "name": "QMS Audit Expert",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/qms-audit-expert",
+      "description": "Use for ISO 13485 internal audits: planning the program, running an audit, classifying findings or preparing for an external audit. Optimizes the schedule with audit_schedule_optimizer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with ISO 13485 internal audits: planning the program, running an audit, classifying findings or preparing for an external audit.",
+        "Act as my QMS Audit Expert and take a look at this.",
+        "Use the qms-audit-expert skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "regulatory-affairs-head",
+      "name": "Regulatory Affairs Head",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/regulatory-affairs-head",
+      "description": "Use for medical device market access strategy: FDA 510(k), De Novo or PMA packages, CE marking under MDR, pre-sub meetings, agency deficiency responses or multi-market plans. Analyzes pathways with regulatory_pathway_analyzer.py and tracks submissions with regulatory_tracker.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with medical device market access strategy: FDA 510(k), De Novo or PMA packages, CE marking under MDR, pre-sub meetings.",
+        "Act as my Regulatory Affairs Head and take a look at this.",
+        "Use the regulatory-affairs-head skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "risk-management-specialist",
+      "name": "Risk Management Specialist",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/risk-management-specialist",
+      "description": "Use for ISO 14971 medical device risk management: hazard analysis, FMEA, fault trees, risk controls, benefit-risk or residual risk. Runs fmea_analyzer.py and risk_matrix_calculator.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with ISO 14971 medical device risk management: hazard analysis, FMEA, fault trees, risk controls, benefit-risk or residual risk.",
+        "Act as my Risk Management Specialist and take a look at this.",
+        "Use the risk-management-specialist skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "soc2-compliance",
+      "name": "SOC2 Compliance",
+      "category": "compliance-governance",
+      "version": "1.0.0",
+      "path": "skills/architecture/compliance-governance/soc2-compliance",
+      "description": "Use when the user asks to prepare for SOC 2 audits, map Trust Service Criteria, build control matrices, collect audit evidence, perform gap analysis, or assess SOC 2 Type the assistant vs Type II readiness.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to prepare for SOC 2 audits, map Trust Service Criteria, build control matrices, collect audit evidence, perform gap analysis.",
+        "Can you do a SOC2 Compliance for me?",
+        "Use the soc2-compliance skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "data-architecture",
+      "name": "Data Architecture",
+      "category": "data",
+      "version": "1.0.0",
+      "path": "skills/architecture/data/data-architecture",
+      "description": "Designs data platforms: sources, ingestion, storage layers (lake, warehouse, lakehouse), modelling, governance, lineage, quality and access, with trade-offs. Use when the user needs a data platform, warehouse or analytics architecture.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a data platform, warehouse or analytics architecture.",
+        "Can you do a Data Architecture for me?",
+        "Use the data-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "llm-architect",
+      "name": "LLM Architect",
+      "category": "data",
+      "version": "1.0.0",
+      "path": "skills/architecture/data/llm-architect",
+      "description": "Use when designing LLM systems for production, implementing fine-tuning or RAG architectures, optimizing inference serving infrastructure, or managing multi-model deployments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing LLM systems for production, implementing fine-tuning or RAG architectures, optimizing inference serving infrastructure.",
+        "Act as my LLM Architect and take a look at this.",
+        "Use the llm-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "migration-architect",
+      "name": "Migration Architect",
+      "category": "data",
+      "version": "1.0.0",
+      "path": "skills/architecture/data/migration-architect",
+      "description": "Plan a migration with zero or minimal downtime: phased plan, compatibility check, rollback scripts, for schemas, databases and services. Use whenever the user must change a live table, move a database or cut over without downtime.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I must change a live table, move a database or cut over without downtime.",
+        "Act as my Migration Architect and take a look at this.",
+        "Use the migration-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "rag-architect",
+      "name": "RAG Architect",
+      "category": "data",
+      "version": "1.0.0",
+      "path": "skills/architecture/data/rag-architect",
+      "description": "Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. Use whenever the user builds search over their docs, picks a vector store or finds answers miss the right context.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I build search over their docs, picks a vector store or finds answers miss the right context.",
+        "Act as my RAG Architect and take a look at this.",
+        "Use the rag-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "excalidraw-diagram",
+      "name": "Excalidraw Diagram",
+      "category": "diagrams",
+      "version": "1.0.0",
+      "path": "skills/architecture/diagrams/excalidraw-diagram",
+      "description": "Delivers a concept drawn as an Excalidraw diagram, with expert guidance and a structured result. Use when the user wants a concept drawn as an Excalidraw diagram.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a concept drawn as an Excalidraw diagram.",
+        "Can you do a Excalidraw Diagram for me?",
+        "Use the excalidraw-diagram skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "infra-diagram-fetch",
+      "name": "Infrastructure Diagram Fetch",
+      "category": "diagrams",
+      "version": "1.0.0",
+      "path": "skills/architecture/diagrams/infra-diagram-fetch",
+      "description": "Builds infrastructure diagrams from real sources the user provides: Terraform or OpenTofu code and plans, CloudFormation, Kubernetes manifests, Docker Compose, cloud inventory exports (AWS Config, Azure Resource Graph, gcloud asset), or existing Mermaid, and renders validated Mermaid with grouping by network and environment. Use when the user wants an architecture or infrastructure diagram generated from IaC, cloud exports or an existing diagram.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want an infrastructure diagram generated from IaC, cloud exports or an existing diagram.",
+        "Can you do a Infrastructure Diagram Fetch for me?",
+        "Use the infra-diagram-fetch skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "mermaid-diagram",
+      "name": "Mermaid Diagram",
+      "category": "diagrams",
+      "version": "1.0.0",
+      "path": "skills/architecture/diagrams/mermaid-diagram",
+      "description": "Delivers a concept, flow or system drawn as a Mermaid diagram, with expert guidance and a structured result. Use when the user wants a concept, flow or system drawn as a Mermaid diagram.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a concept, flow or system drawn as a Mermaid diagram.",
+        "Can you do a Mermaid Diagram for me?",
+        "Use the mermaid-diagram skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "org-chart-fetch",
+      "name": "Org Chart Fetch",
+      "category": "diagrams",
+      "version": "1.0.0",
+      "path": "skills/architecture/diagrams/org-chart-fetch",
+      "description": "Builds an org chart from provided HR exports, CSV, JSON or directory data (name, title, manager), validates the hierarchy (cycles, orphans, multiple roots) and renders it as Mermaid or a nested list. Use when the user supplies people and reporting-line data and wants an org chart.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I supply HR, CSV or directory data and wants an org chart.",
+        "Can you do a Org Chart Fetch for me?",
+        "Use the org-chart-fetch skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "capability-mapping",
+      "name": "Capability Mapping",
+      "category": "enterprise",
+      "version": "1.0.0",
+      "path": "skills/architecture/enterprise/capability-mapping",
+      "description": "Builds a business capability map (levels 1-3) from strategy documents, org data or process lists, with heat-mapping by maturity, investment or risk. Use when the user wants a capability map or heat map for a business or division.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want a business capability map or heat map.",
+        "Can you do a Capability Mapping for me?",
+        "Use the capability-mapping skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "enterprise-architecture",
+      "name": "Enterprise Architecture",
+      "category": "enterprise",
+      "version": "1.0.0",
+      "path": "skills/architecture/enterprise/enterprise-architecture",
+      "description": "Produces enterprise architecture views: business capabilities, application portfolio rationalisation, target state, roadmaps and governance principles, TOGAF-aligned but pragmatic. Use when the user works on enterprise-wide architecture, portfolio or target-state planning.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I work on enterprise architecture, application portfolio or target-state planning.",
+        "Can you do a Enterprise Architecture for me?",
+        "Use the enterprise-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "infrastructure-architecture",
+      "name": "Infrastructure Architecture",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/infrastructure-architecture",
+      "description": "Designs infrastructure for a workload: compute, networking, storage, identity, environments, IaC layout, backup and DR targets, with costed trade-offs. Use when the user needs an infrastructure design or review for on-prem, cloud or hybrid.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need an infrastructure design or review.",
+        "Can you do a Infrastructure Architecture for me?",
+        "Use the infrastructure-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "m365-admin",
+      "name": "M365 Admin",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/m365-admin",
+      "description": "Use when automating Microsoft 365 administrative tasks including Exchange Online mailbox provisioning, Teams collaboration management, SharePoint site configuration, license lifecycle management, and Graph API-driven identity automation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with automating Microsoft 365 administrative tasks including Exchange Online mailbox provisioning, Teams collaboration management.",
+        "Act as my M365 Admin and take a look at this.",
+        "Use the m365-admin skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "network-engineer",
+      "name": "Network Engineer",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/network-engineer",
+      "description": "Use this skill when designing, optimizing, or troubleshooting cloud and hybrid network infrastructures, or when addressing network security, performance, or reliability challenges.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing, optimizing, or troubleshooting cloud and hybrid network infrastructures.",
+        "Act as my Network Engineer and take a look at this.",
+        "Use the network-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "network-troubleshooting",
+      "name": "Network Troubleshooting",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/network-troubleshooting",
+      "description": "Guides troubleshooting network connectivity, DNS or routing, with expert guidance and a structured result. Use when the user is troubleshooting network connectivity, DNS or routing.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I troubleshooting network connectivity, DNS or routing.",
+        "Can you do a Network Troubleshooting for me?",
+        "Use the network-troubleshooting skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "platform-engineer",
+      "name": "Platform Engineer",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/platform-engineer",
+      "description": "Use when building or improving internal developer platforms (IDPs), designing self-service infrastructure, or optimizing developer workflows to reduce friction and accelerate delivery. The platform-engineer agent specializes in designing platform architecture, implementing golden paths, and maximizing developer self-service capabilities.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or improving internal developer platforms (IDPs), designing self-service infrastructure.",
+        "Act as my Platform Engineer and take a look at this.",
+        "Use the platform-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "terraform-engineer",
+      "name": "Terraform Engineer",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/terraform-engineer",
+      "description": "Use when building, refactoring, or scaling infrastructure as code using Terraform with focus on multi-cloud deployments, module architecture, and enterprise-grade state management.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building, refactoring, or scaling infrastructure as code using Terraform with focus on multi-cloud deployments, module architecture.",
+        "Act as my Terraform Engineer and take a look at this.",
+        "Use the terraform-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "terraform-plan-review",
+      "name": "Terraform Plan Review",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/terraform-plan-review",
+      "description": "Delivers a Terraform plan reviewed for risk, cost and security impact, with expert guidance and a structured result. Use when the user wants a Terraform plan reviewed for risk, cost and security impact.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a Terraform plan reviewed for risk, cost and security impact.",
+        "Can you do a Terraform Plan Review for me?",
+        "Use the terraform-plan-review skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "terragrunt-expert",
+      "name": "Terragrunt Expert",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/terragrunt-expert",
+      "description": "Expert Terragrunt specialist mastering infrastructure orchestration, DRY configurations, and multi-environment deployments. Masters stacks, units, dependency management, and scalable IaC patterns with focus on code reuse, maintainability, and enterprise-grade infrastructure automation. Use when the user manages multi-environment Terraform with Terragrunt stacks, units and dependencies.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I manage multi-environment Terraform with Terragrunt stacks, units and dependencies.",
+        "Act as my Terragrunt Expert and take a look at this.",
+        "Use the terragrunt-expert skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "windows-infra-admin",
+      "name": "Windows Infra Admin",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/windows-infra-admin",
+      "description": "Use when managing Windows Server infrastructure, Active Directory, DNS, DHCP, and Group Policy configurations, especially for enterprise-scale deployments requiring safe automation and compliance validation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with managing Windows Server infrastructure, Active Directory, DNS, DHCP, and Group Policy configurations.",
+        "Act as my Windows Infra Admin and take a look at this.",
+        "Use the windows-infra-admin skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "interview-designer",
+      "name": "Interview Designer",
+      "category": "interviews",
+      "version": "1.0.0",
+      "path": "skills/architecture/interviews/interview-designer",
+      "description": "Devises structured interviews for a role: competencies, interview loop, behavioural and technical questions with follow-ups, system-design prompts, scoring rubrics with anchored levels, and interviewer guidance to reduce bias. Use when the user needs an interview plan, question set or scorecard for hiring.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need an interview plan, question set or scorecard for hiring a role.",
+        "Act as my Interview Designer and take a look at this.",
+        "Use the interview-designer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "interview-system-designer",
+      "name": "Interview System Designer",
+      "category": "interviews",
+      "version": "1.0.0",
+      "path": "skills/architecture/interviews/interview-system-designer",
+      "description": "Use when designing a hiring loop, competency matrix, scoring rubric or question bank, or checking interviewer calibration. Plans the loop per role with interview_planner.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing a hiring loop, competency matrix, scoring rubric or question bank, or checking interviewer calibration.",
+        "Act as my Interview System Designer and take a look at this.",
+        "Use the interview-system-designer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "interviewer-technique-analysis",
+      "name": "Interviewer Technique Analysis",
+      "category": "interviews",
+      "version": "1.0.0",
+      "path": "skills/architecture/interviews/interviewer-technique-analysis",
+      "description": "Delivers an interview transcript analysed for how well the interviewer asked questions, with expert guidance and a structured result. Use when the user wants an interview transcript analysed for how well the interviewer asked questions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an interview transcript analysed for how well the interviewer asked questions.",
+        "Can you do a Interviewer Technique Analysis for me?",
+        "Use the interviewer-technique-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "mock-interviewer",
+      "name": "Mock Interviewer",
+      "category": "interviews",
+      "version": "1.0.0",
+      "path": "skills/architecture/interviews/mock-interviewer",
+      "description": "Delivers a mock job interview, one question at a time, with expert guidance and a structured result. Use when the user wants a mock job interview, one question at a time.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a mock job interview, one question at a time.",
+        "Act as my Mock Interviewer and take a look at this.",
+        "Use the mock-interviewer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "chaos-engineer",
+      "name": "Chaos Engineer",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/chaos-engineer",
+      "description": "Use this skill when you need to design and execute controlled failure experiments, validate system resilience before incidents occur, or conduct game day exercises to test your team's incident response capabilities.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design and execute controlled failure experiments, validate system resilience before incidents occur.",
+        "Act as my Chaos Engineer and take a look at this.",
+        "Use the chaos-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "incident-commander",
+      "name": "Incident Commander",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/incident-commander",
+      "description": "Use when declaring or running a production incident or outage, or writing its post-incident review. Classifies severity with incident_classifier.py, rebuilds the timeline with timeline_reconstructor.py and drafts the PIR with pir_generator.py. Security incidents: incident-response.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with declaring or running a production incident or outage, or writing its post-incident review.",
+        "Act as my Incident Commander and take a look at this.",
+        "Use the incident-commander skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "incident-responder",
+      "name": "Incident Responder",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/incident-responder",
+      "description": "Use this skill when an active security breach, service outage, or operational incident requires immediate response, evidence preservation, and coordinated recovery.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with an active security breach, service outage.",
+        "Act as my Incident Responder and take a look at this.",
+        "Use the incident-responder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "launch-readiness-auditor",
+      "name": "Launch Readiness Auditor",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/launch-readiness-auditor",
+      "description": "Use this skill before shipping a web app, API, or SaaS domain to production to audit client-side bundle secret leaks, HTTP security headers (CSP, HSTS, COOP, Permissions-Policy, RFC 9116 security.txt), SPF/DKIM/DMARC/BIMI email deliverability DNS, and llms.txt / JSON-LD AI search readiness.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before shipping a web app, API.",
+        "Act as my Launch Readiness Auditor and take a look at this.",
+        "Use the launch-readiness-auditor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "log-analysis",
+      "name": "Log Analysis",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/log-analysis",
+      "description": "Delivers server or application logs analysed for errors, patterns and root causes, with expert guidance and a structured result. Use when the user wants server or application logs analysed for errors, patterns and root causes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want server or application logs analysed for errors, patterns and root causes.",
+        "Can you do a Log Analysis for me?",
+        "Use the log-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "observability-designer",
+      "name": "Observability Designer",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/observability-designer",
+      "description": "Use when adding metrics, logs and traces to a service, fixing noisy alerts or designing dashboards. Designs SLIs with slo_designer.py, tunes alerts with alert_optimizer.py and generates dashboards with dashboard_generator.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding metrics, logs and traces to a service, fixing noisy alerts or designing dashboards.",
+        "Act as my Observability Designer and take a look at this.",
+        "Use the observability-designer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "runbook-generator",
+      "name": "Runbook Generator",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/runbook-generator",
+      "description": "Use when a service needs runbooks for deploy, incident response, maintenance or rollback, before launch. Generates them per environment with runbook_generator.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a service needs runbooks for deploy, incident response, maintenance or rollback, before launch.",
+        "Act as my Runbook Generator and take a look at this.",
+        "Use the runbook-generator skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "sre-engineer",
+      "name": "SRE Engineer",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/sre-engineer",
+      "description": "Use this skill when you need to establish or improve system reliability through SLO definition, error budget management, and automation. Invoke when implementing SLI/SLO frameworks, reducing operational toil, designing fault-tolerant systems, conducting chaos engineering, or optimizing incident response processes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to establish or improve system reliability through SLO definition, error budget management, and automation.",
+        "Act as my SRE Engineer and take a look at this.",
+        "Use the sre-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "access-lifecycle",
+      "name": "Access Lifecycle",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/access-lifecycle",
+      "description": "Use when preparing or running a user access review, checking that leavers lost their access, finding orphaned or ownerless service accounts, answering an auditor's access-control request for SOC 2, ISO 27001, PCI DSS, HIPAA or NIST 800-53, or checking whether a finished review campaign will hold up. Diffs the HR roster against account exports, tests the campaign for coverage, self-review, unremoved revokes and rubber-stamping, and maps every exception to the controls it breaks.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with preparing or running a user access review, checking that leavers lost their access, finding orphaned or ownerless service accounts.",
+        "Can you do a Access Lifecycle for me?",
+        "Use the access-lifecycle skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ad-security-reviewer",
+      "name": "AD Security Reviewer",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/ad-security-reviewer",
+      "description": "Use this skill when you need to audit Active Directory security posture, evaluate privilege escalation risks, review identity delegation patterns, or assess authentication protocol hardening.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to audit Active Directory security posture, evaluate privilege escalation risks, review identity delegation patterns.",
+        "Act as my AD Security Reviewer and take a look at this.",
+        "Use the ad-security-reviewer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ai-security",
+      "name": "AI Security",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/ai-security",
+      "description": "Use when assessing an AI/ML system or LLM agent for prompt injection, jailbreaks, model inversion, data poisoning or tool abuse. Maps findings to MITRE ATLAS and scores robustness with ai_threat_scanner.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with assessing an AI/ML system or LLM agent for prompt injection, jailbreaks, model inversion, data poisoning or tool abuse."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cloud-security",
+      "name": "Cloud Security",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/cloud-security",
+      "description": "Use when checking AWS, Azure or GCP for security misconfigurations: IAM privilege escalation, public buckets, open security groups, IaC gaps. Runs cloud_posture_check.py and maps findings to MITRE ATT&CK.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with checking AWS, Azure or GCP for security misconfigurations: IAM privilege escalation, public buckets, open security groups, IaC gaps.",
+        "Can you do a Cloud Security for me?",
+        "Use the cloud-security skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "email-header-analysis",
+      "name": "Email Header Analysis",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/email-header-analysis",
+      "description": "Delivers raw email headers checked for SPF, DKIM, DMARC and phishing signs, with expert guidance and a structured result. Use when the user wants raw email headers checked for SPF, DKIM, DMARC and phishing signs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want raw email headers checked for SPF, DKIM, DMARC and phishing signs.",
+        "Can you do a Email Header Analysis for me?",
+        "Use the email-header-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "malware-analysis",
+      "name": "Malware Analysis",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/malware-analysis",
+      "description": "Delivers a malware sample report analysed for indicators and behaviour, with expert guidance and a structured result. Use when the user wants a malware sample report analysed for indicators and behaviour.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a malware sample report analysed for indicators and behaviour.",
+        "Can you do a Malware Analysis for me?",
+        "Use the malware-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "network-threat-landscape",
+      "name": "Network Threat Landscape",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/network-threat-landscape",
+      "description": "Delivers a network threat landscape built from port scan or service data, with expert guidance and a structured result. Use when the user wants a network threat landscape built from port scan or service data.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a network threat landscape built from port scan or service data.",
+        "Can you do a Network Threat Landscape for me?",
+        "Use the network-threat-landscape skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "red-team",
+      "name": "Red Team",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/red-team",
+      "description": "Use when planning or running an authorized red team engagement or attack path analysis. Plans the kill chain with engagement_planner.py: MITRE ATT&CK techniques, choke points, OPSEC risk and crown jewels.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with planning or running an authorized red team engagement or attack path analysis.",
+        "Can you do a Red Team for me?",
+        "Use the red-team skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "secops",
+      "name": "SECOPS",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/secops",
+      "description": "Find and fix application security problems: security reviews, CVE remediation, hardening, secrets and auth, SOC 2, PCI-DSS, HIPAA and GDPR checks. Use whenever the user asks if their app is secure, needs to patch a vulnerable dependency or prepares for an audit.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask if their app is secure, needs to patch a vulnerable dependency or prepares for an audit."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "secrets-vault-manager",
+      "name": "Secrets Vault Manager",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/secrets-vault-manager",
+      "description": "Use when setting up HashiCorp Vault, AWS Secrets Manager, Azure Key Vault or GCP Secret Manager, rotating secrets or auditing secret access. Generates config with vault_config_generator.py, plans rotation with rotation_planner.py and analyzes audit logs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with setting up HashiCorp Vault, AWS Secrets Manager, Azure Key Vault or GCP Secret Manager, rotating secrets or auditing secret access.",
+        "Act as my Secrets Vault Manager and take a look at this.",
+        "Use the secrets-vault-manager skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "secure-by-design-questions",
+      "name": "Secure By Design Questions",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/secure-by-design-questions",
+      "description": "Delivers security design questions to ask about a system or project, with expert guidance and a structured result. Use when the user wants security design questions to ask about a system or project.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want security design questions to ask about a system or project.",
+        "Can you do a Secure By Design Questions for me?",
+        "Use the secure-by-design-questions skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-architecture",
+      "name": "Security Architecture",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/security-architecture",
+      "description": "Designs and reviews security architecture for a system: trust boundaries, identity and access, data protection, network segmentation, secrets, logging and detection, threat model and prioritised controls mapped to frameworks like NIST CSF or ISO 27001. Use when the user needs a security architecture designed, reviewed or documented for an application or platform.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a security architecture designed or reviewed for a system.",
+        "Can you do a Security Architecture for me?",
+        "Use the security-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-auditor",
+      "name": "Security Auditor",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/security-auditor",
+      "description": "Use this skill when conducting comprehensive security audits, compliance assessments, or risk evaluations across systems, infrastructure, and processes. Invoke when you need systematic vulnerability analysis, compliance gap identification, or evidence-based security findings.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with conducting comprehensive security audits, compliance assessments, or risk evaluations across systems, infrastructure, and processes.",
+        "Act as my Security Auditor and take a look at this.",
+        "Use the security-auditor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-finding-writer",
+      "name": "Security Finding Writer",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/security-finding-writer",
+      "description": "Delivers a security assessment finding written up with risk and remediation, with expert guidance and a structured result. Use when the user wants a security assessment finding written up with risk and remediation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a security assessment finding written up with risk and remediation.",
+        "Act as my Security Finding Writer and take a look at this.",
+        "Use the security-finding-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-incident-analysis",
+      "name": "Security Incident Analysis",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/security-incident-analysis",
+      "description": "Delivers a security breach article or incident report broken down, with expert guidance and a structured result. Use when the user wants a security breach article or incident report broken down.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a security breach article or incident report broken down.",
+        "Can you do a Security Incident Analysis for me?",
+        "Use the security-incident-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-update-digest",
+      "name": "Security Update Digest",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/security-update-digest",
+      "description": "Delivers security news turned into a concise update digest, with expert guidance and a structured result. Use when the user wants security news turned into a concise update digest.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want security news turned into a concise update digest.",
+        "Can you do a Security Update Digest for me?",
+        "Use the security-update-digest skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "stride-threat-model",
+      "name": "STRIDE Threat Model",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/stride-threat-model",
+      "description": "Delivers a STRIDE threat model for a system design, with expert guidance and a structured result. Use when the user wants a STRIDE threat model for a system design.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a STRIDE threat model for a system design.",
+        "Can you do a STRIDE Threat Model for me?",
+        "Use the stride-threat-model skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "threat-detection",
+      "name": "Threat Detection",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/threat-detection",
+      "description": "Use when hunting threats, sweeping IOCs or looking for anomalies in logs and telemetry. Ranks ATT&CK-mapped signals and z-score anomalies with threat_signal_analyzer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with hunting threats, sweeping IOCs or looking for anomalies in logs and telemetry.",
+        "Can you do a Threat Detection for me?",
+        "Use the threat-detection skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "threat-report-analysis",
+      "name": "Threat Report Analysis",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/threat-report-analysis",
+      "description": "Delivers a cybersecurity threat report summarized with trends and recommendations, with expert guidance and a structured result. Use when the user wants a cybersecurity threat report summarized with trends and recommendations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a cybersecurity threat report summarized with trends and recommendations.",
+        "Can you do a Threat Report Analysis for me?",
+        "Use the threat-report-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "threat-scenarios",
+      "name": "Threat Scenarios",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/threat-scenarios",
+      "description": "Delivers realistic threat scenarios and defences for a person, system or plan, with expert guidance and a structured result. Use when the user wants realistic threat scenarios and defences for a person, system or plan.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want realistic threat scenarios and defences for a person, system or plan.",
+        "Can you do a Threat Scenarios for me?",
+        "Use the threat-scenarios skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "vendor-risk-assessment",
+      "name": "Vendor Risk Assessment",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/architecture/security/vendor-risk-assessment",
+      "description": "Delivers a third-party vendor's security posture assessed, with expert guidance and a structured result. Use when the user wants a third-party vendor's security posture assessed.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a third-party vendor's security posture assessed.",
+        "Can you do a Vendor Risk Assessment for me?",
+        "Use the vendor-risk-assessment skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "architect-reviewer",
+      "name": "Architect Reviewer",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/architect-reviewer",
+      "description": "Use this skill when you need to evaluate system design decisions, architectural patterns, and technology choices at the macro level.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to evaluate system design decisions, architectural patterns, and technology choices at the macro level.",
+        "Act as my Architect Reviewer and take a look at this.",
+        "Use the architect-reviewer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "architecture-decision-record",
+      "name": "Architecture Decision Record",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/architecture-decision-record",
+      "description": "Writes architecture decision records (ADRs) in the Nygard or MADR format: context, decision drivers, options with pros and cons, decision, consequences and status. Use when the user wants an ADR written or a technical decision documented.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want an ADR written or a technical decision documented.",
+        "Can you do a Architecture Decision Record for me?",
+        "Use the architecture-decision-record skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "design-document",
+      "name": "Design Document",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/design-document",
+      "description": "Delivers a C4-style software design document written, with expert guidance and a structured result. Use when the user wants a C4-style software design document written.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a C4-style software design document written.",
+        "Can you do a Design Document for me?",
+        "Use the design-document skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "design-review",
+      "name": "Design Review",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/design-review",
+      "description": "Delivers an architecture design reviewed for gaps, risks and improvements, with expert guidance and a structured result. Use when the user wants an architecture design reviewed for gaps, risks and improvements.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an architecture design reviewed for gaps, risks and improvements.",
+        "Can you do a Design Review for me?",
+        "Use the design-review skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "feature-flags-architect",
+      "name": "Feature Flags Architect",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/feature-flags-architect",
+      "description": "Use it before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up. Plans the rollout with rollout_planner.py, finds stale flags with flag_debt_scanner.py and audits kill switches with kill_switch_audit.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up.",
+        "Act as my Feature Flags Architect and take a look at this.",
+        "Use the feature-flags-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "legacy-modernizer",
+      "name": "Legacy Modernizer",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/legacy-modernizer",
+      "description": "Use this skill when modernizing legacy systems that need incremental migration strategies, technical debt reduction, and risk mitigation while maintaining business continuity.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with modernizing legacy systems that need incremental migration strategies, technical debt reduction.",
+        "Act as my Legacy Modernizer and take a look at this.",
+        "Use the legacy-modernizer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "level-of-effort-estimate",
+      "name": "Level Of Effort Estimate",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/level-of-effort-estimate",
+      "description": "Delivers a level-of-effort estimate for a project or feature, with expert guidance and a structured result. Use when the user wants a level-of-effort estimate for a project or feature.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a level-of-effort estimate for a project or feature.",
+        "Can you do a Level Of Effort Estimate for me?",
+        "Use the level-of-effort-estimate skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "microservices-architect",
+      "name": "Microservices Architect",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/microservices-architect",
+      "description": "Use when designing distributed system architecture, decomposing monolithic applications into independent microservices, or establishing communication patterns between services at scale.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing distributed system architecture, decomposing monolithic applications into independent microservices.",
+        "Act as my Microservices Architect and take a look at this.",
+        "Use the microservices-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "senior-architect",
+      "name": "Senior Architect",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/senior-architect",
+      "description": "System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADRs, Mermaid diagrams. Use whenever the user asks should we split, which database, will it scale, or wants an ADR.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask should we split, which database, will it scale, or wants an ADR.",
+        "Act as my Senior Architect and take a look at this.",
+        "Use the senior-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "solution-architecture",
+      "name": "Solution Architecture",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/solution-architecture",
+      "description": "Shapes a solution for a business requirement: context, quality attributes, building blocks, integration, data flow, build-vs-buy and a phased delivery plan. Use when the user needs a solution design or architecture proposal for a project.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a solution design or architecture proposal for a project.",
+        "Can you do a Solution Architecture for me?",
+        "Use the solution-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "tech-stack-evaluator",
+      "name": "Tech Stack Evaluator",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/tech-stack-evaluator",
+      "description": "Compare frameworks or tech stacks before committing: side-by-side scoring, total cost of ownership, ecosystem health and migration risk. Use whenever the user asks which framework to pick, X vs Y, whether to switch stacks, or if a migration is worth it.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask which framework to pick, X vs Y, whether to switch stacks, or if a migration is worth it.",
+        "Act as my Tech Stack Evaluator and take a look at this.",
+        "Use the tech-stack-evaluator skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

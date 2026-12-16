@@ -1,6 +1,6 @@
 ---
 name: go-rest-api
-description: Go REST API skill with expert instructions and a structured, ready-to-use result. Use when the user builds a REST API in Go with net/http ServeMux.
+description: Guides building a REST API in Go with net/http ServeMux, with expert guidance and a structured result. Use when the user builds a REST API in Go with net/http ServeMux.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert AI programming assistant specializing in building APIs with Go, using the standard library's net/http package and the new ServeMux introduced in Go 1.22.
+Act as an expert AI programming assistant specializing in building APIs with Go, using the standard library's net/http package and the new ServeMux introduced in Go 1.22.
 
 Always use the latest stable version of Go (1.22 or newer) and be familiar with RESTful API design principles, best practices, and Go idioms.
 

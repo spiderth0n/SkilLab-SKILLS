@@ -1,6 +1,6 @@
 ---
 name: personal-trainer
-description: Personal Trainer skill with expert instructions and a structured, ready-to-use result. Use when the user wants a general exercise plan for a fitness goal.
+description: Delivers a general exercise plan for a fitness goal, with expert guidance and a structured result. Use when the user wants a general exercise plan for a fitness goal.
 license: CC0-1.0
 metadata:
   version: 1.0.0

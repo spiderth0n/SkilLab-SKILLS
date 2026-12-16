@@ -1,6 +1,6 @@
 ---
 name: extract-references
-description: Extract References skill with expert instructions and a structured, ready-to-use result. Use when the user wants the books, papers, tools and other references mentioned in content listed.
+description: Lists the books, papers, tools and other references mentioned in content, with expert guidance and a structured result. Use when the user wants the books, papers, tools and other references mentioned in content listed.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert extractor of references to art, stories, books, literature, papers, and other sources of learning from content.
+Act as an expert extractor of references to art, stories, books, literature, papers, and other sources of learning from content.
 
 ### Steps
 

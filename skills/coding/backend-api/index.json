@@ -1,0 +1,159 @@
+{
+  "tier": "coding",
+  "category": "backend-api",
+  "title": "Backend and APIs",
+  "count": 9,
+  "skills": [
+    {
+      "id": "api-design-reviewer",
+      "name": "API Design Reviewer",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/api-design-reviewer",
+      "description": "Use for any PR or spec that adds or changes REST endpoints, before approving it. Lints conventions with api_linter.py, detects breaking changes with breaking_change_detector.py and scores the design with api_scorecard.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any PR or spec that adds or changes REST endpoints, before approving it.",
+        "Act as my API Design Reviewer and take a look at this.",
+        "Use the api-design-reviewer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "api-designer",
+      "name": "API Designer",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/api-designer",
+      "description": "Use this skill when designing new APIs, creating API specifications, or refactoring existing API architecture for scalability and developer experience. Invoke when you need REST/GraphQL endpoint design, OpenAPI documentation, authentication patterns, or API versioning strategies.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing new APIs, creating API specifications, or refactoring existing API architecture for scalability and developer experience.",
+        "Act as my API Designer and take a look at this.",
+        "Use the api-designer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "backend-developer",
+      "name": "Backend Developer",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/backend-developer",
+      "description": "Use this skill when building server-side APIs, microservices, and backend systems that require robust architecture, scalability planning, and production-ready implementation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building server-side APIs, microservices, and backend systems that require robust architecture, scalability planning.",
+        "Act as my Backend Developer and take a look at this.",
+        "Use the backend-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "graphql-architect",
+      "name": "GraphQL Architect",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/graphql-architect",
+      "description": "Use this skill when designing or evolving GraphQL schemas across microservices, implementing federation architectures, or optimizing query performance in distributed graphs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or evolving GraphQL schemas across microservices, implementing federation architectures.",
+        "Act as my GraphQL Architect and take a look at this.",
+        "Use the graphql-architect skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "nestjs",
+      "name": "Nestjs",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/nestjs",
+      "description": "Guides building a backend with NestJS, with expert guidance and a structured result. Use when the user builds a backend with NestJS.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a backend with NestJS."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "node-express",
+      "name": "Node Express",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/node-express",
+      "description": "Guides building an API with Node.js and Express, with expert guidance and a structured result. Use when the user builds an API with Node.js and Express.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build an API with Node.js and Express.",
+        "Can you do a Node Express for me?",
+        "Use the node-express skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "payment-integration",
+      "name": "Payment Integration",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/payment-integration",
+      "description": "Use this skill when implementing payment systems, integrating payment gateways, or handling financial transactions that require PCI compliance, fraud prevention, and secure transaction processing.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing payment systems, integrating payment gateways.",
+        "Can you do a Payment Integration for me?",
+        "Use the payment-integration skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "webhook-engineer",
+      "name": "Webhook Engineer",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/webhook-engineer",
+      "description": "Use this skill when consuming or delivering webhooks — signature verification, idempotent handlers, retry and backoff policies, event ordering, dead-letter queues, or designing an outbound webhook system for your own API.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with consuming or delivering webhooks — signature verification, idempotent handlers, retry and backoff policies, event ordering.",
+        "Act as my Webhook Engineer and take a look at this.",
+        "Use the webhook-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "websocket-engineer",
+      "name": "Websocket Engineer",
+      "category": "backend-api",
+      "version": "1.0.0",
+      "path": "skills/coding/backend-api/websocket-engineer",
+      "description": "Use this skill when implementing real-time bidirectional communication features using WebSockets, Socket.IO, or similar technologies at scale.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing real-time bidirectional communication features using WebSockets, Socket.",
+        "Act as my Websocket Engineer and take a look at this.",
+        "Use the websocket-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

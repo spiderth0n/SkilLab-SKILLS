@@ -1,0 +1,416 @@
+{
+  "tier": "handy",
+  "category": "leadership",
+  "title": "Leadership and strategy",
+  "count": 24,
+  "skills": [
+    {
+      "id": "board-deck-builder",
+      "name": "Board Deck Builder",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/board-deck-builder",
+      "description": "Use when building a board deck, investor update or QBR from all C-suite perspectives. Structures the narrative and how to deliver bad news.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building a board deck, investor update or QBR from all C-suite perspectives.",
+        "Act as my Board Deck Builder and take a look at this.",
+        "Use the board-deck-builder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "board-meeting-summary",
+      "name": "Board Meeting Summary",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/board-meeting-summary",
+      "description": "Delivers board meeting notes turned into formal minutes with decisions and actions, with expert guidance and a structured result. Use when the user wants board meeting notes turned into formal minutes with decisions and actions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want board meeting notes turned into formal minutes with decisions and actions.",
+        "Can you do a Board Meeting Summary for me?",
+        "Use the board-meeting-summary skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "business-risk-scenarios",
+      "name": "Business Risk Scenarios",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/business-risk-scenarios",
+      "description": "Delivers business risks and scenarios analysed for a plan, with expert guidance and a structured result. Use when the user wants business risks and scenarios analysed for a plan.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want business risks and scenarios analysed for a plan.",
+        "Can you do a Business Risk Scenarios for me?",
+        "Use the business-risk-scenarios skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ceo-advisor",
+      "name": "CEO Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/ceo-advisor",
+      "description": "Advice for a CEO or founder on running the company: board and investor trouble, raise or cut, strategy bets, org and culture. Use whenever the user speaks as CEO or founder about a company-level decision.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I speak as CEO or founder about a company-level decision.",
+        "Act as my CEO Advisor and take a look at this.",
+        "Use the ceo-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cfo-advisor",
+      "name": "CFO Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/cfo-advisor",
+      "description": "Startup finance: runway and burn, unit economics (LTV, CAC, payback), fundraising and dilution. Use whenever the user asks how long the cash lasts, if burn is too high, or shares cash, ARR or CAC numbers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask how long the cash lasts, if burn is too high, or shares cash, ARR or CAC numbers.",
+        "Act as my CFO Advisor and take a look at this.",
+        "Use the cfo-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "change-management",
+      "name": "Change Management",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/change-management",
+      "description": "Use when rolling out a reorg, pivot, tool switch, leadership change or product kill. Plans it with ADKAR, communication templates and resistance patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with rolling out a reorg, pivot, tool switch, leadership change or product kill.",
+        "Can you do a Change Management for me?",
+        "Use the change-management skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "chief-ai-officer-advisor",
+      "name": "Chief AI Officer Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/chief-ai-officer-advisor",
+      "description": "Use for AI strategy decisions: API vs fine-tune vs build, EU AI Act or US state risk classification, when self-hosting pays off, or AI hiring order. Runs model_buildvsbuy_calculator.py, ai_risk_classifier.py and ai_cost_economics.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with AI strategy decisions: API vs fine-tune vs build, EU AI Act or US state risk classification, when self-hosting pays off.",
+        "Act as my Chief AI Officer Advisor and take a look at this.",
+        "Use the chief-ai-officer-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "chief-customer-officer-advisor",
+      "name": "Chief Customer Officer Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/chief-customer-officer-advisor",
+      "description": "Use for retention strategy, customer segmentation or CS team sizing decisions (GRR vs NRR, churn causes, pooled vs named CSMs). Runs retention_decomposition_analyzer.py, customer_segmentation_designer.py and cs_coverage_calculator.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with retention strategy, customer segmentation or CS team sizing decisions (GRR vs NRR, churn causes, pooled vs named CSMs).",
+        "Act as my Chief Customer Officer Advisor and take a look at this.",
+        "Use the chief-customer-officer-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "chief-data-officer-advisor",
+      "name": "Chief Data Officer Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/chief-data-officer-advisor",
+      "description": "Use for data strategy decisions: training models on customer data, warehouse vs lakehouse vs mesh, valuing data for a raise or M&A, or data hiring order. Runs ai_training_data_audit.py, data_product_strategy_picker.py and data_asset_valuator.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with data strategy decisions: training models on customer data, warehouse vs lakehouse vs mesh, valuing data for a raise or M&A.",
+        "Act as my Chief Data Officer Advisor and take a look at this.",
+        "Use the chief-data-officer-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "chief-of-staff",
+      "name": "Chief Of Staff",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/chief-of-staff",
+      "description": "Use when a founder question needs routing to the right C-suite advisor, or a cross-functional decision needs a board meeting convened. Loads company context, synthesizes the answers and tracks decisions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a founder question needs routing to the right C-suite advisor, or a cross-functional decision needs a board meeting convened.",
+        "Can you do a Chief Of Staff for me?",
+        "Use the chief-of-staff skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "chro-advisor",
+      "name": "CHRO Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/chro-advisor",
+      "description": "People strategy: hiring plans, comp bands, org structure, performance, retention. Use whenever the user asks who to hire, what to pay, how to structure teams or why staff leave.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask who to hire, what to pay, how to structure teams or why staff leave.",
+        "Act as my CHRO Advisor and take a look at this.",
+        "Use the chro-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ciso-advisor",
+      "name": "CISO Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/ciso-advisor",
+      "description": "Use for security leadership decisions: a security program, budget justification in dollars, SOC 2 vs ISO 27001 vs HIPAA roadmap, or board security reporting. Quantifies risk with risk_quantifier.py and tracks compliance with compliance_tracker.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with security leadership decisions: a security program, budget justification in dollars, SOC 2 vs ISO 27001 vs HIPAA roadmap.",
+        "Act as my CISO Advisor and take a look at this.",
+        "Use the ciso-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cmo-advisor",
+      "name": "CMO Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/cmo-advisor",
+      "description": "Marketing leadership: positioning, product-led vs sales-led vs community-led growth, budget split across channels, marketing team design. Use whenever the user asks how to grow, which go-to-market fits or where to spend.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask how to grow, which go-to-market fits or where to spend.",
+        "Act as my CMO Advisor and take a look at this.",
+        "Use the cmo-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "coo-advisor",
+      "name": "COO Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/coo-advisor",
+      "description": "Use for operations leadership: process design, OKR execution, operating cadence, bottlenecks or scaling playbooks. Tracks OKRs with okr_tracker.py and analyzes efficiency with ops_efficiency_analyzer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with operations leadership: process design, OKR execution, operating cadence, bottlenecks or scaling playbooks.",
+        "Act as my COO Advisor and take a look at this.",
+        "Use the coo-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cpo-advisor",
+      "name": "CPO Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/cpo-advisor",
+      "description": "Product leadership: PMF measurement, product vision, portfolio investment, product org design, board product reporting. Use whenever the user asks if they have PMF or how to split investment across products.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask if they have PMF or how to split investment across products.",
+        "Act as my CPO Advisor and take a look at this.",
+        "Use the cpo-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cro-advisor",
+      "name": "CRO Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/cro-advisor",
+      "description": "Use for B2B revenue leadership: forecasting, quotas, sales model, NRR and churn, pricing or sales capacity. Forecasts with revenue_forecast_model.py and analyzes churn with churn_analyzer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with B2B revenue leadership: forecasting, quotas, sales model, NRR and churn, pricing or sales capacity.",
+        "Act as my CRO Advisor and take a look at this.",
+        "Use the cro-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cto-advisor",
+      "name": "CTO Advisor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/cto-advisor",
+      "description": "CTO decisions: tech debt, architecture direction, scaling the engineering team, technology evaluation, DORA metrics. Use whenever the user asks whether to rewrite, how to grow the eng team or which tech to bet on.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask whether to rewrite, how to grow the eng team or which tech to bet on.",
+        "Act as my CTO Advisor and take a look at this.",
+        "Use the cto-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "executive-mentor",
+      "name": "Executive Mentor",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/executive-mentor",
+      "description": "Use when a founder or executive needs a plan stress-tested, a dreaded decision made, a hard board meeting prepared or an honest post-mortem. Adversarial thinking partner; scores options with decision_matrix_scorer.py and maps stakeholders with stakeholder_mapper.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a founder or executive needs a plan stress-tested, a dreaded decision made, a hard board meeting prepared or an honest post-mortem.",
+        "Act as my Executive Mentor and take a look at this.",
+        "Use the executive-mentor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "founder-coach",
+      "name": "Founder Coach",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/founder-coach",
+      "description": "Use when a founder is the bottleneck, can't delegate, is burning out or is moving from IC to CEO. Covers delegation, energy and calendar audits, blind spots and succession.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a founder is the bottleneck, can't delegate, is burning out or is moving from IC to CEO.",
+        "Act as my Founder Coach and take a look at this.",
+        "Use the founder-coach skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "intl-expansion",
+      "name": "Intl Expansion",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/intl-expansion",
+      "description": "Use when expanding to a new country: market selection, entry mode, localization, regulation and regional go-to-market.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with expanding to a new country: market selection, entry mode, localization, regulation and regional go-to-market.",
+        "Can you do a Intl Expansion for me?",
+        "Use the intl-expansion skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "mckinsey-7s-analysis",
+      "name": "Mckinsey 7S Analysis",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/mckinsey-7s-analysis",
+      "description": "Delivers a company analysed with the McKinsey 7S framework, with expert guidance and a structured result. Use when the user wants a company analysed with the McKinsey 7S framework.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a company analysed with the McKinsey 7S framework.",
+        "Can you do a Mckinsey 7S Analysis for me?",
+        "Use the mckinsey-7s-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "scenario-war-room",
+      "name": "Scenario War Room",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/scenario-war-room",
+      "description": "Use for compound what-if questions ('what if X and Y both happen?') with major downside across functions. Models cascading scenarios with scenario_modeler.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with compound what-if questions ('what if X and Y both happen?') with major downside across functions.",
+        "Can you do a Scenario War Room for me?",
+        "Use the scenario-war-room skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "strategic-alignment",
+      "name": "Strategic Alignment",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/strategic-alignment",
+      "description": "Use when teams pull in different directions, OKRs don't connect or departments optimize locally. Maps the strategy cascade and finds orphan goals and silos with alignment_checker.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with teams pull in different directions, OKRs don't connect or departments optimize locally.",
+        "Can you do a Strategic Alignment for me?",
+        "Use the strategic-alignment skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "strategy-consultant",
+      "name": "Strategy Consultant",
+      "category": "leadership",
+      "version": "1.0.0",
+      "path": "skills/handy/leadership/strategy-consultant",
+      "description": "Delivers a structured strategy recommendation for a business problem, with expert guidance and a structured result. Use when the user wants a structured strategy recommendation for a business problem.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a structured strategy recommendation for a business problem.",
+        "Act as my Strategy Consultant and take a look at this.",
+        "Use the strategy-consultant skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "tier": "coding",
+  "category": "data-engineering",
+  "title": "Data engineering",
+  "count": 8,
+  "skills": [
+    {
+      "id": "airflow-dags",
+      "name": "Airflow DAGs",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/airflow-dags",
+      "description": "Writes Apache Airflow DAGs with the TaskFlow API: schedules, retries, idempotent tasks, sensors, connections and data-aware scheduling. Use when the user builds or debugs Airflow pipelines.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I build or debugs Apache Airflow DAGs.",
+        "Can you do a Airflow DAGs for me?",
+        "Use the airflow-dags skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "data-engineer",
+      "name": "Data Engineer",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/data-engineer",
+      "description": "Use this skill when you need to design, build, or optimize data pipelines, ETL/ELT processes, and data infrastructure. Invoke when designing data platforms, implementing pipeline orchestration, handling data quality issues, or optimizing data processing costs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design, build, or optimize data pipelines, ETL/ELT processes, and data infrastructure.",
+        "Act as my Data Engineer and take a look at this.",
+        "Use the data-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "data-quality-auditor",
+      "name": "Data Quality Auditor",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/data-quality-auditor",
+      "description": "Use it before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers. Profiles it with data_profiler.py, missing_value_analyzer.py and outlier_detector.py and writes a remediation plan.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers.",
+        "Act as my Data Quality Auditor and take a look at this.",
+        "Use the data-quality-auditor skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dbt-snowpark",
+      "name": "DBT Snowpark",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/dbt-snowpark",
+      "description": "Guides building dbt models or Snowpark pipelines, with expert guidance and a structured result. Use when the user builds dbt models or Snowpark pipelines.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build dbt models or Snowpark pipelines.",
+        "Can you do a DBT Snowpark for me?",
+        "Use the dbt-snowpark skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pyspark-etl",
+      "name": "Pyspark Etl",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/pyspark-etl",
+      "description": "Guides writing PySpark ETL jobs, with expert guidance and a structured result. Use when the user writes PySpark ETL jobs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write PySpark ETL jobs.",
+        "Can you do a Pyspark Etl for me?",
+        "Use the pyspark-etl skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "scala-kafka",
+      "name": "Scala Kafka",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/scala-kafka",
+      "description": "Guides building Kafka streaming apps in Scala, with expert guidance and a structured result. Use when the user builds Kafka streaming apps in Scala.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build Kafka streaming apps in Scala.",
+        "Can you do a Scala Kafka for me?",
+        "Use the scala-kafka skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "snowflake-development",
+      "name": "Snowflake Development",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/snowflake-development",
+      "description": "Use for Snowflake work: SQL, Dynamic Tables, Streams and Tasks, Cortex AI functions and agents, Snowpark Python, dbt on Snowflake, or Snowflake errors. supports queries via snowflake_query_helper.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with Snowflake work: SQL, Dynamic Tables, Streams and Tasks, Cortex AI functions and agents, Snowpark Python, dbt on Snowflake.",
+        "Can you do a Snowflake Development for me?",
+        "Use the snowflake-development skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "web-scraping-architect",
+      "name": "Web Scraping Architect",
+      "category": "data-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/data-engineering/web-scraping-architect",
+      "description": "Build a scraper or extractor for sites, PDFs or paginated APIs and validate the fields (Firecrawl or local Python). Use whenever the user wants data pulled from pages, files or an API, or a scraper broke.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want data pulled from pages, files or an API, or a scraper broke.",
+        "Act as my Web Scraping Architect and take a look at this.",
+        "Use the web-scraping-architect skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

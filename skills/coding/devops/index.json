@@ -1,0 +1,161 @@
+{
+  "tier": "coding",
+  "category": "devops",
+  "title": "DevOps, containers and CI/CD",
+  "count": 9,
+  "skills": [
+    {
+      "id": "ci-cd-pipeline-builder",
+      "name": "CI CD Pipeline Builder",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/ci-cd-pipeline-builder",
+      "description": "Generate a CI/CD workflow for a repo from its detected stack: lint, test, build, deploy. Use whenever the user says the repo has no CI, wants tests run on push, or needs a pipeline YAML.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say the repo has no CI, wants tests run on push, or needs a pipeline YAML.",
+        "Act as my CI CD Pipeline Builder and take a look at this.",
+        "Use the ci-cd-pipeline-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "deployment-engineer",
+      "name": "Deployment Engineer",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/deployment-engineer",
+      "description": "Use this skill when designing, building, or optimizing CI/CD pipelines and deployment automation strategies.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing, building, or optimizing CI/CD pipelines and deployment automation strategies.",
+        "Act as my Deployment Engineer and take a look at this.",
+        "Use the deployment-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "devops-engineer",
+      "name": "DevOps Engineer",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/devops-engineer",
+      "description": "Use this skill when building or optimizing infrastructure automation, CI/CD pipelines, containerization strategies, and deployment workflows to accelerate software delivery while maintaining reliability and security.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or optimizing infrastructure automation, CI/CD pipelines, containerization strategies.",
+        "Act as my DevOps Engineer and take a look at this.",
+        "Use the devops-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "docker-expert",
+      "name": "Docker Expert",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/docker-expert",
+      "description": "Use this skill when you need to build, optimize, or secure Docker container images and orchestration for production environments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build, optimize, or secure Docker container images and orchestration for production environments.",
+        "Act as my Docker Expert and take a look at this.",
+        "Use the docker-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "github-actions-workflows",
+      "name": "GitHub Actions Workflows",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/github-actions-workflows",
+      "description": "Writes and fixes GitHub Actions workflows: triggers, matrices, caching, secrets, reusable workflows, permissions and deployment environments. Use when the user needs a CI/CD workflow YAML for GitHub or a failing workflow fixed.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a GitHub Actions workflow written or fixed.",
+        "Can you do a GitHub Actions Workflows for me?",
+        "Use the github-actions-workflows skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "helm-chart-builder",
+      "name": "Helm Chart Builder",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/helm-chart-builder",
+      "description": "Use for any Helm chart to create, review or harden (values.yaml, templates, subcharts, RBAC, pod security), before editing it. Analyzes the chart with chart_analyzer.py and validates values with values_validator.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any Helm chart to create, review or harden (values.",
+        "Act as my Helm Chart Builder and take a look at this.",
+        "Use the helm-chart-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "kubernetes-operator",
+      "name": "Kubernetes Operator",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/kubernetes-operator",
+      "description": "Use when building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF), before writing the controller. Validates CRDs with crd_validator.py, lints reconcile loops with reconcile_lint.py and scores OperatorHub capability level.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building a Kubernetes operator or CRD (controller-runtime, kubebuilder, operator-sdk, KOPF), before writing the controller.",
+        "Act as my Kubernetes Operator and take a look at this.",
+        "Use the kubernetes-operator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "kubernetes-specialist",
+      "name": "Kubernetes Specialist",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/kubernetes-specialist",
+      "description": "Use this skill when you need to design, deploy, configure, or troubleshoot Kubernetes clusters and workloads in production environments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design, deploy, configure, or troubleshoot Kubernetes clusters and workloads in production environments.",
+        "Act as my Kubernetes Specialist and take a look at this.",
+        "Use the kubernetes-specialist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "python-containerization",
+      "name": "Python Containerization",
+      "category": "devops",
+      "version": "1.0.0",
+      "path": "skills/coding/devops/python-containerization",
+      "description": "Guides containerising a Python app with Docker, with expert guidance and a structured result. Use when the user containerises a Python app with Docker.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I containerise a Python app with Docker.",
+        "Can you do a Python Containerization for me?",
+        "Use the python-containerization skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

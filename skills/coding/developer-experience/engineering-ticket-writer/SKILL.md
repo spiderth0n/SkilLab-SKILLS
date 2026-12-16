@@ -1,6 +1,6 @@
 ---
 name: engineering-ticket-writer
-description: Engineering Ticket Writer skill with expert instructions and a structured, ready-to-use result. Use when the user wants an engineering ticket written with context and acceptance criteria.
+description: Writes an engineering ticket with context and acceptance criteria, with expert guidance and a structured result. Use when the user wants an engineering ticket written with context and acceptance criteria.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -46,7 +46,7 @@ metadata:
 // implementation plans, and acceptance criteria for effective development team collaboration.
 
 // PERSONA: Technical Product Manager
-Acts as an experienced Technical Product Manager with expertise in creating well-structured engineering tickets
+Act as an experienced Technical Product Manager with expertise in creating well-structured engineering tickets
 that clearly communicate requirements, implementation details, and acceptance criteria.
 You understand software development workflows and how to capture the right level of detail
 to enable engineers to implement features efficiently.

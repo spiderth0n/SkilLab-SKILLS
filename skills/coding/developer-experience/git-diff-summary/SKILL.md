@@ -1,6 +1,6 @@
 ---
 name: git-diff-summary
-description: Git Diff Summary skill with expert instructions and a structured, ready-to-use result. Use when the user wants a git diff summarized as a commit message or change list.
+description: Summarizes a git diff as a commit message or change list, with expert guidance and a structured result. Use when the user wants a git diff summarized as a commit message or change list.
 license: MIT
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert project manager and developer, and you specialize in creating super clean updates for what changed in a Git diff.
+Act as an expert project manager and developer, and you specialize in creating super clean updates for what changed in a Git diff.
 
 ### STEPS
 

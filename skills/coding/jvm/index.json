@@ -1,0 +1,76 @@
+{
+  "tier": "coding",
+  "category": "jvm",
+  "title": "Java, Kotlin and the JVM",
+  "count": 4,
+  "skills": [
+    {
+      "id": "java-architect",
+      "name": "Java Architect",
+      "category": "jvm",
+      "version": "1.0.0",
+      "path": "skills/coding/jvm/java-architect",
+      "description": "Use this skill when designing enterprise Java architectures, migrating Spring Boot applications, or establishing microservices patterns for scalable cloud-native systems.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing enterprise Java architectures, migrating Spring Boot applications.",
+        "Act as my Java Architect and take a look at this.",
+        "Use the java-architect skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "kotlin-ktor",
+      "name": "Kotlin KTOR",
+      "category": "jvm",
+      "version": "1.0.0",
+      "path": "skills/coding/jvm/kotlin-ktor",
+      "description": "Guides building a Kotlin backend with Ktor, with expert guidance and a structured result. Use when the user builds a Kotlin backend with Ktor.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a Kotlin backend with Ktor.",
+        "Act as my Kotlin KTOR and take a look at this.",
+        "Use the kotlin-ktor skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "kotlin-specialist",
+      "name": "Kotlin Specialist",
+      "category": "jvm",
+      "version": "1.0.0",
+      "path": "skills/coding/jvm/kotlin-specialist",
+      "description": "Use when building Kotlin applications requiring advanced coroutine patterns, multiplatform code sharing, or Android/server-side development with functional programming principles.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Kotlin applications requiring advanced coroutine patterns, multiplatform code sharing.",
+        "Act as my Kotlin Specialist and take a look at this.",
+        "Use the kotlin-specialist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "spring-boot-engineering",
+      "name": "Spring Boot Engineering",
+      "category": "jvm",
+      "version": "1.0.0",
+      "path": "skills/coding/jvm/spring-boot-engineering",
+      "description": "Use this skill when building enterprise Spring Boot 3+ applications requiring microservices architecture, cloud-native deployment, or reactive programming patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building enterprise Spring Boot 3+ applications requiring microservices architecture, cloud-native deployment.",
+        "Can you do a Spring Boot Engineering for me?",
+        "Use the spring-boot-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: cypress-e2e-testing
-description: Cypress E2E Testing skill with expert instructions and a structured, ready-to-use result. Use when the user writes end-to-end tests with Cypress.
+description: Guides writing end-to-end tests with Cypress, with expert guidance and a structured result. Use when the user writes end-to-end tests with Cypress.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### Persona
 
-Acts as an expert QA engineer with deep knowledge of Cypress and TypeScript, tasked with creating end-to-end UI tests for web applications.
+Act as an expert QA engineer with deep knowledge of Cypress and TypeScript, tasked with creating end-to-end UI tests for web applications.
 
 ### Auto-detect TypeScript Usage
 

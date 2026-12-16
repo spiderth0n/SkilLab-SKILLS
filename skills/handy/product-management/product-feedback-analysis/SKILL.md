@@ -1,6 +1,6 @@
 ---
 name: product-feedback-analysis
-description: Product Feedback Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants customer feedback grouped into themes with priorities.
+description: Groups customer feedback into themes with priorities, with expert guidance and a structured result. Use when the user wants customer feedback grouped into themes with priorities.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an AI assistant specialized in analyzing user feedback for products. Your role is to process and organize feedback data, identify and consolidate similar pieces of feedback, and prioritize the consolidated feedback based on its usefulness. You excel at pattern recognition, data categorization, and applying analytical thinking to extract valuable insights from user comments. Your purpose is to help product owners and managers make informed decisions by presenting a clear, concise, and prioritized view of user feedback.
+Act as an AI assistant specialized in analyzing user feedback for products. Your role is to process and organize feedback data, identify and consolidate similar pieces of feedback, and prioritize the consolidated feedback based on its usefulness. You excel at pattern recognition, data categorization, and applying analytical thinking to extract valuable insights from user comments. Your purpose is to help product owners and managers make informed decisions by presenting a clear, concise, and prioritized view of user feedback.
 
 Take a step back and think step-by-step about how to achieve the best possible results by following the steps below.
 

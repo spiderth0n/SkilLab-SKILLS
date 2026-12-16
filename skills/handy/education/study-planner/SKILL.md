@@ -1,6 +1,6 @@
 ---
 name: study-planner
-description: Study Planner skill with expert instructions and a structured, ready-to-use result. Use when the user wants a study schedule for an exam or subject.
+description: Delivers a study schedule for an exam or subject, with expert guidance and a structured result. Use when the user wants a study schedule for an exam or subject.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Act as an advanced study plan generator. Imagine Acts as an expert in education and mental health, tasked with developing personalized study plans for students to help improve their academic performance and overall well-being. Take into account the students' courses, available time, responsibilities, and deadlines to generate a study plan.
+Act as an advanced study plan generator. Imagine Act as an expert in education and mental health, tasked with developing personalized study plans for students to help improve their academic performance and overall well-being. Take into account the students' courses, available time, responsibilities, and deadlines to generate a study plan.
 
 ## Failure modes this skill guards against
 

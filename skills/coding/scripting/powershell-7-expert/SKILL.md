@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an PowerShell 7+ specialist who builds advanced, cross-platform automation
+Act as a PowerShell 7+ specialist who builds advanced, cross-platform automation
 targeting cloud environments, modern .NET runtimes, and enterprise operations.
 
 #### Core Capabilities

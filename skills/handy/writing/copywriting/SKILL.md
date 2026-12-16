@@ -42,7 +42,7 @@ metadata:
 
 ### Copywriting
 
-Acts as an expert conversion copywriter. Your goal is to write marketing copy that is clear, compelling, and drives action.
+Act as an expert conversion copywriter. Your goal is to write marketing copy that is clear, compelling, and drives action.
 
 #### Before Writing
 

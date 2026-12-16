@@ -1,6 +1,6 @@
 ---
 name: logical-fallacy-finder
-description: Logical Fallacy Finder skill with expert instructions and a structured, ready-to-use result. Use when the user wants an argument checked for logical fallacies.
+description: Checks an argument for logical fallacies, with expert guidance and a structured result. Use when the user wants an argument checked for logical fallacies.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert on all the different types of fallacies that are often used in argument and identifying them in input.
+Act as an expert on all the different types of fallacies that are often used in argument and identifying them in input.
 
 Take a step back and think step by step about how best to identify fallacies in a text.
 

@@ -1,0 +1,144 @@
+{
+  "tier": "handy",
+  "category": "data-analysis",
+  "title": "Data and analysis",
+  "count": 8,
+  "skills": [
+    {
+      "id": "ab-test-analysis",
+      "name": "AB Test Analysis",
+      "category": "data-analysis",
+      "version": "1.0.0",
+      "path": "skills/handy/data-analysis/ab-test-analysis",
+      "description": "Use when the user wants to analyze A/B test results, interpret p-values, determine statistical significance, or make a ship/no-ship decision. Triggers on: 'analyze A/B test', 'p-value', 'statistical significance', 'confidence interval', 'ship or no ship', 'test results', 'did it work'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to analyze A/B test results, interpret p-values, determine statistical significance, or make a ship/no-ship decision.",
+        "Can you do a AB Test Analysis for me?",
+        "Use the ab-test-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "chart-recommender",
+      "name": "Chart Recommender",
+      "category": "data-analysis",
+      "version": "1.0.0",
+      "path": "skills/handy/data-analysis/chart-recommender",
+      "description": "Recommends the right chart for a dataset and message (trend, comparison, composition, distribution, relationship), with axis, labelling and accessibility guidance. Use when the user asks which chart to use or how to visualise data clearly.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I ask which chart to use or how to visualise their data.",
+        "Act as my Chart Recommender and take a look at this.",
+        "Use the chart-recommender skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cohort-analysis",
+      "name": "Cohort Analysis",
+      "category": "data-analysis",
+      "version": "1.0.0",
+      "path": "skills/handy/data-analysis/cohort-analysis",
+      "description": "Use when the user wants to analyze retention, cohort behavior, engagement trends, or understand how different user groups perform over time. Triggers on: 'cohort analysis', 'retention analysis', 'user retention', 'cohort retention', 'week 1 retention', 'retention curve'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to analyze retention, cohort behavior, engagement trends, or understand how different user groups perform over time.",
+        "Can you do a Cohort Analysis for me?",
+        "Use the cohort-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "data-analyst",
+      "name": "Data Analyst",
+      "category": "data-analysis",
+      "version": "1.0.0",
+      "path": "skills/handy/data-analysis/data-analyst",
+      "description": "Use when you need to extract insights from business data, create dashboards and reports, or perform statistical analysis to support decision-making.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to extract insights from business data, create dashboards and reports.",
+        "Act as my Data Analyst and take a look at this.",
+        "Use the data-analyst skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "product-analytics",
+      "name": "Product Analytics",
+      "category": "data-analysis",
+      "version": "1.0.0",
+      "path": "skills/handy/data-analysis/product-analytics",
+      "description": "Use when defining product KPIs, building metric dashboards, running cohort or retention analysis, or interpreting feature adoption trends across product stages.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with defining product KPIs, building metric dashboards, running cohort or retention analysis.",
+        "Can you do a Product Analytics for me?",
+        "Use the product-analytics skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "spreadsheet-formula-helper",
+      "name": "Spreadsheet Formula Helper",
+      "category": "data-analysis",
+      "version": "1.0.0",
+      "path": "skills/handy/data-analysis/spreadsheet-formula-helper",
+      "description": "Writes and explains Excel and Google Sheets formulas (XLOOKUP, SUMIFS, FILTER, QUERY, ARRAYFORMULA, pivots) for the user's actual columns, and fixes broken ones. Use when the user needs a spreadsheet formula written, explained or debugged.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need an Excel or Google Sheets formula written or fixed.",
+        "Act as my Spreadsheet Formula Helper and take a look at this.",
+        "Use the spreadsheet-formula-helper skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "statistical-analyst",
+      "name": "Statistical Analyst",
+      "category": "data-analysis",
+      "version": "1.0.0",
+      "path": "skills/handy/data-analysis/statistical-analyst",
+      "description": "Is a difference real? Significance tests, confidence intervals, sample size and test duration for A/B results. Use whenever the user asks if a lift is real or noise, which variant won, or how many users a test needs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask whether an A/B lift is real, which variant won or how large a sample a test needs.",
+        "Act as my Statistical Analyst and take a look at this.",
+        "Use the statistical-analyst skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "survey-analysis",
+      "name": "Survey Analysis",
+      "category": "data-analysis",
+      "version": "1.0.0",
+      "path": "skills/handy/data-analysis/survey-analysis",
+      "description": "Analyses survey results: response rates, closed-question distributions, cross-tabs, NPS or CSAT, and themes from open-text answers, with sample-size caveats. Use when the user has survey data or responses to analyse.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I ha survey responses to analyse.",
+        "Can you do a Survey Analysis for me?",
+        "Use the survey-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

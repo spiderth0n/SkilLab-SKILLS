@@ -1,0 +1,59 @@
+{
+  "tier": "sentinel",
+  "category": "drift",
+  "title": "Drift healers",
+  "count": 3,
+  "skills": [
+    {
+      "id": "drift-healer-architecture",
+      "name": "Drift Healer (Architecture)",
+      "category": "drift",
+      "version": "1.0.0",
+      "path": "skills/sentinel/drift/drift-healer-architecture",
+      "description": "Diagnoses drift failures in architecture-tier (designs, diagrams, assessments) skills from SkilLab-test results and traces, where the skill's output wanders from its instructions or the user's request: wrong scope, wrong voice, skipped steps, and proposes a reviewed patch as a unified diff. Use when a architecture skill shows drift in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a architecture skill shows drift in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Drift Healer (Architecture) for me?",
+        "Use the drift-healer-architecture skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "drift-healer-coding",
+      "name": "Drift Healer (Coding)",
+      "category": "drift",
+      "version": "1.0.0",
+      "path": "skills/sentinel/drift/drift-healer-coding",
+      "description": "Diagnoses drift failures in coding-tier (code, diffs, tests) skills from SkilLab-test results and traces, where the skill's output wanders from its instructions or the user's request: wrong scope, wrong voice, skipped steps, and proposes a reviewed patch as a unified diff. Use when a coding skill shows drift in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a coding skill shows drift in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Drift Healer (Coding) for me?",
+        "Use the drift-healer-coding skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "drift-healer-handy",
+      "name": "Drift Healer (Handy)",
+      "category": "drift",
+      "version": "1.0.0",
+      "path": "skills/sentinel/drift/drift-healer-handy",
+      "description": "Diagnoses drift failures in handy-tier (documents, messages, plans) skills from SkilLab-test results and traces, where the skill's output wanders from its instructions or the user's request: wrong scope, wrong voice, skipped steps, and proposes a reviewed patch as a unified diff. Use when a handy skill shows drift in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a handy skill shows drift in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Drift Healer (Handy) for me?",
+        "Use the drift-healer-handy skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

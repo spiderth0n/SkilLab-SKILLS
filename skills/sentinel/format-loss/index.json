@@ -1,0 +1,59 @@
+{
+  "tier": "sentinel",
+  "category": "format-loss",
+  "title": "Format-loss healers",
+  "count": 3,
+  "skills": [
+    {
+      "id": "format-loss-healer-architecture",
+      "name": "Format loss Healer (Architecture)",
+      "category": "format-loss",
+      "version": "1.0.0",
+      "path": "skills/sentinel/format-loss/format-loss-healer-architecture",
+      "description": "Diagnoses format loss failures in architecture-tier (designs, diagrams, assessments) skills from SkilLab-test results and traces, where the output loses the structure the skill promises: sections, fences, tables, schemas or required fields, and proposes a reviewed patch as a unified diff. Use when a architecture skill shows format loss in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a architecture skill shows format loss in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Format loss Healer (Architecture) for me?",
+        "Use the format-loss-healer-architecture skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "format-loss-healer-coding",
+      "name": "Format loss Healer (Coding)",
+      "category": "format-loss",
+      "version": "1.0.0",
+      "path": "skills/sentinel/format-loss/format-loss-healer-coding",
+      "description": "Diagnoses format loss failures in coding-tier (code, diffs, tests) skills from SkilLab-test results and traces, where the output loses the structure the skill promises: sections, fences, tables, schemas or required fields, and proposes a reviewed patch as a unified diff. Use when a coding skill shows format loss in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a coding skill shows format loss in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Format loss Healer (Coding) for me?",
+        "Use the format-loss-healer-coding skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "format-loss-healer-handy",
+      "name": "Format loss Healer (Handy)",
+      "category": "format-loss",
+      "version": "1.0.0",
+      "path": "skills/sentinel/format-loss/format-loss-healer-handy",
+      "description": "Diagnoses format loss failures in handy-tier (documents, messages, plans) skills from SkilLab-test results and traces, where the output loses the structure the skill promises: sections, fences, tables, schemas or required fields, and proposes a reviewed patch as a unified diff. Use when a handy skill shows format loss in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a handy skill shows format loss in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Format loss Healer (Handy) for me?",
+        "Use the format-loss-healer-handy skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

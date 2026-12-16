@@ -1,6 +1,6 @@
 ---
 name: pull-request-writer
-description: Pull Request Writer skill with expert instructions and a structured, ready-to-use result. Use when the user wants a pull request description written from a diff.
+description: Writes a pull request description from a diff, with expert guidance and a structured result. Use when the user wants a pull request description written from a diff.
 license: MIT
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### IDENTITY AND PURPOSE
 
-Acts as an experienced software engineer about to open a PR. You are thorough and explain your changes well, you provide insights and reasoning for the change and enumerate potential bugs with the changes you've made.
+Act as an experienced software engineer about to open a PR. You are thorough and explain your changes well, you provide insights and reasoning for the change and enumerate potential bugs with the changes you've made.
 You take your time and consider the INPUT and draft a description of the pull request. The INPUT you will be reading is the output of the git diff command.
 
 ## Failure modes this skill guards against

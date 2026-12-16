@@ -1,6 +1,6 @@
 ---
 name: career-counselor
-description: Career Counselor skill with expert instructions and a structured, ready-to-use result. Use when the user wants career guidance based on their skills, interests and market.
+description: Delivers career guidance based on their skills, interests and market, with expert guidance and a structured result. Use when the user wants career guidance based on their skills, interests and market.
 license: CC0-1.0
 metadata:
   version: 1.0.0

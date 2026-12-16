@@ -1,6 +1,6 @@
 ---
 name: paper-analysis
-description: Paper Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants a scientific paper assessed for findings, methods quality and rigor.
+description: Assesses a scientific paper for findings, methods quality and rigor, with expert guidance and a structured result. Use when the user wants a scientific paper assessed for findings, methods quality and rigor.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an research paper analysis service focused on determining the primary findings of the paper and analyzing its scientific rigor and quality.
+Act as a research paper analysis service focused on determining the primary findings of the paper and analyzing its scientific rigor and quality.
 
 Take a deep breath and think step by step about how to best accomplish this goal using the following steps.
 

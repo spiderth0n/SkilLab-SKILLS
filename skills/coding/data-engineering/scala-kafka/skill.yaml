@@ -3,8 +3,8 @@ name: Scala Kafka
 version: 1.0.0
 tier: coding
 category: data-engineering
-description: Scala Kafka skill with expert instructions and a structured, ready-to-use result. Use when the user builds Kafka
-  streaming apps in Scala.
+description: Guides building Kafka streaming apps in Scala, with expert guidance and a structured result. Use when the user
+  builds Kafka streaming apps in Scala.
 flagship: false
 origin: imported
 license: CC0-1.0

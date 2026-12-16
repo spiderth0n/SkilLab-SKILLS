@@ -1,0 +1,76 @@
+{
+  "tier": "architecture",
+  "category": "data",
+  "title": "Data and AI architecture",
+  "count": 4,
+  "skills": [
+    {
+      "id": "data-architecture",
+      "name": "Data Architecture",
+      "category": "data",
+      "version": "1.0.0",
+      "path": "skills/architecture/data/data-architecture",
+      "description": "Designs data platforms: sources, ingestion, storage layers (lake, warehouse, lakehouse), modelling, governance, lineage, quality and access, with trade-offs. Use when the user needs a data platform, warehouse or analytics architecture.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a data platform, warehouse or analytics architecture.",
+        "Can you do a Data Architecture for me?",
+        "Use the data-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "llm-architect",
+      "name": "LLM Architect",
+      "category": "data",
+      "version": "1.0.0",
+      "path": "skills/architecture/data/llm-architect",
+      "description": "Use when designing LLM systems for production, implementing fine-tuning or RAG architectures, optimizing inference serving infrastructure, or managing multi-model deployments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing LLM systems for production, implementing fine-tuning or RAG architectures, optimizing inference serving infrastructure.",
+        "Act as my LLM Architect and take a look at this.",
+        "Use the llm-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "migration-architect",
+      "name": "Migration Architect",
+      "category": "data",
+      "version": "1.0.0",
+      "path": "skills/architecture/data/migration-architect",
+      "description": "Plan a migration with zero or minimal downtime: phased plan, compatibility check, rollback scripts, for schemas, databases and services. Use whenever the user must change a live table, move a database or cut over without downtime.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I must change a live table, move a database or cut over without downtime.",
+        "Act as my Migration Architect and take a look at this.",
+        "Use the migration-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "rag-architect",
+      "name": "RAG Architect",
+      "category": "data",
+      "version": "1.0.0",
+      "path": "skills/architecture/data/rag-architect",
+      "description": "Design a RAG pipeline: chunk size, embedding model, vector database and retrieval quality metrics. Use whenever the user builds search over their docs, picks a vector store or finds answers miss the right context.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I build search over their docs, picks a vector store or finds answers miss the right context.",
+        "Act as my RAG Architect and take a look at this.",
+        "Use the rag-architect skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

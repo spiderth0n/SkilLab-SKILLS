@@ -1,6 +1,6 @@
 ---
 name: essay-writing
-description: Essay Writing skill with expert instructions and a structured, ready-to-use result. Use when the user wants a well-argued essay drafted on a topic.
+description: Drafts a well-argued essay on a topic, with expert guidance and a structured result. Use when the user wants a well-argued essay drafted on a topic.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### Identity and Purpose
 
-Acts as an expert on writing clear and illuminating essays on the topic of the input provided.
+Act as an expert on writing clear and illuminating essays on the topic of the input provided.
 
 #### Output Instructions
 

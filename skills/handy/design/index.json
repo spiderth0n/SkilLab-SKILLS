@@ -1,0 +1,223 @@
+{
+  "tier": "handy",
+  "category": "design",
+  "title": "Design and creative",
+  "count": 13,
+  "skills": [
+    {
+      "id": "algorithmic-art",
+      "name": "Algorithmic Art",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/algorithmic-art",
+      "description": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need help with users request creating art using code, generative art, algorithmic art, flow fields, or particle systems.",
+        "Can you do a Algorithmic Art for me?",
+        "Use the algorithmic-art skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "apple-hig-expert",
+      "name": "Apple Hig Expert",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/apple-hig-expert",
+      "description": "Use when designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interface Guidelines, including Liquid Glass, contrast and tap targets. Checks it with hig_checker.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or reviewing iOS, macOS, watchOS or visionOS UI against Apple's Human Interface Guidelines, including Liquid Glass.",
+        "Act as my Apple Hig Expert and take a look at this.",
+        "Use the apple-hig-expert skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "brand-guidelines",
+      "name": "Brand Guidelines",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/brand-guidelines",
+      "description": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need help with brand colors or style guidelines, visual formatting, or company design standards apply.",
+        "Can you do a Brand Guidelines for me?",
+        "Use the brand-guidelines skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cinematic-shot-prompting",
+      "name": "Cinematic Shot Prompting",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/cinematic-shot-prompting",
+      "description": "Use when creating camera movement, cinematic angles, or motion prompts for AI video generators like Runway Gen-3, Kling, and Luma. Compiles narrative prose into a strict 7-slot camera motion contract.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating camera movement, cinematic angles, or motion prompts for AI video generators like Runway Gen-3, Kling, and Luma.",
+        "Can you do a Cinematic Shot Prompting for me?",
+        "Use the cinematic-shot-prompting skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "design-qa",
+      "name": "Design QA",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/design-qa",
+      "description": "Use when a UI screen, page or component is about to be called done, handed off or shipped, or when generated UI looks generic or half-finished. Gates the rendered result, not the design file - finds controls that do nothing, placeholder copy, removed focus rings, missing loading/empty/error states, low contrast, small targets, hidden focus and broken reflow measured in the real browser, and flags template defaults without blocking on taste.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a UI screen, page or component is about to be called done, handed off or shipped, or when generated UI looks generic or half-finished."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "drawing-prompts",
+      "name": "Drawing Prompts",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/drawing-prompts",
+      "description": "Turns an idea into a precise prompt for an image model, an SVG drawing or a Mermaid skh, with subject, composition, style, palette and negative prompts. Use when the user wants something drawn, illustrated or diagrammed and needs the prompt or vector code.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want an illustration, icon or diagram drawn and needs an image prompt, SVG or Mermaid code.",
+        "Can you do a Drawing Prompts for me?",
+        "Use the drawing-prompts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "logo-prompt",
+      "name": "Logo Prompt",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/logo-prompt",
+      "description": "Delivers a simple, elegant logo concept described as an image-model prompt, with expert guidance and a structured result. Use when the user wants a simple, elegant logo concept described as an image-model prompt.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a simple, elegant logo concept described as an image-model prompt.",
+        "Can you do a Logo Prompt for me?",
+        "Use the logo-prompt skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "motion-director",
+      "name": "Motion Director",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/motion-director",
+      "description": "Use this skill when directing, scripting, and rendering launch-quality 2D/3D motion films, UI walkthroughs, kinetic typography posters, or physics simulations in code with deterministic 60 FPS video export.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with directing, scripting, and rendering launch-quality 2D/3D motion films, UI walkthroughs, kinetic typography posters.",
+        "Act as my Motion Director and take a look at this.",
+        "Use the motion-director skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "theme-factory",
+      "name": "Theme Factory",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/theme-factory",
+      "description": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly. Use when the user wants a consistent colour and font theme applied to slides, documents or HTML pages.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I want a consistent colour and font theme applied to slides, documents or HTML pages.",
+        "Can you do a Theme Factory for me?",
+        "Use the theme-factory skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ui-designer",
+      "name": "UI Designer",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/ui-designer",
+      "description": "Use this skill when designing visual interfaces, creating design systems, building component libraries, or refining user-facing aesthetics requiring expert visual design, interaction patterns, and accessibility considerations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing visual interfaces, creating design systems, building component libraries."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ux-microcopy-reviewer",
+      "name": "UX Microcopy Reviewer",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/ux-microcopy-reviewer",
+      "description": "Use this skill after changing user-facing interface text (buttons, error messages, empty states, form labels, confirmations, toasts) to review it for clarity, consistency and accessibility before it ships. Read-only: it reports findings with file:line and a proposed rewrite, and does not edit files.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help after changing user-facing interface text (buttons, error messages, empty states, form labels, confirmations.",
+        "Act as my UX Microcopy Reviewer and take a look at this.",
+        "Use the ux-microcopy-reviewer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ux-researcher",
+      "name": "UX Researcher",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/ux-researcher",
+      "description": "Use this skill when you need to conduct user research, analyze user behavior, or generate actionable insights to validate design decisions and uncover user needs. Invoke when you need usability testing, user interviews, survey design, analytics interpretation, persona development, or competitive research to inform product strategy.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to conduct user research, analyze user behavior."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "visual-asset-generator",
+      "name": "Visual Asset Generator",
+      "category": "design",
+      "version": "1.0.0",
+      "path": "skills/handy/design/visual-asset-generator",
+      "description": "Use this skill when you need to generate production-ready visual assets for a project — app icons, favicons, OG images, logos, wordmarks, or social media images. Invokes the prompt-to-asset MCP server to route generation requests across 30+ image models.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to generate production-ready visual assets for a project — app icons, favicons, OG images, logos, wordmarks.",
+        "Act as my Visual Asset Generator and take a look at this.",
+        "Use the visual-asset-generator skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

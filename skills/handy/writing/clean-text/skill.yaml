@@ -3,8 +3,8 @@ name: Clean Text
 version: 1.0.0
 tier: handy
 category: writing
-description: 'Clean Text skill with expert instructions and a structured, ready-to-use result. Use when the user wants messy
-  pasted text fixed: broken line breaks, stray characters and odd spacing.'
+description: 'Fixes messy pasted text: broken line breaks, stray characters and odd spacing, with expert guidance and a structured
+  result. Use when the user wants messy pasted text fixed: broken line breaks, stray characters and odd spacing.'
 flagship: false
 origin: imported
 license: MIT

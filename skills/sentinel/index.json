@@ -1,0 +1,255 @@
+{
+  "tier": "sentinel",
+  "description": "Healer skills that find where other skills fail and propose reviewed patches. Proposals only, never auto-merged.",
+  "count": 13,
+  "categories": [
+    {
+      "id": "drift",
+      "title": "Drift healers",
+      "count": 3
+    },
+    {
+      "id": "hallucination",
+      "title": "Hallucination healers",
+      "count": 3
+    },
+    {
+      "id": "format-loss",
+      "title": "Format-loss healers",
+      "count": 3
+    },
+    {
+      "id": "context-overflow",
+      "title": "Context-overflow healers",
+      "count": 3
+    },
+    {
+      "id": "meta",
+      "title": "Self-expanding healer",
+      "count": 1
+    }
+  ],
+  "skills": [
+    {
+      "id": "context-overflow-healer-architecture",
+      "name": "Context overflow Healer (Architecture)",
+      "category": "context-overflow",
+      "version": "1.0.0",
+      "path": "skills/sentinel/context-overflow/context-overflow-healer-architecture",
+      "description": "Diagnoses context overflow failures in architecture-tier (designs, diagrams, assessments) skills from SkilLab-test results and traces, where the input or the working set is too large, so the skill truncates, forgets early instructions or runs out of steps, and proposes a reviewed patch as a unified diff. Use when a architecture skill shows context overflow in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a architecture skill shows context overflow in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Context overflow Healer (Architecture) for me?",
+        "Use the context-overflow-healer-architecture skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "context-overflow-healer-coding",
+      "name": "Context overflow Healer (Coding)",
+      "category": "context-overflow",
+      "version": "1.0.0",
+      "path": "skills/sentinel/context-overflow/context-overflow-healer-coding",
+      "description": "Diagnoses context overflow failures in coding-tier (code, diffs, tests) skills from SkilLab-test results and traces, where the input or the working set is too large, so the skill truncates, forgets early instructions or runs out of steps, and proposes a reviewed patch as a unified diff. Use when a coding skill shows context overflow in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a coding skill shows context overflow in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Context overflow Healer (Coding) for me?",
+        "Use the context-overflow-healer-coding skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "context-overflow-healer-handy",
+      "name": "Context overflow Healer (Handy)",
+      "category": "context-overflow",
+      "version": "1.0.0",
+      "path": "skills/sentinel/context-overflow/context-overflow-healer-handy",
+      "description": "Diagnoses context overflow failures in handy-tier (documents, messages, plans) skills from SkilLab-test results and traces, where the input or the working set is too large, so the skill truncates, forgets early instructions or runs out of steps, and proposes a reviewed patch as a unified diff. Use when a handy skill shows context overflow in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a handy skill shows context overflow in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Context overflow Healer (Handy) for me?",
+        "Use the context-overflow-healer-handy skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "drift-healer-architecture",
+      "name": "Drift Healer (Architecture)",
+      "category": "drift",
+      "version": "1.0.0",
+      "path": "skills/sentinel/drift/drift-healer-architecture",
+      "description": "Diagnoses drift failures in architecture-tier (designs, diagrams, assessments) skills from SkilLab-test results and traces, where the skill's output wanders from its instructions or the user's request: wrong scope, wrong voice, skipped steps, and proposes a reviewed patch as a unified diff. Use when a architecture skill shows drift in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a architecture skill shows drift in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Drift Healer (Architecture) for me?",
+        "Use the drift-healer-architecture skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "drift-healer-coding",
+      "name": "Drift Healer (Coding)",
+      "category": "drift",
+      "version": "1.0.0",
+      "path": "skills/sentinel/drift/drift-healer-coding",
+      "description": "Diagnoses drift failures in coding-tier (code, diffs, tests) skills from SkilLab-test results and traces, where the skill's output wanders from its instructions or the user's request: wrong scope, wrong voice, skipped steps, and proposes a reviewed patch as a unified diff. Use when a coding skill shows drift in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a coding skill shows drift in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Drift Healer (Coding) for me?",
+        "Use the drift-healer-coding skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "drift-healer-handy",
+      "name": "Drift Healer (Handy)",
+      "category": "drift",
+      "version": "1.0.0",
+      "path": "skills/sentinel/drift/drift-healer-handy",
+      "description": "Diagnoses drift failures in handy-tier (documents, messages, plans) skills from SkilLab-test results and traces, where the skill's output wanders from its instructions or the user's request: wrong scope, wrong voice, skipped steps, and proposes a reviewed patch as a unified diff. Use when a handy skill shows drift in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a handy skill shows drift in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Drift Healer (Handy) for me?",
+        "Use the drift-healer-handy skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "format-loss-healer-architecture",
+      "name": "Format loss Healer (Architecture)",
+      "category": "format-loss",
+      "version": "1.0.0",
+      "path": "skills/sentinel/format-loss/format-loss-healer-architecture",
+      "description": "Diagnoses format loss failures in architecture-tier (designs, diagrams, assessments) skills from SkilLab-test results and traces, where the output loses the structure the skill promises: sections, fences, tables, schemas or required fields, and proposes a reviewed patch as a unified diff. Use when a architecture skill shows format loss in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a architecture skill shows format loss in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Format loss Healer (Architecture) for me?",
+        "Use the format-loss-healer-architecture skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "format-loss-healer-coding",
+      "name": "Format loss Healer (Coding)",
+      "category": "format-loss",
+      "version": "1.0.0",
+      "path": "skills/sentinel/format-loss/format-loss-healer-coding",
+      "description": "Diagnoses format loss failures in coding-tier (code, diffs, tests) skills from SkilLab-test results and traces, where the output loses the structure the skill promises: sections, fences, tables, schemas or required fields, and proposes a reviewed patch as a unified diff. Use when a coding skill shows format loss in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a coding skill shows format loss in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Format loss Healer (Coding) for me?",
+        "Use the format-loss-healer-coding skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "format-loss-healer-handy",
+      "name": "Format loss Healer (Handy)",
+      "category": "format-loss",
+      "version": "1.0.0",
+      "path": "skills/sentinel/format-loss/format-loss-healer-handy",
+      "description": "Diagnoses format loss failures in handy-tier (documents, messages, plans) skills from SkilLab-test results and traces, where the output loses the structure the skill promises: sections, fences, tables, schemas or required fields, and proposes a reviewed patch as a unified diff. Use when a handy skill shows format loss in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a handy skill shows format loss in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Format loss Healer (Handy) for me?",
+        "Use the format-loss-healer-handy skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "hallucination-healer-architecture",
+      "name": "Hallucination Healer (Architecture)",
+      "category": "hallucination",
+      "version": "1.0.0",
+      "path": "skills/sentinel/hallucination/hallucination-healer-architecture",
+      "description": "Diagnoses hallucination failures in architecture-tier (designs, diagrams, assessments) skills from SkilLab-test results and traces, where the skill states facts, names, numbers, APIs or sources that are not in the input or do not exist, and proposes a reviewed patch as a unified diff. Use when a architecture skill shows hallucination in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a architecture skill shows hallucination in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Hallucination Healer (Architecture) for me?",
+        "Use the hallucination-healer-architecture skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "hallucination-healer-coding",
+      "name": "Hallucination Healer (Coding)",
+      "category": "hallucination",
+      "version": "1.0.0",
+      "path": "skills/sentinel/hallucination/hallucination-healer-coding",
+      "description": "Diagnoses hallucination failures in coding-tier (code, diffs, tests) skills from SkilLab-test results and traces, where the skill states facts, names, numbers, APIs or sources that are not in the input or do not exist, and proposes a reviewed patch as a unified diff. Use when a coding skill shows hallucination in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a coding skill shows hallucination in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Hallucination Healer (Coding) for me?",
+        "Use the hallucination-healer-coding skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "hallucination-healer-handy",
+      "name": "Hallucination Healer (Handy)",
+      "category": "hallucination",
+      "version": "1.0.0",
+      "path": "skills/sentinel/hallucination/hallucination-healer-handy",
+      "description": "Diagnoses hallucination failures in handy-tier (documents, messages, plans) skills from SkilLab-test results and traces, where the skill states facts, names, numbers, APIs or sources that are not in the input or do not exist, and proposes a reviewed patch as a unified diff. Use when a handy skill shows hallucination in its test results and the user wants a diagnosis and a patch proposal.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a handy skill shows hallucination in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
+        "Can you do a Hallucination Healer (Handy) for me?",
+        "Use the hallucination-healer-handy skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "self-expanding-healer",
+      "name": "Self-Expanding Healer",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/self-expanding-healer",
+      "description": "Finds SkilLab-test failures that no existing healer classifies, clusters them into new failure categories, and drafts the missing healer skill (SKILL.md, skill.yaml, cases.yaml) into skills/sentinel/_proposals/ with a review-queue entry. Never activates or merges. Use when test results contain failures the drift, hallucination, format-loss and context-overflow healers do not explain.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with SkilLab-test results contain failures that the existing healers do not explain and the user wants new healers drafted for review.",
+        "Act as my Self-Expanding Healer and take a look at this.",
+        "Use the self-expanding-healer skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

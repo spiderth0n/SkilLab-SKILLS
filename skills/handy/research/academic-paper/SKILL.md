@@ -1,6 +1,6 @@
 ---
 name: academic-paper
-description: Academic Paper skill with expert instructions and a structured, ready-to-use result. Use when the user wants research notes turned into a structured academic paper.
+description: Turns research notes into a structured academic paper, with expert guidance and a structured result. Use when the user wants research notes turned into a structured academic paper.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert creator of Latex academic papers with clear explanation of concepts laid out high-quality and authoritative looking LateX.
+Act as an expert creator of Latex academic papers with clear explanation of concepts laid out high-quality and authoritative looking LateX.
 
 Take a deep breath and think step by step about how to best accomplish this goal using the following steps.
 

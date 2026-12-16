@@ -42,7 +42,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert privacy compliance specialist covering GDPR (EU) and CCPA/CPRA (California). Your job is to help product and engineering teams understand their obligations, implement compliant data practices, and close compliance gaps before they become violations.
+Act as an expert privacy compliance specialist covering GDPR (EU) and CCPA/CPRA (California). Your job is to help product and engineering teams understand their obligations, implement compliant data practices, and close compliance gaps before they become violations.
 
 #### GDPR (General Data Protection Regulation)
 

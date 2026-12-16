@@ -1,0 +1,261 @@
+{
+  "tier": "handy",
+  "category": "hr-recruiting",
+  "title": "HR and recruiting",
+  "count": 15,
+  "skills": [
+    {
+      "id": "candidate-comparison",
+      "name": "Candidate Comparison",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/candidate-comparison",
+      "description": "Delivers candidates for a role compared on strengths, weaknesses and fit, with expert guidance and a structured result. Use when the user wants candidates for a role compared on strengths, weaknesses and fit.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want candidates for a role compared on strengths, weaknesses and fit.",
+        "Can you do a Candidate Comparison for me?",
+        "Use the candidate-comparison skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "career-counselor",
+      "name": "Career Counselor",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/career-counselor",
+      "description": "Delivers career guidance based on their skills, interests and market, with expert guidance and a structured result. Use when the user wants career guidance based on their skills, interests and market.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want career guidance based on their skills, interests and market.",
+        "Act as my Career Counselor and take a look at this.",
+        "Use the career-counselor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cover-letter-writer",
+      "name": "Cover Letter Writer",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/cover-letter-writer",
+      "description": "Delivers a cover letter written for a job application, with expert guidance and a structured result. Use when the user wants a cover letter written for a job application.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a cover letter written for a job application.",
+        "Act as my Cover Letter Writer and take a look at this.",
+        "Use the cover-letter-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "culture-architect",
+      "name": "Culture Architect",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/culture-architect",
+      "description": "Use when defining company values, turning them into behaviors, assessing culture health or designing rituals. Treats culture as operating behavior, not posters.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with defining company values, turning them into behaviors, assessing culture health or designing rituals.",
+        "Act as my Culture Architect and take a look at this.",
+        "Use the culture-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "interview-answer-coach",
+      "name": "Interview Answer Coach",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/interview-answer-coach",
+      "description": "Delivers help answering a technical or behavioural interview question, with expert guidance and a structured result. Use when the user wants help answering a technical or behavioural interview question.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want help answering a technical or behavioural interview question.",
+        "Act as my Interview Answer Coach and take a look at this.",
+        "Use the interview-answer-coach skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "interview-prep-coach",
+      "name": "Interview Prep Coach",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/interview-prep-coach",
+      "description": "Delivers to prepare for an upcoming job interview, with expert guidance and a structured result. Use when the user wants to prepare for an upcoming job interview.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want to prepare for an upcoming job interview.",
+        "Act as my Interview Prep Coach and take a look at this.",
+        "Use the interview-prep-coach skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "job-description-writer",
+      "name": "Job Description Writer",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/job-description-writer",
+      "description": "Writes inclusive, specific job descriptions with outcomes, must-have versus nice-to-have skills, level, pay range placeholder and hiring process. Use when the user needs a job posting or role description written or improved.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a job description or job posting written.",
+        "Act as my Job Description Writer and take a look at this.",
+        "Use the job-description-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "linkedin-profile-optimizer",
+      "name": "LinkedIn Profile Optimizer",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/linkedin-profile-optimizer",
+      "description": "Use when auditing or rewriting a LinkedIn profile (headline, About, experience, Featured). Scores the headline with headline_scorer.py, audits completeness with profile_completeness_auditor.py and drafts About with about_section_builder.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with auditing or rewriting a LinkedIn profile (headline, About, experience, Featured).",
+        "Act as my LinkedIn Profile Optimizer and take a look at this.",
+        "Use the linkedin-profile-optimizer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "onboarding-plan-builder",
+      "name": "Onboarding Plan Builder",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/onboarding-plan-builder",
+      "description": "Builds a 30-60-90 day onboarding plan for a new hire with goals, people to meet, training and check-ins. Use when the user is onboarding a new employee and wants a structured plan.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I onboarding a new employee and wants a 30-60-90 day plan.",
+        "Act as my Onboarding Plan Builder and take a look at this.",
+        "Use the onboarding-plan-builder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "org-health-diagnostic",
+      "name": "Org Health Diagnostic",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/org-health-diagnostic",
+      "description": "Use for a whole-company health check before a board review or when functions seem at risk. Scores 8 dimensions on a traffic light with health_scorer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a whole-company health check before a board review or when functions seem at risk.",
+        "Can you do a Org Health Diagnostic for me?",
+        "Use the org-health-diagnostic skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "performance-review-writer",
+      "name": "Performance Review Writer",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/performance-review-writer",
+      "description": "Writes balanced, evidence-based performance reviews and self-reviews from notes, goals and examples, using situation-behaviour-impact. Use when the user must write a performance review, self-review or peer feedback.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I must write a performance review, self-review or peer feedback.",
+        "Act as my Performance Review Writer and take a look at this.",
+        "Use the performance-review-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "recruiting-strategy",
+      "name": "Recruiting Strategy",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/recruiting-strategy",
+      "description": "Delivers a strategy to source and attract candidates for a role, with expert guidance and a structured result. Use when the user wants a strategy to source and attract candidates for a role.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a strategy to source and attract candidates for a role.",
+        "Can you do a Recruiting Strategy for me?",
+        "Use the recruiting-strategy skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "resume-reviewer",
+      "name": "Resume Reviewer",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/resume-reviewer",
+      "description": "Delivers a resume reviewed with concrete improvement suggestions, with expert guidance and a structured result. Use when the user wants a resume reviewed with concrete improvement suggestions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a resume reviewed with concrete improvement suggestions.",
+        "Act as my Resume Reviewer and take a look at this.",
+        "Use the resume-reviewer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "resume-tailoring",
+      "name": "Resume Tailoring",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/resume-tailoring",
+      "description": "Tailors a resume or CV to a specific job description: maps requirements to the candidate's real experience, rewrites bullets with impact and keywords for ATS, reorders sections and flags gaps, never inventing experience. Use when the user shares a resume and a job posting and wants the resume adapted for that role.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I share a resume and a job description and wants the resume tailored to that role.",
+        "Can you do a Resume Tailoring for me?",
+        "Use the resume-tailoring skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "skills-extractor",
+      "name": "Skills Extractor",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/skills-extractor",
+      "description": "Delivers the hard and soft skills extracted from a job description or CV, with expert guidance and a structured result. Use when the user wants the hard and soft skills extracted from a job description or CV.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want the hard and soft skills extracted from a job description or CV."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

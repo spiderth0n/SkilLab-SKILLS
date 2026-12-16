@@ -1,6 +1,6 @@
 ---
 name: cuda-python
-description: CUDA Python skill with expert instructions and a structured, ready-to-use result. Use when the user writes GPU code with CUDA from Python.
+description: Guides writing GPU code with CUDA from Python, with expert guidance and a structured result. Use when the user writes GPU code with CUDA from Python.
 license: CC0-1.0
 metadata:
   version: 1.0.0

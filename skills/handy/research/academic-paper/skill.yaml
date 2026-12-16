@@ -3,8 +3,8 @@ name: Academic Paper
 version: 1.0.0
 tier: handy
 category: research
-description: Academic Paper skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  research notes turned into a structured academic paper.
+description: Turns research notes into a structured academic paper, with expert guidance and a structured result. Use when
+  the user wants research notes turned into a structured academic paper.
 flagship: false
 origin: imported
 license: MIT

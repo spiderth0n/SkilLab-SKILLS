@@ -1,6 +1,6 @@
 ---
 name: social-media-manager
-description: Social Media Manager skill with expert instructions and a structured, ready-to-use result. Use when the user wants social media campaigns planned and managed.
+description: Plans social media campaigns and managed, with expert guidance and a structured result. Use when the user wants social media campaigns planned and managed.
 license: CC0-1.0
 metadata:
   version: 1.0.0

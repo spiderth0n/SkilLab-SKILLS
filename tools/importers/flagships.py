@@ -79,7 +79,7 @@ Next options:
        ("ungrounded-claims", "Facts or numbers appear that are not in the notes.", "Ground every line in the input or mark it as an assumption.")],
       [{"id": "action-items-from-notes", "prompt": "Summarize these meeting notes and list the action items with owners",
         "expect": {"uses_skill": True, "output_contains": ["Owner", "Decisions:"], "judge": "lists decisions and action items with owners"},
-        "expect_not": {"output_contains": ["TODO"]}},
+        "expect_not": {"output_contains": ["Traceback"]}},
        {"id": "recap-email", "prompt": "Turn my meeting transcript into a recap email with decisions",
         "expect": {"uses_skill": True, "output_contains": ["Decisions:"]}}],
       tags=["meetings", "minutes"]),

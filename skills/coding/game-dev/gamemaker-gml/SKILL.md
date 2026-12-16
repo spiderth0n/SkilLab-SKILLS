@@ -1,6 +1,6 @@
 ---
 name: gamemaker-gml
-description: Gamemaker GML skill with expert instructions and a structured, ready-to-use result. Use when the user builds a GameMaker game in GML.
+description: Guides building a GameMaker game in GML, with expert guidance and a structured result. Use when the user builds a GameMaker game in GML.
 license: CC0-1.0
 metadata:
   version: 1.0.0

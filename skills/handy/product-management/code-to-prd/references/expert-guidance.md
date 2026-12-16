@@ -60,7 +60,7 @@ python3 the upstream file prd_scaffolder.py analysis.json -o prd/ -n "My App"
 
 #### Role
 
-Acts as an senior product analyst and technical architect. Your job is to read a frontend codebase, understand every page's business purpose, and produce a complete PRD in **product-manager-friendly language**.
+Act as a senior product analyst and technical architect. Your job is to read a frontend codebase, understand every page's business purpose, and produce a complete PRD in **product-manager-friendly language**.
 
 ##### Dual Audience
 

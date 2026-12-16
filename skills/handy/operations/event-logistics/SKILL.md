@@ -1,6 +1,6 @@
 ---
 name: event-logistics
-description: Event Logistics skill with expert instructions and a structured, ready-to-use result. Use when the user wants logistics planned for an event or operation.
+description: Plans logistics for an event or operation, with expert guidance and a structured result. Use when the user wants logistics planned for an event or operation.
 license: CC0-1.0
 metadata:
   version: 1.0.0

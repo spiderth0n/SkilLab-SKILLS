@@ -1,6 +1,6 @@
 ---
 name: freelancer-legal-risk
-description: Freelancer Legal Risk skill with expert instructions and a structured, ready-to-use result. Use when the user is a freelancer wanting to reduce legal risk in client work.
+description: Guides a freelancer wanting to reduce legal risk in client work, with expert guidance and a structured result. Use when the user is a freelancer wanting to reduce legal risk in client work.
 license: CC0-1.0
 metadata:
   version: 1.0.0

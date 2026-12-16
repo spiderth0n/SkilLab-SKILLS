@@ -3,8 +3,8 @@ name: Job Stories
 version: 1.0.0
 tier: handy
 category: product-management
-description: Job Stories skill with expert instructions and a structured, ready-to-use result. Use when the user wants jobs-to-be-done
-  style job stories identified for a product.
+description: Identifies jobs-to-be-done style job stories for a product, with expert guidance and a structured result. Use
+  when the user wants jobs-to-be-done style job stories identified for a product.
 flagship: false
 origin: imported
 license: MIT

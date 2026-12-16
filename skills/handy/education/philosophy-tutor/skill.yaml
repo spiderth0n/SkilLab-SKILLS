@@ -3,8 +3,8 @@ name: Philosophy Tutor
 version: 1.0.0
 tier: handy
 category: education
-description: Philosophy Tutor skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a philosophy concept explained with examples.
+description: Explains a philosophy concept with examples, with expert guidance and a structured result. Use when the user
+  wants a philosophy concept explained with examples.
 flagship: false
 origin: imported
 license: CC0-1.0

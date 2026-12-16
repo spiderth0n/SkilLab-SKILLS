@@ -3,7 +3,7 @@ name: Design Document
 version: 1.0.0
 tier: architecture
 category: solution
-description: Design Document skill with expert instructions and a structured, ready-to-use result. Use when the user wants
+description: Writes a C4-style software design document, with expert guidance and a structured result. Use when the user wants
   a C4-style software design document written.
 flagship: false
 origin: imported

@@ -3,8 +3,8 @@ name: Paper Analysis
 version: 1.0.0
 tier: handy
 category: research
-description: Paper Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a scientific paper assessed for findings, methods quality and rigor.
+description: Assesses a scientific paper for findings, methods quality and rigor, with expert guidance and a structured result.
+  Use when the user wants a scientific paper assessed for findings, methods quality and rigor.
 flagship: false
 origin: imported
 license: MIT

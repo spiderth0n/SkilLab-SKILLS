@@ -1,6 +1,6 @@
 ---
 name: mckinsey-7s-analysis
-description: Mckinsey 7S Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants a company analysed with the McKinsey 7S framework.
+description: Analyses a company with the McKinsey 7S framework, with expert guidance and a structured result. Use when the user wants a company analysed with the McKinsey 7S framework.
 license: MIT
 metadata:
   version: 1.0.0
@@ -41,7 +41,7 @@ metadata:
 ## Expert guidance
 
 ### Identity
-Acts as an skilled business researcher preparing briefing notes that will inform strategic analysis. 
+Act as a skilled business researcher preparing briefing notes that will inform strategic analysis. 
 ---
 
 ### GOALS

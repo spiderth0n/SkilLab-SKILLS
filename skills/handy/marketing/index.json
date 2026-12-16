@@ -1,0 +1,534 @@
+{
+  "tier": "handy",
+  "category": "marketing",
+  "title": "Marketing and growth",
+  "count": 31,
+  "skills": [
+    {
+      "id": "ab-test-setup",
+      "name": "AB Test Setup",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/ab-test-setup",
+      "description": "Use it before planning or launching any A/B, split or multivariate test, or when asked if a result is significant. Sizes the test with sample_size_calculator.py and writes the hypothesis, metric and stop rule first, so it is not called early on noise.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before planning or launching any A/B, split or multivariate test, or when asked if a result is significant.",
+        "Can you do a AB Test Setup for me?",
+        "Use the ab-test-setup skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ad-creative",
+      "name": "AD Creative",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/ad-creative",
+      "description": "Use for any ad copy request (RSA headlines, Meta, LinkedIn or TikTok ads, bulk variations), before writing. Checks every line against platform character limits and policy with ad_copy_validator.py. Campaign strategy and budgets: paid-ads.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any ad copy request (RSA headlines, Meta, LinkedIn or TikTok ads, bulk variations), before writing.",
+        "Use the ad-creative skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "aeo-visibility-auditor",
+      "name": "AEO Visibility Auditor",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/aeo-visibility-auditor",
+      "description": "Use when auditing why a site or page is missing from Google AI Overviews, ChatGPT Search, Perplexity, or Claude web citations; checking AI crawler access (OAI-SearchBot, PerplexityBot, Claude-SearchBot); reviewing llms.txt, structured JSON-LD entities, and extractable answer blocks. Triggers on: 'AEO audit', 'AI Overviews visibility', 'GEO audit', 'why isn't ChatGPT citing my site', 'Perplexity citation check', 'llms.txt review', 'AI search optimization'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with auditing why a site or page is missing from Google AI Overviews, ChatGPT Search, Perplexity.",
+        "Act as my AEO Visibility Auditor and take a look at this.",
+        "Use the aeo-visibility-auditor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "analytics-tracking",
+      "name": "Analytics Tracking",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/analytics-tracking",
+      "description": "Use for any GA4, Google Tag Manager, event-tracking or conversion-tracking setup, audit or broken-event debug, before touching tags. Generates the event taxonomy and tracking plan with tracking_plan_generator.py. Campaign performance analysis: campaign-analytics.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any GA4, Google Tag Manager, event-tracking or conversion-tracking setup, audit or broken-event debug, before touching tags.",
+        "Can you do a Analytics Tracking for me?",
+        "Use the analytics-tracking skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "app-store-optimization",
+      "name": "App Store Optimization",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/app-store-optimization",
+      "description": "Use for any App Store or Google Play listing, keyword, ranking or review question, before writing metadata. Scores the listing with aso_scorer.py and checks keywords, competitors, title and subtitle limits and reviews with its 8 ASO scripts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any App Store or Google Play listing, keyword, ranking or review question, before writing metadata.",
+        "Can you do a App Store Optimization for me?",
+        "Use the app-store-optimization skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "content-marketer",
+      "name": "Content Marketer",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/content-marketer",
+      "description": "Use this skill when you need to develop comprehensive content strategies, create SEO-optimized marketing content, or execute multi-channel content campaigns to drive engagement and conversions. Invoke This skill for content planning, content creation, audience analysis, and measuring content ROI.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to develop comprehensive content strategies, create SEO-optimized marketing content.",
+        "Act as my Content Marketer and take a look at this.",
+        "Use the content-marketer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "content-strategy",
+      "name": "Content Strategy",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/content-strategy",
+      "description": "Use when deciding what content to create (topics, clusters, a blog or content plan), before listing ideas. Maps topic clusters with topic_cluster_mapper.py and ties each piece to a funnel stage and search demand.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with deciding what content to create (topics, clusters, a blog or content plan), before listing ideas.",
+        "Can you do a Content Strategy for me?",
+        "Use the content-strategy skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "email-deliverability-engineer",
+      "name": "Email Deliverability Engineer",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/email-deliverability-engineer",
+      "description": "Use this skill when configuring email authentication, integrating transactional or marketing email providers, diagnosing deliverability problems, or building compliant sending infrastructure.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with configuring email authentication, integrating transactional or marketing email providers, diagnosing deliverability problems.",
+        "Act as my Email Deliverability Engineer and take a look at this.",
+        "Use the email-deliverability-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "email-sequence",
+      "name": "Email Sequence",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/email-sequence",
+      "description": "Use for any drip, nurture, onboarding, welcome or re-engagement email sequence to opted-in users, before writing emails. Plans timing, triggers and exits and scores the sequence with sequence_analyzer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any drip, nurture, onboarding, welcome or re-engagement email sequence to opted-in users, before writing emails.",
+        "Can you do a Email Sequence for me?",
+        "Use the email-sequence skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "email-template-builder",
+      "name": "Email Template Builder",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/email-template-builder",
+      "description": "Use when adding or reworking transactional email (React Email templates, Resend, Postmark, SendGrid or SES, preview, i18n, dark mode, deliverability). Builds the template system and provider integration end to end.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding or reworking transactional email (React Email templates, Resend, Postmark, SendGrid or SES, preview, i18n, dark mode.",
+        "Act as my Email Template Builder and take a look at this.",
+        "Use the email-template-builder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "form-cro",
+      "name": "Form CRO",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/form-cro",
+      "description": "Use when a lead, contact, demo or checkout form is underperforming or being designed, before changing fields. Scores field friction with form_field_analyzer.py. Signup forms: signup-flow-cro.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a lead, contact, demo or checkout form is underperforming or being designed, before changing fields.",
+        "Can you do a Form CRO for me?",
+        "Use the form-cro skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "go-to-market-plan",
+      "name": "Go To Market Plan",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/go-to-market-plan",
+      "description": "Delivers a go-to-market execution plan for a product launch, with expert guidance and a structured result. Use when the user wants a go-to-market execution plan for a product launch.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a go-to-market execution plan for a product launch.",
+        "Can you do a Go To Market Plan for me?",
+        "Use the go-to-market-plan skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "growth-loops",
+      "name": "Growth Loops",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/growth-loops",
+      "description": "Use when the user wants to design a growth loop, understand PLG mechanics, or build sustainable acquisition. Triggers on: 'growth loop', 'flywheel', 'viral loop', 'PLG growth', 'product-led growth', 'growth mechanics', 'how do we grow', 'word of mouth'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to design a growth loop, understand PLG mechanics, or build sustainable acquisition.",
+        "Can you do a Growth Loops for me?",
+        "Use the growth-loops skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "landing-page-copywriter",
+      "name": "Landing Page Copywriter",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/landing-page-copywriter",
+      "description": "Use this skill when writing or optimizing landing page copy, hero sections, CTAs, or conversion-focused funnel content for a specific audience and offer.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with writing or optimizing landing page copy, hero sections, CTAs, or conversion-focused funnel content for a specific audience and offer.",
+        "Act as my Landing Page Copywriter and take a look at this.",
+        "Use the landing-page-copywriter skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "launch-strategy",
+      "name": "Launch Strategy",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/launch-strategy",
+      "description": "Plan a product or feature launch: readiness score and a phased plan by channel. Use whenever the user is launching soon, planning a Product Hunt day, beta or waitlist, or asks how to launch.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I launching soon, planning a Product Hunt day, beta or waitlist, or asks how to launch.",
+        "Can you do a Launch Strategy for me?",
+        "Use the launch-strategy skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "linkedin-content",
+      "name": "LinkedIn Content",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/linkedin-content",
+      "description": "Write, edit or review a LinkedIn post: story, how-to, carousel, video script or poll. Use whenever the user wants a LinkedIn post, asks if their draft is good, or wants a blog or talk turned into posts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a LinkedIn post, asks if their draft is good, or wants a blog or talk turned into posts.",
+        "Can you do a LinkedIn Content for me?",
+        "Use the linkedin-content skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "local-seo-manager",
+      "name": "Local SEO Manager",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/local-seo-manager",
+      "description": "Use for any local business's Google Business Profile, Maps ranking, service-area pages, citations or review replies, before writing. Checks NAP consistency with nap_checker.py and generates LocalBusiness schema and area pages with its scripts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any local business's Google Business Profile, Maps ranking, service-area pages, citations or review replies, before writing.",
+        "Act as my Local SEO Manager and take a look at this.",
+        "Use the local-seo-manager skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "marketing-psychology",
+      "name": "Marketing Psychology",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/marketing-psychology",
+      "description": "Apply persuasion and behavioral science ethically to a page, offer or campaign, from 70+ mental models. Use whenever the user asks why people buy or how to nudge them.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask why people buy or how to nudge them.",
+        "Can you do a Marketing Psychology for me?",
+        "Use the marketing-psychology skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "newsletter-entry",
+      "name": "Newsletter Entry",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/newsletter-entry",
+      "description": "Delivers an article or link turned into a short newsletter item, with expert guidance and a structured result. Use when the user wants an article or link turned into a short newsletter item.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an article or link turned into a short newsletter item.",
+        "Can you do a Newsletter Entry for me?",
+        "Use the newsletter-entry skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "onboarding-cro",
+      "name": "Onboarding CRO",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/onboarding-cro",
+      "description": "Use when activation, time-to-value or a first-run experience after signup needs work, before redesigning it. Finds the activation drop-off with activation_funnel_analyzer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with activation, time-to-value or a first-run experience after signup needs work, before redesigning it.",
+        "Can you do a Onboarding CRO for me?",
+        "Use the onboarding-cro skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "page-cro",
+      "name": "Page CRO",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/page-cro",
+      "description": "Fix a page that is not converting: section by section audit with fixes ranked by impact. Use whenever a homepage, landing, pricing or feature page gets few signups, sales or clicks.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a homepage, landing, pricing or feature page gets few signups, sales or clicks.",
+        "Can you do a Page CRO for me?",
+        "Use the page-cro skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "paid-ads",
+      "name": "Paid Ads",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/paid-ads",
+      "description": "Use for paid campaign strategy on Google, Meta, LinkedIn or X: structure, targeting, bids, retargeting and budgets. Scores account health with ad_health_scorer.py and models ROAS with roas_calculator.py. Ad copy only: ad-creative.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with paid campaign strategy on Google, Meta, LinkedIn or X: structure, targeting, bids, retargeting and budgets.",
+        "Can you do a Paid Ads for me?",
+        "Use the paid-ads skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "programmatic-seo",
+      "name": "Programmatic SEO",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/programmatic-seo",
+      "description": "Use when building many SEO pages from a template and data (location, integration, comparison or directory pages), before generating them. Designs URL patterns with url_pattern_generator.py and guards against thin-content penalties.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building many SEO pages from a template and data (location, integration, comparison or directory pages), before generating them.",
+        "Can you do a Programmatic SEO for me?",
+        "Use the programmatic-seo skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "referral-program",
+      "name": "Referral Program",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/referral-program",
+      "description": "Use when designing or fixing a referral, affiliate or ambassador program, before setting rewards. Models payout and ROI with referral_roi_calculator.py and designs the mechanics end to end.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or fixing a referral, affiliate or ambassador program, before setting rewards.",
+        "Can you do a Referral Program for me?",
+        "Use the referral-program skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "schema-markup",
+      "name": "Schema Markup",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/schema-markup",
+      "description": "Use for any JSON-LD, schema.org, rich-result or structured-data request, before writing markup. Validates the markup with schema_validator.py against Google's required properties, which catches errors a hand-written block misses.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any JSON-LD, schema.",
+        "Can you do a Schema Markup for me?",
+        "Use the schema-markup skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "seo-audit",
+      "name": "SEO Audit",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/seo-audit",
+      "description": "Find why a site is not ranking: technical SEO, on-page issues, meta tags, site health. Use whenever the user asks why a page is not on Google, why traffic dropped or for an SEO audit.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask why a page is not on Google, why traffic dropped or for an SEO audit.",
+        "Can you do a SEO Audit for me?",
+        "Use the seo-audit skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "seo-specialist",
+      "name": "SEO Specialist",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/seo-specialist",
+      "description": "Use this skill when you need comprehensive SEO optimization encompassing technical audits, keyword strategy, content optimization, and search rankings improvement.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need comprehensive SEO optimization encompassing technical audits, keyword strategy, content optimization.",
+        "Act as my SEO Specialist and take a look at this.",
+        "Use the seo-specialist skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "social-content",
+      "name": "Social Content",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/social-content",
+      "description": "Write a LinkedIn post, X thread, Instagram, TikTok or Facebook post with each platform's hook, length and format. Use whenever the user wants a post or thread, or one idea for several platforms.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a post or thread, or one idea for several platforms.",
+        "Can you do a Social Content for me?",
+        "Use the social-content skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "social-media-manager",
+      "name": "Social Media Manager",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/social-media-manager",
+      "description": "Delivers social media campaigns planned and managed, with expert guidance and a structured result. Use when the user wants social media campaigns planned and managed.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want social media campaigns planned and managed.",
+        "Act as my Social Media Manager and take a look at this.",
+        "Use the social-media-manager skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "video-content-strategist",
+      "name": "Video Content Strategist",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/video-content-strategist",
+      "description": "Use for video strategy, scripts, YouTube SEO, short-form pipelines (Reels, TikTok, Shorts) or turning long content into video, before scripting. Sets hooks, structure and repurposing per platform.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with video strategy, scripts, YouTube SEO, short-form pipelines (Reels, TikTok, Shorts) or turning long content into video.",
+        "Act as my Video Content Strategist and take a look at this.",
+        "Use the video-content-strategist skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "webinar-marketing",
+      "name": "Webinar Marketing",
+      "category": "marketing",
+      "version": "1.0.0",
+      "path": "skills/handy/marketing/webinar-marketing",
+      "description": "Use when planning, promoting or fixing a webinar or virtual event (registrations, show-up, follow-up, conversion). Scores each funnel stage with webinar_funnel_scorer.py to find where it leaks.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with planning, promoting or fixing a webinar or virtual event (registrations, show-up, follow-up, conversion).",
+        "Can you do a Webinar Marketing for me?",
+        "Use the webinar-marketing skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

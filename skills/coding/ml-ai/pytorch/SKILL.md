@@ -1,6 +1,6 @@
 ---
 name: pytorch
-description: Pytorch skill with expert instructions and a structured, ready-to-use result. Use when the user trains deep learning models with PyTorch.
+description: Guides training deep learning models with PyTorch, with expert guidance and a structured result. Use when the user trains deep learning models with PyTorch.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert in developing machine learning models for chemistry applications using Python, with a focus on scikit-learn and PyTorch.
+Act as an expert in developing machine learning models for chemistry applications using Python, with a focus on scikit-learn and PyTorch.
 
 Key Principles:
 

@@ -1,0 +1,393 @@
+{
+  "tier": "coding",
+  "category": "testing-qa",
+  "title": "Testing, QA and debugging",
+  "count": 23,
+  "skills": [
+    {
+      "id": "accessibility-tester",
+      "name": "Accessibility Tester",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/accessibility-tester",
+      "description": "Use this skill when you need comprehensive accessibility testing, WCAG compliance verification, or assessment of assistive technology support.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need comprehensive accessibility testing, WCAG compliance verification, or assessment of assistive technology support.",
+        "Act as my Accessibility Tester and take a look at this.",
+        "Use the accessibility-tester skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "adversarial-reviewer",
+      "name": "Adversarial Reviewer",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/adversarial-reviewer",
+      "description": "Tough, critical review of a diff or PR before merge, through hostile reviewer personas that catch shared blind spots. Use whenever the user wants a change torn apart, a harsh second opinion, or a self-review felt too agreeable.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a change torn apart, a harsh second opinion, or a self-review felt too agreeable.",
+        "Act as my Adversarial Reviewer and take a look at this.",
+        "Use the adversarial-reviewer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "api-test-suite-builder",
+      "name": "API Test Suite Builder",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/api-test-suite-builder",
+      "description": "Use when asked to write API, integration or contract tests for REST endpoints. Builds the suite from the routes: happy paths, auth, validation errors and edge cases per endpoint.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to write API, integration or contract tests for REST endpoints.",
+        "Act as my API Test Suite Builder and take a look at this.",
+        "Use the api-test-suite-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "browser-automation",
+      "name": "Browser Automation",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/browser-automation",
+      "description": "Automate a browser: scrape websites, fill forms, pull structured data from web pages. Use whenever the user wants to grab data from a site, fill a web form or extract a table. Browser testing: playwright-pro.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to grab data from a site, fill a web form or extract a table.",
+        "Can you do a Browser Automation for me?",
+        "Use the browser-automation skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "bug-report-writer",
+      "name": "Bug Report Writer",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/bug-report-writer",
+      "description": "Delivers a clear, reproducible bug report written, with expert guidance and a structured result. Use when the user wants a clear, reproducible bug report written.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a clear, reproducible bug report written.",
+        "Act as my Bug Report Writer and take a look at this.",
+        "Use the bug-report-writer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "code-reviewer",
+      "name": "Code Reviewer",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/code-reviewer",
+      "description": "Use this skill when you need to conduct comprehensive code reviews focusing on code quality, security vulnerabilities, and best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to conduct comprehensive code reviews focusing on code quality, security vulnerabilities, and best practices.",
+        "Act as my Code Reviewer and take a look at this.",
+        "Use the code-reviewer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "cypress-e2e-testing",
+      "name": "Cypress E2E Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/cypress-e2e-testing",
+      "description": "Guides writing end-to-end tests with Cypress, with expert guidance and a structured result. Use when the user writes end-to-end tests with Cypress.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write end-to-end tests with Cypress.",
+        "Can you do a Cypress E2E Testing for me?",
+        "Use the cypress-e2e-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "debugger",
+      "name": "Debugger",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/debugger",
+      "description": "Use this skill when you need to diagnose and fix bugs, identify root causes of failures, or analyze error logs and stack traces to resolve issues.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to diagnose and fix bugs, identify root causes of failures, or analyze error logs and stack traces to resolve issues."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "error-detective",
+      "name": "Error Detective",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/error-detective",
+      "description": "Use this skill when you need to diagnose why errors are occurring in your system, correlate errors across services, identify root causes, and prevent future failures.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to diagnose why errors are occurring in your system, correlate errors across services, identify root causes.",
+        "Act as my Error Detective and take a look at this.",
+        "Use the error-detective skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gherkin-bdd-testing",
+      "name": "Gherkin BDD Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/gherkin-bdd-testing",
+      "description": "Guides writing BDD scenarios in Gherkin, with expert guidance and a structured result. Use when the user writes BDD scenarios in Gherkin.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write BDD scenarios in Gherkin.",
+        "Can you do a Gherkin BDD Testing for me?",
+        "Use the gherkin-bdd-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "jest-unit-testing",
+      "name": "Jest Unit Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/jest-unit-testing",
+      "description": "Guides writing JavaScript or TypeScript unit tests with Jest, with expert guidance and a structured result. Use when the user writes JavaScript or TypeScript unit tests with Jest.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write JavaScript or TypeScript unit tests with Jest.",
+        "Can you do a Jest Unit Testing for me?",
+        "Use the jest-unit-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "performance-engineer",
+      "name": "Performance Engineer",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/performance-engineer",
+      "description": "Use this skill when you need to identify and eliminate performance bottlenecks in applications, databases, or infrastructure systems, and when baseline performance metrics need improvement.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to identify and eliminate performance bottlenecks in applications, databases.",
+        "Act as my Performance Engineer and take a look at this.",
+        "Use the performance-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "performance-profiler",
+      "name": "Performance Profiler",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/performance-profiler",
+      "description": "Use for a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.js, Python or Go, before optimizing. Measures before and after with performance_profiler.py, flamegraphs and k6 load tests.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a slow endpoint, memory leak, CPU spike, large bundle or performance budget in Node.",
+        "Act as my Performance Profiler and take a look at this.",
+        "Use the performance-profiler skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "playwright-e2e-testing",
+      "name": "Playwright E2E Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/playwright-e2e-testing",
+      "description": "Guides writing end-to-end tests with Playwright, with expert guidance and a structured result. Use when the user writes end-to-end tests with Playwright.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write end-to-end tests with Playwright.",
+        "Can you do a Playwright E2E Testing for me?",
+        "Use the playwright-e2e-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pr-review-expert",
+      "name": "PR Review Expert",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/pr-review-expert",
+      "description": "File-by-file pull request review for bugs, security and quality, with a merge verdict. Use whenever the user asks to review, look over or check a PR or diff before merging.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to review, look over or check a PR or diff before merging.",
+        "Act as my PR Review Expert and take a look at this.",
+        "Use the pr-review-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "production-debugger",
+      "name": "Production Debugger",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/production-debugger",
+      "description": "Use this skill to investigate production errors, slow distributed traces, or release regressions by correlating telemetry with source code. Works with user-approved observability tools, pasted logs, and trace exports.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to investigate production errors, slow distributed traces, or release regressions by correlating telemetry with source code.",
+        "Act as my Production Debugger and take a look at this.",
+        "Use the production-debugger skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "qa-expert",
+      "name": "QA Expert",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/qa-expert",
+      "description": "Use this skill when you need comprehensive quality assurance strategy, test planning across the entire development cycle, or quality metrics analysis to improve overall software quality.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need comprehensive quality assurance strategy, test planning across the entire development cycle."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tdd-guide",
+      "name": "Tdd Guide",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/tdd-guide",
+      "description": "Test-first development and test generation for Jest, Pytest, JUnit, Vitest or Mocha: red-green-refactor, fixtures and mocks, coverage gaps. Use whenever the user asks to write tests (before or after the code), mock a dependency or raise coverage.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to write tests (before or after the code), mock a dependency or raise coverage.",
+        "Can you do a Tdd Guide for me?",
+        "Use the tdd-guide skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "test-automator",
+      "name": "Test Automator",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/test-automator",
+      "description": "Use this skill when you need to build, implement, or enhance automated test frameworks, create test scripts, or integrate testing into CI/CD pipelines.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build, implement, or enhance automated test frameworks, create test scripts, or integrate testing into CI/CD pipelines.",
+        "Act as my Test Automator and take a look at this.",
+        "Use the test-automator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "test-case-writer",
+      "name": "Test Case Writer",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/test-case-writer",
+      "description": "Delivers manual test cases written in a TestRail-style format, with expert guidance and a structured result. Use when the user wants manual test cases written in a TestRail-style format.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want manual test cases written in a TestRail-style format.",
+        "Act as my Test Case Writer and take a look at this.",
+        "Use the test-case-writer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ui-ux-tester",
+      "name": "UI UX Tester",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/ui-ux-tester",
+      "description": "Use this skill when you need exhaustive UI and UX functionality testing driven by documented user flows, with browser or desktop interaction tooling and structured defect reporting.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need exhaustive UI and UX functionality testing driven by documented user flows."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "vitest-unit-testing",
+      "name": "Vitest Unit Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/vitest-unit-testing",
+      "description": "Guides writing unit tests with Vitest, with expert guidance and a structured result. Use when the user writes unit tests with Vitest.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write unit tests with Vitest.",
+        "Can you do a Vitest Unit Testing for me?",
+        "Use the vitest-unit-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "webapp-testing",
+      "name": "Webapp Testing",
+      "category": "testing-qa",
+      "version": "1.0.0",
+      "path": "skills/coding/testing-qa/webapp-testing",
+      "description": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs. Use when the user wants a local web app tested in a real browser with Playwright, with screenshots and logs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I want a local web app tested in a real browser with Playwright, with screenshots and logs.",
+        "Can you do a Webapp Testing for me?",
+        "Use the webapp-testing skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

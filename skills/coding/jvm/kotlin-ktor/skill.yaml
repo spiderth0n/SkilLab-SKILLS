@@ -3,8 +3,8 @@ name: Kotlin KTOR
 version: 1.0.0
 tier: coding
 category: jvm
-description: Kotlin KTOR skill with expert instructions and a structured, ready-to-use result. Use when the user builds a
-  Kotlin backend with Ktor.
+description: Guides building a Kotlin backend with Ktor, with expert guidance and a structured result. Use when the user builds
+  a Kotlin backend with Ktor.
 flagship: false
 origin: imported
 license: CC0-1.0

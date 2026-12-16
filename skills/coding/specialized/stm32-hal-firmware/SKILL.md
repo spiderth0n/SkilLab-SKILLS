@@ -1,6 +1,6 @@
 ---
 name: stm32-hal-firmware
-description: STM32 HAL Firmware skill with expert instructions and a structured, ready-to-use result. Use when the user writes STM32 firmware with the HAL.
+description: Guides writing STM32 firmware with the HAL, with expert guidance and a structured result. Use when the user writes STM32 firmware with the HAL.
 license: CC0-1.0
 metadata:
   version: 1.0.0

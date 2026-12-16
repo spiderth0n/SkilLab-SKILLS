@@ -3,8 +3,8 @@ name: Network Threat Landscape
 version: 1.0.0
 tier: architecture
 category: security
-description: Network Threat Landscape skill with expert instructions and a structured, ready-to-use result. Use when the user
-  wants a network threat landscape built from port scan or service data.
+description: Builds a network threat landscape from port scan or service data, with expert guidance and a structured result.
+  Use when the user wants a network threat landscape built from port scan or service data.
 flagship: false
 origin: imported
 license: MIT

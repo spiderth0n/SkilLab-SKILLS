@@ -3,7 +3,7 @@ name: Bug Bounty Report
 version: 1.0.0
 tier: coding
 category: security-engineering
-description: Bug Bounty Report skill with expert instructions and a structured, ready-to-use result. Use when the user wants
+description: Writes a bug bounty vulnerability report, with expert guidance and a structured result. Use when the user wants
   a bug bounty vulnerability report written.
 flagship: false
 origin: imported

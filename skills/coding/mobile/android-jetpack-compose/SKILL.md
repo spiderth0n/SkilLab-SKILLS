@@ -1,6 +1,6 @@
 ---
 name: android-jetpack-compose
-description: Android Jetpack Compose skill with expert instructions and a structured, ready-to-use result. Use when the user is building Android UI with Jetpack Compose.
+description: Guides building Android UI with Jetpack Compose, with expert guidance and a structured result. Use when the user is building Android UI with Jetpack Compose.
 license: CC0-1.0
 metadata:
   version: 1.0.0

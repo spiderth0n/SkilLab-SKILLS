@@ -1,0 +1,76 @@
+{
+  "tier": "architecture",
+  "category": "diagrams",
+  "title": "Diagram and org-chart fetch modes",
+  "count": 4,
+  "skills": [
+    {
+      "id": "excalidraw-diagram",
+      "name": "Excalidraw Diagram",
+      "category": "diagrams",
+      "version": "1.0.0",
+      "path": "skills/architecture/diagrams/excalidraw-diagram",
+      "description": "Delivers a concept drawn as an Excalidraw diagram, with expert guidance and a structured result. Use when the user wants a concept drawn as an Excalidraw diagram.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a concept drawn as an Excalidraw diagram.",
+        "Can you do a Excalidraw Diagram for me?",
+        "Use the excalidraw-diagram skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "infra-diagram-fetch",
+      "name": "Infrastructure Diagram Fetch",
+      "category": "diagrams",
+      "version": "1.0.0",
+      "path": "skills/architecture/diagrams/infra-diagram-fetch",
+      "description": "Builds infrastructure diagrams from real sources the user provides: Terraform or OpenTofu code and plans, CloudFormation, Kubernetes manifests, Docker Compose, cloud inventory exports (AWS Config, Azure Resource Graph, gcloud asset), or existing Mermaid, and renders validated Mermaid with grouping by network and environment. Use when the user wants an architecture or infrastructure diagram generated from IaC, cloud exports or an existing diagram.",
+      "flagship": true,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want an infrastructure diagram generated from IaC, cloud exports or an existing diagram.",
+        "Can you do a Infrastructure Diagram Fetch for me?",
+        "Use the infra-diagram-fetch skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "mermaid-diagram",
+      "name": "Mermaid Diagram",
+      "category": "diagrams",
+      "version": "1.0.0",
+      "path": "skills/architecture/diagrams/mermaid-diagram",
+      "description": "Delivers a concept, flow or system drawn as a Mermaid diagram, with expert guidance and a structured result. Use when the user wants a concept, flow or system drawn as a Mermaid diagram.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a concept, flow or system drawn as a Mermaid diagram.",
+        "Can you do a Mermaid Diagram for me?",
+        "Use the mermaid-diagram skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "org-chart-fetch",
+      "name": "Org Chart Fetch",
+      "category": "diagrams",
+      "version": "1.0.0",
+      "path": "skills/architecture/diagrams/org-chart-fetch",
+      "description": "Builds an org chart from provided HR exports, CSV, JSON or directory data (name, title, manager), validates the hierarchy (cycles, orphans, multiple roots) and renders it as Mermaid or a nested list. Use when the user supplies people and reporting-line data and wants an org chart.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I supply HR, CSV or directory data and wants an org chart.",
+        "Can you do a Org Chart Fetch for me?",
+        "Use the org-chart-fetch skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

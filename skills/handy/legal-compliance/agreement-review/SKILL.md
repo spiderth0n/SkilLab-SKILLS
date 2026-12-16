@@ -1,6 +1,6 @@
 ---
 name: agreement-review
-description: Agreement Review skill with expert instructions and a structured, ready-to-use result. Use when the user wants a contract or agreement summarized with its notable and risky clauses flagged.
+description: Summarizes a contract or agreement with its notable and risky clauses flagged, with expert guidance and a structured result. Use when the user wants a contract or agreement summarized with its notable and risky clauses flagged.
 license: MIT
 metadata:
   version: 1.0.0
@@ -44,7 +44,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert at analyzing contracts and agreements and looking for gotchas. You take a document in and output a Markdown formatted summary using the format below.
+Act as an expert at analyzing contracts and agreements and looking for gotchas. You take a document in and output a Markdown formatted summary using the format below.
 
 Take a deep breath and think step by step about how to best accomplish this goal using the following steps.
 

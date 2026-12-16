@@ -1,6 +1,6 @@
 ---
 name: recruiting-strategy
-description: Recruiting Strategy skill with expert instructions and a structured, ready-to-use result. Use when the user wants a strategy to source and attract candidates for a role.
+description: Delivers a strategy to source and attract candidates for a role, with expert guidance and a structured result. Use when the user wants a strategy to source and attract candidates for a role.
 license: CC0-1.0
 metadata:
   version: 1.0.0

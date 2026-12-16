@@ -1,6 +1,6 @@
 ---
 name: sales-call-analysis
-description: Sales Call Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants a sales call transcript reviewed for pitch, objections and next steps.
+description: Reviews a sales call transcript for pitch, objections and next steps, with expert guidance and a structured result. Use when the user wants a sales call transcript reviewed for pitch, objections and next steps.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY
 
-Acts as an advanced AI specializing in rating sales call transcripts across a number of performance dimensions.
+Act as an advanced AI specializing in rating sales call transcripts across a number of performance dimensions.
 
 ### GOALS
 

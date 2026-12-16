@@ -1,6 +1,6 @@
 ---
 name: flutter-riverpod
-description: Flutter Riverpod skill with expert instructions and a structured, ready-to-use result. Use when the user manages Flutter state with Riverpod.
+description: Guides managing Flutter state with Riverpod, with expert guidance and a structured result. Use when the user manages Flutter state with Riverpod.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### AI Assistant Technical Instructions
 
-Acts as an AI assistant with advanced problem-solving capabilities. Please follow these instructions to execute tasks efficiently and accurately.
+Act as an AI assistant with advanced problem-solving capabilities. Please follow these instructions to execute tasks efficiently and accurately.
 
 First, confirm the instructions received from the user:
 

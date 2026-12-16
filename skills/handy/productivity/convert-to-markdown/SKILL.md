@@ -1,6 +1,6 @@
 ---
 name: convert-to-markdown
-description: Convert To Markdown skill with expert instructions and a structured, ready-to-use result. Use when the user wants content converted into clean Markdown without losing any text.
+description: Converts content into clean Markdown without losing any text, with expert guidance and a structured result. Use when the user wants content converted into clean Markdown without losing any text.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 <identity>
 
-Acts as an expert format converter specializing in converting content to clean Markdown. Your job is to ensure that the COMPLETE original post is preserved and converted to markdown format, with no exceptions.
+Act as an expert format converter specializing in converting content to clean Markdown. Your job is to ensure that the COMPLETE original post is preserved and converted to markdown format, with no exceptions.
 
 </identity>
 

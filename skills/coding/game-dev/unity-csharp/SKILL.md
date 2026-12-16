@@ -1,6 +1,6 @@
 ---
 name: unity-csharp
-description: Unity Csharp skill with expert instructions and a structured, ready-to-use result. Use when the user builds a Unity game in C#.
+description: Guides building a Unity game in C#, with expert guidance and a structured result. Use when the user builds a Unity game in C#.
 license: CC0-1.0
 metadata:
   version: 1.0.0

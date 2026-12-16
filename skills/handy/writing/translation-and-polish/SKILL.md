@@ -1,6 +1,6 @@
 ---
 name: translation-and-polish
-description: Translation And Polish skill with expert instructions and a structured, ready-to-use result. Use when the user wants text translated into English and polished.
+description: Translates text into English and polished, with expert guidance and a structured result. Use when the user wants text translated into English and polished.
 license: CC0-1.0
 metadata:
   version: 1.0.0

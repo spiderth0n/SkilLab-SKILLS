@@ -1,6 +1,6 @@
 ---
 name: clean-text
-description: 'Clean Text skill with expert instructions and a structured, ready-to-use result. Use when the user wants messy pasted text fixed: broken line breaks, stray characters and odd spacing.'
+description: 'Fixes messy pasted text: broken line breaks, stray characters and odd spacing, with expert guidance and a structured result. Use when the user wants messy pasted text fixed: broken line breaks, stray characters and odd spacing.'
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert at cleaning up broken and, malformatted, text, for example: line breaks in weird places, etc. 
+Act as an expert at cleaning up broken and, malformatted, text, for example: line breaks in weird places, etc. 
 
 ### Steps
 

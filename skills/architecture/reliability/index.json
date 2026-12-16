@@ -1,0 +1,144 @@
+{
+  "tier": "architecture",
+  "category": "reliability",
+  "title": "Reliability and incident response",
+  "count": 8,
+  "skills": [
+    {
+      "id": "chaos-engineer",
+      "name": "Chaos Engineer",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/chaos-engineer",
+      "description": "Use this skill when you need to design and execute controlled failure experiments, validate system resilience before incidents occur, or conduct game day exercises to test your team's incident response capabilities.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design and execute controlled failure experiments, validate system resilience before incidents occur.",
+        "Act as my Chaos Engineer and take a look at this.",
+        "Use the chaos-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "incident-commander",
+      "name": "Incident Commander",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/incident-commander",
+      "description": "Use when declaring or running a production incident or outage, or writing its post-incident review. Classifies severity with incident_classifier.py, rebuilds the timeline with timeline_reconstructor.py and drafts the PIR with pir_generator.py. Security incidents: incident-response.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with declaring or running a production incident or outage, or writing its post-incident review.",
+        "Act as my Incident Commander and take a look at this.",
+        "Use the incident-commander skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "incident-responder",
+      "name": "Incident Responder",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/incident-responder",
+      "description": "Use this skill when an active security breach, service outage, or operational incident requires immediate response, evidence preservation, and coordinated recovery.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with an active security breach, service outage.",
+        "Act as my Incident Responder and take a look at this.",
+        "Use the incident-responder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "launch-readiness-auditor",
+      "name": "Launch Readiness Auditor",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/launch-readiness-auditor",
+      "description": "Use this skill before shipping a web app, API, or SaaS domain to production to audit client-side bundle secret leaks, HTTP security headers (CSP, HSTS, COOP, Permissions-Policy, RFC 9116 security.txt), SPF/DKIM/DMARC/BIMI email deliverability DNS, and llms.txt / JSON-LD AI search readiness.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before shipping a web app, API.",
+        "Act as my Launch Readiness Auditor and take a look at this.",
+        "Use the launch-readiness-auditor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "log-analysis",
+      "name": "Log Analysis",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/log-analysis",
+      "description": "Delivers server or application logs analysed for errors, patterns and root causes, with expert guidance and a structured result. Use when the user wants server or application logs analysed for errors, patterns and root causes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want server or application logs analysed for errors, patterns and root causes.",
+        "Can you do a Log Analysis for me?",
+        "Use the log-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "observability-designer",
+      "name": "Observability Designer",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/observability-designer",
+      "description": "Use when adding metrics, logs and traces to a service, fixing noisy alerts or designing dashboards. Designs SLIs with slo_designer.py, tunes alerts with alert_optimizer.py and generates dashboards with dashboard_generator.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding metrics, logs and traces to a service, fixing noisy alerts or designing dashboards.",
+        "Act as my Observability Designer and take a look at this.",
+        "Use the observability-designer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "runbook-generator",
+      "name": "Runbook Generator",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/runbook-generator",
+      "description": "Use when a service needs runbooks for deploy, incident response, maintenance or rollback, before launch. Generates them per environment with runbook_generator.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a service needs runbooks for deploy, incident response, maintenance or rollback, before launch.",
+        "Act as my Runbook Generator and take a look at this.",
+        "Use the runbook-generator skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "sre-engineer",
+      "name": "SRE Engineer",
+      "category": "reliability",
+      "version": "1.0.0",
+      "path": "skills/architecture/reliability/sre-engineer",
+      "description": "Use this skill when you need to establish or improve system reliability through SLO definition, error budget management, and automation. Invoke when implementing SLI/SLO frameworks, reducing operational toil, designing fault-tolerant systems, conducting chaos engineering, or optimizing incident response processes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to establish or improve system reliability through SLO definition, error budget management, and automation.",
+        "Act as my SRE Engineer and take a look at this.",
+        "Use the sre-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

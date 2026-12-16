@@ -1,0 +1,195 @@
+{
+  "tier": "architecture",
+  "category": "solution",
+  "title": "Solution architecture",
+  "count": 11,
+  "skills": [
+    {
+      "id": "architect-reviewer",
+      "name": "Architect Reviewer",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/architect-reviewer",
+      "description": "Use this skill when you need to evaluate system design decisions, architectural patterns, and technology choices at the macro level.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to evaluate system design decisions, architectural patterns, and technology choices at the macro level.",
+        "Act as my Architect Reviewer and take a look at this.",
+        "Use the architect-reviewer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "architecture-decision-record",
+      "name": "Architecture Decision Record",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/architecture-decision-record",
+      "description": "Writes architecture decision records (ADRs) in the Nygard or MADR format: context, decision drivers, options with pros and cons, decision, consequences and status. Use when the user wants an ADR written or a technical decision documented.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want an ADR written or a technical decision documented.",
+        "Can you do a Architecture Decision Record for me?",
+        "Use the architecture-decision-record skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "design-document",
+      "name": "Design Document",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/design-document",
+      "description": "Delivers a C4-style software design document written, with expert guidance and a structured result. Use when the user wants a C4-style software design document written.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a C4-style software design document written.",
+        "Can you do a Design Document for me?",
+        "Use the design-document skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "design-review",
+      "name": "Design Review",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/design-review",
+      "description": "Delivers an architecture design reviewed for gaps, risks and improvements, with expert guidance and a structured result. Use when the user wants an architecture design reviewed for gaps, risks and improvements.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an architecture design reviewed for gaps, risks and improvements.",
+        "Can you do a Design Review for me?",
+        "Use the design-review skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "feature-flags-architect",
+      "name": "Feature Flags Architect",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/feature-flags-architect",
+      "description": "Use it before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up. Plans the rollout with rollout_planner.py, finds stale flags with flag_debt_scanner.py and audits kill switches with kill_switch_audit.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up.",
+        "Act as my Feature Flags Architect and take a look at this.",
+        "Use the feature-flags-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "legacy-modernizer",
+      "name": "Legacy Modernizer",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/legacy-modernizer",
+      "description": "Use this skill when modernizing legacy systems that need incremental migration strategies, technical debt reduction, and risk mitigation while maintaining business continuity.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with modernizing legacy systems that need incremental migration strategies, technical debt reduction.",
+        "Act as my Legacy Modernizer and take a look at this.",
+        "Use the legacy-modernizer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "level-of-effort-estimate",
+      "name": "Level Of Effort Estimate",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/level-of-effort-estimate",
+      "description": "Delivers a level-of-effort estimate for a project or feature, with expert guidance and a structured result. Use when the user wants a level-of-effort estimate for a project or feature.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a level-of-effort estimate for a project or feature.",
+        "Can you do a Level Of Effort Estimate for me?",
+        "Use the level-of-effort-estimate skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "microservices-architect",
+      "name": "Microservices Architect",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/microservices-architect",
+      "description": "Use when designing distributed system architecture, decomposing monolithic applications into independent microservices, or establishing communication patterns between services at scale.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing distributed system architecture, decomposing monolithic applications into independent microservices.",
+        "Act as my Microservices Architect and take a look at this.",
+        "Use the microservices-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "senior-architect",
+      "name": "Senior Architect",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/senior-architect",
+      "description": "System architecture decisions with a written rationale: monolith vs microservices, database choice, scaling limits, ADRs, Mermaid diagrams. Use whenever the user asks should we split, which database, will it scale, or wants an ADR.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask should we split, which database, will it scale, or wants an ADR.",
+        "Act as my Senior Architect and take a look at this.",
+        "Use the senior-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "solution-architecture",
+      "name": "Solution Architecture",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/solution-architecture",
+      "description": "Shapes a solution for a business requirement: context, quality attributes, building blocks, integration, data flow, build-vs-buy and a phased delivery plan. Use when the user needs a solution design or architecture proposal for a project.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a solution design or architecture proposal for a project.",
+        "Can you do a Solution Architecture for me?",
+        "Use the solution-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "tech-stack-evaluator",
+      "name": "Tech Stack Evaluator",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/tech-stack-evaluator",
+      "description": "Compare frameworks or tech stacks before committing: side-by-side scoring, total cost of ownership, ecosystem health and migration risk. Use whenever the user asks which framework to pick, X vs Y, whether to switch stacks, or if a migration is worth it.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask which framework to pick, X vs Y, whether to switch stacks, or if a migration is worth it.",
+        "Act as my Tech Stack Evaluator and take a look at this.",
+        "Use the tech-stack-evaluator skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

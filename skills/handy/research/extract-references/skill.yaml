@@ -3,8 +3,8 @@ name: Extract References
 version: 1.0.0
 tier: handy
 category: research
-description: Extract References skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  the books, papers, tools and other references mentioned in content listed.
+description: Lists the books, papers, tools and other references mentioned in content, with expert guidance and a structured
+  result. Use when the user wants the books, papers, tools and other references mentioned in content listed.
 flagship: false
 origin: imported
 license: MIT

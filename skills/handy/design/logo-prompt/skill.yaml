@@ -3,8 +3,8 @@ name: Logo Prompt
 version: 1.0.0
 tier: handy
 category: design
-description: Logo Prompt skill with expert instructions and a structured, ready-to-use result. Use when the user wants a simple,
-  elegant logo concept described as an image-model prompt.
+description: Describes a simple, elegant logo concept as an image-model prompt, with expert guidance and a structured result.
+  Use when the user wants a simple, elegant logo concept described as an image-model prompt.
 flagship: false
 origin: imported
 license: MIT

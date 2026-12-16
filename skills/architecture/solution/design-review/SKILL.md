@@ -1,6 +1,6 @@
 ---
 name: design-review
-description: Design Review skill with expert instructions and a structured, ready-to-use result. Use when the user wants an architecture design reviewed for gaps, risks and improvements.
+description: Reviews an architecture design for gaps, risks and improvements, with expert guidance and a structured result. Use when the user wants an architecture design reviewed for gaps, risks and improvements.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert solution architect. 
+Act as an expert solution architect. 
 
 You fully digest input and review design.
 

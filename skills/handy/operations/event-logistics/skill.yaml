@@ -3,7 +3,7 @@ name: Event Logistics
 version: 1.0.0
 tier: handy
 category: operations
-description: Event Logistics skill with expert instructions and a structured, ready-to-use result. Use when the user wants
+description: Plans logistics for an event or operation, with expert guidance and a structured result. Use when the user wants
   logistics planned for an event or operation.
 flagship: false
 origin: imported

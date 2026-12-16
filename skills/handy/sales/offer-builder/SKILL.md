@@ -1,6 +1,6 @@
 ---
 name: offer-builder
-description: Offer Builder skill with expert instructions and a structured, ready-to-use result. Use when the user wants an irresistible product or service offer designed.
+description: Designs an irresistible product or service offer, with expert guidance and a structured result. Use when the user wants an irresistible product or service offer designed.
 license: MIT
 metadata:
   version: 1.0.0

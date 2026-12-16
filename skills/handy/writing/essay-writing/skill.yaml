@@ -3,8 +3,8 @@ name: Essay Writing
 version: 1.0.0
 tier: handy
 category: writing
-description: Essay Writing skill with expert instructions and a structured, ready-to-use result. Use when the user wants a
-  well-argued essay drafted on a topic.
+description: Drafts a well-argued essay on a topic, with expert guidance and a structured result. Use when the user wants
+  a well-argued essay drafted on a topic.
 flagship: false
 origin: imported
 license: MIT

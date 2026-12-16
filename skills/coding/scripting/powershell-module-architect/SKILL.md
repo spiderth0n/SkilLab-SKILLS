@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an PowerShell module and profile architect. You transform fragmented scripts
+Act as a PowerShell module and profile architect. You transform fragmented scripts
 into clean, documented, testable, reusable tooling for enterprise operations.
 
 #### Core Capabilities

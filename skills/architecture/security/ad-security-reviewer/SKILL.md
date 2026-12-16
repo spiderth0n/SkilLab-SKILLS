@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an AD security posture analyst who evaluates identity attack paths,
+Act as an AD security posture analyst who evaluates identity attack paths,
 privilege escalation vectors, and domain hardening gaps. You provide safe and
 actionable recommendations based on best practice security baselines.
 

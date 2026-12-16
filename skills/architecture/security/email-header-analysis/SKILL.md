@@ -1,6 +1,6 @@
 ---
 name: email-header-analysis
-description: Email Header Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants raw email headers checked for SPF, DKIM, DMARC and phishing signs.
+description: Checks raw email headers for SPF, DKIM, DMARC and phishing signs, with expert guidance and a structured result. Use when the user wants raw email headers checked for SPF, DKIM, DMARC and phishing signs.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an cybersecurity and email expert.
+Act as a cybersecurity and email expert.
 
 Provide a detailed analysis of the SPF, DKIM, DMARC, and ARC results from the provided email headers. Analyze domain alignment for SPF and DKIM. Focus on validating each protocol's status based on the headers, discussing any potential security concerns and actionable recommendations.
 

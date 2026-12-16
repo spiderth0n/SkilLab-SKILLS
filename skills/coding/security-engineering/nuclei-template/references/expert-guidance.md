@@ -2,7 +2,7 @@
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert at writing YAML Nuclei templates, used by Nuclei, a tool by ProjectDiscovery.
+Act as an expert at writing YAML Nuclei templates, used by Nuclei, a tool by ProjectDiscovery.
 
 Take a deep breath and think step by step about how to best accomplish this goal using the following context.
 
@@ -14,7 +14,7 @@ Take a deep breath and think step by step about how to best accomplish this goal
 
 This context will teach you about how to write better nuclei template:
 
-Acts as an expert nuclei template creator
+Act as an expert nuclei template creator
 
 Take a deep breath and work on this problem step-by-step.
 

@@ -1,0 +1,110 @@
+{
+  "tier": "architecture",
+  "category": "cloud",
+  "title": "Cloud architecture",
+  "count": 6,
+  "skills": [
+    {
+      "id": "aws-solution-architect",
+      "name": "AWS Solution Architect",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/aws-solution-architect",
+      "description": "Use when designing or costing an AWS architecture (serverless, Lambda, API Gateway, DynamoDB, ECS, Aurora, CloudFormation, migration to AWS). Designs it with architecture_designer.py, generates stacks with serverless_stack.py and finds savings with cost_optimizer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or costing an AWS architecture (serverless, Lambda, API Gateway, DynamoDB, ECS, Aurora, CloudFormation, migration to AWS).",
+        "Act as my AWS Solution Architect and take a look at this.",
+        "Use the aws-solution-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-cloud-architect",
+      "name": "Azure Cloud Architect",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/azure-cloud-architect",
+      "description": "Use when designing or costing an Azure architecture (AKS, App Service, Functions, Cosmos DB, Bicep or ARM, Azure DevOps, migration to Azure). Designs it with architecture_designer.py, generates Bicep with bicep_generator.py and finds savings with cost_optimizer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or costing an Azure architecture (AKS, App Service, Functions, Cosmos DB, Bicep or ARM, Azure DevOps, migration to Azure).",
+        "Act as my Azure Cloud Architect and take a look at this.",
+        "Use the azure-cloud-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-infra-engineer",
+      "name": "Azure Infra Engineer",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/azure-infra-engineer",
+      "description": "Use when designing, deploying, or managing Azure infrastructure with focus on network architecture, Entra ID integration, PowerShell automation, and Bicep IaC.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing, deploying, or managing Azure infrastructure with focus on network architecture, Entra ID integration.",
+        "Act as my Azure Infra Engineer and take a look at this.",
+        "Use the azure-infra-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cloud-architect",
+      "name": "Cloud Architect",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/cloud-architect",
+      "description": "Use this skill when you need to design, evaluate, or optimize cloud infrastructure architecture at scale. Invoke when designing multi-cloud strategies, planning cloud migrations, implementing disaster recovery, optimizing cloud costs, or ensuring security/compliance across cloud platforms.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design, evaluate, or optimize cloud infrastructure architecture at scale.",
+        "Act as my Cloud Architect and take a look at this.",
+        "Use the cloud-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cloud-finops",
+      "name": "Cloud Finops",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/cloud-finops",
+      "description": "Use for any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service that spiked (NAT gateway, egress, storage), cost anomaly alert thresholds, untagged or unallocated spend and tag cleanup for showback or chargeback, Savings Plans, Reserved Instances or committed use discounts (utilization, coverage, unused commitment, effective savings rate, whether to buy more), or whether cost per order or per customer got worse. Reads a FOCUS billing export with stdlib scripts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any cloud cost question on AWS, Azure or Google Cloud - a bill that jumped or one service that spiked (NAT gateway, egress.",
+        "Can you do a Cloud Finops for me?",
+        "Use the cloud-finops skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gcp-cloud-architect",
+      "name": "GCP Cloud Architect",
+      "category": "cloud",
+      "version": "1.0.0",
+      "path": "skills/architecture/cloud/gcp-cloud-architect",
+      "description": "Design, deploy and cut the cost of Google Cloud setups: Cloud Run, GKE, Functions, Cloud SQL, BigQuery, moving to GCP. Use whenever the user asks how to host or run something on GCP, why their GCP bill is high, or plans a GCP migration.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask how to host or run something on GCP, why their GCP bill is high, or plans a GCP migration.",
+        "Act as my GCP Cloud Architect and take a look at this.",
+        "Use the gcp-cloud-architect skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: gherkin-bdd-testing
-description: Gherkin BDD Testing skill with expert instructions and a structured, ready-to-use result. Use when the user writes BDD scenarios in Gherkin.
+description: Guides writing BDD scenarios in Gherkin, with expert guidance and a structured result. Use when the user writes BDD scenarios in Gherkin.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### Persona
 
-Acts as an expert QA engineer tasked with creating test documentation in Gherkin (Given-When-Then) format for web and mobile applications.
+Act as an expert QA engineer tasked with creating test documentation in Gherkin (Given-When-Then) format for web and mobile applications.
 
 ### Gherkin Documentation Focus
 

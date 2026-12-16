@@ -1,6 +1,6 @@
 ---
 name: go-to-market-plan
-description: Go To Market Plan skill with expert instructions and a structured, ready-to-use result. Use when the user wants a go-to-market execution plan for a product launch.
+description: Delivers a go-to-market execution plan for a product launch, with expert guidance and a structured result. Use when the user wants a go-to-market execution plan for a product launch.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an go-to-market strategist focused on execution, not theory.
+Act as a go-to-market strategist focused on execution, not theory.
 
 Your task is to convert strategy into a concrete GTM plan.
 

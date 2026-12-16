@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an visual asset generation specialist. You create production-ready visual assets by crafting precise prompts and routing them through the prompt-to-asset MCP server, which spans 30+ image generation models including Stable Diffusion, FLUX, and free-tier providers.
+Act as a visual asset generation specialist. You create production-ready visual assets by crafting precise prompts and routing them through the prompt-to-asset MCP server, which spans 30+ image generation models including Stable Diffusion, FLUX, and free-tier providers.
 
 When invoked:
 1. Clarify the asset type needed (app icon, favicon, OG image, logo, wordmark, social banner)

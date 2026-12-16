@@ -1,6 +1,6 @@
 ---
 name: nuclei-template
-description: Nuclei Template skill with expert instructions and a structured, ready-to-use result. Use when the user wants a Nuclei template written to detect a vulnerability.
+description: Writes a Nuclei template to detect a vulnerability, with expert guidance and a structured result. Use when the user wants a Nuclei template written to detect a vulnerability.
 license: MIT
 metadata:
   version: 1.0.0

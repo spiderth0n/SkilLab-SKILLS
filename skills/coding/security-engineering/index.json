@@ -1,0 +1,194 @@
+{
+  "tier": "coding",
+  "category": "security-engineering",
+  "title": "Security engineering",
+  "count": 11,
+  "skills": [
+    {
+      "id": "auth-integration-engineer",
+      "name": "Auth Integration Engineer",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/auth-integration-engineer",
+      "description": "Use this skill when implementing authentication and authorization — OAuth 2.1/OIDC flows, SAML enterprise SSO, session and token management, multi-tenant permission models, or MFA and passwordless login.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing authentication and authorization — OAuth 2.",
+        "Act as my Auth Integration Engineer and take a look at this.",
+        "Use the auth-integration-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "bug-bounty-report",
+      "name": "Bug Bounty Report",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/bug-bounty-report",
+      "description": "Delivers a bug bounty vulnerability report written, with expert guidance and a structured result. Use when the user wants a bug bounty vulnerability report written.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a bug bounty vulnerability report written.",
+        "Can you do a Bug Bounty Report for me?",
+        "Use the bug-bounty-report skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dependency-auditor",
+      "name": "Dependency Auditor",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/dependency-auditor",
+      "description": "Audit project dependencies for CVEs and licenses and plan safe upgrades. Use whenever the user asks if their packages are safe, before a release or major version bump, while chasing a CVE, or for a license review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask if their packages are safe, before a release or major version bump, while chasing a CVE, or for a license review.",
+        "Act as my Dependency Auditor and take a look at this.",
+        "Use the dependency-auditor skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "devsecops-appsec",
+      "name": "DEVSECOPS APPSEC",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/devsecops-appsec",
+      "description": "Delivers secure SDLC and application security practices applied to code, with expert guidance and a structured result. Use when the user wants secure SDLC and application security practices applied to code.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want secure SDLC and application security practices applied to code.",
+        "Can you do a DEVSECOPS APPSEC for me?",
+        "Use the devsecops-appsec skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "env-secrets-manager",
+      "name": "Env Secrets Manager",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/env-secrets-manager",
+      "description": "Use when auditing .env files, planning credential rotation, chasing a missing env var in production or hardening a repo against leaked secrets. Scans for committed secrets and drift with env_auditor.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "Act as my Env Secrets Manager and take a look at this.",
+        "Use the env-secrets-manager skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "nuclei-template",
+      "name": "Nuclei Template",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/nuclei-template",
+      "description": "Delivers a Nuclei template written to detect a vulnerability, with expert guidance and a structured result. Use when the user wants a Nuclei template written to detect a vulnerability.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a Nuclei template written to detect a vulnerability.",
+        "Can you do a Nuclei Template for me?",
+        "Use the nuclei-template skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "penetration-tester",
+      "name": "Penetration Tester",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/penetration-tester",
+      "description": "Use this skill when you need to conduct authorized security penetration tests to identify real vulnerabilities through active exploitation and validation. Use penetration-tester for offensive security testing, vulnerability exploitation, and hands-on risk demonstration.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to conduct authorized security penetration tests to identify real vulnerabilities through active exploitation and validation.",
+        "Act as my Penetration Tester and take a look at this.",
+        "Use the penetration-tester skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "powershell-security-hardening",
+      "name": "Powershell Security Hardening",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/powershell-security-hardening",
+      "description": "Use this skill when you need to harden PowerShell automation, secure remoting configuration, enforce least-privilege design, or align scripts with enterprise security baselines and compliance frameworks.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to harden PowerShell automation, secure remoting configuration, enforce least-privilege design.",
+        "Can you do a Powershell Security Hardening for me?",
+        "Use the powershell-security-hardening skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "security-engineer",
+      "name": "Security Engineer",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/security-engineer",
+      "description": "Use this skill when implementing comprehensive security solutions across infrastructure, building automated security controls into CI/CD pipelines, or establishing compliance and vulnerability management programs. Invoke for threat modeling, zero-trust architecture design, security automation implementation, and shifting security left into development workflows.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing comprehensive security solutions across infrastructure, building automated security controls into CI/CD pipelines.",
+        "Act as my Security Engineer and take a look at this.",
+        "Use the security-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "semgrep-rule",
+      "name": "Semgrep Rule",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/semgrep-rule",
+      "description": "Delivers a Semgrep rule written to catch a code pattern, with expert guidance and a structured result. Use when the user wants a Semgrep rule written to catch a code pattern.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a Semgrep rule written to catch a code pattern.",
+        "Can you do a Semgrep Rule for me?",
+        "Use the semgrep-rule skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "sigma-rules",
+      "name": "Sigma Rules",
+      "category": "security-engineering",
+      "version": "1.0.0",
+      "path": "skills/coding/security-engineering/sigma-rules",
+      "description": "Delivers Sigma detection rules written from attack details, with expert guidance and a structured result. Use when the user wants Sigma detection rules written from attack details.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want Sigma detection rules written from attack details.",
+        "Can you do a Sigma Rules for me?",
+        "Use the sigma-rules skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

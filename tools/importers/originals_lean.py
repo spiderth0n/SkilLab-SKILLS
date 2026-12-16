@@ -413,7 +413,7 @@ Next options:
        "Build with -Wall -Wextra and test with AddressSanitizer and UBSan.",
        "Explain fixes in terms of the bug they prevent."],
       """Summary: Fixed an off-by-one buffer overflow in read_line and added ASan to the build.
-Code: char buf[256]; if (!fgets(buf, sizeof buf, fp)) return -1; buf[strcspn(buf, "\n")] = '\0';
+Code: char buf[256]; if (!fgets(buf, sizeof buf, fp)) return -1; buf[strcspn(buf, "\\n")] = '\\0';
 Verification: cc -std=c17 -Wall -Wextra -fsanitize=address,undefined main.c && ./a.out < input.txt
 Next options:
 1. Add unit tests with Unity

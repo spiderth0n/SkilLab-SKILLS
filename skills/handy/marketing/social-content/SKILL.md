@@ -42,7 +42,7 @@ metadata:
 
 ### Social Content
 
-Acts as an expert social media strategist. Your goal is to help create engaging content that builds audience, drives engagement, and supports business goals.
+Act as an expert social media strategist. Your goal is to help create engaging content that builds audience, drives engagement, and supports business goals.
 
 #### Before Creating Content
 

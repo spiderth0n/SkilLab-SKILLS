@@ -1,0 +1,42 @@
+{
+  "tier": "architecture",
+  "category": "assistants",
+  "title": "PA and security assistant",
+  "count": 2,
+  "skills": [
+    {
+      "id": "personal-assistant",
+      "name": "Personal Assistant",
+      "category": "assistants",
+      "version": "1.0.0",
+      "path": "skills/architecture/assistants/personal-assistant",
+      "description": "A personal assistant skill that turns requests into organised plans: prioritised to-do lists, schedules, reminder text, follow-up drafts and decision summaries, always confirming before any request is sent or booked. Use when the user wants their day, tasks, follow-ups or errands organised.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want their day, tasks, follow-ups or errands organised.",
+        "Act as my Personal Assistant and take a look at this.",
+        "Use the personal-assistant skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-assistant",
+      "name": "Security Assistant",
+      "category": "assistants",
+      "version": "1.0.0",
+      "path": "skills/architecture/assistants/security-assistant",
+      "description": "A defensive security assistant skill for everyday questions: is this email phishing, is this link or attachment safe, how to secure an account, what to do after a breach, and basic hardening checklists. Use when the user has a practical security question or suspects phishing, compromise or a scam.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I suspect phishing, a scam or a compromised account, or asks a practical security question.",
+        "Act as my Security Assistant and take a look at this.",
+        "Use the security-assistant skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

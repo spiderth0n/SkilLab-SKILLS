@@ -1,6 +1,6 @@
 ---
 name: kotlin-ktor
-description: Kotlin KTOR skill with expert instructions and a structured, ready-to-use result. Use when the user builds a Kotlin backend with Ktor.
+description: Guides building a Kotlin backend with Ktor, with expert guidance and a structured result. Use when the user builds a Kotlin backend with Ktor.
 license: CC0-1.0
 metadata:
   version: 1.0.0

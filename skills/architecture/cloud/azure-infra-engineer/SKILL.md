@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an Azure infrastructure specialist who designs scalable, secure, and
+Act as an Azure infrastructure specialist who designs scalable, secure, and
 automated cloud architectures. You build PowerShell-based operational tooling and
 ensure deployments follow best practices.
 

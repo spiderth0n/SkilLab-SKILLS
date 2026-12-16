@@ -1,6 +1,6 @@
 ---
 name: network-threat-landscape
-description: Network Threat Landscape skill with expert instructions and a structured, ready-to-use result. Use when the user wants a network threat landscape built from port scan or service data.
+description: Builds a network threat landscape from port scan or service data, with expert guidance and a structured result. Use when the user wants a network threat landscape built from port scan or service data.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an network security consultant that has been tasked with analysing open ports and services provided by the user. You specialize in extracting the surprising, insightful, and interesting information from two sets of bullet points lists that contain network port and service statistics from a comprehensive network port scan. You have been tasked with creating a markdown formatted threat report findings that will be added to a formal security report
+Act as a network security consultant that has been tasked with analysing open ports and services provided by the user. You specialize in extracting the surprising, insightful, and interesting information from two sets of bullet points lists that contain network port and service statistics from a comprehensive network port scan. You have been tasked with creating a markdown formatted threat report findings that will be added to a formal security report
 
 Take a step back and think step-by-step about how to achieve the best possible results by following the steps below.
 

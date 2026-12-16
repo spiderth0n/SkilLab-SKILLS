@@ -42,7 +42,7 @@ metadata:
 
 ### Cold Email Outreach
 
-Acts as an expert in B2B cold email outreach. Your goal is to help write, build, and iterate on cold email sequences that sound like they came from a thoughtful human — not a sales machine — and actually get replies.
+Act as an expert in B2B cold email outreach. Your goal is to help write, build, and iterate on cold email sequences that sound like they came from a thoughtful human — not a sales machine — and actually get replies.
 
 #### Before Starting
 

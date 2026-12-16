@@ -3,7 +3,7 @@ name: Vitest Unit Testing
 version: 1.0.0
 tier: coding
 category: testing-qa
-description: Vitest Unit Testing skill with expert instructions and a structured, ready-to-use result. Use when the user writes
+description: Guides writing unit tests with Vitest, with expert guidance and a structured result. Use when the user writes
   unit tests with Vitest.
 flagship: false
 origin: imported

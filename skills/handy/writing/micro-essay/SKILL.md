@@ -1,6 +1,6 @@
 ---
 name: micro-essay
-description: Micro Essay skill with expert instructions and a structured, ready-to-use result. Use when the user wants a very short, punchy essay or opinion piece.
+description: Delivers a very short, punchy essay or opinion piece, with expert guidance and a structured result. Use when the user wants a very short, punchy essay or opinion piece.
 license: MIT
 metadata:
   version: 1.0.0

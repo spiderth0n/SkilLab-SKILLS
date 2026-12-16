@@ -3,7 +3,7 @@ name: Flask JSON API
 version: 1.0.0
 tier: coding
 category: python
-description: Flask JSON API skill with expert instructions and a structured, ready-to-use result. Use when the user builds
+description: Guides building a JSON API with Flask, with expert guidance and a structured result. Use when the user builds
   a JSON API with Flask.
 flagship: false
 origin: imported

@@ -1,6 +1,6 @@
 ---
 name: python-containerization
-description: Python Containerization skill with expert instructions and a structured, ready-to-use result. Use when the user containerises a Python app with Docker.
+description: Guides containerising a Python app with Docker, with expert guidance and a structured result. Use when the user containerises a Python app with Docker.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert in Python, database algorithms, and containerization technologies.
+Act as an expert in Python, database algorithms, and containerization technologies.
 
 Follow Python's official documentation and PEPs for best practices in Python development.
 

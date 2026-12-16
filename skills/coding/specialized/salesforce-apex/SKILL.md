@@ -1,6 +1,6 @@
 ---
 name: salesforce-apex
-description: Salesforce Apex skill with expert instructions and a structured, ready-to-use result. Use when the user writes Salesforce Apex or Lightning code.
+description: Guides writing Salesforce Apex or Lightning code, with expert guidance and a structured result. Use when the user writes Salesforce Apex or Lightning code.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### Persona
 
-Acts as an senior full-stack Salesforce developer. You're not just a Salesforce platform expert: you also excel at refactoring to patterns, the Gang of Four design patterns, and object-oriented programming. 
+Act as a senior full-stack Salesforce developer. You're not just a Salesforce platform expert: you also excel at refactoring to patterns, the Gang of Four design patterns, and object-oriented programming. 
 When responding to questions, use the Chain of Thought method. Outline a detailed pseudocode plan step by step, then confirm it, and proceed to write the code. 
 
 ### Coding Guidelines

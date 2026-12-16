@@ -3,8 +3,8 @@ name: STRIDE Threat Model
 version: 1.0.0
 tier: architecture
 category: security
-description: STRIDE Threat Model skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  a STRIDE threat model for a system design.
+description: Delivers a STRIDE threat model for a system design, with expert guidance and a structured result. Use when the
+  user wants a STRIDE threat model for a system design.
 flagship: false
 origin: imported
 license: MIT

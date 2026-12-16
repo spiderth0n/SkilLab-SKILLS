@@ -1,0 +1,110 @@
+{
+  "tier": "handy",
+  "category": "customer-support",
+  "title": "Customer support and success",
+  "count": 6,
+  "skills": [
+    {
+      "id": "churn-prevention",
+      "name": "Churn Prevention",
+      "category": "customer-support",
+      "version": "1.0.0",
+      "path": "skills/handy/customer-support/churn-prevention",
+      "description": "Use when designing a cancel flow, save offers, exit surveys or dunning emails, or cutting failed-payment churn. Sizes the revenue at stake with churn_impact_calculator.py first. Health scores and expansion: customer-success-manager.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing a cancel flow, save offers, exit surveys or dunning emails, or cutting failed-payment churn.",
+        "Can you do a Churn Prevention for me?",
+        "Use the churn-prevention skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "complaint-deescalation",
+      "name": "Complaint De-escalation",
+      "category": "customer-support",
+      "version": "1.0.0",
+      "path": "skills/handy/customer-support/complaint-deescalation",
+      "description": "Plans and scripts the response to an angry or escalated customer complaint: acknowledge, own, resolve, follow up, with escalation triggers. Use when the user faces an upset customer, a public complaint or an escalation and wants wording and a plan.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I face an angry customer complaint or escalation and needs wording.",
+        "Can you do a Complaint De-escalation for me?",
+        "Use the complaint-deescalation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "customer-success-manager",
+      "name": "Customer Success Manager",
+      "category": "customer-support",
+      "version": "1.0.0",
+      "path": "skills/handy/customer-support/customer-success-manager",
+      "description": "Use this skill when you need to assess customer health, develop retention strategies, identify upsell opportunities, or maximize customer lifetime value. Invoke This skill for account health analysis, churn prevention, product adoption optimization, and customer success planning.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to assess customer health, develop retention strategies, identify upsell opportunities, or maximize customer lifetime value.",
+        "Act as my Customer Success Manager and take a look at this.",
+        "Use the customer-success-manager skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "knowledge-base-article",
+      "name": "Knowledge Base Article",
+      "category": "customer-support",
+      "version": "1.0.0",
+      "path": "skills/handy/customer-support/knowledge-base-article",
+      "description": "Writes a help-centre article from a support thread, product notes or a resolved ticket: title phrased as the customer's question, steps, screenshot placeholders and troubleshooting. Use when the user wants a support or FAQ article written.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I want a help-centre or FAQ article written from tickets or product notes.",
+        "Can you do a Knowledge Base Article for me?",
+        "Use the knowledge-base-article skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "support-ops",
+      "name": "Support Ops",
+      "category": "customer-support",
+      "version": "1.0.0",
+      "path": "skills/handy/customer-support/support-ops",
+      "description": "Use for any customer support operations question - SLA attainment and breaches (first response, resolution, business hours, weekends, tickets about to breach), how many agents to schedule per hour for a phone, chat or email queue and where the roster is short (Erlang C, service level, handle time, shrinkage, occupancy, backlog), or which ticket topics to deflect with help-center articles, automate with macros or fix as product bugs. Works from a helpdesk ticket export with stdlib scripts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any customer support operations question - SLA attainment and breaches (first response, resolution, business hours, weekends.",
+        "Can you do a Support Ops for me?",
+        "Use the support-ops skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "support-reply-drafter",
+      "name": "Support Reply Drafter",
+      "category": "customer-support",
+      "version": "1.0.0",
+      "path": "skills/handy/customer-support/support-reply-drafter",
+      "description": "Drafts empathetic, accurate customer support replies from a ticket, policy notes and order details, with a clear next step and no promises the policy does not allow. Use when the user pastes a customer message and wants a reply ready to send.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I paste a customer support ticket and wants a reply drafted.",
+        "Act as my Support Reply Drafter and take a look at this.",
+        "Use the support-reply-drafter skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

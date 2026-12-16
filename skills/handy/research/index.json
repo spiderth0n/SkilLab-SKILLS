@@ -1,0 +1,467 @@
+{
+  "tier": "handy",
+  "category": "research",
+  "title": "Research",
+  "count": 27,
+  "skills": [
+    {
+      "id": "academic-paper",
+      "name": "Academic Paper",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/academic-paper",
+      "description": "Delivers research notes turned into a structured academic paper, with expert guidance and a structured result. Use when the user wants research notes turned into a structured academic paper.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want research notes turned into a structured academic paper.",
+        "Act as my Academic Paper and take a look at this.",
+        "Use the academic-paper skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "claim-analysis",
+      "name": "Claim Analysis",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/claim-analysis",
+      "description": "Delivers the truth claims in an argument or article rated with supporting and refuting evidence, with expert guidance and a structured result. Use when the user wants the truth claims in an argument or article rated with supporting and refuting evidence.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want the truth claims in an argument or article rated with supporting and refuting evidence.",
+        "Can you do a Claim Analysis for me?",
+        "Use the claim-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "clinical-research",
+      "name": "Clinical Research",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/clinical-research",
+      "description": "Use when designing a prospective clinical study: choosing primary and secondary endpoints, estimating sample size and power, or scoring feasibility before submission. Runs endpoint_selector.py, sample_size_estimator.py and phase_gate_scorer.py; outputs are estimates for a biostatistician to confirm.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing a prospective clinical study: choosing primary and secondary endpoints, estimating sample size and power.",
+        "Can you do a Clinical Research for me?",
+        "Use the clinical-research skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "compare-and-contrast",
+      "name": "Compare And Contrast",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/compare-and-contrast",
+      "description": "Delivers two or more items compared in a table of similarities and differences, with expert guidance and a structured result. Use when the user wants two or more items compared in a table of similarities and differences.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want two or more items compared in a table of similarities and differences.",
+        "Can you do a Compare And Contrast for me?",
+        "Use the compare-and-contrast skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "competitive-analyst",
+      "name": "Competitive Analyst",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/competitive-analyst",
+      "description": "Use when you need to analyze direct and indirect competitors, benchmark against market leaders, or develop strategies to strengthen competitive positioning and market advantage.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to analyze direct and indirect competitors, benchmark against market leaders.",
+        "Act as my Competitive Analyst and take a look at this.",
+        "Use the competitive-analyst skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "competitive-intel",
+      "name": "Competitive Intel",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/competitive-intel",
+      "description": "Use for competitor analysis, battlecards, win/loss review or positioning against alternatives. Builds a tracking system that feeds positioning, sales and roadmap.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with competitor analysis, battlecards, win/loss review or positioning against alternatives.",
+        "Can you do a Competitive Intel for me?",
+        "Use the competitive-intel skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "data-researcher",
+      "name": "Data Researcher",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/data-researcher",
+      "description": "Use this skill when you need to discover, collect, and validate data from multiple sources to fuel analysis and decision-making. Invoke This skill for identifying data sources, gathering raw datasets, performing quality checks, and preparing data for downstream analysis or modeling.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to discover, collect, and validate data from multiple sources to fuel analysis and decision-making.",
+        "Act as my Data Researcher and take a look at this.",
+        "Use the data-researcher skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "debate-analysis",
+      "name": "Debate Analysis",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/debate-analysis",
+      "description": "Delivers a debate transcript analysed for arguments, agreements and who argued better, with expert guidance and a structured result. Use when the user wants a debate transcript analysed for arguments, agreements and who argued better.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a debate transcript analysed for arguments, agreements and who argued better.",
+        "Can you do a Debate Analysis for me?",
+        "Use the debate-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "extract-insights",
+      "name": "Extract Insights",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/extract-insights",
+      "description": "Delivers the most powerful insights distilled from long content, with expert guidance and a structured result. Use when the user wants the most powerful insights distilled from long content.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want the most powerful insights distilled from long content.",
+        "Can you do a Extract Insights for me?",
+        "Use the extract-insights skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "extract-predictions",
+      "name": "Extract Predictions",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/extract-predictions",
+      "description": "Delivers the predictions in content listed with dates, confidence and how to verify them, with expert guidance and a structured result. Use when the user wants the predictions in content listed with dates, confidence and how to verify them.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want the predictions in content listed with dates, confidence and how to verify them.",
+        "Can you do a Extract Predictions for me?",
+        "Use the extract-predictions skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "extract-references",
+      "name": "Extract References",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/extract-references",
+      "description": "Delivers the books, papers, tools and other references mentioned in content listed, with expert guidance and a structured result. Use when the user wants the books, papers, tools and other references mentioned in content listed.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want the books, papers, tools and other references mentioned in content listed.",
+        "Can you do a Extract References for me?",
+        "Use the extract-references skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "extract-wisdom",
+      "name": "Extract Wisdom",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/extract-wisdom",
+      "description": "Delivers ideas, insights, quotes and recommendations pulled from a talk, podcast or article, with expert guidance and a structured result. Use when the user wants ideas, insights, quotes and recommendations pulled from a talk, podcast or article.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want ideas, insights, quotes and recommendations pulled from a talk, podcast or article.",
+        "Can you do a Extract Wisdom for me?",
+        "Use the extract-wisdom skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "falsifiability-check",
+      "name": "Falsifiability Check",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/falsifiability-check",
+      "description": "Delivers to know whether a claim or hypothesis can be tested and falsified, with expert guidance and a structured result. Use when the user wants to know whether a claim or hypothesis can be tested and falsified.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to know whether a claim or hypothesis can be tested and falsified.",
+        "Can you do a Falsifiability Check for me?",
+        "Use the falsifiability-check skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "grant-writing",
+      "name": "Grant Writing",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/grant-writing",
+      "description": "Use for any NIH funding question ('find grants for my research', 'which NIH institute'). Maps the idea to institutes, study sections and NOSIs via RePORTER, matches mechanisms with mechanism_matcher.py and writes a .docx strategy. NIH only.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any NIH funding question ('find grants for my research', 'which NIH institute').",
+        "Can you do a Grant Writing for me?",
+        "Use the grant-writing skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "knowledge-synthesizer",
+      "name": "Knowledge Synthesizer",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/knowledge-synthesizer",
+      "description": "Use when you need to mine recurring patterns from agent logs, session transcripts, and workflow history, then write grounded, evidence-cited findings that other agents or humans can act on.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to mine recurring patterns from agent logs, session transcripts, and workflow history, then write grounded.",
+        "Act as my Knowledge Synthesizer and take a look at this.",
+        "Use the knowledge-synthesizer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "literature-review",
+      "name": "Literature Review",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/literature-review",
+      "description": "Use when starting a literature review or a literature-based project. Plans the search (PICO, SPIDER) with framework_recommender.py, searches PubMed and OpenAlex with free_search.py and writes a .docx orientation guide. Single-paper lookups: query directly.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with starting a literature review or a literature-based project.",
+        "Can you do a Literature Review for me?",
+        "Use the literature-review skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "logical-fallacy-finder",
+      "name": "Logical Fallacy Finder",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/logical-fallacy-finder",
+      "description": "Delivers an argument checked for logical fallacies, with expert guidance and a structured result. Use when the user wants an argument checked for logical fallacies.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an argument checked for logical fallacies.",
+        "Act as my Logical Fallacy Finder and take a look at this.",
+        "Use the logical-fallacy-finder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "market-researcher",
+      "name": "Market Researcher",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/market-researcher",
+      "description": "Use this skill when you need to analyze markets, understand consumer behavior, assess competitive landscapes, and size opportunities to inform business strategy and market entry decisions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to analyze markets, understand consumer behavior, assess competitive landscapes.",
+        "Act as my Market Researcher and take a look at this.",
+        "Use the market-researcher skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "paper-analysis",
+      "name": "Paper Analysis",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/paper-analysis",
+      "description": "Delivers a scientific paper assessed for findings, methods quality and rigor, with expert guidance and a structured result. Use when the user wants a scientific paper assessed for findings, methods quality and rigor.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a scientific paper assessed for findings, methods quality and rigor.",
+        "Can you do a Paper Analysis for me?",
+        "Use the paper-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "paper-summary",
+      "name": "Paper Summary",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/paper-summary",
+      "description": "Delivers an academic paper summarized for a non-specialist, with expert guidance and a structured result. Use when the user wants an academic paper summarized for a non-specialist.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an academic paper summarized for a non-specialist.",
+        "Can you do a Paper Summary for me?",
+        "Use the paper-summary skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "research-analyst",
+      "name": "Research Analyst",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/research-analyst",
+      "description": "Use this skill when you need comprehensive research across multiple sources with synthesis of findings into actionable insights, trend identification, and detailed reporting.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need comprehensive research across multiple sources with synthesis of findings into actionable insights, trend identification.",
+        "Act as my Research Analyst and take a look at this.",
+        "Use the research-analyst skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "research-dossier",
+      "name": "Research Dossier",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/research-dossier",
+      "description": "Use for diligence or meeting prep on a specific company, person or organization ('prep me for a meeting with X', 'due diligence on Y'). Tests the user's stated hypothesis with balanced evidence (disconfirming_evidence_balance.py) and writes a .docx dossier.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with diligence or meeting prep on a specific company, person or organization ('prep me for a meeting with X', 'due diligence on Y').",
+        "Act as my Research Dossier and take a look at this.",
+        "Use the research-dossier skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "research-summarizer",
+      "name": "Research Summarizer",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/research-summarizer",
+      "description": "Use when summarizing a research paper, article or report, comparing several sources or extracting citations into a brief. Formats with format_summary.py and pulls citations with extract_citations.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with summarizing a research paper, article or report, comparing several sources or extracting citations into a brief.",
+        "Act as my Research Summarizer and take a look at this.",
+        "Use the research-summarizer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "scientific-literature-researcher",
+      "name": "Scientific Literature Researcher",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/scientific-literature-researcher",
+      "description": "Use when you need to search scientific literature and retrieve structured experimental data from published studies. Invoke This skill when the task requires evidence-grounded answers from full-text research papers, including methods, results, sample sizes, and quality scores.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to search scientific literature and retrieve structured experimental data from published studies.",
+        "Act as my Scientific Literature Researcher and take a look at this.",
+        "Use the scientific-literature-researcher skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "search-specialist",
+      "name": "Search Specialist",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/search-specialist",
+      "description": "Use when you need to find specific information across multiple sources using advanced search strategies, query optimization, and targeted information retrieval. Invoke This skill when the priority is locating precise, relevant results efficiently rather than analyzing or synthesizing content.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to find specific information across multiple sources using advanced search strategies, query optimization.",
+        "Act as my Search Specialist and take a look at this.",
+        "Use the search-specialist skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "source-credibility-check",
+      "name": "Source Credibility Check",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/source-credibility-check",
+      "description": "Assesses how trustworthy a source, article or claim is using lateral reading: author, outlet, evidence, date, conflicts of interest and corroboration. Use when the user asks whether a source or article can be trusted or cited.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I ask whether an article, website or source can be trusted.",
+        "Can you do a Source Credibility Check for me?",
+        "Use the source-credibility-check skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "trend-analyst",
+      "name": "Trend Analyst",
+      "category": "research",
+      "version": "1.0.0",
+      "path": "skills/handy/research/trend-analyst",
+      "description": "Use when analyzing emerging patterns, predicting industry shifts, or developing future scenarios to inform strategic planning and competitive positioning.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with analyzing emerging patterns, predicting industry shifts.",
+        "Act as my Trend Analyst and take a look at this.",
+        "Use the trend-analyst skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

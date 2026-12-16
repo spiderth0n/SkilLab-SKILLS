@@ -3,8 +3,8 @@ name: VSCODE Extension Development
 version: 1.0.0
 tier: coding
 category: developer-experience
-description: VSCODE Extension Development skill with expert instructions and a structured, ready-to-use result. Use when the
-  user builds a VS Code extension.
+description: Guides building a VS Code extension, with expert guidance and a structured result. Use when the user builds a
+  VS Code extension.
 flagship: false
 origin: imported
 license: CC0-1.0

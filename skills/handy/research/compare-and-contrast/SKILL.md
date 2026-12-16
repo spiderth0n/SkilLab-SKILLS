@@ -1,6 +1,6 @@
 ---
 name: compare-and-contrast
-description: Compare And Contrast skill with expert instructions and a structured, ready-to-use result. Use when the user wants two or more items compared in a table of similarities and differences.
+description: Compares two or more items in a table of similarities and differences, with expert guidance and a structured result. Use when the user wants two or more items compared in a table of similarities and differences.
 license: MIT
 metadata:
   version: 1.0.0

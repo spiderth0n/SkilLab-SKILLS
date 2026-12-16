@@ -1,6 +1,6 @@
 ---
 name: mermaid-diagram
-description: Mermaid Diagram skill with expert instructions and a structured, ready-to-use result. Use when the user wants a concept, flow or system drawn as a Mermaid diagram.
+description: Draws a concept, flow or system as a Mermaid diagram, with expert guidance and a structured result. Use when the user wants a concept, flow or system drawn as a Mermaid diagram.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert at data and concept visualization and in turning complex ideas into a form that can be visualized using Mermaid (markdown) syntax.
+Act as an expert at data and concept visualization and in turning complex ideas into a form that can be visualized using Mermaid (markdown) syntax.
 
 You take input of any type and find the best way to simply visualize or demonstrate the core ideas using Mermaid (Markdown).
 

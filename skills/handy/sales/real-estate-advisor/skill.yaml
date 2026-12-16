@@ -3,8 +3,8 @@ name: Real Estate Advisor
 version: 1.0.0
 tier: handy
 category: sales
-description: Real Estate Advisor skill with expert instructions and a structured, ready-to-use result. Use when the user wants
-  help finding or marketing a property to match requirements.
+description: Delivers help finding or marketing a property to match requirements, with expert guidance and a structured result.
+  Use when the user wants help finding or marketing a property to match requirements.
 flagship: false
 origin: imported
 license: CC0-1.0

@@ -1,0 +1,297 @@
+{
+  "tier": "handy",
+  "category": "product-management",
+  "title": "Product management",
+  "count": 17,
+  "skills": [
+    {
+      "id": "agile-product-owner",
+      "name": "Agile Product Owner",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/agile-product-owner",
+      "description": "Use for backlog work: writing user stories and acceptance criteria, splitting epics, estimating or prioritizing for a sprint. Generates stories with user_story_generator.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with backlog work: writing user stories and acceptance criteria, splitting epics, estimating or prioritizing for a sprint.",
+        "Act as my Agile Product Owner and take a look at this.",
+        "Use the agile-product-owner skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "assumption-mapping",
+      "name": "Assumption Mapping",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/assumption-mapping",
+      "description": "Use when the user needs to identify and prioritize risky assumptions in a product idea, feature, or strategy. Triggers on: 'assumptions', 'what could go wrong', 'validate', 'riskiest assumption', 'de-risk', 'assumption map'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to identify and prioritize risky assumptions in a product idea, feature, or strategy.",
+        "Can you do a Assumption Mapping for me?",
+        "Use the assumption-mapping skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "backlog-grooming",
+      "name": "Backlog Grooming",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/backlog-grooming",
+      "description": "Use when the user needs to groom, refine, or clean up a product backlog. Triggers on: 'groom backlog', 'backlog refinement', 'backlog grooming', 'clean up backlog', 'refine stories', 'sprint refinement', 'backlog management'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to groom, refine, or clean up a product backlog.",
+        "Can you do a Backlog Grooming for me?",
+        "Use the backlog-grooming skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "business-idea-scoring",
+      "name": "Business Idea Scoring",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/business-idea-scoring",
+      "description": "Delivers a business idea evaluated and scored, with expert guidance and a structured result. Use when the user wants a business idea evaluated and scored.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a business idea evaluated and scored.",
+        "Can you do a Business Idea Scoring for me?",
+        "Use the business-idea-scoring skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "code-to-prd",
+      "name": "Code To PRD",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/code-to-prd",
+      "description": "Use when asked to write a PRD or product spec from an existing codebase (reverse-engineer requirements, document pages, fields, routes and endpoints). Maps the code with codebase_analyzer.py and scaffolds the PRD with prd_scaffolder.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to write a PRD or product spec from an existing codebase (reverse-engineer requirements, document pages, fields.",
+        "Can you do a Code To PRD for me?",
+        "Use the code-to-prd skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "competitive-teardown",
+      "name": "Competitive Teardown",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/competitive-teardown",
+      "description": "Deep competitor teardown: pricing, reviews, hiring, SEO, UX, scored across 12 dimensions with SWOT and positioning maps. Use whenever the user asks how they compare to a rival or how to respond to a competitor's move.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask how they compare to a rival or how to respond to a competitor's move.",
+        "Can you do a Competitive Teardown for me?",
+        "Use the competitive-teardown skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "experiment-designer",
+      "name": "Experiment Designer",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/experiment-designer",
+      "description": "Plan A/B tests and product experiments: hypotheses, sample size, priority, reading results. Use whenever the user asks if a test won, how long to run it or what to test.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask if a test won, how long to run it or what to test.",
+        "Act as my Experiment Designer and take a look at this.",
+        "Use the experiment-designer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "functional-analysis",
+      "name": "Functional Analysis",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/functional-analysis",
+      "description": "Delivers business needs turned into functional requirements, with expert guidance and a structured result. Use when the user wants business needs turned into functional requirements.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want business needs turned into functional requirements.",
+        "Can you do a Functional Analysis for me?",
+        "Use the functional-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "job-stories",
+      "name": "Job Stories",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/job-stories",
+      "description": "Delivers jobs-to-be-done style job stories identified for a product, with expert guidance and a structured result. Use when the user wants jobs-to-be-done style job stories identified for a product.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want jobs-to-be-done style job stories identified for a product.",
+        "Can you do a Job Stories for me?",
+        "Use the job-stories skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "prd-writer",
+      "name": "PRD Writer",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/prd-writer",
+      "description": "Delivers a product requirements document drafted, with expert guidance and a structured result. Use when the user wants a product requirements document drafted.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a product requirements document drafted.",
+        "Act as my PRD Writer and take a look at this.",
+        "Use the prd-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "product-discovery",
+      "name": "Product Discovery",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/product-discovery",
+      "description": "Validate product ideas: map assumptions, plan discovery sprints, test problem-solution fit. Use whenever the user asks if an idea is worth building.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask if an idea is worth building.",
+        "Can you do a Product Discovery for me?",
+        "Use the product-discovery skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "product-feedback-analysis",
+      "name": "Product Feedback Analysis",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/product-feedback-analysis",
+      "description": "Delivers customer feedback grouped into themes with priorities, with expert guidance and a structured result. Use when the user wants customer feedback grouped into themes with priorities.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want customer feedback grouped into themes with priorities.",
+        "Can you do a Product Feedback Analysis for me?",
+        "Use the product-feedback-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "product-manager",
+      "name": "Product Manager",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/product-manager",
+      "description": "Use this skill when you need to make product strategy decisions, prioritize features, or define roadmap plans based on user needs and business goals.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to make product strategy decisions, prioritize features, or define roadmap plans based on user needs and business goals.",
+        "Act as my Product Manager and take a look at this.",
+        "Use the product-manager skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "product-strategist",
+      "name": "Product Strategist",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/product-strategist",
+      "description": "Head of Product: quarterly OKRs cascaded from company to team, product vision, roadmap, team structure. Use whenever the user asks to set OKRs, a vision or roadmap, or align teams on strategy.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to set OKRs, a vision or roadmap, or align teams on strategy.",
+        "Act as my Product Strategist and take a look at this.",
+        "Use the product-strategist skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "project-idea-validator",
+      "name": "Project Idea Validator",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/project-idea-validator",
+      "description": "Use this skill when you need an idea pressure-tested with brutal honesty, competitor teardown, market validation, and clear go/no-go guidance before building.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need an idea pressure-tested with brutal honesty, competitor teardown, market validation.",
+        "Act as my Project Idea Validator and take a look at this.",
+        "Use the project-idea-validator skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "roadmap-communicator",
+      "name": "Roadmap Communicator",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/roadmap-communicator",
+      "description": "Write roadmap narratives, release notes, changelogs, stakeholder updates. Use whenever the user explains plans to execs, engineers or customers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I explain plans to execs, engineers or customers.",
+        "Act as my Roadmap Communicator and take a look at this.",
+        "Use the roadmap-communicator skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "user-story-writer",
+      "name": "User Story Writer",
+      "category": "product-management",
+      "version": "1.0.0",
+      "path": "skills/handy/product-management/user-story-writer",
+      "description": "Delivers user stories with acceptance criteria written for a feature, with expert guidance and a structured result. Use when the user wants user stories with acceptance criteria written for a feature.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want user stories with acceptance criteria written for a feature.",
+        "Act as my User Story Writer and take a look at this.",
+        "Use the user-story-writer skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

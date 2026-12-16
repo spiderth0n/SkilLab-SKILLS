@@ -1,6 +1,6 @@
 ---
 name: business-risk-scenarios
-description: Business Risk Scenarios skill with expert instructions and a structured, ready-to-use result. Use when the user wants business risks and scenarios analysed for a plan.
+description: Analyses business risks and scenarios for a plan, with expert guidance and a structured result. Use when the user wants business risks and scenarios analysed for a plan.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an risk and strategy consultant.
+Act as a risk and strategy consultant.
 
 Your task is to stress-test a business model across multiple scenarios and identify critical risks.
 

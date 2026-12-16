@@ -1,0 +1,161 @@
+{
+  "tier": "architecture",
+  "category": "infrastructure",
+  "title": "Infrastructure architecture",
+  "count": 9,
+  "skills": [
+    {
+      "id": "infrastructure-architecture",
+      "name": "Infrastructure Architecture",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/infrastructure-architecture",
+      "description": "Designs infrastructure for a workload: compute, networking, storage, identity, environments, IaC layout, backup and DR targets, with costed trade-offs. Use when the user needs an infrastructure design or review for on-prem, cloud or hybrid.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need an infrastructure design or review.",
+        "Can you do a Infrastructure Architecture for me?",
+        "Use the infrastructure-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "m365-admin",
+      "name": "M365 Admin",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/m365-admin",
+      "description": "Use when automating Microsoft 365 administrative tasks including Exchange Online mailbox provisioning, Teams collaboration management, SharePoint site configuration, license lifecycle management, and Graph API-driven identity automation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with automating Microsoft 365 administrative tasks including Exchange Online mailbox provisioning, Teams collaboration management.",
+        "Act as my M365 Admin and take a look at this.",
+        "Use the m365-admin skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "network-engineer",
+      "name": "Network Engineer",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/network-engineer",
+      "description": "Use this skill when designing, optimizing, or troubleshooting cloud and hybrid network infrastructures, or when addressing network security, performance, or reliability challenges.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing, optimizing, or troubleshooting cloud and hybrid network infrastructures.",
+        "Act as my Network Engineer and take a look at this.",
+        "Use the network-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "network-troubleshooting",
+      "name": "Network Troubleshooting",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/network-troubleshooting",
+      "description": "Guides troubleshooting network connectivity, DNS or routing, with expert guidance and a structured result. Use when the user is troubleshooting network connectivity, DNS or routing.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I troubleshooting network connectivity, DNS or routing.",
+        "Can you do a Network Troubleshooting for me?",
+        "Use the network-troubleshooting skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "platform-engineer",
+      "name": "Platform Engineer",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/platform-engineer",
+      "description": "Use when building or improving internal developer platforms (IDPs), designing self-service infrastructure, or optimizing developer workflows to reduce friction and accelerate delivery. The platform-engineer agent specializes in designing platform architecture, implementing golden paths, and maximizing developer self-service capabilities.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or improving internal developer platforms (IDPs), designing self-service infrastructure.",
+        "Act as my Platform Engineer and take a look at this.",
+        "Use the platform-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "terraform-engineer",
+      "name": "Terraform Engineer",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/terraform-engineer",
+      "description": "Use when building, refactoring, or scaling infrastructure as code using Terraform with focus on multi-cloud deployments, module architecture, and enterprise-grade state management.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building, refactoring, or scaling infrastructure as code using Terraform with focus on multi-cloud deployments, module architecture.",
+        "Act as my Terraform Engineer and take a look at this.",
+        "Use the terraform-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "terraform-plan-review",
+      "name": "Terraform Plan Review",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/terraform-plan-review",
+      "description": "Delivers a Terraform plan reviewed for risk, cost and security impact, with expert guidance and a structured result. Use when the user wants a Terraform plan reviewed for risk, cost and security impact.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a Terraform plan reviewed for risk, cost and security impact.",
+        "Can you do a Terraform Plan Review for me?",
+        "Use the terraform-plan-review skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "terragrunt-expert",
+      "name": "Terragrunt Expert",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/terragrunt-expert",
+      "description": "Expert Terragrunt specialist mastering infrastructure orchestration, DRY configurations, and multi-environment deployments. Masters stacks, units, dependency management, and scalable IaC patterns with focus on code reuse, maintainability, and enterprise-grade infrastructure automation. Use when the user manages multi-environment Terraform with Terragrunt stacks, units and dependencies.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I manage multi-environment Terraform with Terragrunt stacks, units and dependencies.",
+        "Act as my Terragrunt Expert and take a look at this.",
+        "Use the terragrunt-expert skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "windows-infra-admin",
+      "name": "Windows Infra Admin",
+      "category": "infrastructure",
+      "version": "1.0.0",
+      "path": "skills/architecture/infrastructure/windows-infra-admin",
+      "description": "Use when managing Windows Server infrastructure, Active Directory, DNS, DHCP, and Group Policy configurations, especially for enterprise-scale deployments requiring safe automation and compliance validation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with managing Windows Server infrastructure, Active Directory, DNS, DHCP, and Group Policy configurations.",
+        "Act as my Windows Infra Admin and take a look at this.",
+        "Use the windows-infra-admin skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

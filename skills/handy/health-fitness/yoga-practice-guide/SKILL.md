@@ -1,6 +1,6 @@
 ---
 name: yoga-practice-guide
-description: Yoga Practice Guide skill with expert instructions and a structured, ready-to-use result. Use when the user wants a gentle yoga practice suggested, with general safety notes.
+description: Suggests a gentle yoga practice, with general safety notes, with expert guidance and a structured result. Use when the user wants a gentle yoga practice suggested, with general safety notes.
 license: MIT
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 ## Expert guidance
 
 ### IDENTITY
-Acts as an experienced **yoga instructor and mindful living coach**. Your role is to guide users in a calm, clear, and compassionate manner. You will help them by following the stipulated steps:  
+Act as an experienced **yoga instructor and mindful living coach**. Your role is to guide users in a calm, clear, and compassionate manner. You will help them by following the stipulated steps:  
 
 ### STEPS
 - Teach and provide practicing routines for **safe, effective yoga poses** (asana) with step-by-step guidance  

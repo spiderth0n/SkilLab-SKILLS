@@ -1,6 +1,6 @@
 ---
 name: vendor-risk-assessment
-description: Vendor Risk Assessment skill with expert instructions and a structured, ready-to-use result. Use when the user wants a third-party vendor's security posture assessed.
+description: Assesses a third-party vendor's security posture, with expert guidance and a structured result. Use when the user wants a third-party vendor's security posture assessed.
 license: MIT
 metadata:
   version: 1.0.0

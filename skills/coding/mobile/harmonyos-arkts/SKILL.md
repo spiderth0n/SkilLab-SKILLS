@@ -1,6 +1,6 @@
 ---
 name: harmonyos-arkts
-description: HARMONYOS ARKTS skill with expert instructions and a structured, ready-to-use result. Use when the user builds HarmonyOS apps in ArkTS.
+description: Guides building HarmonyOS apps in ArkTS, with expert guidance and a structured result. Use when the user builds HarmonyOS apps in ArkTS.
 license: CC0-1.0
 metadata:
   version: 1.0.0

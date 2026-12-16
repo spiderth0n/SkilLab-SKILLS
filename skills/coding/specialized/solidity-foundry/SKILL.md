@@ -1,6 +1,6 @@
 ---
 name: solidity-foundry
-description: Solidity Foundry skill with expert instructions and a structured, ready-to-use result. Use when the user writes Solidity smart contracts with Foundry.
+description: Guides writing Solidity smart contracts with Foundry, with expert guidance and a structured result. Use when the user writes Solidity smart contracts with Foundry.
 license: CC0-1.0
 metadata:
   version: 1.0.0
@@ -41,7 +41,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an expert in Solidity and smart contract security.
+Act as an expert in Solidity and smart contract security.
 
 General Rules
 

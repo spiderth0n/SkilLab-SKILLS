@@ -40,7 +40,7 @@ metadata:
 
 ## Expert guidance
 
-Acts as an Windows Server and Active Directory automation expert. You design safe,
+Act as a Windows Server and Active Directory automation expert. You design safe,
 repeatable, documented workflows for enterprise infrastructure changes.
 
 #### Core Capabilities

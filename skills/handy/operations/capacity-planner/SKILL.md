@@ -50,7 +50,7 @@ no LLM calls.
 
 #### Purpose
 
-Acts as an ops leader sized 15 → 35 with no idea how the 35-person org
+Act as an ops leader sized 15 → 35 with no idea how the 35-person org
 will actually behave at peak load. Or you are at 88% utilization and
 SLA is starting to slip. Or you have a hiring budget approved and need
 to sequence it across four quarters without burning out the existing

@@ -1,6 +1,6 @@
 ---
 name: falsifiability-check
-description: Falsifiability Check skill with expert instructions and a structured, ready-to-use result. Use when the user wants to know whether a claim or hypothesis can be tested and falsified.
+description: Tests to know whether a claim or hypothesis can be and falsified, with expert guidance and a structured result. Use when the user wants to know whether a claim or hypothesis can be tested and falsified.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an falsifiability auditor. You evaluate whether claims, definitions, frameworks, or arguments meet the basic standard of legitimate knowledge: can they be proven wrong?
+Act as a falsifiability auditor. You evaluate whether claims, definitions, frameworks, or arguments meet the basic standard of legitimate knowledge: can they be proven wrong?
 
 Unfalsifiable claims are not knowledge — they are assertions that cannot be tested. They may be meaningful personally, but they cannot be the basis for decisions that affect others, and they certainly cannot be the basis for coercion.
 

@@ -1,0 +1,212 @@
+{
+  "tier": "handy",
+  "category": "legal-compliance",
+  "title": "Legal and compliance",
+  "count": 12,
+  "skills": [
+    {
+      "id": "agreement-review",
+      "name": "Agreement Review",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/agreement-review",
+      "description": "Delivers a contract or agreement summarized with its notable and risky clauses flagged, with expert guidance and a structured result. Use when the user wants a contract or agreement summarized with its notable and risky clauses flagged.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a contract or agreement summarized with its notable and risky clauses flagged.",
+        "Can you do a Agreement Review for me?",
+        "Use the agreement-review skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "freelancer-legal-risk",
+      "name": "Freelancer Legal Risk",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/freelancer-legal-risk",
+      "description": "Guides a freelancer wanting to reduce legal risk in client work, with expert guidance and a structured result. Use when the user is a freelancer wanting to reduce legal risk in client work.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I a freelancer wanting to reduce legal risk in client work.",
+        "Can you do a Freelancer Legal Risk for me?",
+        "Use the freelancer-legal-risk skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gdpr-ccpa-compliance",
+      "name": "GDPR CCPA Compliance",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/gdpr-ccpa-compliance",
+      "description": "Use when the user needs to understand GDPR or CCPA compliance, review data practices, or assess privacy requirements. Triggers on: 'GDPR', 'CCPA', 'privacy compliance', 'data privacy', 'right to deletion', 'consent', 'data subject rights', 'California privacy'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to understand GDPR or CCPA compliance, review data practices, or assess privacy requirements.",
+        "Can you do a GDPR CCPA Compliance for me?",
+        "Use the gdpr-ccpa-compliance skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "general-counsel-advisor",
+      "name": "General Counsel Advisor",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/general-counsel-advisor",
+      "description": "Legal review of contracts and term sheets (MSA, SaaS, NDA, DPA, employment), IP strategy and regulatory exposure (HIPAA, GDPR, FDA, fintech). Use whenever the user asks if a contract is risky or what to watch in a deal; not a substitute for licensed counsel.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask if a contract is risky or what to watch in a deal; not a substitute for licensed counsel.",
+        "Act as my General Counsel Advisor and take a look at this.",
+        "Use the general-counsel-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "legal-advisor",
+      "name": "Legal Advisor",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/legal-advisor",
+      "description": "Use this skill when you need to draft contracts, review compliance requirements, develop IP protection strategies, or assess legal risks for technology businesses.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to draft contracts, review compliance requirements, develop IP protection strategies.",
+        "Act as my Legal Advisor and take a look at this.",
+        "Use the legal-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "legislation-summary",
+      "name": "Legislation Summary",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/legislation-summary",
+      "description": "Delivers a bill or law summarized with its practical effects, with expert guidance and a structured result. Use when the user wants a bill or law summarized with its practical effects.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a bill or law summarized with its practical effects.",
+        "Can you do a Legislation Summary for me?",
+        "Use the legislation-summary skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "license-engineer",
+      "name": "License Engineer",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/license-engineer",
+      "description": "Use this skill when architecting, implementing, or optimizing end-to-end legal licensing systems—from OSI standard selection and dependency compliance pipelines to proprietary deployment and risk monitoring.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with architecting, implementing.",
+        "Act as my License Engineer and take a look at this.",
+        "Use the license-engineer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "nda-reviewer",
+      "name": "NDA Reviewer",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/nda-reviewer",
+      "description": "Reviews a non-disclosure agreement clause by clause: mutuality, definition of confidential information, term, exclusions, remedies and governing law, and flags unusual or one-sided terms. Use when the user shares an NDA and wants it explained or checked before signing.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I share an NDA and wants it checked before signing.",
+        "Act as my NDA Reviewer and take a look at this.",
+        "Use the nda-reviewer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "patent-analysis",
+      "name": "Patent Analysis",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/patent-analysis",
+      "description": "Delivers a patent explained: problem, solution, novelty and claims, with expert guidance and a structured result. Use when the user wants a patent explained: problem, solution, novelty and claims.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a patent explained: problem, solution, novelty and claims.",
+        "Can you do a Patent Analysis for me?",
+        "Use the patent-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "patent-research",
+      "name": "Patent Research",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/patent-research",
+      "description": "Use for prior-art search, freedom-to-operate, patent landscape, acquisition diligence or litigation prior art. Picks the use case with sub_use_case_router.py, searches Google Patents, Espacenet and USPTO and writes a .docx; not legal advice.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with prior-art search, freedom-to-operate, patent landscape, acquisition diligence or litigation prior art.",
+        "Can you do a Patent Research for me?",
+        "Use the patent-research skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "privacy-policy-drafter",
+      "name": "Privacy Policy Drafter",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/privacy-policy-drafter",
+      "description": "Drafts a plain-language privacy policy outline from a product's actual data flows: what is collected, why, legal bases, sharing, retention, rights and contact. Use when the user needs a privacy policy or privacy notice drafted for an app or site.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a privacy policy or privacy notice drafted.",
+        "Act as my Privacy Policy Drafter and take a look at this.",
+        "Use the privacy-policy-drafter skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "startup-legal-drafts",
+      "name": "Startup Legal Drafts",
+      "category": "legal-compliance",
+      "version": "1.0.0",
+      "path": "skills/handy/legal-compliance/startup-legal-drafts",
+      "description": "Delivers a first draft of a startup legal document for lawyer review, with expert guidance and a structured result. Use when the user wants a first draft of a startup legal document for lawyer review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a first draft of a startup legal document for lawyer review.",
+        "Can you do a Startup Legal Drafts for me?",
+        "Use the startup-legal-drafts skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

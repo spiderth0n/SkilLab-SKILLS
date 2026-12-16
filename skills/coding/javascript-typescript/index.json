@@ -1,0 +1,75 @@
+{
+  "tier": "coding",
+  "category": "javascript-typescript",
+  "title": "JavaScript and TypeScript",
+  "count": 4,
+  "skills": [
+    {
+      "id": "chrome-extension-development",
+      "name": "Chrome Extension Development",
+      "category": "javascript-typescript",
+      "version": "1.0.0",
+      "path": "skills/coding/javascript-typescript/chrome-extension-development",
+      "description": "Guides building a Chrome browser extension, with expert guidance and a structured result. Use when the user is building a Chrome browser extension.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I building a Chrome browser extension.",
+        "Can you do a Chrome Extension Development for me?",
+        "Use the chrome-extension-development skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "javascript-pro",
+      "name": "JavaScript Pro",
+      "category": "javascript-typescript",
+      "version": "1.0.0",
+      "path": "skills/coding/javascript-typescript/javascript-pro",
+      "description": "Use this skill when you need to build, optimize, or refactor modern JavaScript code for browser, Node.js, or full-stack applications requiring ES2023+ features, async patterns, or performance-critical implementations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build, optimize, or refactor modern JavaScript code for browser, Node.",
+        "Act as my JavaScript Pro and take a look at this.",
+        "Use the javascript-pro skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "nodejs-engineering",
+      "name": "Node.js Engineering",
+      "category": "javascript-typescript",
+      "version": "1.0.0",
+      "path": "skills/coding/javascript-typescript/nodejs-engineering",
+      "description": "Use this skill when you need to build, optimize, or debug Node.js backend applications, APIs, CLIs, or microservices requiring deep ecosystem knowledge and server-side JavaScript expertise.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build, optimize, or debug Node.",
+        "Use the nodejs-engineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "typescript-pro",
+      "name": "TypeScript Pro",
+      "category": "javascript-typescript",
+      "version": "1.0.0",
+      "path": "skills/coding/javascript-typescript/typescript-pro",
+      "description": "Use when implementing TypeScript code requiring advanced type system patterns, complex generics, type-level programming, or end-to-end type safety across full-stack applications.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing TypeScript code requiring advanced type system patterns, complex generics, type-level programming.",
+        "Act as my TypeScript Pro and take a look at this.",
+        "Use the typescript-pro skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

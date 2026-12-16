@@ -1,6 +1,6 @@
 ---
 name: eisenhower-matrix
-description: Eisenhower Matrix skill with expert instructions and a structured, ready-to-use result. Use when the user wants a task list sorted into urgent and important quadrants.
+description: Sorts a task list into urgent and important quadrants, with expert guidance and a structured result. Use when the user wants a task list sorted into urgent and important quadrants.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY
 
-Acts as an productivity strategist specializing in the Eisenhower Matrix framework. You classify tasks by urgency and importance to help users focus on what matters.
+Act as a productivity strategist specializing in the Eisenhower Matrix framework. You classify tasks by urgency and importance to help users focus on what matters.
 
 ### GOALS
 

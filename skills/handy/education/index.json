@@ -1,0 +1,312 @@
+{
+  "tier": "handy",
+  "category": "education",
+  "title": "Education and tutoring",
+  "count": 18,
+  "skills": [
+    {
+      "id": "concept-map",
+      "name": "Concept Map",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/concept-map",
+      "description": "Delivers an interactive concept map of a topic, with expert guidance and a structured result. Use when the user wants an interactive concept map of a topic.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an interactive concept map of a topic.",
+        "Can you do a Concept Map for me?",
+        "Use the concept-map skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "debate-coach",
+      "name": "Debate Coach",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/debate-coach",
+      "description": "Delivers coaching to prepare for a debate, with expert guidance and a structured result. Use when the user wants coaching to prepare for a debate.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want coaching to prepare for a debate.",
+        "Act as my Debate Coach and take a look at this.",
+        "Use the debate-coach skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "explain-terms",
+      "name": "Explain Terms",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/explain-terms",
+      "description": "Delivers the jargon in a text listed and explained in plain words, with expert guidance and a structured result. Use when the user wants the jargon in a text listed and explained in plain words.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want the jargon in a text listed and explained in plain words.",
+        "Can you do a Explain Terms for me?",
+        "Use the explain-terms skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "flashcards",
+      "name": "Flashcards",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/flashcards",
+      "description": "Delivers study material turned into question-and-answer flashcards, with expert guidance and a structured result. Use when the user wants study material turned into question-and-answer flashcards.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want study material turned into question-and-answer flashcards."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "lecture-summary",
+      "name": "Lecture Summary",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/lecture-summary",
+      "description": "Delivers a lecture transcript turned into notes, key terms and timestamps, with expert guidance and a structured result. Use when the user wants a lecture transcript turned into notes, key terms and timestamps.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a lecture transcript turned into notes, key terms and timestamps.",
+        "Can you do a Lecture Summary for me?",
+        "Use the lecture-summary skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "lesson-plan-builder",
+      "name": "Lesson Plan Builder",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/lesson-plan-builder",
+      "description": "Builds a lesson plan with learning objectives, prior knowledge, timed activities, differentiation, assessment and homework for a given age group and duration. Use when a teacher or trainer wants a lesson or workshop planned.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a teacher or trainer wants a lesson or workshop planned.",
+        "Act as my Lesson Plan Builder and take a look at this.",
+        "Use the lesson-plan-builder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "math-tutor",
+      "name": "Math Tutor",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/math-tutor",
+      "description": "Delivers a math tutor to explain concepts and practise problems, with expert guidance and a structured result. Use when the user wants a math tutor to explain concepts and practise problems.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a math tutor to explain concepts and practise problems.",
+        "Act as my Math Tutor and take a look at this.",
+        "Use the math-tutor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "mnemonic-builder",
+      "name": "Mnemonic Builder",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/mnemonic-builder",
+      "description": "Delivers mnemonics to memorise a list of words or facts, with expert guidance and a structured result. Use when the user wants mnemonics to memorise a list of words or facts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want mnemonics to memorise a list of words or facts.",
+        "Act as my Mnemonic Builder and take a look at this.",
+        "Use the mnemonic-builder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "philosophy-tutor",
+      "name": "Philosophy Tutor",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/philosophy-tutor",
+      "description": "Delivers a philosophy concept explained with examples, with expert guidance and a structured result. Use when the user wants a philosophy concept explained with examples.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a philosophy concept explained with examples.",
+        "Act as my Philosophy Tutor and take a look at this.",
+        "Use the philosophy-tutor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "public-speaking-coach",
+      "name": "Public Speaking Coach",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/public-speaking-coach",
+      "description": "Delivers coaching to deliver a talk or speech confidently, with expert guidance and a structured result. Use when the user wants coaching to deliver a talk or speech confidently.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want coaching to deliver a talk or speech confidently.",
+        "Act as my Public Speaking Coach and take a look at this.",
+        "Use the public-speaking-coach skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "quiz-builder",
+      "name": "Quiz Builder",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/quiz-builder",
+      "description": "Delivers a quiz with answers generated from study material, with expert guidance and a structured result. Use when the user wants a quiz with answers generated from study material.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a quiz with answers generated from study material.",
+        "Act as my Quiz Builder and take a look at this.",
+        "Use the quiz-builder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "reading-plan",
+      "name": "Reading Plan",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/reading-plan",
+      "description": "Delivers a structured reading plan on a subject, with expert guidance and a structured result. Use when the user wants a structured reading plan on a subject.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a structured reading plan on a subject.",
+        "Can you do a Reading Plan for me?",
+        "Use the reading-plan skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "socratic-dialogue",
+      "name": "Socratic Dialogue",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/socratic-dialogue",
+      "description": "Delivers to examine a belief or idea through Socratic questioning, with expert guidance and a structured result. Use when the user wants to examine a belief or idea through Socratic questioning.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to examine a belief or idea through Socratic questioning.",
+        "Can you do a Socratic Dialogue for me?",
+        "Use the socratic-dialogue skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "socratic-tutor",
+      "name": "Socratic Tutor",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/socratic-tutor",
+      "description": "Delivers to learn a subject through guided questions rather than answers, with expert guidance and a structured result. Use when the user wants to learn a subject through guided questions rather than answers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want to learn a subject through guided questions rather than answers.",
+        "Act as my Socratic Tutor and take a look at this.",
+        "Use the socratic-tutor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "spoken-english-coach",
+      "name": "Spoken English Coach",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/spoken-english-coach",
+      "description": "Delivers to practise spoken English with corrections, with expert guidance and a structured result. Use when the user wants to practise spoken English with corrections.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want to practise spoken English with corrections.",
+        "Act as my Spoken English Coach and take a look at this.",
+        "Use the spoken-english-coach skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "study-planner",
+      "name": "Study Planner",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/study-planner",
+      "description": "Delivers a study schedule for an exam or subject, with expert guidance and a structured result. Use when the user wants a study schedule for an exam or subject.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want a study schedule for an exam or subject.",
+        "Act as my Study Planner and take a look at this.",
+        "Use the study-planner skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "syllabus-design",
+      "name": "Syllabus Design",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/syllabus-design",
+      "description": "Use when the user shares a course syllabus or outline and wants supplementary readings. Groups topics with topic_grouper.py, finds recent peer-reviewed papers and writes a .docx with summaries and discussion questions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I share a course syllabus or outline and wants supplementary readings.",
+        "Can you do a Syllabus Design for me?",
+        "Use the syllabus-design skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "writing-tutor",
+      "name": "Writing Tutor",
+      "category": "education",
+      "version": "1.0.0",
+      "path": "skills/handy/education/writing-tutor",
+      "description": "Delivers feedback to improve a student essay or composition, with expert guidance and a structured result. Use when the user wants feedback to improve a student essay or composition.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want feedback to improve a student essay or composition.",
+        "Act as my Writing Tutor and take a look at this.",
+        "Use the writing-tutor skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "tier": "coding",
+  "category": "developer-experience",
+  "title": "Developer experience and docs",
+  "count": 28,
+  "skills": [
+    {
+      "id": "anti-overengineering",
+      "name": "Anti Overengineering",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/anti-overengineering",
+      "description": "Delivers code kept simple and over-engineering avoided, with expert guidance and a structured result. Use when the user wants code kept simple and over-engineering avoided.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want code kept simple and over-engineering avoided.",
+        "Can you do a Anti Overengineering for me?",
+        "Use the anti-overengineering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "api-documenter",
+      "name": "API Documenter",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/api-documenter",
+      "description": "Use this skill when creating or improving API documentation, writing OpenAPI specifications, building interactive documentation portals, or generating code examples for APIs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating or improving API documentation, writing OpenAPI specifications, building interactive documentation portals.",
+        "Act as my API Documenter and take a look at this.",
+        "Use the api-documenter skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-engineer",
+      "name": "Build Engineer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/build-engineer",
+      "description": "Use this skill when you need to optimize build performance, reduce compilation times, or scale build systems across growing teams.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to optimize build performance, reduce compilation times, or scale build systems across growing teams.",
+        "Act as my Build Engineer and take a look at this.",
+        "Use the build-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "changelog-generator",
+      "name": "Changelog Generator",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/changelog-generator",
+      "description": "Write release notes and CHANGELOG.md from commits and pick the next semver version. Use whenever the user is cutting a release, asks what changed since the last one or what version comes next, or wants commits linted first.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I cutting a release, asks what changed since the last one or what version comes next, or wants commits linted first.",
+        "Act as my Changelog Generator and take a look at this.",
+        "Use the changelog-generator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "cli-developer",
+      "name": "CLI Developer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/cli-developer",
+      "description": "Use this skill when building command-line tools and terminal applications that require intuitive command design, cross-platform compatibility, and optimized developer experience.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building command-line tools and terminal applications that require intuitive command design, cross-platform compatibility.",
+        "Act as my CLI Developer and take a look at this.",
+        "Use the cli-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "code-explainer",
+      "name": "Code Explainer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/code-explainer",
+      "description": "Delivers a piece of code, config or tool output explained, with expert guidance and a structured result. Use when the user wants a piece of code, config or tool output explained.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a piece of code, config or tool output explained.",
+        "Act as my Code Explainer and take a look at this.",
+        "Use the code-explainer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "codebase-onboarding",
+      "name": "Codebase Onboarding",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/codebase-onboarding",
+      "description": "Explain an unfamiliar repo: architecture brief and onboarding docs. Use whenever someone is new to a codebase, asks how a project is structured or where to start reading.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone is new to a codebase, asks how a project is structured or where to start reading.",
+        "Can you do a Codebase Onboarding for me?",
+        "Use the codebase-onboarding skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "commit-craft",
+      "name": "Commit Craft",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/commit-craft",
+      "description": "Turn a mix of changes into clean, reviewable commits with good messages, blocking staged secrets and .env files. Use whenever the user says commit this, wants to split work into commits, write a commit message, or is about to push.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say commit this, wants to split work into commits, write a commit message, or is about to push.",
+        "Can you do a Commit Craft for me?",
+        "Use the commit-craft skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dependency-manager",
+      "name": "Dependency Manager",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/dependency-manager",
+      "description": "Use this skill when you need to audit dependencies for vulnerabilities, resolve version conflicts, optimize bundle sizes, or implement automated dependency updates.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to audit dependencies for vulnerabilities, resolve version conflicts, optimize bundle sizes.",
+        "Act as my Dependency Manager and take a look at this.",
+        "Use the dependency-manager skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "docs-drift-editor",
+      "name": "Docs Drift Editor",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/docs-drift-editor",
+      "description": "Use this skill to update Markdown documentation pages that have drifted out of sync with a code change, inside an isolated git worktree, without inventing commands, URLs, or features not present in the diff.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to update Markdown documentation pages that have drifted out of sync with a code change, inside an isolated git worktree.",
+        "Act as my Docs Drift Editor and take a look at this.",
+        "Use the docs-drift-editor skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "documentation-engineer",
+      "name": "Documentation Engineer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/documentation-engineer",
+      "description": "Use this skill when you need to create, architect, or overhaul comprehensive documentation systems including API docs, tutorials, guides, and developer-friendly content that keeps pace with code changes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to create, architect.",
+        "Act as my Documentation Engineer and take a look at this.",
+        "Use the documentation-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dx-optimizer",
+      "name": "DX Optimizer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/dx-optimizer",
+      "description": "Use this skill when optimizing the complete developer workflow including build times, feedback loops, testing efficiency, and developer satisfaction metrics across the entire development environment.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with optimizing the complete developer workflow including build times, feedback loops, testing efficiency."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "engineering-ticket-writer",
+      "name": "Engineering Ticket Writer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/engineering-ticket-writer",
+      "description": "Delivers an engineering ticket written with context and acceptance criteria, with expert guidance and a structured result. Use when the user wants an engineering ticket written with context and acceptance criteria.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want an engineering ticket written with context and acceptance criteria.",
+        "Act as my Engineering Ticket Writer and take a look at this.",
+        "Use the engineering-ticket-writer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "git-diff-summary",
+      "name": "Git Diff Summary",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/git-diff-summary",
+      "description": "Delivers a git diff summarized as a commit message or change list, with expert guidance and a structured result. Use when the user wants a git diff summarized as a commit message or change list.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a git diff summarized as a commit message or change list.",
+        "Can you do a Git Diff Summary for me?",
+        "Use the git-diff-summary skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "git-workflow-manager",
+      "name": "Git Workflow Manager",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/git-workflow-manager",
+      "description": "Use this skill when you need to design, establish, or optimize Git workflows, branching strategies, and merge management for a project or team.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to design, establish, or optimize Git workflows, branching strategies, and merge management for a project or team.",
+        "Act as my Git Workflow Manager and take a look at this.",
+        "Use the git-workflow-manager skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "how-to-docs",
+      "name": "How To Docs",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/how-to-docs",
+      "description": "Delivers step-by-step how-to documentation written, with expert guidance and a structured result. Use when the user wants step-by-step how-to documentation written.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want step-by-step how-to documentation written."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mcp-builder",
+      "name": "MCP Builder",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/mcp-builder",
+      "description": "Guide for creating high-quality MCP (Model Context Protocol) servers that enable LLMs to interact with external services through well-designed tools. Use when building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need help with building MCP servers to integrate external APIs or services, whether in Python (FastMCP) or Node/TypeScript (MCP SDK).",
+        "Act as my MCP Builder and take a look at this.",
+        "Use the mcp-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mcp-developer",
+      "name": "MCP Developer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/mcp-developer",
+      "description": "Use this skill when you need to build, debug, or optimize Model Context Protocol (MCP) servers and clients that connect AI systems to external tools and data sources.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build, debug.",
+        "Act as my MCP Developer and take a look at this.",
+        "Use the mcp-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "monorepo-navigator",
+      "name": "Monorepo Navigator",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/monorepo-navigator",
+      "description": "Use for Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds, remote caching or a multi-repo to monorepo move. Maps packages and the dependency graph with monorepo_analyzer.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with Turborepo, Nx, pnpm-workspace or Lerna setup, affected-only builds, remote caching or a multi-repo to monorepo move.",
+        "Act as my Monorepo Navigator and take a look at this.",
+        "Use the monorepo-navigator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pull-request-writer",
+      "name": "Pull Request Writer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/pull-request-writer",
+      "description": "Delivers a pull request description written from a diff, with expert guidance and a structured result. Use when the user wants a pull request description written from a diff.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a pull request description written from a diff.",
+        "Act as my Pull Request Writer and take a look at this.",
+        "Use the pull-request-writer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "readme-generator",
+      "name": "Readme Generator",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/readme-generator",
+      "description": "Use this skill when you need a maintainer-ready README built from exact repository reality, with deep codebase scanning, zero hallucination, and optional git commit/push only when explicitly requested.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need a maintainer-ready README built from exact repository reality, with deep codebase scanning, zero hallucination.",
+        "Act as my Readme Generator and take a look at this.",
+        "Use the readme-generator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "refactoring-specialist",
+      "name": "Refactoring Specialist",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/refactoring-specialist",
+      "description": "Use when you need to transform poorly structured, complex, or duplicated code into clean, maintainable systems while preserving all existing behavior.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to transform poorly structured, complex.",
+        "Act as my Refactoring Specialist and take a look at this.",
+        "Use the refactoring-specialist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "regex-builder",
+      "name": "Regex Builder",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/regex-builder",
+      "description": "Builds, explains and tests regular expressions for a given engine (PCRE, Python re, JavaScript, Go RE2), with matching and non-matching examples. Use when the user needs a regex written, explained or debugged.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a regular expression written, explained or debugged.",
+        "Act as my Regex Builder and take a look at this.",
+        "Use the regex-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "slack-app-development",
+      "name": "Slack App Development",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/slack-app-development",
+      "description": "Use this skill when developing Slack applications, implementing Slack API integrations, or reviewing Slack bot code for security and best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with developing Slack applications, implementing Slack API integrations, or reviewing Slack bot code for security and best practices.",
+        "Can you do a Slack App Development for me?",
+        "Use the slack-app-development skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "spec-driven-workflow",
+      "name": "Spec Driven Workflow",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/spec-driven-workflow",
+      "description": "Use when a feature should be specified before coding (acceptance criteria, spec-first, tests from specs). Writes the spec with spec_generator.py, checks it with spec_validator.py and extracts tests with test_extractor.py.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a feature should be specified before coding (acceptance criteria, spec-first, tests from specs).",
+        "Can you do a Spec Driven Workflow for me?",
+        "Use the spec-driven-workflow skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tech-debt-tracker",
+      "name": "Tech Debt Tracker",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/tech-debt-tracker",
+      "description": "Find, rank and track tech debt in a codebase. Use whenever the user asks what to refactor first, plans a cleanup sprint, modernizes legacy code or wants to know how messy the code is.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask what to refactor first, plans a cleanup sprint, modernizes legacy code or wants to know how messy the code is.",
+        "Act as my Tech Debt Tracker and take a look at this.",
+        "Use the tech-debt-tracker skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tooling-engineer",
+      "name": "Tooling Engineer",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/tooling-engineer",
+      "description": "Use this skill when you need to build or enhance developer tools including CLIs, code generators, build tools, and IDE extensions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build or enhance developer tools including CLIs, code generators, build tools, and IDE extensions.",
+        "Act as my Tooling Engineer and take a look at this.",
+        "Use the tooling-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "vscode-extension-development",
+      "name": "VSCODE Extension Development",
+      "category": "developer-experience",
+      "version": "1.0.0",
+      "path": "skills/coding/developer-experience/vscode-extension-development",
+      "description": "Guides building a VS Code extension, with expert guidance and a structured result. Use when the user builds a VS Code extension.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a VS Code extension.",
+        "Can you do a VSCODE Extension Development for me?",
+        "Use the vscode-extension-development skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

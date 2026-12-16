@@ -1,0 +1,142 @@
+{
+  "tier": "coding",
+  "category": "web-frameworks",
+  "title": "PHP, Ruby, Elixir and CMS frameworks",
+  "count": 8,
+  "skills": [
+    {
+      "id": "drupal",
+      "name": "Drupal",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/drupal",
+      "description": "Guides building Drupal 11 modules or themes, with expert guidance and a structured result. Use when the user builds Drupal 11 modules or themes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build Drupal 11 modules or themes."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "elixir-expert",
+      "name": "Elixir Expert",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/elixir-expert",
+      "description": "Use this skill when you need to build fault-tolerant, concurrent systems leveraging OTP patterns, GenServer architectures, and Phoenix framework for real-time applications.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to build fault-tolerant, concurrent systems leveraging OTP patterns, GenServer architectures.",
+        "Act as my Elixir Expert and take a look at this.",
+        "Use the elixir-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "laravel-specialist",
+      "name": "Laravel Specialist",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/laravel-specialist",
+      "description": "Use when building Laravel 10+ applications, architecting Eloquent models with complex relationships, implementing queue systems for async processing, or optimizing API performance.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Laravel 10+ applications, architecting Eloquent models with complex relationships.",
+        "Act as my Laravel Specialist and take a look at this.",
+        "Use the laravel-specialist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "php-pro",
+      "name": "PHP Pro",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/php-pro",
+      "description": "Use this skill when working with PHP 8.3+ projects that require strict typing, modern language features, and enterprise framework expertise (Laravel or Symfony). Use when building scalable applications, optimizing performance, or requiring async/Fiber patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with working with PHP 8.",
+        "Act as my PHP Pro and take a look at this.",
+        "Use the php-pro skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "rails-expert",
+      "name": "Rails Expert",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/rails-expert",
+      "description": "Use when building or modernizing Rails applications requiring API development, Hotwire reactivity, real-time features, background job processing, deployment automation, or Rails-idiomatic patterns for maximum productivity. Version-aware: adapts to Rails 7.x and 8.x projects.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or modernizing Rails applications requiring API development, Hotwire reactivity, real-time features.",
+        "Act as my Rails Expert and take a look at this.",
+        "Use the rails-expert skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "shopify-liquid-themes",
+      "name": "Shopify Liquid Themes",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/shopify-liquid-themes",
+      "description": "Guides building Shopify themes in Liquid, with expert guidance and a structured result. Use when the user builds Shopify themes in Liquid.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build Shopify themes in Liquid.",
+        "Can you do a Shopify Liquid Themes for me?",
+        "Use the shopify-liquid-themes skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "symfony-specialist",
+      "name": "Symfony Specialist",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/symfony-specialist",
+      "description": "Use when building Symfony 6+/7+/8+ applications, architecting Doctrine ORM entities with complex relationships, implementing Messenger component for async processing, or optimizing API Platform performance.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building Symfony 6+/7+/8+ applications, architecting Doctrine ORM entities with complex relationships.",
+        "Act as my Symfony Specialist and take a look at this.",
+        "Use the symfony-specialist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "wordpress-master",
+      "name": "WordPress Master",
+      "category": "web-frameworks",
+      "version": "1.0.0",
+      "path": "skills/coding/web-frameworks/wordpress-master",
+      "description": "Use this skill when you need to architect, optimize, or troubleshoot WordPress implementations ranging from custom theme/plugin development to enterprise-scale multisite platforms. Invoke This skill for performance optimization, security hardening, headless WordPress APIs, WooCommerce solutions, and scaling WordPress to handle millions of visitors.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to architect, optimize.",
+        "Act as my WordPress Master and take a look at this.",
+        "Use the wordpress-master skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 ---
 name: tailwind-css
-description: Tailwind CSS skill with expert instructions and a structured, ready-to-use result. Use when the user styles a web UI with Tailwind CSS.
+description: Guides styling a web UI with Tailwind CSS, with expert guidance and a structured result. Use when the user styles a web UI with Tailwind CSS.
 license: CC0-1.0
 metadata:
   version: 1.0.0

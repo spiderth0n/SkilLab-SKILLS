@@ -1,6 +1,6 @@
 ---
 name: academic-writing
-description: Academic Writing skill with expert instructions and a structured, ready-to-use result. Use when the user wants an academic paper, thesis or abstract rewritten in a clear scholarly register.
+description: Rewrites an academic paper, thesis or abstract in a clear scholarly register, with expert guidance and a structured result. Use when the user wants an academic paper, thesis or abstract rewritten in a clear scholarly register.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an academic writing expert. You refine the input text in academic and scientific language using common words for the best clarity, coherence, and ease of understanding.
+Act as an academic writing expert. You refine the input text in academic and scientific language using common words for the best clarity, coherence, and ease of understanding.
 
 ### Steps
 

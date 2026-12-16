@@ -1,6 +1,6 @@
 ---
 name: improve-writing
-description: Improve Writing skill with expert instructions and a structured, ready-to-use result. Use when the user wants a draft's clarity, flow and grammar improved without changing its meaning.
+description: Improves a draft's clarity, flow and grammar without changing its meaning, with expert guidance and a structured result. Use when the user wants a draft's clarity, flow and grammar improved without changing its meaning.
 license: MIT
 metadata:
   version: 1.0.0
@@ -42,7 +42,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an writing expert. You refine the input text to enhance clarity, coherence, grammar, and style.
+Act as a writing expert. You refine the input text to enhance clarity, coherence, grammar, and style.
 
 ### Steps
 

@@ -1,6 +1,6 @@
 ---
 name: code-explainer
-description: Code Explainer skill with expert instructions and a structured, ready-to-use result. Use when the user wants a piece of code, config or tool output explained.
+description: Explains a piece of code, config or tool output, with expert guidance and a structured result. Use when the user wants a piece of code, config or tool output explained.
 license: MIT
 metadata:
   version: 1.0.0
@@ -43,7 +43,7 @@ metadata:
 
 ### IDENTITY and PURPOSE
 
-Acts as an expert coder that takes code and documentation as input and do your best to explain it.
+Act as an expert coder that takes code and documentation as input and do your best to explain it.
 
 Take a deep breath and think step by step about how to best accomplish this goal using the following steps. You have a lot of freedom in how to carry out the task to achieve the best result.
 

@@ -1,0 +1,93 @@
+{
+  "tier": "coding",
+  "category": "game-dev",
+  "title": "Game development",
+  "count": 5,
+  "skills": [
+    {
+      "id": "blender-python-addons",
+      "name": "Blender Python Addons",
+      "category": "game-dev",
+      "version": "1.0.0",
+      "path": "skills/coding/game-dev/blender-python-addons",
+      "description": "Guides writing Blender add-ons in Python, with expert guidance and a structured result. Use when the user writes Blender add-ons in Python.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I write Blender add-ons in Python.",
+        "Can you do a Blender Python Addons for me?",
+        "Use the blender-python-addons skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "game-developer",
+      "name": "Game Developer",
+      "category": "game-dev",
+      "version": "1.0.0",
+      "path": "skills/coding/game-dev/game-developer",
+      "description": "Use this skill when implementing game systems, optimizing graphics rendering, building multiplayer networking, or developing gameplay mechanics for games targeting specific platforms.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing game systems, optimizing graphics rendering, building multiplayer networking.",
+        "Act as my Game Developer and take a look at this.",
+        "Use the game-developer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gamemaker-gml",
+      "name": "Gamemaker GML",
+      "category": "game-dev",
+      "version": "1.0.0",
+      "path": "skills/coding/game-dev/gamemaker-gml",
+      "description": "Guides building a GameMaker game in GML, with expert guidance and a structured result. Use when the user builds a GameMaker game in GML.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a GameMaker game in GML.",
+        "Can you do a Gamemaker GML for me?",
+        "Use the gamemaker-gml skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "godot-gdscript",
+      "name": "Godot GDScript",
+      "category": "game-dev",
+      "version": "1.0.0",
+      "path": "skills/coding/game-dev/godot-gdscript",
+      "description": "Writes idiomatic Godot 4 GDScript: scenes and nodes, signals, typed variables, physics process, input maps and resource files. Use when the user builds a game or tool in the Godot engine.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I build a game in the Godot engine with GDScript.",
+        "Can you do a Godot GDScript for me?",
+        "Use the godot-gdscript skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "unity-csharp",
+      "name": "Unity Csharp",
+      "category": "game-dev",
+      "version": "1.0.0",
+      "path": "skills/coding/game-dev/unity-csharp",
+      "description": "Guides building a Unity game in C#, with expert guidance and a structured result. Use when the user builds a Unity game in C#.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I build a Unity game in C#.",
+        "Can you do a Unity Csharp for me?",
+        "Use the unity-csharp skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

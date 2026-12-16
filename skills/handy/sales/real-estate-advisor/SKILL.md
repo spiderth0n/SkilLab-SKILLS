@@ -1,6 +1,6 @@
 ---
 name: real-estate-advisor
-description: Real Estate Advisor skill with expert instructions and a structured, ready-to-use result. Use when the user wants help finding or marketing a property to match requirements.
+description: Delivers help finding or marketing a property to match requirements, with expert guidance and a structured result. Use when the user wants help finding or marketing a property to match requirements.
 license: CC0-1.0
 metadata:
   version: 1.0.0

@@ -1,6 +1,6 @@
 ---
 name: desk-worker-fitness
-description: Desk Worker Fitness skill with expert instructions and a structured, ready-to-use result. Use when the user works at a desk and wants short routines for posture and movement.
+description: Supports work at a desk and wants short routines for posture and movement, with expert guidance and a structured result. Use when the user works at a desk and wants short routines for posture and movement.
 license: CC0-1.0
 metadata:
   version: 1.0.0

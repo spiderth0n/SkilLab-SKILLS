@@ -1,6 +1,6 @@
 ---
 name: security-incident-analysis
-description: Security Incident Analysis skill with expert instructions and a structured, ready-to-use result. Use when the user wants a security breach article or incident report broken down.
+description: Breaks a security breach article or incident report down, with expert guidance and a structured result. Use when the user wants a security breach article or incident report broken down.
 license: MIT
 metadata:
   version: 1.0.0

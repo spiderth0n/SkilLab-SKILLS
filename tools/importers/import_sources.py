@@ -123,6 +123,51 @@ def agent_to_skill_body(text: str) -> str:
     return agent_to_skill(text)
 
 
+PARTICIPLES = {
+    "written": "Writes", "drafted": "Drafts", "rewritten": "Rewrites", "summarized": "Summarizes", "summarised": "Summarises",
+    "analysed": "Analyses", "analyzed": "Analyzes", "checked": "Checks", "converted": "Converts", "explained": "Explains",
+    "reviewed": "Reviews", "translated": "Translates", "improved": "Improves", "fixed": "Fixes", "turned": "Turns",
+    "compared": "Compares", "planned": "Plans", "assessed": "Assesses", "evaluated": "Evaluates", "sorted": "Sorts",
+    "broken": "Breaks", "grouped": "Groups", "pulled": "Pulls", "distilled": "Distils", "listed": "Lists", "rated": "Rates",
+    "generated": "Generates", "proofread": "Proofreads", "applied": "Applies", "designed": "Designs", "outlined": "Outlines",
+    "kept": "Keeps", "described": "Describes", "drawn": "Draws", "built": "Builds", "identified": "Identifies",
+    "managed": "Manages", "found": "Finds", "tested": "Tests", "suggested": "Suggests", "produced": "Produces",
+}
+
+
+def gerund(verb: str) -> str:
+    base = verb
+    if re.search(r"(ch|sh|x|ss)es$", verb):
+        base = verb[:-2]
+    elif verb.endswith("ies"):
+        base = verb[:-3] + "y"
+    elif verb.endswith("s") and not verb.endswith("ss"):
+        base = verb[:-1]
+    if base.endswith("e") and not base.endswith("ee"):
+        base = base[:-1]
+    return base + "ing"
+
+
+def describe(use: str) -> str:
+    """First sentence of a description, written from the skill's side, from a curated use phrase."""
+    m = re.match(r"(?:the )?user (wants|needs|is|asks|works)\s+(.*)", use.strip().rstrip("."), re.I)
+    if m:
+        verb, rest = m.group(1).lower(), m.group(2)
+        if verb in ("wants", "needs"):
+            pm = re.match(r"(.*?)\s+(%s)\b(.*)$" % "|".join(PARTICIPLES), rest)
+            text = ("%s %s%s" % (PARTICIPLES[pm.group(2)], pm.group(1), pm.group(3))) if pm else "Delivers " + rest
+        elif verb == "is":
+            text = "Guides " + rest
+        elif verb == "asks":
+            text = "Answers " + rest
+        else:
+            text = "Supports work " + rest
+    else:
+        m = re.match(r"(?:the )?user (\w+)\s+(.*)", use.strip().rstrip("."), re.I)
+        text = ("Guides %s %s" % (gerund(m.group(1)), m.group(2))) if m else "Supports " + use
+    return text + ", with expert guidance and a structured result."
+
+
 def load_curation() -> list[dict]:
     rows = []
     for line in (Path(__file__).parent / "curation.txt").read_text(encoding="utf-8").splitlines():
@@ -203,7 +248,7 @@ def main() -> int:
         if not use:
             use = use_from_description(desc) if desc else "the user needs %s" % title.lower()
         if not desc:
-            desc = "%s skill with expert instructions and a structured, ready-to-use result." % title
+            desc = describe(use)
         rel_path = p.relative_to(dirs[src]).as_posix()
         folder = rel_path if src in ("fabric", "chatgpt", "cursorrules", "volt") else str(Path(rel_path).parent.as_posix())
         url = "https://github.com/%s/blob/%s/%s" % (meta["repo"], shas[src], folder) if src != "anthropic" and src != "alireza" \

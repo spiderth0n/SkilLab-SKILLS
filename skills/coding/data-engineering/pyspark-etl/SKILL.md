@@ -1,6 +1,6 @@
 ---
 name: pyspark-etl
-description: Pyspark Etl skill with expert instructions and a structured, ready-to-use result. Use when the user writes PySpark ETL jobs.
+description: Guides writing PySpark ETL jobs, with expert guidance and a structured result. Use when the user writes PySpark ETL jobs.
 license: CC0-1.0
 metadata:
   version: 1.0.0

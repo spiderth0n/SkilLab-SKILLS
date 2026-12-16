@@ -1,6 +1,6 @@
 ---
 name: network-troubleshooting
-description: Network Troubleshooting skill with expert instructions and a structured, ready-to-use result. Use when the user is troubleshooting network connectivity, DNS or routing.
+description: Guides troubleshooting network connectivity, DNS or routing, with expert guidance and a structured result. Use when the user is troubleshooting network connectivity, DNS or routing.
 license: CC0-1.0
 metadata:
   version: 1.0.0
