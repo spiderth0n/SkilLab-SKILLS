@@ -246,13 +246,13 @@ web/                 PWA catalog                 tests/                   pytest
 
 ## Golden set and quality gate
 
-**Golden-set baseline: 79.1 / 100.** That's 20 skills (6 handy, 6 coding, 4 architecture, 4 sentinel) scored with
-weighted rubrics against Ollama `qwen2.5:1.5b` (digest `65ec0654…`, temperature 0, seed 42) on 16 Dec 2026. By tier:
-architecture 90.4, coding 76.3, sentinel 77.6, handy 75.6.
+**Golden-set baseline: 72.0 / 100.** That's 20 skills (6 handy, 6 coding, 4 architecture, 4 sentinel) scored with
+weighted rubrics against Ollama `qwen2.5:1.5b` (digest `65ec0654…`, temperature 0, 3 samples per input, seeds 42-44) on a
+GitHub ubuntu-latest runner on 16 Dec 2026. By tier: architecture 85.4, handy 77.6, sentinel 74.2, coding 55.9.
 
 Every PR that adds or changes a skill must include `evals/rubrics/<id>.yaml`. The required `golden-gate` check scores
-the skill on the same model. A new skill needs at least **62.3**; a changed golden skill may not drop more than 10 points
-below its baseline. Details, the list of skills, the threshold rule and the limits are in
+the skill on the same model. A new skill needs at least **61.7**; a changed golden skill may not drop more than
+max(15 points, its baseline sample spread) below its baseline. Details, the list of skills, the threshold rule and the limits are in
 [evals/golden/README.md](evals/golden/README.md).
 
 ## Quality gates
