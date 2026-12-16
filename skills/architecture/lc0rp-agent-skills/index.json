@@ -1,0 +1,25 @@
+{
+  "tier": "architecture",
+  "category": "lc0rp-agent-skills",
+  "title": "Imported from lc0rp/agent-skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "android-ux-design",
+      "name": "Android UX Design",
+      "category": "lc0rp-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/lc0rp-agent-skills/android-ux-design",
+      "description": "Create strong native Android UI/UX inside Codex or GPT. Use this skill when building or redesigning Android screens, Jetpack Compose interfaces, Material 3 themes, adaptive layouts, large-screen flows, settings surfaces, onboarding, dashboards, forms, or any Android-native experience where generic mobile UI or web-shaped thinking is a risk. It improves visual direction, Android platform fit, Compose theming, adaptive navigation, accessibility, screenshot-driven iteration, and product-specific polish for non-designers and developers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or redesigning Android screens, Jetpack Compose interfaces, Material 3 themes, adaptive layouts, large-screen flows.",
+        "Can you do a Android UX Design for me?",
+        "Use the android-ux-design skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

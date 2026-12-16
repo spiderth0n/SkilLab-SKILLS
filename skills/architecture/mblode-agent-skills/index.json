@@ -1,0 +1,107 @@
+{
+  "tier": "architecture",
+  "category": "mblode-agent-skills",
+  "title": "Imported from mblode/agent-skills",
+  "count": 6,
+  "skills": [
+    {
+      "id": "background-jobs",
+      "name": "Background Jobs",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/background-jobs",
+      "description": "Comprehensive guidance for background processing in the Mossback platform. Covers jobs, workers, queues, schedules, cron expressions, retries, backoff, dead letters, idempotency, concurrency limits, timeouts, job payloads, job priorities, long-running tasks, batch processing, and fan-out. Also covers how a job is defined, how it is enqueued from a request handler, how it is registered with the scheduler, how failures are surfaced, and how to replay a failed job safely. supports adding a new job, debugging a stuck queue, making a job safe to run twice, and moving slow work out of a request. Use when the user mentions a job, a worker, a queue, a schedule, cron, a retry, async work, a background task, a batch, or any request that should happen later or on a timer. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention a job, a worker, a queue, a schedule, cron, a retry, async work, a background task, a batch.",
+        "Can you do a Background Jobs for me?",
+        "Use the background-jobs skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "eli5",
+      "name": "Eli5",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/eli5",
+      "description": "Picks the form that explains best and applies the house explanation style: plain prose, controlled English modelled on ASD-STE100, a diagram, an interactive HTML page, or a narrated explainer video. Use when asked for 'ELI5', 'plain English', 're-pitch that', 'stop using jargon', 'explain it in STE100', 'draw me a diagram of how this works', 'make an interactive explainer', or 'make a 3b1b style video on X'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked for \"ELI5\", \"plain English\", \"re-pitch that\", \"stop using jargon\", \"explain it in STE100\"."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "forecast-models",
+      "name": "Forecast Models",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/forecast-models",
+      "description": "Guidance for the demand forecasting models that predict parcel volume per depot for the Mossback capacity planner. Covers model training, model features, feature engineering, training data, holdout windows, model accuracy, error metrics, model retraining, model versions, model registry entries, model rollout, and model rollback. Also covers the nightly training job, the weekly accuracy report, how forecasts are written to the planner tables, and how a depot manager's manual override interacts with a forecast. supports adding a feature, diagnosing a bad forecast, retraining after a holiday period, and promoting a new model version. Use when the user mentions a forecast, the planner, demand, capacity, volume prediction, a model, training, accuracy, features, or retraining, or asks why a depot's forecast is wrong or how to improve it. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention a forecast, the planner, demand, capacity, volume prediction, a model, training, accuracy, features, or retraining.",
+        "Can you do a Forecast Models for me?",
+        "Use the forecast-models skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "multi-tenant-architecture",
+      "name": "Multi Tenant Architecture",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/multi-tenant-architecture",
+      "description": "Designs tenant isolation, hostname routing, custom-domain lifecycle, and plan limits on Cloudflare or Vercel. Use when asked to 'isolate tenant data', 'support custom domains', 'build a white-label platform', or assess PSL registration. For general module structure use codebase-architecture; for SEO content use seo.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"isolate tenant data\", \"support custom domains\", \"build a white-label platform\", or assess PSL registration.",
+        "Can you do a Multi Tenant Architecture for me?",
+        "Use the multi-tenant-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "observability",
+      "name": "Observability",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/observability",
+      "description": "Comprehensive guidance for logging, metrics, tracing, and alerting in the Mossback platform. Covers structured logs, log levels, log fields, request ids, correlation ids, counters, gauges, histograms, metric names, metric labels, spans, trace context, sampling, dashboards, alerts, alert thresholds, on-call routing, and service level objectives. Also covers how logs and metrics are emitted from request handlers and jobs, how to add a dashboard panel, how to add or tune an alert, and how to trace a slow request end to end. supports investigating an incident, finding why something is slow, adding instrumentation to new code, and reducing noisy alerts. Use when the user mentions logs, logging, a metric, a dashboard, an alert, tracing, monitoring, latency, an incident, on-call, or asks how to see what the system is doing. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention logs, logging, a metric, a dashboard, an alert, tracing, monitoring, latency, an incident, on-call.",
+        "Use the observability skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "prompt-tuning",
+      "name": "Prompt Tuning",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/prompt-tuning",
+      "description": "Guidance for working on the language model prompts that power the Mossback support assistant and the document summariser. Covers system prompts, prompt templates, few-shot examples, model selection, model parameters, temperature, token limits, context windows, tool definitions, structured output, response parsing, and prompt versioning. Also covers how prompts are stored, how a prompt change is rolled out behind a flag, how to compare two prompt versions on the saved transcript set, and how to read the comparison report. supports improving answer quality, reducing hallucination, shortening responses, and switching to a different model. Use when the user mentions a prompt, the assistant, the summariser, an LLM, a language model, a model, tokens, temperature, or AI behaviour, or asks why the assistant said something or how to make it respond differently. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention a prompt, the assistant, the summariser, an LLM, a language model, a model, tokens, temperature, or AI behaviour.",
+        "Can you do a Prompt Tuning for me?",
+        "Use the prompt-tuning skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

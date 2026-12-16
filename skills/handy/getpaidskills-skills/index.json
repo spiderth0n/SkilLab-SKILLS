@@ -1,0 +1,25 @@
+{
+  "tier": "handy",
+  "category": "getpaidskills-skills",
+  "title": "Imported from getpaidskills/skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "legal-pages",
+      "name": "Legal Pages",
+      "category": "getpaidskills-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/getpaidskills-skills/legal-pages",
+      "description": "Drafts a Privacy Policy, Terms of Service and Refund Policy for a SaaS, digital product or website from a short questionnaire, adapted to the payment provider (Creem, Paddle, Lemon Squeezy as Merchant of Record, or Stripe/direct) and to where users are (EU/UK GDPR, California CCPA/CPRA, China PIPL notes), then renders them as Markdown, HTML or Next.js pages and links them in the footer. Output is a starting template, NOT legal advice - the user must review it and have it checked by a qualified lawyer. Use when the user needs privacy policy, terms, refund policy, legal pages, or a payment provider (Paddle/Creem/Lemon Squeezy/Stripe) review asks for them.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need privacy policy, terms, refund policy, legal pages, or a payment provider (Paddle/Creem/Lemon Squeezy/Stripe) review asks for them.",
+        "Can you do a Legal Pages for me?",
+        "Use the legal-pages skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

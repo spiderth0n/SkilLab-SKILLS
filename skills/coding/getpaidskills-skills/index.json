@@ -1,0 +1,59 @@
+{
+  "tier": "coding",
+  "category": "getpaidskills-skills",
+  "title": "Imported from getpaidskills/skills",
+  "count": 3,
+  "skills": [
+    {
+      "id": "agents-md-starter",
+      "name": "Agents Md Starter",
+      "category": "getpaidskills-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/getpaidskills-skills/agents-md-starter",
+      "description": "Creates or upgrades a repository's AGENTS.md (read by Codex, Cursor, and other agents) and a CLAUDE.md that imports it, so Claude Code, Codex, Cursor and Gemini CLI share one set of project rules. Scans the repo to detect languages, package manager, real build/test/lint commands, framework, directory layout and existing rule files (.cursorrules, .cursor/rules, CLAUDE.md, copilot-instructions), then writes a concise, verified rules file. Use when the user asks to set up AGENTS.md or CLAUDE.md, 'project rules', 'make Claude Code and Codex follow the same conventions', onboard A skill to a repo, or migrate .cursorrules.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to set up AGENTS.",
+        "Act as my Agents Md Starter and take a look at this.",
+        "Use the agents-md-starter skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "launch-checklist",
+      "name": "Launch Checklist",
+      "category": "getpaidskills-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/getpaidskills-skills/launch-checklist",
+      "description": "Pre-launch audit for a website or SaaS - checks SEO tags (title, description, canonical, lang, Open Graph), robots.txt, sitemap.xml, favicon and apple-touch-icon, real 404 status, HTTPS redirect, legal pages (privacy, terms, refund), image alt text, page weight and response time, plus a payment self-check (webhook signature, raw body, idempotency, refunds, secrets, success-page grants), then lists the problems and fixes them in the codebase. Ships a no-dependency crawler script (audit_site.py) that produces a pass/warn/fail report. Use when the user says they are about to launch, ship, go live, submit to Product Hunt or AI directories, or asks 'is my site ready', 'SEO check', 'why is my site not indexed', or wants a launch checklist, or asks whether their payment or webhook setup is safe.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say they are about to launch, ship, go live, submit to Product Hunt or AI directories.",
+        "Act as my Launch Checklist and take a look at this.",
+        "Use the launch-checklist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "og-image-kit",
+      "name": "Og Image Kit",
+      "category": "getpaidskills-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/getpaidskills-skills/og-image-kit",
+      "description": "Generates Open Graph / Twitter (X) share images for every page of a website and wires up the og:* and twitter:* meta tags, then verifies the social preview. Supports Next.js App Router (opengraph-image.tsx with next/og ImageResponse), Astro (build-time PNGs via satori + resvg) and any static site (Pillow script). Use when the user asks for OG images, social share cards, link previews, 'my link looks bad on X/Slack/LinkedIn/WeChat', twitter:card, or before launching a site.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for OG images, social share cards, link previews, \"my link looks bad on X/Slack/LinkedIn/WeChat\", twitter:card, or before launching a site.",
+        "Can you do a Og Image Kit for me?",
+        "Use the og-image-kit skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

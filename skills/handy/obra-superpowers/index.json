@@ -1,0 +1,90 @@
+{
+  "tier": "handy",
+  "category": "obra-superpowers",
+  "title": "Imported from obra/superpowers",
+  "count": 5,
+  "skills": [
+    {
+      "id": "brainstorming",
+      "name": "Brainstorming",
+      "category": "obra-superpowers",
+      "version": "1.0.0",
+      "path": "skills/handy/obra-superpowers/brainstorming",
+      "description": "You MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning any request new, in software or out of it (a talk, a business, a renovation).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a you MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior.",
+        "Use the brainstorming skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "dispatching-parallel-agents",
+      "name": "Dispatching Parallel Agents",
+      "category": "obra-superpowers",
+      "version": "1.0.0",
+      "path": "skills/handy/obra-superpowers/dispatching-parallel-agents",
+      "description": "Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with facing 2+ independent tasks that can be worked on without shared state or sequential dependencies.",
+        "Can you do a Dispatching Parallel Agents for me?",
+        "Use the dispatching-parallel-agents skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "executing-plans",
+      "name": "Executing Plans",
+      "category": "obra-superpowers",
+      "version": "1.0.0",
+      "path": "skills/handy/obra-superpowers/executing-plans",
+      "description": "Use when executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution, or no subagent tool is available.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with executing an implementation plan in the current session as the implementer yourself — your human partner chose inline execution.",
+        "Can you do a Executing Plans for me?",
+        "Use the executing-plans skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "using-superpowers",
+      "name": "Using Superpowers",
+      "category": "obra-superpowers",
+      "version": "1.0.0",
+      "path": "skills/handy/obra-superpowers/using-superpowers",
+      "description": "Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with starting any conversation - establishes how to find and use skills."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "verification-before-completion",
+      "name": "Verification Before Completion",
+      "category": "obra-superpowers",
+      "version": "1.0.0",
+      "path": "skills/handy/obra-superpowers/verification-before-completion",
+      "description": "Use when about to claim work is complete, fixed, or passing, before committing or creating PRs - requires running verification commands and confirming output before making any success claims; evidence before assertions always.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with about to claim work is complete, fixed.",
+        "Can you do a Verification Before Completion for me?",
+        "Use the verification-before-completion skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

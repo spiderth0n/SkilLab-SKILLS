@@ -1,0 +1,42 @@
+{
+  "tier": "coding",
+  "category": "talentos-ai-ai-agent-skills",
+  "title": "Imported from TalentOS-AI/ai-agent-skills",
+  "count": 2,
+  "skills": [
+    {
+      "id": "acl-latex-paper",
+      "name": "Acl LATEX Paper",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/talentos-ai-ai-agent-skills/acl-latex-paper",
+      "description": "Use when writing or compiling a paper for an ACL-style venue (ACL/EMNLP/NAACL/EACL/ARR/workshops) in LaTeX, including anonymization, required sections and a compile check.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with writing or compiling a paper for an ACL-style venue (ACL/EMNLP/NAACL/EACL/ARR/workshops) in LaTeX, including anonymization.",
+        "Act as my Acl LATEX Paper and take a look at this.",
+        "Use the acl-latex-paper skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "state-path-tool-menus",
+      "name": "State Path Tool Menus",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/talentos-ai-ai-agent-skills/state-path-tool-menus",
+      "description": "Use this when an agent faces a large tool/MCP library and relevance retrieval keeps surfacing the final action without prerequisite producers — design the tool menu as an execution prior (state path, producer-before-consumer).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with an agent faces a large tool/MCP library.",
+        "Can you do a State Path Tool Menus for me?",
+        "Use the state-path-tool-menus skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

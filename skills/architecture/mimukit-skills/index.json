@@ -1,0 +1,23 @@
+{
+  "tier": "architecture",
+  "category": "mimukit-skills",
+  "title": "Imported from mimukit/skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "domainkit",
+      "name": "Domainkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mimukit-skills/domainkit",
+      "description": "Maintain a project's domain model as a consented record of settled understanding: the CONTEXT.md overview and glossary of the ubiquitous language, and docs/adr/ decision records. Use when a domain term needs pinning down, when a hard-to-reverse trade-off decision gets settled, when the user says 'update the glossary' or 'write an ADR', or when another skill needs the domain model kept current; when the user says 'set up CONTEXT.md' or 'write the project overview'; or when the user asks 'is CONTEXT.md still accurate' or says 'audit the glossary'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a domain term needs pinning down, when a hard-to-reverse trade-off decision gets settled."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

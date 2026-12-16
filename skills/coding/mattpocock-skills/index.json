@@ -1,0 +1,268 @@
+{
+  "tier": "coding",
+  "category": "mattpocock-skills",
+  "title": "Imported from mattpocock/skills",
+  "count": 16,
+  "skills": [
+    {
+      "id": "ask-matt",
+      "name": "Ask Matt",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/ask-matt",
+      "description": "Ask which skill or flow fits your situation. A router over the skills in this repo. Use when the user needs a ask which skill or flow fits your situation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a ask which skill or flow fits your situation."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "code-review",
+      "name": "Code Review",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/code-review",
+      "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to 'review since X'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to review a branch, a PR, work-in-progress changes, or asks to \"review since X\".",
+        "Can you do a Code Review for me?",
+        "Use the code-review skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "codebase-design",
+      "name": "Codebase Design",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/codebase-design",
+      "description": "Shared vocabulary for designing deep modules. Use when the user wants to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable, or when another skill needs the deep-module vocabulary.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to design or improve a module's interface, find deepening opportunities, decide where a seam goes, make code more testable or AI-navigable.",
+        "Can you do a Codebase Design for me?",
+        "Use the codebase-design skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "diagnosing-bugs",
+      "name": "Diagnosing Bugs",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/diagnosing-bugs",
+      "description": "Diagnosis loop for hard bugs and performance regressions. Use when the user says 'diagnose'/'debug this', or reports something broken/throwing/failing/slow.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"diagnose\"/\"debug this\", or reports something broken/throwing/failing/slow.",
+        "Can you do a Diagnosing Bugs for me?",
+        "Use the diagnosing-bugs skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "git-guardrails-claude-code",
+      "name": "Git Guardrails Claude Code",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/git-guardrails-claude-code",
+      "description": "Set up Claude Code hooks to block dangerous git commands (push, reset --hard, clean, branch -D) before they execute. Use when user wants to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to prevent destructive git operations, add git safety hooks, or block git push/reset in Claude Code.",
+        "Can you do a Git Guardrails Claude Code for me?",
+        "Use the git-guardrails-claude-code skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "grilling",
+      "name": "Grilling",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/grilling",
+      "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to stress-test their thinking, or uses any 'grill' trigger phrases."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "implement-spec",
+      "name": "Implement Spec",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/implement-spec",
+      "description": "Implement the result of /to-spec and /to-tickets in code. Use when the user needs a implement the result of /to-spec and /to-tickets in code.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a implement the result of /to-spec and /to-tickets in code.",
+        "Can you do a Implement Spec for me?",
+        "Use the implement-spec skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "migrate-to-shoehorn",
+      "name": "Migrate To Shoehorn",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/migrate-to-shoehorn",
+      "description": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention shoehorn, wants to replace `as` in tests, or needs partial test data.",
+        "Can you do a Migrate To Shoehorn for me?",
+        "Use the migrate-to-shoehorn skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "perfect-docs",
+      "name": "Perfect Docs",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/perfect-docs",
+      "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs.",
+        "Can you do a Perfect Docs for me?",
+        "Use the perfect-docs skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "research",
+      "name": "Research",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/research",
+      "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "retro",
+      "name": "Retro",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/retro",
+      "description": "Conduct a retrospective on a coding session. Use when the user needs a conduct a retrospective on a coding session.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a conduct a retrospective on a coding session."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "scaffold-exercises",
+      "name": "Scaffold Exercises",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/scaffold-exercises",
+      "description": "Create exercise directory structures with sections, problems, solutions, and explainers that pass linting. Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to scaffold exercises, create exercise stubs, or set up a new course section.",
+        "Can you do a Scaffold Exercises for me?",
+        "Use the scaffold-exercises skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "setup-matt-pocock-skills",
+      "name": "Setup Matt Pocock Skills",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/setup-matt-pocock-skills",
+      "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills. Use when the user needs a configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout.",
+        "Can you do a Setup Matt Pocock Skills for me?",
+        "Use the setup-matt-pocock-skills skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "setup-ts-deep-modules",
+      "name": "Setup Ts Deep Modules",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/setup-ts-deep-modules",
+      "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked. Use when the user needs a wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a wire dependency-cruiser into a TypeScript repo so each package is a deep module.",
+        "Can you do a Setup Ts Deep Modules for me?",
+        "Use the setup-ts-deep-modules skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tdd",
+      "name": "Tdd",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/tdd",
+      "description": "Test-driven development. Use when the user wants to build features or fix bugs test-first, mentions 'red-green-refactor', or wants integration tests.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to build features or fix bugs test-first, mentions \"red-green-refactor\", or wants integration tests."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "wizard",
+      "name": "Wizard",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mattpocock-skills/wizard",
+      "description": "Generate an interactive bash wizard that walks a human through steps only they can perform. Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover. Don't invoke this for steps the agent can perform itself.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

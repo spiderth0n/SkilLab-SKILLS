@@ -29,7 +29,7 @@ def test_route_examples():
 
 def test_list_and_get():
     out = call("list_skills", tier="sentinel")
-    assert out["count"] == 13
+    assert out["count"] == 20  # 13 original healers + 7 imported skills tier_cues() sorts into sentinel
     skill = call("get_skill", id="invoice-drafting")
     assert skill["skill"]["tier"] == "handy"
     assert skill["skill_md"].startswith("---")

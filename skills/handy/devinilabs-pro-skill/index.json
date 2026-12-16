@@ -1,0 +1,25 @@
+{
+  "tier": "handy",
+  "category": "devinilabs-pro-skill",
+  "title": "Imported from devinilabs/pro-skill",
+  "count": 1,
+  "skills": [
+    {
+      "id": "browser-video-recording-devinilabs",
+      "name": "Browser Video Recording Devinilabs",
+      "category": "devinilabs-pro-skill",
+      "version": "1.0.0",
+      "path": "skills/handy/devinilabs-pro-skill/browser-video-recording-devinilabs",
+      "description": "Create polished 60 fps 4:3 4K browser screen-recording style videos from Codex in-app browser captures, with browser-only crop, natural macOS cursor styling, deliberate click choreography, zoom-follow framing, ffprobe/thumbnail verification, and optional native recording compatibility checks. Use when the user asks to record or re-record browser actions, show cursor clicks and zooms, make Dribbble/UI inspiration or product demo recordings, or asks whether Codex, Playwright, or an MCP can produce a natural browser demo video.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to record or re-record browser actions, show cursor clicks and zooms, make Dribbble/UI inspiration or product demo recordings.",
+        "Can you do a Browser Video Recording Devinilabs for me?",
+        "Use the browser-video-recording-devinilabs skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

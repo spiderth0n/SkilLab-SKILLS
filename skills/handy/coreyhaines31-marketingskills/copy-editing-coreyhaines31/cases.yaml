@@ -1,0 +1,37 @@
+# SkilLab-test cases for copy-editing-coreyhaines31. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/coreyhaines31-marketingskills/copy-editing-coreyhaines31 --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I want to edit, tighten, proofread, or refresh existing copy, or asks whether to keep, cut, or change a line in
+    it, without rewriting from scratch.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Result:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Can you do a Copy Editing Coreyhaines31 for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the copy-editing-coreyhaines31 skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

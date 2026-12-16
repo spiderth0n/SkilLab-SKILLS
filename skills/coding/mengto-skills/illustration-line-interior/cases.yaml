@@ -1,0 +1,37 @@
+# SkilLab-test cases for illustration-line-interior. They pass offline with the fake model;
+# run e.g. skillab-test test skills/coding/mengto-skills/illustration-line-interior --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need help with asked for line-art, thin-line or outline illustrations, indigo line art, office, desk, home-workspace,
+    remote-work or team scenes.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Code:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Act as my Illustration Line Interior and take a look at this.
+  expect_skill: true
+- id: positive-2
+  prompt: Use the illustration-line-interior skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

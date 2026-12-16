@@ -1,0 +1,23 @@
+{
+  "tier": "handy",
+  "category": "blader-humanizer",
+  "title": "Imported from blader/humanizer",
+  "count": 1,
+  "skills": [
+    {
+      "id": "humanizer",
+      "name": "Humanizer",
+      "category": "blader-humanizer",
+      "version": "1.0.0",
+      "path": "skills/handy/blader-humanizer/humanizer",
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line\nclosers, staged openers, forced triads, dashes everywhere."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

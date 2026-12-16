@@ -1,0 +1,528 @@
+{
+  "tier": "coding",
+  "category": "mblode-agent-skills",
+  "title": "Imported from mblode/agent-skills",
+  "count": 32,
+  "skills": [
+    {
+      "id": "access-control",
+      "name": "Access Control",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/access-control",
+      "description": "Comprehensive guidance for authentication and authorization in the Mossback platform. Covers users, sessions, login, logout, single sign-on, API keys, tokens, roles, permissions, policies, organisations, teams, membership, invitations, role models, permission models, impersonation, and audit logging. Also covers how a request is authenticated, how a permission check is written, how a new role or permission is introduced, how API keys are scoped and rotated, and how an administrator action is recorded. supports adding a permission, debugging a 401 or 403, restricting an endpoint, reviewing who can do what, and adding audit coverage. Use when the user mentions auth, login, a session, a token, an API key, a role, a permission, access, security, an organisation, a team, or asks who is allowed to do something. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention auth, login, a session, a token, an API key, a role, a permission, access, security, an organisation, a team.",
+        "Can you do a Access Control for me?",
+        "Use the access-control skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "add-api-route",
+      "name": "Add API Route",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/add-api-route",
+      "description": "Adds a Fastify route to the Saltmarsh Booking API with its schema, auth level, repository call, and registration. Use when asked to 'add an endpoint', 'add a route', or 'expose this over the API'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"add an endpoint\", \"add a route\", or \"expose this over the API\".",
+        "Can you do a Add API Route for me?",
+        "Use the add-api-route skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "agent-ready-repo",
+      "name": "Agent Ready Repo",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/agent-ready-repo",
+      "description": "Builds or audits a repo's guardrails and verification for coding agents. Use when asked 'what makes a monorepo agent-friendly?', 'make this repo agent-friendly' or 'agents keep making the same mistake'. For a public website or docs site use agent-ready-site.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked \"what makes a monorepo agent-friendly?\", \"make this repo agent-friendly\" or \"agents keep making the same mistake\".",
+        "Can you do a Agent Ready Repo for me?",
+        "Use the agent-ready-repo skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "agent-ready-site",
+      "name": "Agent Ready Site",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/agent-ready-site",
+      "description": "For a public website or docs site: implements agent-readiness from Mintlify Agent Score, AFDocs, Is Agentic, Is It Agent Ready, or url-discovery-bench reports, or from server logs of agents 404ing on guessed URLs. Use when asked to 'make our site agent-ready', 'improve Agent Score', 'fix llms.txt coverage', 'agents keep 404ing on our docs', or when a pasted scorecard is the brief. For a codebase's guardrails, AGENTS.md and verification use agent-ready-repo.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"make our site agent-ready\", \"improve Agent Score\", \"fix llms.",
+        "Can you do a Agent Ready Site for me?",
+        "Use the agent-ready-site skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "api-endpoints",
+      "name": "API Endpoints",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/api-endpoints",
+      "description": "Comprehensive guidance for building and changing HTTP API endpoints in the Mossback platform. Covers routes, handlers, controllers, request validation, response shapes, serializers, status codes, error responses, pagination, filtering, sorting, versioning, authentication middleware, rate limiting, idempotency keys, webhooks, and the OpenAPI document. Also covers how endpoints are registered, how request and response schemas are shared with the web client, and how a breaking change is introduced under a new version. supports adding a new endpoint, changing an existing response, debugging a 4xx or 5xx, and keeping the OpenAPI document in step with the code. Use when the user mentions an endpoint, a route, the API, a handler, a request, a response, a status code, a webhook, REST, JSON, or OpenAPI, or asks how the client talks to the server. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention an endpoint, a route, the API, a handler, a request, a response, a status code, a webhook, REST, JSON, or OpenAPI.",
+        "Can you do a API Endpoints for me?",
+        "Use the api-endpoints skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "api-pagination",
+      "name": "API Pagination",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/api-pagination",
+      "description": "Adds or fixes pagination on a Thistle Commons list endpoint. Use when asked to 'paginate this endpoint', 'add a cursor', or 'the list is truncated'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"paginate this endpoint\", \"add a cursor\", or \"the list is truncated\".",
+        "Can you do a API Pagination for me?",
+        "Use the api-pagination skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "app-verification",
+      "name": "App Verification",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/app-verification",
+      "description": "Builds and maintains a repo's own verification harness (verify CLI, doctor, worktree isolation, feature map, seed data) and a reproduce-first bug handoff. Use when asked to 'build a verification harness', 'add a doctor command', 'prove every feature still works', or 'reproduce this bug report'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"build a verification harness\", \"add a doctor command\", \"prove every feature still works\", or \"reproduce this bug report\".",
+        "Can you do a App Verification for me?",
+        "Use the app-verification skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "autoship",
+      "name": "Autoship",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/autoship",
+      "description": "Runs a changesets npm release through the version PR, CI publish, and registry verification. Use when asked to 'release this package', 'autoship', 'merge Version Packages', or diagnose a release that did not publish.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"release this package\", \"autoship\", \"merge Version Packages\", or diagnose a release that did not publish."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "billing",
+      "name": "Billing",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/billing",
+      "description": "Comprehensive guidance for billing, invoicing, and payments in the Mossback platform. Covers plans, pricing, subscriptions, usage metering, invoices, invoice lines, credits, refunds, proration, tax, currencies, payment methods, payment attempts, dunning, the payment provider integration, provider webhooks, and reconciliation. Also covers how usage is recorded per shipment, how an invoice is assembled at the end of a billing period, how a plan change takes effect, and how a failed payment is retried. supports adding a plan, changing a price, explaining an invoice amount, issuing a credit, and debugging a payment webhook. Use when the user mentions billing, an invoice, a payment, a charge, a refund, a subscription, a plan, pricing, usage, tax, or asks why a customer was charged an amount. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention billing, an invoice, a payment, a charge, a refund, a subscription, a plan, pricing, usage, tax."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "bug-report",
+      "name": "Bug Report",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/bug-report",
+      "description": "Turns a Larch Tasks user complaint into a reproducible bug ticket. Use when asked to 'file a bug', 'write this up as a ticket', or 'can you reproduce this'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"file a bug\", \"write this up as a ticket\", or \"can you reproduce this\".",
+        "Can you do a Bug Report for me?",
+        "Use the bug-report skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "changelog-draft",
+      "name": "Changelog Draft",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/changelog-draft",
+      "description": "Drafts the Fennel Desk release entry from the commits since the last tag. Use when asked to 'draft the changelog', 'write the release entry', or 'what changed since the last release'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"draft the changelog\", \"write the release entry\", or \"what changed since the last release\".",
+        "Can you do a Changelog Draft for me?",
+        "Use the changelog-draft skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "chat-history",
+      "name": "Chat History",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/chat-history",
+      "description": "Recovers decisions, previous fixes, research, and what followed a prompt from past AI conversations, with source evidence. Use when asked to 'search past chats', 'we fixed this before', 'what followed this prompt', or 'why did the plan change'. Reads local Claude Code, Codex, Grok, and Cursor history plus explicit ChatGPT or Claude exports.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"search past chats\", \"we fixed this before\", \"what followed this prompt\", or \"why did the plan change\".",
+        "Can you do a Chat History for me?",
+        "Use the chat-history skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ci-speedup",
+      "name": "CI Speedup",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/ci-speedup",
+      "description": "Speeds up CI and the merge path: finds where changes wait between push and deploy, then fixes the critical path, check placement, merge queue or post-merge checks with auto-revert, flaky tests, and deploy rate. Use when 'CI is slow', 'speed up CI', 'do we need a merge queue', 'main keeps going red', 'flaky tests block merges', agents open PRs faster than they merge, or building a self-healing merge loop.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with \"CI is slow\", \"speed up CI\", \"do we need a merge queue\", \"main keeps going red\", \"flaky tests block merges\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "codebase-architecture",
+      "name": "Codebase Architecture",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/codebase-architecture",
+      "description": "Designs module interfaces, deepens shallow modules, and installs enforceable repository guardrails and agent wayfinding. Use when asked to 'design the architecture', 'simplify our modules', 'find shallow modules', 'harden the repo', 'gate an unattended agent fix job', or 'triage alerts with an agent'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"design the architecture\", \"simplify our modules\", \"find shallow modules\", \"harden the repo\".",
+        "Can you do a Codebase Architecture for me?",
+        "Use the codebase-architecture skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "database",
+      "name": "Database",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/database",
+      "description": "Comprehensive guidance for all database work in the Mossback platform. Covers models, schemas, tables, columns, indexes, constraints, relations, entities, data models, model definitions, model fields, migrations, seeds, queries, joins, transactions, connection pooling, query performance, the ORM, repositories, and data access patterns in general. Also covers Postgres configuration, extensions, backups, restores, replication, and local database setup. supports designing a new model, changing an existing model, understanding how models relate to one another, and debugging any request that touches persisted data. Use when the user mentions a model, a schema, a table, the database, data, SQL, Postgres, the ORM, a query, a record, an entity, storage, or persistence, or asks any request about how data is structured, stored, loaded, saved, or changed anywhere in the platform. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention a model, a schema, a table, the database, data, SQL, Postgres, the ORM, a query, a record, an entity, storage, or persistence.",
+        "Use the database skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "deploy-checklist",
+      "name": "Deploy Checklist",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/deploy-checklist",
+      "description": "Walks through deploying the Orchard storefront to staging and production, including pre-deploy checks, the canary, monitoring, and rollback. Use when asked to 'deploy', 'ship to prod', 'run the release', 'roll back', or 'is it safe to deploy'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"deploy\", \"ship to prod\", \"run the release\", \"roll back\", or \"is it safe to deploy\".",
+        "Act as my Deploy Checklist and take a look at this.",
+        "Use the deploy-checklist skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dx-audit",
+      "name": "DX Audit",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/dx-audit",
+      "description": "Audits libraries, CLIs, and SDKs using 38 rules for public contracts, package exports, piped output, errors, and configuration. Use when asked to 'audit my CLI', 'review my SDK', or diagnose package type resolution.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"audit my CLI\", \"review my SDK\", or diagnose package type resolution."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "frontend-components",
+      "name": "Frontend Components",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/frontend-components",
+      "description": "Comprehensive guidance for building user interface components in the Mossback web client. Covers React components, props, state, hooks, context, forms, inputs, buttons, tables, modals, dialogs, toasts, layout, spacing, typography, colour tokens, icons, responsive behaviour, dark mode, accessibility, keyboard navigation, focus management, loading states, empty states, and error states. Also covers the shared component library, how to add a component to it, how components are documented in the workbench, and how view models are mapped from API responses for display. supports building a new screen, fixing a visual bug, making a component accessible, and reusing an existing component. Use when the user mentions a component, the UI, a page, a screen, a form, a button, a modal, styling, CSS, layout, design, React, or the front end. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention a component, the UI, a page, a screen, a form, a button, a modal, styling, CSS, layout, design, React, or the front end.",
+        "Can you do a Frontend Components for me?",
+        "Use the frontend-components skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ghostwriter",
+      "name": "Ghostwriter",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/ghostwriter",
+      "description": "Writes, rewrites, and critiques messages, posts, review comments, tickets, PRDs, design docs, talk scripts, docs, READMEs, and copy as the user or their company, in a private profile's voice with machine tells stripped. Use when asked to 'write this in my voice', 'draft a Slack reply', 'make this sound less like AI', 'write the README', 'critique my draft', or 'write my Slack profile'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"write this in my voice\", \"draft a Slack reply\", \"make this sound less like AI\", \"write the README\", \"critique my draft\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "incident-notes",
+      "name": "Incident Notes",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/incident-notes",
+      "description": "Writes the incident note for an Orchard storefront outage or rollback from the release thread and the deploy log. Use when asked to 'write the incident note', 'write up the rollback', or 'do the post-incident summary'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"write the incident note\", \"write up the rollback\", or \"do the post-incident summary\".",
+        "Can you do a Incident Notes for me?",
+        "Use the incident-notes skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "narrative",
+      "name": "Narrative",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/narrative",
+      "description": "Builds and tests a story spine before production. Use when asked to 'find the story', diagnose a failed audience read, or carry one idea across slides, film, animation, web or an article.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"find the story\", diagnose a failed audience read, or carry one idea across slides, film, animation, web or an article."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "planning",
+      "name": "Planning",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/planning",
+      "description": "Creates and reviews executable implementation plans grounded in repository evidence, with vertical slices, explicit decisions, and verification criteria. Use when asked to 'plan this feature', 'stress-test this plan', 'grill me', or 'split this into tickets'. For architecture use codebase-architecture; for code review use tidy.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"plan this feature\", \"stress-test this plan\", \"grill me\", or \"split this into tickets\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pr-babysitter",
+      "name": "PR Babysitter",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/pr-babysitter",
+      "description": "Monitors or repairs an open GitHub PR: CI failures, conflicts, review threads, and merge readiness, reporting state changes. Use when asked to 'watch this PR', 'fix CI', 'resolve conflicts', or 'address review comments'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"watch this PR\", \"fix CI\", \"resolve conflicts\", or \"address review comments\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pr-summary",
+      "name": "PR Summary",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/pr-summary",
+      "description": "Writes the pull request description for a Pebble Works change in the house format. Use when asked to 'write the PR description', 'summarise this branch', or 'fill in the PR template'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"write the PR description\", \"summarise this branch\", or \"fill in the PR template\".",
+        "Use the pr-summary skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "release-notes-mblode",
+      "name": "Release Notes Mblode",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/release-notes-mblode",
+      "description": "Drafts customer-facing release notes for Copper Kettle from merged pull requests. Use when asked to 'write the release notes', 'draft the changelog', or 'what shipped this week'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"write the release notes\", \"draft the changelog\", or \"what shipped this week\".",
+        "Can you do a Release Notes Mblode for me?",
+        "Use the release-notes-mblode skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "save-md",
+      "name": "Save Md",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/save-md",
+      "description": "Saves a named source to Markdown with provenance and faithful extraction through direct export endpoints. Use when asked to 'save this article', 'get the markdown', 'transcribe this', or 'keep this source'. A URL supplied as task context alone does not trigger conversion; a chat summary stays in chat.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"save this article\", \"get the markdown\", \"transcribe this\", or \"keep this source\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "seed-data",
+      "name": "Seed Data",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/seed-data",
+      "description": "Resets and extends the local seed data for Saltmarsh Booking. Use when asked to 'seed the database', 'add a seed campsite', or 'the assistant need more local data'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"seed the database\", \"add a seed campsite\", or \"I need more local data\".",
+        "Can you do a Seed Data for me?",
+        "Use the seed-data skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "test-audit",
+      "name": "Test Audit",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/test-audit",
+      "description": "Prunes low-value tests across a whole suite to a measured target while holding coverage. Use when asked to 'remove useless tests', 'prune the test suite', 'we have too many tests', 'agents keep writing pointless tests', or 'cut 20% of tests without losing coverage'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"remove useless tests\", \"prune the test suite\", \"we have too many tests\", \"agents keep writing pointless tests\".",
+        "Can you do a Test Audit for me?",
+        "Use the test-audit skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tidy",
+      "name": "Tidy",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/tidy",
+      "description": "Reviews a local diff, branch diff, or PR with file:line findings in confirmed and plausible tiers, gates any test the diff adds or changes, and in apply mode lands the fixes and diff-scoped simplifications. Use when asked to 'review my changes', 'code review', 'tidy this', 'simplify my diff', 'deslop this', 'structural review', 'security audit', or 'audit these tests in my PR'. For the PR itself use pr-creator; for CI and review threads use pr-babysitter; for UI defects use ui-design; for repo architecture use codebase-architecture; for pruning the whole suite to a target use test-audit.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"review my changes\", \"code review\", \"tidy this\", \"simplify my diff\", \"deslop this\", \"structural review\", \"security audit\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tidy-comments",
+      "name": "Tidy Comments",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/tidy-comments",
+      "description": "Improves code comments so they are clear, accurate, and practical. Use when asked to 'clean up the comments', 'improve the comments', or 'document this function'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"clean up the comments\", \"improve the comments\", or \"document this function\".",
+        "Can you do a Tidy Comments for me?",
+        "Use the tidy-comments skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "triage-errors",
+      "name": "Triage Errors",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/triage-errors",
+      "description": "Triages the top production error for Copper Kettle and fixes its cause. Use when asked to 'triage errors', 'what is breaking in prod', or 'fix the top error'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"triage errors\", \"what is breaking in prod\", or \"fix the top error\".",
+        "Can you do a Triage Errors for me?",
+        "Use the triage-errors skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ui-design",
+      "name": "UI Design",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mblode-agent-skills/ui-design",
+      "description": "Designs and builds React/Next/Tailwind UI, audits visual and interaction defects, and stress-tests components with worst-case data. Use when asked to 'build a landing page', 'extract our design system', 'add dark mode', 'make this responsive', 'remove UI slop', 'audit this component', 'stress-test this component', 'break this UI', or 'show me the worst case'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"build a landing page\", \"extract our design system\", \"add dark mode\", \"make this responsive\", \"remove UI slop\"."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "tier": "architecture",
+  "category": "talentos-ai-ai-agent-skills",
+  "title": "Imported from TalentOS-AI/ai-agent-skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "openai-agents-sdk-sandbox",
+      "name": "Openai Agents Sdk Sandbox",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/talentos-ai-ai-agent-skills/openai-agents-sdk-sandbox",
+      "description": "Use this when building or reviewing multi-agent workflows with the OpenAI Agents SDK — especially SandboxAgent workspace work, MCP tools, guardrails, handoffs, Realtime voice, or choosing vs LangGraph / Microsoft Agent Framework.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or reviewing multi-agent workflows with the OpenAI Agents SDK — especially SandboxAgent workspace work, MCP tools.",
+        "Can you do a Openai Agents Sdk Sandbox for me?",
+        "Use the openai-agents-sdk-sandbox skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

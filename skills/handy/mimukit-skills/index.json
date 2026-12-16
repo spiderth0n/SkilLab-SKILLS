@@ -1,0 +1,83 @@
+{
+  "tier": "handy",
+  "category": "mimukit-skills",
+  "title": "Imported from mimukit/skills",
+  "count": 5,
+  "skills": [
+    {
+      "id": "handoffkit",
+      "name": "Handoffkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mimukit-skills/handoffkit",
+      "description": "Compact the current conversation into a handoff document another agent or session can pick up cold: goal, state, next steps, key artifacts by reference, and constraints. Use when you deliberately run '/handoffkit' (optionally with a focus argument) to hand off work, write a handoff doc, or summarize the session for the next agent.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you deliberately run \"/handoffkit\" (optionally with a focus argument) to hand off work, write a handoff doc."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "humankit",
+      "name": "Humankit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mimukit-skills/humankit",
+      "description": "Strip the tells of AI-generated writing from prose so it reads like a person wrote it. Use when asked to humanize text, remove AI-isms, make writing sound less like ChatGPT, edit out 'AI slop,' or review a draft for robotic phrasing without rewriting it. Covers em-dash overuse, puffery, filler, and the AI vocabulary words.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to humanize text, remove AI-isms, make writing sound less like ChatGPT."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "issuekit",
+      "name": "Issuekit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mimukit-skills/issuekit",
+      "description": "Own the GitHub issue lifecycle in five modes: file issues from a plan, start a workable issue in its own worktree, close one once its PR merges, sync PR↔issue links and dependents after merge, and triage the tracker for label and title gaps and for done, duplicate, or obsolete issues. Use when the user says 'create issues from this plan', 'file an issue', 'start issue #42', 'close #42', 'sync my issues', 'triage the backlog', 'set the priority on #42', '#42 is grilled, mark it ready', 'fix the titles on these issues', or 'clean up my issues'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"create issues from this plan\", \"file an issue\", \"start issue #42\", \"close #42\", \"sync my issues\", \"triage the backlog\"."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "motionkit",
+      "name": "Motionkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mimukit-skills/motionkit",
+      "description": "Choose the easing, duration, spring, and properties that make web UI motion feel right, then build it, review it in a change or across a codebase, or find why it drops frames. Use when the user says 'animate this dropdown', 'this animation feels off', 'audit the animations in this app', 'this transition is janky', or asks 'what's it called when an element slides in and settles'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"animate this dropdown\", \"this animation feels off\", \"audit the animations in this app\", \"this transition is janky\"."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "statuskit",
+      "name": "Statuskit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mimukit-skills/statuskit",
+      "description": "Survey a project read-only (working tree, issues and their priority, open PRs, unfiled plans, docs awaiting review) into a one-screen dashboard that crowns one finish-first next move routed to the kit that does it, saved by default as a throwaway snapshot under docs/status/. Use when you sit down at a project and ask 'what should the assistant do next' or 'check project status'; add 'no file' to skip the snapshot. It reads and recommends only; the crowned kit does the work.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you sit down at a project and ask \"what should I do next\" or \"check project status\"; add \"no file\" to skip the snapshot."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

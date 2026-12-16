@@ -1,0 +1,26 @@
+skill: tiktok-post
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with someone says "post it to TikTok", "upload the TikTok", "schedule the TikTok", "did it post to TikTok?",
+    "why isn't it on TikTok".
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Post or schedule a video on TikTok through TikTok Studio
+    on the web, in the built-in browser pane, so it goes out public with its caption, the AI-generated label and the right
+    settings.'

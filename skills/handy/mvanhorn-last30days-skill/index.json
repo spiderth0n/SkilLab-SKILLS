@@ -1,0 +1,23 @@
+{
+  "tier": "handy",
+  "category": "mvanhorn-last30days-skill",
+  "title": "Imported from mvanhorn/last30days-skill",
+  "count": 1,
+  "skills": [
+    {
+      "id": "last30days",
+      "name": "Last30days",
+      "category": "mvanhorn-last30days-skill",
+      "version": "1.0.0",
+      "path": "skills/handy/mvanhorn-last30days-skill/last30days",
+      "description": "Research the last 30 days; doctor diagnoses broken sources. Use when the user needs a research the last 30 days; doctor diagnoses broken sources.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a research the last 30 days; doctor diagnoses broken sources."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

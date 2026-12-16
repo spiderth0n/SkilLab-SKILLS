@@ -1,0 +1,384 @@
+{
+  "tier": "handy",
+  "category": "mblode-agent-skills",
+  "title": "Imported from mblode/agent-skills",
+  "count": 23,
+  "skills": [
+    {
+      "id": "agent-skills-creator",
+      "name": "Agent Skills Creator",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/agent-skills-creator",
+      "description": "Creates and improves portable Agent Skills with a validator, routing scenarios, and evidence-based keep, cut, merge, or retire decisions. Use when asked to 'write a skill', 'update all skills', 'audit my SKILL.md', 'remove redundant instructions', or fix skill triggering.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"write a skill\", \"update all skills\", \"audit my SKILL."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "agents-md",
+      "name": "Agents Md",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/agents-md",
+      "description": "Audits and edits agent instruction files, verifies repository commands, and migrates repositories to AGENTS.md as the single shared source. Use when asked to 'improve my AGENTS.md', 'migrate CLAUDE.md to AGENTS.md', or make instructions work across agents.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"improve my AGENTS."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ax-audit",
+      "name": "Ax Audit",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/ax-audit",
+      "description": "Audits agentic products for tool parity, authority, approval payloads, recovery, and trust using 24 rules and a ship verdict. Use when asked for an 'AX audit', to review an agent approval flow, or whether an agent can operate the product.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked for an \"AX audit\", to review an agent approval flow, or whether an agent can operate the product."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "blog-drafts",
+      "name": "Blog Drafts",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/blog-drafts",
+      "description": "Drafts a Heron Press blog post from an outline or a set of notes, in the house voice. Use when asked to 'draft the blog post', 'turn these notes into a post', or 'write up the launch for the blog'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"draft the blog post\", \"turn these notes into a post\", or \"write up the launch for the blog\".",
+        "Can you do a Blog Drafts for me?",
+        "Use the blog-drafts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "db-migrations",
+      "name": "Db Migrations",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/db-migrations",
+      "description": "Writes and applies Postgres schema migrations for Saltmarsh Booking. Use when asked to 'add a column', 'write a migration', 'add an index', or 'drop a column'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"add a column\", \"write a migration\", \"add an index\", or \"drop a column\"."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "email-template",
+      "name": "Email Template",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/email-template",
+      "description": "Adds or edits a transactional email template for Saltmarsh Booking. Use when asked to 'add an email', 'change the booking confirmation email', or 'edit the cancellation email'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"add an email\", \"change the booking confirmation email\", or \"edit the cancellation email\".",
+        "Can you do a Email Template for me?",
+        "Use the email-template skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "feature-implementation",
+      "name": "Feature Implementation",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/feature-implementation",
+      "description": "Implements a Larch Tasks feature from a ticket, from reading the ticket through to a branch that is ready for review. Use when asked to 'implement this ticket', 'build this feature', or 'pick up LAR-123'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"implement this ticket\", \"build this feature\", or \"pick up LAR-123\".",
+        "Can you do a Feature Implementation for me?",
+        "Use the feature-implementation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "incident-comms",
+      "name": "Incident Comms",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/incident-comms",
+      "description": "Writes the public status page updates for a Heron Press incident. Use when asked to 'post a status update', 'write the incident update', or 'what do we tell customers about the outage'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"post a status update\", \"write the incident update\", or \"what do we tell customers about the outage\".",
+        "Can you do a Incident Comms for me?",
+        "Use the incident-comms skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "pr-creator",
+      "name": "PR Creator",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/pr-creator",
+      "description": "Creates or updates GitHub PRs with house-style titles and bodies, issue linking, repository templates, and draft state. Use when asked to 'create a PR', 'open a PR', 'rewrite the PR description', or 'polish this PR'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"create a PR\", \"open a PR\", \"rewrite the PR description\", or \"polish this PR\"."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "presentation-creator",
+      "name": "Presentation Creator",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/presentation-creator",
+      "description": "Builds decks with a story spine, house visual system, setting-specific density, and speaker notes. Use when asked to 'create a presentation', 'write a pitch deck', or 'turn this doc into slides'. Defaults to Marp; use an available presentation tool for editable PowerPoint.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"create a presentation\", \"write a pitch deck\", or \"turn this doc into slides\".",
+        "Act as my Presentation Creator and take a look at this.",
+        "Use the presentation-creator skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "product-design",
+      "name": "Product Design",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/product-design",
+      "description": "Specifies interaction choices, action scope, reversibility, recovery, and reachable states. Use when asked to 'design the flow', 'should delete be undoable', 'choose the control', or 'review this product decision'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"design the flow\", \"should delete be undoable\", \"choose the control\", or \"review this product decision\".",
+        "Can you do a Product Design for me?",
+        "Use the product-design skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "refund-rules",
+      "name": "Refund Rules",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/refund-rules",
+      "description": "Explains and changes how Saltmarsh Booking computes refunds for cancelled stays. Use when asked to 'change the refund window', 'why was this guest refunded this amount', or 'add a cancellation rule'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"change the refund window\", \"why was this guest refunded this amount\", or \"add a cancellation rule\".",
+        "Can you do a Refund Rules for me?",
+        "Use the refund-rules skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "release-checklist",
+      "name": "Release Checklist",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/release-checklist",
+      "description": "Prepares a Saltmarsh Booking production release for a person to start. Use when asked to 'prepare the release', 'is main ready to ship', or 'what is going out'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"prepare the release\", \"is main ready to ship\", or \"what is going out\".",
+        "Act as my Release Checklist and take a look at this.",
+        "Use the release-checklist skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "release-notes",
+      "name": "Release Notes",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/release-notes",
+      "description": "Writes Heron Press release notes for the product changelog from the merged changes since the last release. Use when asked to 'write the release notes', 'update the changelog', or 'what shipped this week'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"write the release notes\", \"update the changelog\", or \"what shipped this week\".",
+        "Can you do a Release Notes for me?",
+        "Use the release-notes skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "release-tagging",
+      "name": "Release Tagging",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/release-tagging",
+      "description": "Tags a Thistle Commons release and writes its notes. Use when asked to 'tag a release', 'cut a release', or 'what version should this be'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"tag a release\", \"cut a release\", or \"what version should this be\".",
+        "Can you do a Release Tagging for me?",
+        "Use the release-tagging skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "scaffold-nextjs",
+      "name": "Scaffold Nextjs",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/scaffold-nextjs",
+      "description": "Scaffolds a Next.js turborepo with Blode UI, icons, Ultracite (oxlint/shadcn), workspace hooks, and GitHub/Vercel setup. Use when asked to 'create a Next.js project', 'bootstrap a turborepo', or 'start a new web app'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "Can you do a Scaffold Nextjs for me?",
+        "Use the scaffold-nextjs skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "secret-rotation",
+      "name": "Secret Rotation",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/secret-rotation",
+      "description": "Rotates a Thistle Commons service secret without downtime. Use when asked to 'rotate the signing key', 'rotate a secret', or 'this credential leaked'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"rotate the signing key\", \"rotate a secret\", or \"this credential leaked\".",
+        "Can you do a Secret Rotation for me?",
+        "Use the secret-rotation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "seo",
+      "name": "SEO",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/seo",
+      "description": "Audits and fixes technical SEO, researches search demand, creates content briefs, and measures SEO, AEO and GEO performance. Use when asked to 'audit SEO', 'fix indexing', 'improve AI visibility', 'do AEO or GEO', 'check keyword volume', 'write an SEO brief', or 'why did organic traffic drop'. For Mintlify Agent Score, AFDocs, or Is Agentic reports use agent-ready-site. For writing the article use ghostwriter; for visual redesign use ui-design.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"audit SEO\", \"fix indexing\", \"improve AI visibility\", \"do AEO or GEO\", \"check keyword volume\", \"write an SEO brief\"."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "social-card",
+      "name": "Social Card",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/social-card",
+      "description": "Generates the 1200x630 social share image for a Pebble Works blog post from its title and hero colour. Use when asked to 'make the social card', 'generate the og image', or 'the share image is missing'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"make the social card\", \"generate the og image\", or \"the share image is missing\".",
+        "Can you do a Social Card for me?",
+        "Use the social-card skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "support-replies",
+      "name": "Support Replies",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/support-replies",
+      "description": "Drafts a reply to a Heron Press support conversation. Use when asked to 'draft a support reply', 'answer this customer', or 'how should we respond to this ticket'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"draft a support reply\", \"answer this customer\", or \"how should we respond to this ticket\".",
+        "Can you do a Support Replies for me?",
+        "Use the support-replies skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ticket-reply",
+      "name": "Ticket Reply",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/ticket-reply",
+      "description": "Drafts a reply to a Fennel Desk customer ticket in the support team's voice. Use when asked to 'draft a reply', 'answer this ticket', or 'how should we respond to this customer'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"draft a reply\", \"answer this ticket\", or \"how should we respond to this customer\".",
+        "Can you do a Ticket Reply for me?",
+        "Use the ticket-reply skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "typography-audit",
+      "name": "Typography Audit",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/typography-audit",
+      "description": "Audits font loading, type scales, measure, spacing, OpenType, and rendered punctuation with 78 scoped rules. Use when asked to 'audit typography', 'fix the fonts', or 'review my type system'. For a new visual direction use ui-design Direction; for general UI defects use ui-design Audit.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"audit typography\", \"fix the fonts\", or \"review my type system\".",
+        "Can you do a Typography Audit for me?",
+        "Use the typography-audit skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ui-animation",
+      "name": "UI Animation",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mblode-agent-skills/ui-animation",
+      "description": "Builds, reviews, and measures UI motion, including springs, gestures, scroll effects, curve fitting from recordings, and sparse interface sound. Use when asked to 'add animation', 'match this easing', 'reverse engineer this motion', 'add a click sound', or find animation opportunities.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"add animation\", \"match this easing\", \"reverse engineer this motion\", \"add a click sound\", or find animation opportunities."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

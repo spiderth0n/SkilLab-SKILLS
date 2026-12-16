@@ -21,7 +21,42 @@ Full licence texts are in [licenses/](licenses/). [docs/CATALOG.md](docs/CATALOG
 | [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | b044f95 | CC0-1.0 | PatrickJS and contributors | 47 |
 | [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) (prompts.csv) | 0b5fb18 | CC0-1.0 | Fatih Kadir Akın and contributors | 35 |
 | [anthropics/skills](https://github.com/anthropics/skills) | c82f95b | Apache-2.0 (per skill) | Anthropic | 7 |
+| [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 57d90c8 | MIT | 2025 Addy Osmani | 26 |
+| [blader/humanizer](https://github.com/blader/humanizer) | a7d8ee0 | MIT | 2025 Siqi Chen | 1 |
+| [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill) | 0f8d276 | MIT | 2025-2026 Cloudflare, Inc. | 2 |
+| [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills) | 913b902 | MIT | 2025 Corey Haines | 53 |
+| [devinilabs/pro-skill](https://github.com/devinilabs/pro-skill) | 134f052 | MIT | 2026 Meng To | 3 |
+| [evanwhl508/ai-agent-skills](https://github.com/evanwhl508/ai-agent-skills) | 178f40a | MIT | 2026 Evan Wong | 3 |
+| [getpaidskills/skills](https://github.com/getpaidskills/skills) | 55b8840 | MIT | 2026 GetPaid Skills | 5 |
+| [lc0rp/agent-skills](https://github.com/lc0rp/agent-skills) | ea65d6d | MIT | 2026 Luke (lc0rp) | 7 |
+| [mattpocock/skills](https://github.com/mattpocock/skills) | 0cf239c | MIT | 2026 Matt Pocock | 37 |
+| [mblode/agent-skills](https://github.com/mblode/agent-skills) | 63e973e | MIT | 2026 Matthew Blode | 61 |
+| [MengTo/Skills](https://github.com/MengTo/Skills) | 3025278 | MIT | 2026 Meng To | 297 |
+| [microsoft/skills](https://github.com/microsoft/skills) | a50fc3f | MIT | Microsoft Corporation | 214 |
+| [mimukit/skills](https://github.com/mimukit/skills) | 70996fd | MIT | 2026 Mukitul Islam Mukit | 38 |
+| [mindtheproduct/skills](https://github.com/mindtheproduct/skills) | 3fb3d46 | MIT | 2026 Mind the Product | 1 |
+| [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 736e2ea | MIT | 2026 Matt Van Horn | 1 |
+| [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) | 4c3e245 | MIT | 2024 Next Level Builder | 6 |
+| [Nightflight6/open-agent-skills](https://github.com/Nightflight6/open-agent-skills) | 0f46355 | MIT | 2026 Nightflight6 | 10 |
+| [obra/superpowers](https://github.com/obra/superpowers) | 522986d | MIT | 2025 Jesse Vincent | 15 |
+| [smkalami/skills](https://github.com/smkalami/skills) | 1f180f3 | MIT | 2026 Mostapha Kalami Heris | 3 |
+| [TalentOS-AI/ai-agent-skills](https://github.com/TalentOS-AI/ai-agent-skills) | 3b167bc | MIT | 2026 Jimmy Wang | 17 |
 | Original to this repo | - | MIT | SkilLab-SKILLS contributors | 56 |
+
+## 2026-12 batch (tools/importers/import_batch2.py)
+
+800 skills from 20 MIT repos, each LICENSE verified by file and by the GitHub licence API. Tiers come from the SkilLab-Router
+`tier_cues()` classifier, unchanged (argmax of its cues, handy when none); the category is the source repo. Per-skill
+provenance (source repo, path, commit, licence, copyright line, SHA-256 of the upstream SKILL.md) is in
+[licenses/PROVENANCE-batch2.json](licenses/PROVENANCE-batch2.json); licence texts are in licenses/, and per-skill
+upstream LICENSE files are copied into the skill folder as `UPSTREAM-LICENSE*`.
+
+- Duplicates dropped (SHA-256 of SKILL.md, line endings normalised, whitespace collapsed): 131 (devinilabs/pro-skill 124, nextlevelbuilder/ui-ux-pro-max-skill 5, blader/humanizer 1, microsoft/skills 1).
+- Rejected by validation or strict hub lint: azure-diagnostics, ea, html-reel, long-video-to-short, pr.
+- Rejected by the golden-gate sample (score below the 61.7 ship threshold on qwen2.5:1.5b, scaffolded rubrics):
+  scaffold-cli 11.1, add-mouse-driven-orbit 0.0, block-first-person-camera-motion 0.0, ui-verification 33.3.
+- Skipped: thirtysix/awesome-agent-skills (a catalog that links to third-party skills, many unlicensed; it copies none),
+  nextlevelbuilder/ui-ux-pro-max-skill `ui-styling` (Apache-2.0 sub-licence).
 
 ## How imported content was adapted
 

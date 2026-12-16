@@ -1,0 +1,25 @@
+{
+  "tier": "coding",
+  "category": "lc0rp-agent-skills",
+  "title": "Imported from lc0rp/agent-skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "ios-ux-design",
+      "name": "IOS UX Design",
+      "category": "lc0rp-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/lc0rp-agent-skills/ios-ux-design",
+      "description": "Create world-class native iOS UI/UX inside Codex or GPT. Use this skill when designing, reviewing, or refining iPhone and iOS interfaces, SwiftUI screens, onboarding, forms, lists, tab/navigation architecture, search, modal flows, settings, accessibility, and visual polish. It improves Apple-native structure, touch ergonomics, Dynamic Type, semantic colors, SF Symbols, screenshot and simulator iteration, and anti-web guardrails for non-designers who want polished native results.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing, reviewing, or refining iPhone and iOS interfaces, SwiftUI screens, onboarding, forms, lists, tab/navigation architecture.",
+        "Can you do a IOS UX Design for me?",
+        "Use the ios-ux-design skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

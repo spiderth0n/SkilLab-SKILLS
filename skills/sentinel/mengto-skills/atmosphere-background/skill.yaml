@@ -1,0 +1,145 @@
+id: atmosphere-background
+name: Atmosphere Background
+version: 1.0.0
+tier: sentinel
+category: mengto-skills
+description: Create a dark atmospheric background with drifting vertical light folds, screen-blended glow, and a concentrated
+  luminous corner or lower-edge bloom. Use when the user needs a create a dark atmospheric background with drifting vertical
+  light folds, screen-blended glow, and a concentrated luminous corner or lower-edge bloom.
+flagship: false
+origin: imported
+license: MIT
+triggers:
+  positive:
+  - I need a create a dark atmospheric background with drifting vertical light folds, screen-blended glow.
+  - Can you do a Atmosphere Background for me?
+  - Use the atmosphere-background skill on my request.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    skill_path:
+      type: string
+      description: Path to the skill folder under review.
+    results_path:
+      type: string
+      description: SkilLab-test result JSON for that skill.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+    patch:
+      type: string
+      description: Unified diff, proposed only, never applied automatically.
+    evidence:
+      type: array
+      items:
+        type: string
+      description: Failing case ids and checks behind the proposal.
+  additionalProperties: true
+failure_modes:
+- id: auto-applied-patch
+  description: A fix is applied or merged without human review.
+  mitigation: Only write unified diffs and proposals; never edit the target skill or merge.
+- id: unsupported-diagnosis
+  description: A failure is blamed on a cause the results and traces do not show.
+  mitigation: Quote the failing case ids, checks and trace steps behind every diagnosis.
+- id: off-scope-use
+  description: The skill is applied to a request outside its scope.
+  mitigation: Say the request is out of scope and suggest a better-suited skill or a plain answer.
+- id: missing-context
+  description: Work starts without a key input, so the result rests on guesses.
+  mitigation: Ask one targeted question, or state the assumption clearly before proceeding.
+- id: ungrounded-claims
+  description: Facts, figures, quotes or citations are stated that are not in the input or verifiable.
+  mitigation: Ground every claim in the input or mark it as an assumption to verify.
+prompt_template:
+  template: 'You are working as: Atmosphere Background (SkilLab sentinel/mengto-skills).
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+    Context: {{context}}
+
+    Constraints: {{constraints}}
+
+    Skill path: {{skill_path}}
+
+    Results path: {{results_path}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+  - name: skill_path
+    required: false
+    description: Path to the skill folder under review.
+  - name: results_path
+    required: false
+    description: SkilLab-test result JSON for that skill.
+speech:
+  friendly: false
+  hints:
+  - Speak the count of failures and proposals; keep diffs for the screen.
+next_options:
+- Refine the result (shorter, more detailed, different tone or format).
+- Apply the same approach to the next item.
+- Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.
+source:
+  repo: MengTo/Skills
+  url: https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/web-design/atmosphere-background
+  path: agent-skills/web-design/atmosphere-background/SKILL.md
+  commit: 30252786b117
+  license: MIT
+  author: 2026 Meng To

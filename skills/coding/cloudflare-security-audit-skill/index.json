@@ -1,0 +1,42 @@
+{
+  "tier": "coding",
+  "category": "cloudflare-security-audit-skill",
+  "title": "Imported from cloudflare/security-audit-skill",
+  "count": 2,
+  "skills": [
+    {
+      "id": "security-audit",
+      "name": "Security Audit",
+      "category": "cloudflare-security-audit-skill",
+      "version": "1.0.0",
+      "path": "skills/coding/cloudflare-security-audit-skill/security-audit",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run the complete workflow only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with security questions, focused reviews, vulnerability research, security audits, pen tests.",
+        "Can you do a Security Audit for me?",
+        "Use the security-audit skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "security-audit-cloudflare",
+      "name": "Security Audit Cloudflare",
+      "category": "cloudflare-security-audit-skill",
+      "version": "1.0.0",
+      "path": "skills/coding/cloudflare-security-audit-skill/security-audit-cloudflare",
+      "description": "Security guidance and vulnerability review for codebases, APIs, services, CLI tools, libraries, and daemons. Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI). Run a full audit only for explicit codebase audit or pen-test requests, full/comprehensive/end-to-end reviews, or requested report artifacts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with security questions, focused reviews, vulnerability research, security audits, pen tests.",
+        "Can you do a Security Audit Cloudflare for me?",
+        "Use the security-audit-cloudflare skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

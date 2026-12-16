@@ -1,0 +1,1223 @@
+{
+  "tier": "coding",
+  "category": "mengto-skills",
+  "title": "Imported from MengTo/Skills",
+  "count": 72,
+  "skills": [
+    {
+      "id": "3d-harbour-water",
+      "name": "3d Harbour Water",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/3d-harbour-water",
+      "description": "Build sheltered waterfronts in Three.js with depth-aware reflections of docks and signs, rain rings, boats that ride the swell, and wakes that follow turns. Use for night harbours, canals, urban quays, or a game boat whose reflection slides away from the hull.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with night harbours, canals, urban quays, or a game boat whose reflection slides away from the hull.",
+        "Act as my 3d Harbour Water and take a look at this.",
+        "Use the 3d-harbour-water skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "3d-realism-with-dream-loop",
+      "name": "3d Realism With Dream Loop",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/3d-realism-with-dream-loop",
+      "description": "Raise a three.js scene toward a realism target with a scored loop, the way Andon's 3D home was pushed toward '8 out of 10 in terms of quality and realism'. Covers a scorecard out of 10 per part, a target picture per part, rounds with before and after screenshots and a written verdict, one part changed per round, fresh blind judges and paired A/B judging, real assets where code-built ones stall (Blender-built GLBs, CC0 Poly Haven scans, skies and plants), idle progressive refinement so the still view is beautiful and motion stays cheap, a frame budget with 0 frames when idle, and an honest stop when the scores plateau. Built around Dream Loop by Anshu Chimala. Use when someone asks to make a three.js or WebGL scene more realistic, 'get the full scope to 8 out of 10', 'improve every part until 8/10', to score or judge 3D views, to run a dream loop on a scene, or to compare two builds of a model.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "Can you do a 3d Realism With Dream Loop for me?",
+        "Use the 3d-realism-with-dream-loop skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "add-shader-cursor-trail",
+      "name": "Add Shader Cursor Trail",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/add-shader-cursor-trail",
+      "description": "Add the Shaders WebGPU mouse effect used for the Tidal Commons hero: a white twinkling halftone cursor trail driven by ChromaFlow, masked through a DotGrid, finished with chromatic ripples and film grain, and protected by static, touch, accessibility, SSR, and performance fallbacks. Use when a user asks for this shader mouse effect, a halftone cursor trail, an interactive WebGPU hero/contact background, or a reusable cursor-following shader layer in React, Next.js, Vue, Svelte, Solid, or plain web projects.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a user asks for this shader mouse effect, a halftone cursor trail, an interactive WebGPU hero/contact background.",
+        "Can you do a Add Shader Cursor Trail for me?",
+        "Use the add-shader-cursor-trail skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "animate-ashwyrm-moves",
+      "name": "Animate Ashwyrm Moves",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/animate-ashwyrm-moves",
+      "description": "Retarget, bake and audit the 25-action Ashwyrm or Ivory Knight motion library on another HumGen character in Blender. Use for reversed knees, sliding feet, stiff gait, drifting hand contacts, broken seated hips, sleep transitions, root motion, gesture timing and animation errors in a GLB or Three.js character switcher.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with reversed knees, sliding feet, stiff gait, drifting hand contacts, broken seated hips, sleep transitions, root motion.",
+        "Can you do a Animate Ashwyrm Moves for me?",
+        "Use the animate-ashwyrm-moves skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "article-prompts-to-skills",
+      "name": "Article Prompts To Skills",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/article-prompts-to-skills",
+      "description": "Convert an article, tutorial, or prompt pack into focused reusable AgentSkills, one independent capability per skill, with portable instructions, example prompts, working demos, preview screenshots, validation, gallery updates, and a narrow commit. Use when the user asks to turn an article's prompts, tutorial sections, design patterns, interactions, or workflow ideas into complete skills rather than leaving them as prose.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to turn an article's prompts, tutorial sections, design patterns, interactions.",
+        "Can you do a Article Prompts To Skills for me?",
+        "Use the article-prompts-to-skills skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "audit-ai-design-slop",
+      "name": "Audit AI Design Slop",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/audit-ai-design-slop",
+      "description": "Audit websites, apps, screenshots, mockups, and design code for harmful AI-design clichés, generic generated defaults, and established UI defects. Use when the user wants evidence-backed design feedback, an anti-slop review, or a removal-first cleanup plan without a speculative redesign.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want evidence-backed design feedback, an anti-slop review, or a removal-first cleanup plan without a speculative redesign.",
+        "Can you do a Audit AI Design Slop for me?",
+        "Use the audit-ai-design-slop skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "audit-reference-originality",
+      "name": "Audit Reference Originality",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/audit-reference-originality",
+      "description": "Audit a website or digital experience against its supplied source references for originality and plagiarism risk. Use when Codex must compare current or historical site output with reference pages, capture packs, screenshots, copy, brands, numbers, images, assets, videos, layouts, motion, or code; raise evidence-backed red flags; distinguish common visual grammar from distinctive copying; and propose concrete fixes without making unsupported legal claims.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with Codex must compare current or historical site output with reference pages, capture packs, screenshots, copy, brands, numbers.",
+        "Can you do a Audit Reference Originality for me?",
+        "Use the audit-reference-originality skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "audit-verify-explain-grade-5",
+      "name": "Audit Verify Explain Grade 5",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/audit-verify-explain-grade-5",
+      "description": "Audit work, verify claims with concrete evidence, and explain the result in simple grade-5 language. Use when the user asks to review, audit, check, verify, explain a change, explain a fix, summarize test results, validate whether something works, or translate technical findings into plain language for non-technical readers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to review, audit, check, verify, explain a change, explain a fix, summarize test results, validate whether something works.",
+        "Can you do a Audit Verify Explain Grade 5 for me?",
+        "Use the audit-verify-explain-grade-5 skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "beam-glow-states",
+      "name": "Beam Glow States",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/beam-glow-states",
+      "description": "Create React loading, processing, selected, current, focus, and pressed states with the border-beam package's animated edge glow. Use when a card, button, input, tab, option, task panel, or agent surface needs a restrained traveling or breathing beam; includes installation, imports, prop selection, state wiring, reduced motion, accessibility, and performance and layout guardrails.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a card, button, input, tab, option, task panel.",
+        "Can you do a Beam Glow States for me?",
+        "Use the beam-glow-states skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-ashwyrm-character",
+      "name": "Build Ashwyrm Character",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-ashwyrm-character",
+      "description": "Build or repair an Ashwyrm-style modular fantasy character from approved art, separate Tripo meshes and a HumGen or Rigify bind. Use for Ashwyrm, Ivory Knight II, a new cast member sharing the same skeleton and movement library, or a character with broken shoulders, proportions, attachment seams or missing original parts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with Ashwyrm, Ivory Knight II, a new cast member sharing the same skeleton and movement library.",
+        "Act as my Build Ashwyrm Character and take a look at this.",
+        "Use the build-ashwyrm-character skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-elemental-spells",
+      "name": "Build Elemental Spells",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-elemental-spells",
+      "description": "Implement fireballs, chain lightning and frost bolts that hit enemies and react to the world. Use when a playable spell needs targeting, travel, contact, elemental effects and synchronized damage in a real-time 3D game.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a playable spell needs targeting, travel, contact, elemental effects and synchronized damage in a real-time 3D game.",
+        "Can you do a Build Elemental Spells for me?",
+        "Use the build-elemental-spells skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-game-camera-controls",
+      "name": "Build Game Camera Controls",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-game-camera-controls",
+      "description": "Implement or tune Three.js game cameras. Use for isometric framing, follow behavior, orbit/zoom limits, occlusion, lock-on, camera shake, touch camera controls, and camera regression tests.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with isometric framing, follow behavior, orbit/zoom limits, occlusion, lock-on, camera shake, touch camera controls.",
+        "Can you do a Build Game Camera Controls for me?",
+        "Use the build-game-camera-controls skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-game-changelog",
+      "name": "Build Game Changelog",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-game-changelog",
+      "description": "Design, implement, backfill, audit, and release in-game changelogs with contiguous versioning, deployment provenance, menu-state navigation, accessible toggle, close, and Escape behavior, and responsive release-ledger UI. Use when Codex needs to add or revise a changelog or version screen in a game, reconstruct release history from deployments and Git, define version-bump rules, keep displayed versions synchronized with live builds, or test changelog mechanics across desktop and mobile.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with Codex needs to add or revise a changelog or version screen in a game, reconstruct release history from deployments and Git.",
+        "Can you do a Build Game Changelog for me?",
+        "Use the build-game-changelog skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-game-inventory",
+      "name": "Build Game Inventory",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-game-inventory",
+      "description": "Build or repair game inventory, loot, equipment, tooltips, drag-and-drop, persistence, and progression systems. Use for item schemas, pickup flows, stack rules, equipment slots, atomic swaps, save migration, and no-loss regression testing.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with item schemas, pickup flows, stack rules, equipment slots, atomic swaps, save migration, and no-loss regression testing.",
+        "Can you do a Build Game Inventory for me?",
+        "Use the build-game-inventory skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-game-monster-system",
+      "name": "Build Game Monster System",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-game-monster-system",
+      "description": "Build, integrate, audit, or refactor rigged monsters for Three.js and web action games. Use for monster asset contracts, procedural or imported creature rigs, semantic joints and sockets, hurtboxes and attack volumes, combat animation states, enemy-runtime adapters, LODs, deterministic review fixtures, and validating that every monster follows one shared system.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with monster asset contracts, procedural or imported creature rigs, semantic joints and sockets, hurtboxes and attack volumes.",
+        "Can you do a Build Game Monster System for me?",
+        "Use the build-game-monster-system skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-isometric-arpg",
+      "name": "Build Isometric Arpg",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-isometric-arpg",
+      "description": "Build or extend a playable isometric action RPG in Three.js, React, or similar web technology. Use for game-loop architecture, camera and movement, zones, combat integration, content data, progression, saves, or production-ready vertical slices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with game-loop architecture, camera and movement, zones, combat integration, content data, progression, saves.",
+        "Can you do a Build Isometric Arpg for me?",
+        "Use the build-isometric-arpg skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-mac-app-with-threejs",
+      "name": "Build Mac App With Threejs",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-mac-app-with-threejs",
+      "description": "Build a native SwiftUI Mac app that hosts a three.js scene in a WKWebView, the way Andon (a Mac smart-home app that shows the whole home as a live 3D model) was built with Claude Code. Covers the Swift package layout (core library, app target, probe tool, tests), bundling the web engine and serving it through a custom URL scheme, a JSON bridge in both directions with a written contract, a demo dataset so the engine runs with no app and no devices, state that flows one way, rendering nothing when idle, building the .app with a script, swift test plus a headless browser check, and reusing the same engine on a website. Use when someone wants a Mac app with a 3D view, three.js or WebGL inside SwiftUI, a WKWebView bridge, 'turn my web 3D scene into a Mac app', or a native shell around a web engine.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone wants a Mac app with a 3D view, three.",
+        "Can you do a Build Mac App With Threejs for me?",
+        "Use the build-mac-app-with-threejs skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-mobile-threejs-games",
+      "name": "Build Mobile Threejs Games",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-mobile-threejs-games",
+      "description": "Build, tune, or test a Three.js game for mobile web. Use for touch movement, action controls, target selection, touch inventory, safe areas, portrait/landscape layouts, responsive HUD, battery/performance budgets, and real mobile browser QA.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with touch movement, action controls, target selection, touch inventory, safe areas, portrait/landscape layouts, responsive HUD.",
+        "Can you do a Build Mobile Threejs Games for me?",
+        "Use the build-mobile-threejs-games skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-retrofuturistic-3d-worlds",
+      "name": "Build Retrofuturistic 3d Worlds",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-retrofuturistic-3d-worlds",
+      "description": "Build a realistic retrofuturistic Three.js district from code, from reference and road layout to period architecture, wet materials, lighting, cockpit presentation and repeatable gameplay review. Use when the user needs a build a realistic retrofuturistic Three.js district from code, from reference and road layout to period architecture, wet materials, lighting, cockpit presentation and repeatable gameplay review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a build a realistic retrofuturistic Three.js district from code, from reference and road layout to period architecture, wet materials.",
+        "Can you do a Build Retrofuturistic 3d Worlds for me?",
+        "Use the build-retrofuturistic-3d-worlds skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-rigged-game-assets",
+      "name": "Build Rigged Game Assets",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-rigged-game-assets",
+      "description": "Create, integrate, or audit production-ready rigged 3D characters and monsters with a main model, skeleton, animation library, sockets, collision contracts, separate character equipment, optimized runtime files, catalog media, and an interactive moveset inspector. Use when generating or importing FBX/GLB game actors; defining character-versus-monster asset requirements; separating swords, shields, helmets, armor, or stowed gear; adding idle, walk, run, attack, hit, dodge, block, cast, or death clips; wiring an asset into gameplay; or adding action and equipment controls plus deterministic tests to a game asset catalog.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with generating or importing FBX/GLB game actors; defining character-versus-monster asset requirements; separating swords, shields.",
+        "Can you do a Build Rigged Game Assets for me?",
+        "Use the build-rigged-game-assets skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-threejs-enemy-systems",
+      "name": "Build Threejs Enemy Systems",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-threejs-enemy-systems",
+      "description": "Build or refactor reusable, data-driven enemy archetype and moveset systems for Three.js action games. Use for enemy content schemas, model and rig conventions, combat move timing and contact contracts, runtime state boundaries, placeholder fallbacks, deterministic fixtures, or production playthrough validation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with enemy content schemas, model and rig conventions, combat move timing and contact contracts, runtime state boundaries.",
+        "Can you do a Build Threejs Enemy Systems for me?",
+        "Use the build-threejs-enemy-systems skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "build-vesperfall-review-assets",
+      "name": "Build Vesperfall Review Assets",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/build-vesperfall-review-assets",
+      "description": "Build truthful Vesperfall asset-library review pairs from transparent PNG references and live Three.js, FBX, or img2threejs models. Use when adding a character, enemy, prop, or equipment asset to the Vesperfall catalog; creating a card-PNG plus inspector-model treatment; exposing an isolated model or moveset route; or standardizing provenance, grounding, tests, and Codex-browser validation for game art review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding a character, enemy, prop.",
+        "Can you do a Build Vesperfall Review Assets for me?",
+        "Use the build-vesperfall-review-assets skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "cobejs",
+      "name": "Cobejs",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/cobejs",
+      "description": "Use when adding a lightweight interactive globe with cobe (canvas setup, markers, interaction, performance, integration with React/Next.js).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding a lightweight interactive globe with cobe (canvas setup, markers, interaction, performance, integration with React/Next."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "daily-ui-inspiration-capture",
+      "name": "Daily UI Inspiration Capture",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/daily-ui-inspiration-capture",
+      "description": "Create a recurring daily UI inspiration capture. Use when the user asks to run, refresh, package, or validate dated UI inspiration bundles, especially for `articles/YYYY-MM-DD-ui-inspiration-capture/` outputs, Framer/Dribbble landing-page inspiration, motion-study screenshots/videos, AI-builder prompts, duplicate checking, or converting a project runbook into repeatable workflow.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to run, refresh, package, or validate dated UI inspiration bundles, especially for `articles/YYYY-MM-DD-ui-inspiration-capture/` outputs.",
+        "Can you do a Daily UI Inspiration Capture for me?",
+        "Use the daily-ui-inspiration-capture skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "design-action-combat",
+      "name": "Design Action Combat",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/design-action-combat",
+      "description": "Design, implement, tune, or test readable tactical action combat for web games. Use for attack timing, guard and dodge windows, hit contact, posture, lock-on, weapons, boss phases, combat feedback, and deterministic combat tests.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with attack timing, guard and dodge windows, hit contact, posture, lock-on, weapons, boss phases, combat feedback.",
+        "Can you do a Design Action Combat for me?",
+        "Use the design-action-combat skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "design-game-encounters",
+      "name": "Design Game Encounters",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/design-game-encounters",
+      "description": "Design, implement, tune, or test Three.js action-game encounters. Use for arena layout, enemy composition, spawn pacing, objectives, boss phases, reward cadence, encounter fixtures, and difficulty validation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with arena layout, enemy composition, spawn pacing, objectives, boss phases, reward cadence, encounter fixtures, and difficulty validation.",
+        "Can you do a Design Game Encounters for me?",
+        "Use the design-game-encounters skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "direct-procedural-short-films",
+      "name": "Direct Procedural Short Films",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/direct-procedural-short-films",
+      "description": "Plan and edit a code-rendered 3D short around character intent, visual motifs, shot order and sound. Use when individually convincing shots need to tell one story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with individually convincing shots need to tell one story.",
+        "Can you do a Direct Procedural Short Films for me?",
+        "Use the direct-procedural-short-films skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "editorial-portfolio-chapters",
+      "name": "Editorial Portfolio Chapters",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/editorial-portfolio-chapters",
+      "description": "Create or redesign creative-studio, agency, photographer, artist, and portfolio websites where project work leads the story. Use for dark editorial shells, full-bleed campaign media, color-coded case-study chapters, oversized service typography, restrained project reveals, and a decisive contact finale.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with dark editorial shells, full-bleed campaign media, color-coded case-study chapters, oversized service typography.",
+        "Can you do a Editorial Portfolio Chapters for me?",
+        "Use the editorial-portfolio-chapters skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "elevenlabs-tts",
+      "name": "Elevenlabs Tts",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/elevenlabs-tts",
+      "description": "Generate ElevenLabs text-to-speech audio from scripts or inline text using local voice profiles. Use when the user asks for ElevenLabs, text-to-speech, TTS, narration, voiceover, speech audio, or voice generation; load voice names, voice ids, emails, owners, and account-specific defaults only from local config outside the skill.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for ElevenLabs, text-to-speech, TTS, narration, voiceover, speech audio.",
+        "Can you do a Elevenlabs Tts for me?",
+        "Use the elevenlabs-tts skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "fire-paper-loader",
+      "name": "Fire Paper Loader",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/fire-paper-loader",
+      "description": "Build a burning-paper ring loader whose GLSL flame is drawn by a Worker on an OffscreenCanvas started from the head, so a main thread blocked by the page build cannot freeze it, with a progress count, an even-paced run into the hand-off, and a clean fade to the page. Covers the ember thread and ember gradient, porous char, worker start-up, parallel shader compile with a waited 1-px warm-up draw, hand-off without a stall, reduced motion and hidden-tab behaviour. Use for a loading screen, preloader, page loader, splash, 'kindling', burn loader, ember ring, burning paper hole, fire loader, or a loader that must keep moving while heavy JavaScript, three.js or shader builds hold the main thread.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a loading screen, preloader, page loader, splash, \"kindling\", burn loader, ember ring, burning paper hole, fire loader.",
+        "Act as my Fire Paper Loader and take a look at this.",
+        "Use the fire-paper-loader skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "game-dev-character-model",
+      "name": "Game Dev Character Model",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/game-dev-character-model",
+      "description": "Create a realistic, AAA-looking 3D character model for a game or web scene, from a description or a reference video/image, as a textured, rigged GLB standing in a relaxed pose in a lit three.js viewer. Covers designing an original character, the photoreal A-pose concept image, image-to-3D with Meshy or Tripo through Fil, rigging, posing in code, hangar-style lighting, headless capture, and the checks before showing it, plus close-up eyes and skin, walk/run clips, finger bones and 4K stills. Use when the user asks for a character model, a hero/heroine/NPC, 'a model as good as X', a realistic human for a game, or to rig or pose a generated character.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for a character model, a hero/heroine/NPC, \"a model as good as X\", a realistic human for a game, or to rig or pose a generated character.",
+        "Can you do a Game Dev Character Model for me?",
+        "Use the game-dev-character-model skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "game-dev-combat-animation",
+      "name": "Game Dev Combat Animation",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/game-dev-combat-animation",
+      "description": "Build, fix and review character combat animations (melee strikes, bow shots, spell casts, skills, monster attacks, whole move sets) so they read like Diablo IV, Baldur's Gate 3 or Elden Ring and never strh, lock, wring or break an arm, wrist or hand. A written standard with numbered rules, per-frame tests on the real skinned mesh, keys designed from upper-arm, forearm and blade intents, checks from every camera the player sees, two blind critics plus a blind A/B against the last release, and every critic claim verified against full-resolution frames and live-rig numbers. Use when creating or reworking any attack, skill or move set; when the user says arms, hands, wrists, elbows or weapons look strhed, weird, broken or wrong; when they ask for a standard, rules or tests for animations; or when they ask to score animations or get them to N out of 10.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating or reworking any attack, skill or move set; when the user says arms, hands, wrists, elbows or weapons look stretched.",
+        "Can you do a Game Dev Combat Animation for me?",
+        "Use the game-dev-combat-animation skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "game-dev-combat-skill-polish",
+      "name": "Game Dev Combat Skill Polish",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/game-dev-combat-skill-polish",
+      "description": "Score a game's combat skills and spells out of 10 with blind judges, then raise the weakest to a bar, for timing and readability (does a skill read as itself, does the blow land when it lands) and for art (detail, light, trails, impact, art direction, judged against a reference such as Diablo IV). Covers filming casts on a stopped, stepped clock, contact strips and close-ups, anonymised two-judge rounds, the levers that moved scores (hero props made from a painted concept with image-to-3D, own schedules and keyed moves, painted additive textures, camera-facing ribbons, light outside the body), the traps that cost points, asset and load budgets, and shipping each skill as its own version. Use when the user asks to score, review, improve, polish or rebuild combat skills, spells or attacks; says a skill 'doesn't make sense', 'looks bad' or should look like another game; names a target score; or starts a 'next skill' thread. Project specifics (review hooks, harness settings.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to score, review, improve, polish or rebuild combat skills, spells or attacks; says a skill \"doesn't make sense\".",
+        "Can you do a Game Dev Combat Skill Polish for me?",
+        "Use the game-dev-combat-skill-polish skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "globe-gl",
+      "name": "Globe Gl",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/globe-gl",
+      "description": "Use when implementing globe.gl (Globe.GL) for 3D globe data visualization with WebGL/ThreeJS, including setup, data layers (points, arcs, polygons, labels), and integration patterns in plain HTML or React.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing globe."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gsap",
+      "name": "Gsap",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/gsap",
+      "description": "Use when you need to add or debug professional web animations with GSAP (timelines, ScrollTrigger, stagger, transforms) in HTML/CSS/JS/React. Includes patterns for smooth motion, performance, and common pitfalls.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to add or debug professional web animations with GSAP (timelines, ScrollTrigger, stagger, transforms) in HTML/CSS/JS/React."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "html-demo",
+      "name": "Html Demo",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/html-demo",
+      "description": "Show an app working on a web page by drawing it live in HTML instead of recording it. A Mac-style window plays the app step by step, and every frame is a pure function of one clock, View(t), drawn on a fixed 1200 × 750 stage that one CSS scale fits to any width. The pointer is scripted, labels and pictures come from the real app, a steps bar sits under the window, it plays only while on screen, and reduced motion gets designed end frames. Use when someone wants a product demo, an animated app window or hero, a feature walkthrough, 'the UI animated and simulated in HTML', 'like a screen recording but HTML', an interactive product tour on a landing or download page, or wants to replace screen recordings, GIFs or MP4s of their UI with crisp live HTML. Also use to build many such windows at once with helper agents, or to scrub, freeze and screenshot them.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone wants a product demo, an animated app window or hero, a feature walkthrough, \"the UI animated and simulated in HTML\".",
+        "Can you do a Html Demo for me?",
+        "Use the html-demo skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "html-explainer-video",
+      "name": "Html Explainer Video",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/html-explainer-video",
+      "description": "Turn a product, a feature or an idea into a finished one-minute explainer video in any look: a script (hook, benefit, quick tutorial, try it), a voice whose words are the clock, HTML scenes drawn from that one clock and rendered frame by frame at 2×, and an edit in Fil's video editor over MCP with captions, music, sound effects and chapters. The look is an input, read from the person's site or a named style, so the same film can wear any type, colour, corners and motion. The shape is an input (4:3, 16:9, 1:1, 9:16). No camera by default: a voice-led film whose scenes fill the frame; ask for a camera and it adds record slots, layouts by keyframes and a teleprompter. Use when someone wants an explainer, a feature video, a product walkthrough, an onboarding video, a how-it-works video or a launch video, wants one in their own brand, or wants it without filming any request.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone wants an explainer, a feature video, a product walkthrough, an onboarding video, a how-it-works video or a launch video.",
+        "Can you do a Html Explainer Video for me?",
+        "Use the html-explainer-video skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "html-to-interaction-prompts",
+      "name": "Html To Interaction Prompts",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/html-to-interaction-prompts",
+      "description": "Convert a supplied HTML page or generated HTML reference into a screenshot-backed article containing multiple reusable interaction prompts. Use when the user provides an HTML file, exported page, generated-page.html, or local/live reference and asks to extract animation/interactions, create prompts, capture screenshots for each prompt, add them to an article, or commit the resulting article/assets.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I provide an HTML file, exported page, generated-page.",
+        "Can you do a Html To Interaction Prompts for me?",
+        "Use the html-to-interaction-prompts skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "illustration-framed-panel",
+      "name": "Illustration Framed Panel",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/illustration-framed-panel",
+      "description": "Draws original design-and-coding scenes as SVG cards (480x360) in a framed-panel cartoon style. Identifying traits are a soft pastel card with a periwinkle-violet panel framed in thin navy, outline-only clouds and a pale lavender floor band with dashes inside it; L-shaped corner brackets outside two corners; white speech bubbles, UI cards and bushes that break out over the frame edge; and a semi-real character with a thin navy outline (1.25 px), muted flat fills, navy hair with violet highlights, blush and short paired hatch marks. Covers people working with laptops, screens, UI parts and devices. Use when someone asks for a framed panel, window-frame or picture-frame illustration, pastel violet cartoon, outlined flat character scene, empty-state, onboarding or 404 art, a blog header, a feature spot, a support, about or team page illustration, or a marketing card with a person.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone asks for a framed panel, window-frame or picture-frame illustration, pastel violet cartoon, outlined flat character scene.",
+        "Can you do a Illustration Framed Panel for me?",
+        "Use the illustration-framed-panel skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "illustration-grainy-gouache",
+      "name": "Illustration Grainy Gouache",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/illustration-grainy-gouache",
+      "description": "Draws original cosy animal scenes as hand-authored SVG cards (480x360) in a grainy gouache, risograph-like style. Identifying traits are flat shapes with no outlines on a hot-pink card; soft 3-4 stop gradient shading on every rounded form, darker toward edges and base; a fine dark multiply grain that gathers at each shape's edges; a chalky purple-pink shadow pooled under the group; and big glossy eyes with cream star highlights, framed by grained autumn leaves and sparse cream sparkles. It covers design and coding moments with one cute animal at a laptop, monitor, desk, window, mug or book stack. Use when someone asks for grainy, gouache, riso, risograph, textured, cosy, cozy, autumn, hygge, storybook or children's-book style animal art, or for an empty state, onboarding step, 404 page, blog header, feature spot or marketing card with a warm handmade feel.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone asks for grainy, gouache, riso, risograph, textured, cosy, cozy, autumn, hygge.",
+        "Can you do a Illustration Grainy Gouache for me?",
+        "Use the illustration-grainy-gouache skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "illustration-halftone-line",
+      "name": "Illustration Halftone Line",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/illustration-halftone-line",
+      "description": "Draws hand-authored SVG spot illustrations in a halftone line style for design and coding scenes. Identifying traits are a confident black line with a slight hand wobble and contours left open, grey tones made only of fine halftone dots clipped to shapes, a few solid black masses (hair, leaves, a bag, a black tee), warm off-white paper and no colour at all. Covers the two-ink palette, line weights, the open-contour and stipple techniques, a seeded compiler that turns tone tags into dot fills, rubbery long-limbed characters and expressive hands, doodles, floor pools and a render-and-critique loop. Use when someone asks for halftone, stipple, dotted, risograph-like, newsprint, black-and-white, monochrome line, editorial line or zine-style illustrations, or for empty states, onboarding, 404 pages, blog headers, feature spots and marketing cards in that look.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone asks for halftone, stipple, dotted, risograph-like, newsprint, black-and-white, monochrome line.",
+        "Can you do a Illustration Halftone Line for me?",
+        "Use the illustration-halftone-line skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "illustration-ink-sketch",
+      "name": "Illustration Ink Sketch",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/illustration-ink-sketch",
+      "description": "Draws hand-inked cartoon critters and living objects as SVG cards (480x360), each acting out a coding or design idea. Identified by thick black brush-pen outlines that swell and taper and break into separate strokes, loose marker-and-watercolour fills that slip past the line, diagonal hatching instead of solid shadow, huge googly eyes with two specular dots, and stray ink hairs and flecks, in tomato red, leaf green, sunflower yellow, sky blue and teal on white. Covers palette, brush numbers, mascot construction (eyes, blush, mouths, 3-finger hands), props, ground patches and a tested, seeded brush kit. Use when asked for ink skh, hand-drawn, brush pen, skhy, doodle, marker or watercolour-cartoon illustrations, googly-eyed mascots or critters, playful empty states, onboarding, 404 or error pages, loading states, blog headers, feature spots or marketing cards.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked for ink sketch, hand-drawn, brush pen, sketchy, doodle, marker or watercolour-cartoon illustrations.",
+        "Can you do a Illustration Ink Sketch for me?",
+        "Use the illustration-ink-sketch skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "illustration-line-interior",
+      "name": "Illustration Line Interior",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/illustration-line-interior",
+      "description": "Draws original hand-written SVG spot scenes in the Line interior style, wide airy rooms or terraces where slim, realistic people do design and coding work. A thin uniform indigo outline (1.4 px at 480 wide) runs around mostly white fills. Sparse flat accents (teal, sage, coral, mustard, lavender, peach wood) cover under 7% of the card. Pale lavender 1 px background decor (brick clusters, pendant lamps, framed posters) sits behind, and a long floor line with end dashes runs under it all. Covers the palette, line weights, heads and hands from a parts toolkit, composition and a render-critique loop. Use when asked for line-art, thin-line or outline illustrations, indigo line art, office, desk, home-workspace, remote-work or team scenes, or interior spot illustrations for empty states, onboarding screens, 404 pages, blog headers, feature spots, landing sections or marketing cards.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked for line-art, thin-line or outline illustrations, indigo line art, office, desk, home-workspace, remote-work or team scenes.",
+        "Act as my Illustration Line Interior and take a look at this.",
+        "Use the illustration-line-interior skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "illustration-one-line",
+      "name": "Illustration One Line",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/illustration-one-line",
+      "description": "Draws original hand-written SVG spot illustrations in the One-line style, joyful action figures doing design and coding work. One continuous uniform black line (2.3 px at 480 wide) loops and doubles back to draw the whole figure. Flat coral, periwinkle and white patches sit behind the line, wobbly and deliberately knocked 2–6 px out of register like a misprinted riso. Tops carry coral stripe lines, and there is no ground plane, only a squiggle, a curl or a few speed strokes, all on warm beige paper. Covers the palette, a route-building toolkit (tube limbs, hand and shoe loops, wobble patches, masks), poses, composition and a render-critique loop. Use when asked for one-line, single-line, continuous-line, misregistered, riso-style or playful doodle illustrations, for empty states, onboarding, 404 pages, blog headers, feature spots, launch announcements or marketing cards.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked for one-line, single-line, continuous-line, misregistered, riso-style or playful doodle illustrations, for empty states.",
+        "Can you do a Illustration One Line for me?",
+        "Use the illustration-one-line skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "image-to-code",
+      "name": "Image To Code",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/image-to-code",
+      "description": "Elite website image-to-code skill for Codex. For visually important web tasks, it must first generate the design image(s) itself, deeply analyze them, then implement the website to match them as closely as possible. In Codex, it must prefer large, readable, section-specific images instead of tiny compressed boards, generate fresh standalone images for sections or detail views instead of cropping old ones, avoid lazy under-generation, avoid cards-inside-cards-inside-cards UI, and keep the hero clean, spacious, readable, and visible on a small laptop. Use when the user needs a elite website image-to-code skill for Codex.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a elite website image-to-code skill for Codex.",
+        "Can you do a Image To Code for me?",
+        "Use the image-to-code skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "image-to-rigged-character",
+      "name": "Image To Rigged Character",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/image-to-rigged-character",
+      "description": "Turn a character's front (and back) view into a textured, rigged, animated 3D model that plays idle, walk and run in three.js. Covers choosing the route (Tripo Studio's H3.5 Preview for the most detail, Smart Mesh for clean quads, or Tripo 3.1 and Meshy through an API or Fil's MCP when an agent must do it alone), the settings and prices, auto-rigging with a Mixamo-style skeleton, preset animations exported in place, the fixes Tripo's files need, and a three.js viewer with GLTFLoader, AnimationMixer and cross-fades between clips, plus side-by-side checks of triangles, quads, maps and file size. Use whenever someone wants to rig or animate a generated character, turn a character sheet or concept into a game-ready model, compare 'generated model vs Smart Mesh', get a walking or running character into three.js, or asks about Tripo, H3.5, Smart Mesh, auto-rig, Mixamo clips or AnimationMixer, even if they don't name a tool.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone wants to rig or animate a generated character, turn a character sheet or concept into a game-ready model.",
+        "Act as my Image To Rigged Character and take a look at this.",
+        "Use the image-to-rigged-character skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "implement-fog-of-war",
+      "name": "Implement Fog Of War",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/implement-fog-of-war",
+      "description": "Implement, tune, debug, or validate soft wall-aware fog of war and gameplay perception in Three.js action games. Use for orthographic or isometric visibility masks, obstacle-aware line of sight, player and enemy vision ranges, hidden-enemy targeting rules, fog shader artifacts such as spokes or seams, mobile ray budgets, lifecycle and menu-state integration, and deterministic fog-of-war tests.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with orthographic or isometric visibility masks, obstacle-aware line of sight, player and enemy vision ranges.",
+        "Can you do a Implement Fog Of War for me?",
+        "Use the implement-fog-of-war skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "landing-page-to-tutorial",
+      "name": "Landing Page To Tutorial",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/landing-page-to-tutorial",
+      "description": "Run the whole chain for a long YouTube tutorial (15 to 25 minutes) that starts by designing and building landing pages with a coding model and ends with the released video, its free pack, a short and the posts. It begins by asking the setup questions (length, what it teaches, which pages, first pass or polished builds, the look, how the creator appears, voice, music, sponsor rules), then plans, designs the pages, builds them with a logged prompt trail, records real demos, writes the script from checked facts, makes the film as a demo and not a presentation, checks the export, and hands each stage to the skill that owns it (making-of-film, youtube-video-release, long-video-to-short or room-short-9x16, sponsorship-campaign-board). Use when someone asks for a tutorial video from a landing page or a site build, 'a tutorial like the last one', a long-form 'how the assistant built this page with AI' video, a sponsored build tutorial, or wants to know what to do next anywhere in.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone asks for a tutorial video from a landing page or a site build, \"a tutorial like the last one\".",
+        "Can you do a Landing Page To Tutorial for me?",
+        "Use the landing-page-to-tutorial skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "liquid-metal-border",
+      "name": "Liquid Metal Border",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/liquid-metal-border",
+      "description": "Add and tune animated liquid-metal WebGL borders with the React `metal-fx` package. Use when buttons, icon controls, chips, tabs, cards, or selected surfaces need a metallic active, selected, hover, focus, or premium border; when implementing the MetalFx component from metal.jakubantalik.com; or when troubleshooting its presets, themes, strength, glow, reflections, sizing, radius, animation, accessibility, SSR, or performance.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with buttons, icon controls, chips, tabs, cards, or selected surfaces need a metallic active, selected, hover, focus.",
+        "Act as my Liquid Metal Border and take a look at this.",
+        "Use the liquid-metal-border skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "making-of-film",
+      "name": "Making Of Film",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/making-of-film",
+      "description": "Make Meng To's 4–5 minute 'how the assistant made X' YouTube film from a finished project or a brief, as the Greymourn Castle tutorial was made (Nov 2026) and as he ruled after it (19–23 Nov). A demo, not a presentation, with the exact real UI and real pages full frame for at least 25 % of the runtime; the film's look from the project's own palette and 4K captures, no invented UI; a plain grade-five script in his voice, every claim checked; his voice from the first second over the result (no silent cold open), hook, promise with chapter times, stack, numbered steps, where it falls short (tips, not failures, in sponsored parts), cost, what the assistant'd keep, end card; every cut on the voice's words, cuts by default; him on camera 10–20 % (his approved HeyGen Avatar 6 twin, or his own takes of whole sentences, 5–30 s); his cloned voice with no tag; 4K60 render and export; blind judges; Fil edit; release hand-off. Use whenever Meng wants a tutorial, making-of, build log or.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with Meng wants a tutorial, making-of, build log or \"how I made this\" video of his project, \"a video like the Greymourn tutorial\".",
+        "Can you do a Making Of Film for me?",
+        "Use the making-of-film skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "no-ai-design-slop",
+      "name": "No AI Design Slop",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/no-ai-design-slop",
+      "description": "Prevent and remove generic AI-generated design defaults, incoherent visual choices, and established UI defects while creating, revising, or reviewing websites, apps, screenshots, mockups, and design code. Use as a passive quality gate during UI work or for an explicit anti-slop cleanup; preserve the chosen art direction instead of forcing a neutral redesign. Use when the user needs a prevent and remove generic AI-generated design defaults, incoherent visual choices, and established UI defects while creating, revising, or reviewing websites, apps, screenshots, mockups, and design code.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a prevent and remove generic AI-generated design defaults, incoherent visual choices, and established UI defects while creating, revising.",
+        "Can you do a No AI Design Slop for me?",
+        "Use the no-ai-design-slop skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "operational-enterprise-ai",
+      "name": "Operational Enterprise AI",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/operational-enterprise-ai",
+      "description": "Create or redesign enterprise AI, automation, security, and operations product pages that explain system boundaries, approvals, auditability, exceptions, and rollback. Use for dark cinematic heroes, hairline grids, metric pauses, expandable solution rows, case-study evidence, security proof, and qualified demo or waitlist handoffs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with dark cinematic heroes, hairline grids, metric pauses, expandable solution rows, case-study evidence, security proof.",
+        "Can you do a Operational Enterprise AI for me?",
+        "Use the operational-enterprise-ai skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "optimize-web-animations",
+      "name": "Optimize Web Animations",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/optimize-web-animations",
+      "description": "Profile, audit, and optimize frontend page performance with emphasis on animation work, memory-leak risks, long-session slowdowns, CSS animations, canvas/WebGL requestAnimationFrame loops, marquees, skeletons, GSAP/Three/Matter effects, timers, listeners, and observers. Use when the user asks to make animations performant, pause offscreen animations, look for memory leaks, profile pages that slow the computer over time, fix janky scrolling, reduce CPU/GPU use, or repeat the 'only play in view' optimization on React/Vite/Next/frontend pages using Codex Browser.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to make animations performant, pause offscreen animations, look for memory leaks, profile pages that slow the computer over time.",
+        "Can you do a Optimize Web Animations for me?",
+        "Use the optimize-web-animations skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pixel-game",
+      "name": "Pixel Game",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/pixel-game",
+      "description": "Build a 2D pixel-art action game in the browser that feels like a shipped indie: layered canvases on a snapped pixel grid, a fixed-step loop with hitstop, sprite strips cut from sheets, a souls-like player (run, jump, dodge roll, guard, parry, stamina, light and heavy chains), enemy state machines with readable telegraphs, hit feel (hitstop, shake, flash, damage and status text), particles, HUD, sound hooks, save, menus and hooks for headless tests. Use it whenever someone asks for a pixel art game, a 2D action platformer, a souls-like or soulslike, a metroidvania, side-scroller combat, a parry or dodge-roll system, hitstop or game feel, enemy telegraphs or attack patterns, sprite sheets or sprite slicing for a canvas game, or says a browser game should feel good to hit, even if they name only one of these pieces. Starts from a runnable single-file starter. The WebGL post chain is pixel-game-shaders; living backgrounds, rain and title screens are animated-pixel-backgrounds.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone asks for a pixel art game, a 2D action platformer, a souls-like or soulslike, a metroidvania, side-scroller combat.",
+        "Can you do a Pixel Game for me?",
+        "Use the pixel-game skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "project-to-tutorial-film",
+      "name": "Project To Tutorial Film",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/project-to-tutorial-film",
+      "description": "Turn a finished project (a landing page, game, app, 3D piece, plugin or any demo) and its history of prompts, commits, images, video, 3D files and code into a detailed 20 to 30 minute 4K60 YouTube tutorial, in the style of Meng To's Saltmere film and the project's own look. Covers the facts file, chapters, script, voice, frame-exact captures, scenes drawn in HTML and timed to the voice, an on-camera twin, Blender shots, sound, music, render, checks and the YouTube release, and ships a working film engine with scene builders and tools. Use it whenever someone wants a long tutorial, a walkthrough, a 'how the assistant made this' film, a 30-minute video or a build breakdown of a project, says 'make a video like Saltmere', asks for any one stage of it, or only points at a folder and says 'make a tutorial about this'. For a 4 to 5 minute making-of use making-of-film; for a one-minute explainer, html-explainer-video; for a short from a finished film, long-video-to-short.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone wants a long tutorial, a walkthrough, a \"how I made this\" film, a 30-minute video or a build breakdown of a project.",
+        "Can you do a Project To Tutorial Film for me?",
+        "Use the project-to-tutorial-film skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "publish-project-to-github",
+      "name": "Publish Project To Github",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/publish-project-to-github",
+      "description": "Package a finished local project into an intentional GitHub repository, create a strong README and visual preview, push it safely, configure a public GitHub Pages URL when the project is compatible, and verify the deployed result. Use when a user asks to upload, publish, open-source, share, or turn a local HTML/CSS/JavaScript experiment or small web project into a documented GitHub repository with a live demo.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a user asks to upload, publish, open-source, share.",
+        "Can you do a Publish Project To Github for me?",
+        "Use the publish-project-to-github skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "reverse-engineer-devices-and-apps",
+      "name": "Reverse Engineer Devices And Apps",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/reverse-engineer-devices-and-apps",
+      "description": "Find out how a real device or app talks before writing an integration for it, the way Andon wired a HomePod mini over AirPlay (pyatv in a small helper process) and a Philips Hue bridge (mDNS discovery, link-button pairing, a pinned certificate checked against Philips' root certificates, which were found with REA). Covers observing first, preferring documented and open-source paths, a tiny probe before any app code, a helper-process boundary, simulated devices behind the same interface, recorded replies for tests, confirming every command, what to verify on real hardware, and the legal and ethical line. Use when someone wants to control a smart-home device, speaker, light or appliance from their own app, asks 'how does this device's app talk to it', wants to reverse engineer a protocol or integrate a device with no public API, or wants to read how a desktop app talks to its hardware.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone wants to control a smart-home device, speaker, light or appliance from their own app.",
+        "Can you do a Reverse Engineer Devices And Apps for me?",
+        "Use the reverse-engineer-devices-and-apps skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "rig-modular-characters",
+      "name": "Rig Modular Characters",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/rig-modular-characters",
+      "description": "Turn an existing character design into a modular, animated 3D character with separate face and hair, fitted armor, a Blender control rig, baked hair and cloth, a Three.js viewer and a native 4K motion review. Use for a full build, retargeting a movement library, or repairing issues such as sliding feet, twisted wrists and cloth clipping.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a full build, retargeting a movement library, or repairing issues such as sliding feet, twisted wrists and cloth clipping.",
+        "Can you do a Rig Modular Characters for me?",
+        "Use the rig-modular-characters skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "room-short-9x16",
+      "name": "Room Short 9x16",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/room-short-9x16",
+      "description": "Make a 60-second 9:16 short from a finished long video, set in the creator's own 3D room. About 60% is the product demo playing on their real devices, rendered in Blender on a rented GPU (RunPod, Cycles), and about 40% is them on camera, generated with Seedance 2.5 from approved dark-study stills (drafts first, then 1080p finals of the picked takes), with Inter Tight words set in the scene, a music bed written from a measured reference, a cover that is the first frame, two cuts (Instagram ends on a comment keyword, Shorts and TikTok on 'full video in the description'), file checks, an independent judge, and posts scheduled in Fil. It begins by asking how the stills (Seedream 5.0 Pro), the black-and-white storyboard, the Blender scenes, the script, the cover, the voice, the words, the music and the posting should be set up for this video. Use when someone asks for a short, reel, Short or TikTok 'in my room', 'with my desk and devices', 'demo on my Studio Display', 'like that.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone asks for a short, reel, Short or TikTok \"in my room\", \"with my desk and devices\", \"demo on my Studio Display\".",
+        "Can you do a Room Short 9x16 for me?",
+        "Use the room-short-9x16 skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "segmented-field-menu",
+      "name": "Segmented Field Menu",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/segmented-field-menu",
+      "description": "Create an inset upper-right navigation dock with compact icon-and-label segments, a pale selected segment and a matching footer dock for an editorial landing page. Use when the user needs a create an inset upper-right navigation dock with compact icon-and-label segments, a pale selected segment and a matching footer dock for an editorial landing page.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a create an inset upper-right navigation dock with compact icon-and-label segments.",
+        "Can you do a Segmented Field Menu for me?",
+        "Use the segmented-field-menu skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "shaders-cursor-ripples",
+      "name": "Shaders Cursor Ripples",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/shaders-cursor-ripples",
+      "description": "Add cursor-following fluid WebGPU distortion over an existing image with the Shaders library's ImageTexture and CursorRipples components. Use when a hero, gallery, or media panel needs a water-ripple mouse effect; when replacing a drifting CSS spotlight or flashlight reveal; or when a prompt says to borrow only the shader interaction from a Shaders.com reference while preserving the current brand, image, copy, and layout.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a hero, gallery, or media panel needs a water-ripple mouse effect; when replacing a drifting CSS spotlight or flashlight reveal.",
+        "Can you do a Shaders Cursor Ripples for me?",
+        "Use the shaders-cursor-ripples skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ship-web-games",
+      "name": "Ship Web Games",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/ship-web-games",
+      "description": "Package, deploy, and verify a playable Three.js or web game. Use for release builds, asset delivery, private/public deployment, production smoke tests, browser proof, release notes, rollback readiness, and cleanup of temporary QA resources.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with release builds, asset delivery, private/public deployment, production smoke tests, browser proof, release notes, rollback readiness.",
+        "Can you do a Ship Web Games for me?",
+        "Use the ship-web-games skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "short-twin-camera",
+      "name": "Short Twin Camera",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/short-twin-camera",
+      "description": "Recut a finished vertical short with the creator’s trained HeyGen Avatar 6 twin below the demo. Use when replacing on-camera scenes, choosing a half, third or full camera layout, or preparing separate Instagram and Shorts/TikTok endings. Covers the script, layout mock, voice slots, render quote, composition and review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with replacing on-camera scenes, choosing a half, third or full camera layout, or preparing separate Instagram and Shorts/TikTok endings.",
+        "Can you do a Short Twin Camera for me?",
+        "Use the short-twin-camera skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "sponsored-tutorial-film",
+      "name": "Sponsored Tutorial Film",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/sponsored-tutorial-film",
+      "description": "Make a long-form sponsored YouTube tutorial (20 to 30 minutes, 4K60) the way Meng To made one for a sponsor. The film is HTML drawn from one clock, his cloned voice's word times. It shows the real app, real captures, an exact Claude Code window typing his real prompts beside the result, and the sponsor's product run for real on his account, then drawn in HTML from its real screens, with his HeyGen Avatar 6 twin in a bubble, Blender b-roll and a few real sounds (earshot). It renders on RunPod with a strict capture and a stray-frame scan and is judged blind toward 9/10 a scene. Covers the brief and the claims it allows, facts file, plan, script and sponsor wording, voice and word re-timing, the F3 engine and helper kits, the highlight rule and its audit tool, labels instead of running captions, camera, Blender, sound, every check, RunPod renders, the mix, review drafts, blind judging and fix rounds, styling and composition, and every note Meng gave. Use when Meng asks for 'the.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with Meng asks for \"the next sponsored video\", \"a sponsored tutorial\".",
+        "Can you do a Sponsored Tutorial Film for me?",
+        "Use the sponsored-tutorial-film skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "test-playable-web-games",
+      "name": "Test Playable Web Games",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/test-playable-web-games",
+      "description": "Test a playable browser game end to end with deterministic fixtures and real browser evidence. Use for gameplay QA, regression testing, controls, accessibility, responsive/mobile testing, save flows, console checks, performance smoke tests, and release verification.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with gameplay QA, regression testing, controls, accessibility, responsive/mobile testing, save flows, console checks.",
+        "Can you do a Test Playable Web Games for me?",
+        "Use the test-playable-web-games skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "thinking-orbs",
+      "name": "Thinking Orbs",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/thinking-orbs",
+      "description": "Add accessible animated AI loading and agent-status indicators with the React thinking-orbs library. Use when a chat, copilot, voice, search, generation, or tool-running interface needs a semantic working, searching, solving, listening, composing, or shaping state; when replacing a generic spinner with an AI activity orb; or when implementing the library's size, theme, speed, pause, reduced-motion, and canvas behavior.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a chat, copilot, voice, search, generation.",
+        "Can you do a Thinking Orbs for me?",
+        "Use the thinking-orbs skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tiktok-post",
+      "name": "Tiktok Post",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/tiktok-post",
+      "description": "Post or schedule a video on TikTok through TikTok Studio on the web, in the built-in browser pane, so it goes out public with its caption, the AI-generated label and the right settings. Use this for every TikTok post while TikTok has not approved Fil's app, because a TikTok post sent from Fil (or any unapproved API app) never appears on the account even though Fil says 'posted'. Use when someone says 'post it to TikTok', 'upload the TikTok', 'schedule the TikTok', 'did it post to TikTok?', 'why isn't it on TikTok', or schedules a short, reel or Short for Instagram, YouTube Shorts and TikTok together, even if they only say 'post the short everywhere'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone says \"post it to TikTok\", \"upload the TikTok\", \"schedule the TikTok\", \"did it post to TikTok?\", \"why isn't it on TikTok\".",
+        "Can you do a Tiktok Post for me?",
+        "Use the tiktok-post skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tune-enemy-ai",
+      "name": "Tune Enemy AI",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/tune-enemy-ai",
+      "description": "Build, debug, balance, or test combat enemy AI for playable action games. Use for aggro, target selection, navigation, spacing, attack choices, telegraphs, retreats, boss behavior, behavior-state machines, and deterministic AI regression tests.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with aggro, target selection, navigation, spacing, attack choices, telegraphs, retreats, boss behavior, behavior-state machines.",
+        "Can you do a Tune Enemy AI for me?",
+        "Use the tune-enemy-ai skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "url-to-motion-design",
+      "name": "Url To Motion Design",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/url-to-motion-design",
+      "description": "Turn a launch film, product video or post at a URL (an X or Twitter post, YouTube, Vimeo, a direct video link) into Fil HTML motion scenes. Captures the film's best 5 to 10 distinct motion-graphics shots as screenshots and clips, rebuilds each as an original Fil motion scene in its look with Fil's own words, polishes them with blind judges to 8/10, puts them in a section of the HTML motion scenes canvas, and shows them as a screening page and MP4s. Use when someone shares a video or a post and asks to capture its scenes, to get screenshots of its best shots, to add its scenes or style to the motion scenes library, or to make motion scenes like it, or says url to motion design, even if they only ask for the screenshots first.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone shares a video or a post and asks to capture its scenes, to get screenshots of its best shots.",
+        "Can you do a Url To Motion Design for me?",
+        "Use the url-to-motion-design skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "vantajs",
+      "name": "Vantajs",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/vantajs",
+      "description": "Use when adding animated WebGL background effects with Vanta.js (setup, parameters, resizing, performance, integration in React/Next.js).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding animated WebGL background effects with Vanta."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "workflow-ship-change",
+      "name": "Workflow Ship Change",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/workflow-ship-change",
+      "description": "Ship every change the way the user requires, with the guardrails. Take screenshots of the start, the key moment and the result; give the change its own changelog version with pictures; verify with tests; commit only your own files; merge with the latest main and push as a fast-forward; publish that exact main live; confirm each step; and report measured sizes, asking before any upload over 50 MB. Use at the end of every change (feature, fix, tweak, art, balance, polish) and whenever the user says 'ship it', 'commit', 'push', 'merge', 'publish', 'deploy', 'go live' or 'update the changelog'. Project specifics (hosting, the changelog pipeline, merge conflicts) go in an optional local references/<project>.md next to this skill.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a ship every change the way the user requires, with the guardrails.",
+        "Can you do a Workflow Ship Change for me?",
+        "Use the workflow-ship-change skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "write-like-meng-on-x",
+      "name": "Write Like Meng On X",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mengto-skills/write-like-meng-on-x",
+      "description": "Write, rewrite or review Meng To’s X posts, replies, quote posts and threads, or script long-form YouTube tutorials, webinar lessons, walkthroughs, intros and voiceovers in his speaking voice. Before drafting X posts, research viral posts on the same topic and study Meng’s strongest examples. Also use to check a repeated angle or refresh the writing and speaking examples.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to check a repeated angle or refresh the writing and speaking examples.",
+        "Can you do a Write Like Meng On X for me?",
+        "Use the write-like-meng-on-x skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

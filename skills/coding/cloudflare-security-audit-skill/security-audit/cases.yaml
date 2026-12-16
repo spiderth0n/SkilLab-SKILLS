@@ -1,0 +1,36 @@
+# SkilLab-test cases for security-audit. They pass offline with the fake model;
+# run e.g. skillab-test test skills/coding/cloudflare-security-audit-skill/security-audit --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need help with security questions, focused reviews, vulnerability research, security audits, pen tests.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Code:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Can you do a Security Audit for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the security-audit skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

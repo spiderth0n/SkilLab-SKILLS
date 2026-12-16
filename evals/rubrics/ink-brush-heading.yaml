@@ -1,0 +1,25 @@
+skill: ink-brush-heading
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I ask for a painting-style heading, hand-brushed calligraphy title, custom ink typography.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Create authentic hand-painted dry-brush ink and calligraphy
+    headings for websites, combining bespoke generated horsehair brush artwork optically extracted into zero-halo transparent
+    WebP/PNG assets with accessible HTML markup and cohesive brush/editorial typography pairing.'

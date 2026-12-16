@@ -1,0 +1,59 @@
+{
+  "tier": "handy",
+  "category": "microsoft-skills",
+  "title": "Imported from microsoft/skills",
+  "count": 3,
+  "skills": [
+    {
+      "id": "m365-agents-dotnet",
+      "name": "M365 Agents Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/microsoft-skills/m365-agents-dotnet",
+      "description": "Microsoft 365 Agents SDK for .NET. Build multichannel agents for Teams/M365/Copilot Studio with ASP.NET Core hosting, AgentApplication routing, and MSAL-based auth. Triggers: 'Microsoft 365 Agents SDK', 'Microsoft.Agents', 'AddAgentApplicationOptions', 'AgentApplication', 'AddAgentAspNetAuthentication', 'Copilot Studio client', 'IAgentHttpAdapter'. Use when the user needs a microsoft 365 Agents SDK for .NET.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a microsoft 365 Agents SDK for .NET.",
+        "Can you do a M365 Agents Dotnet for me?",
+        "Use the m365-agents-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "wiki-llms-txt",
+      "name": "Wiki Llms Txt",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/microsoft-skills/wiki-llms-txt",
+      "description": "Generates llms.txt and llms-full.txt files for LLM-friendly project documentation following the llms.txt specification. Use when the user wants to create LLM-readable summaries, llms.txt files, or make their wiki accessible to language models.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to create LLM-readable summaries, llms.",
+        "Can you do a Wiki Llms Txt for me?",
+        "Use the wiki-llms-txt skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "wiki-onboarding",
+      "name": "Wiki Onboarding",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/microsoft-skills/wiki-onboarding",
+      "description": "Generates four audience-tailored onboarding guides in an onboarding/ folder — Contributor, Staff Engineer, Executive, and Product Manager. Use when the user wants onboarding documentation for a codebase.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want onboarding documentation for a codebase.",
+        "Can you do a Wiki Onboarding for me?",
+        "Use the wiki-onboarding skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

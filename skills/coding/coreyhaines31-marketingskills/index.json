@@ -1,0 +1,232 @@
+{
+  "tier": "coding",
+  "category": "coreyhaines31-marketingskills",
+  "title": "Imported from coreyhaines31/marketingskills",
+  "count": 14,
+  "skills": [
+    {
+      "id": "ab-testing",
+      "name": "AB Testing",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/ab-testing",
+      "description": "When the user wants to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won, is this worth testing at all: sample size, duration, significance, hypotheses, and experiment backlogs. For tracking setup, see analytics. For page-level conversion fixes, see cro.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to plan, run, or read A/B tests, or asks a judgement call on one: is the result real, can we stop, which version won."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ad-creative-coreyhaines31",
+      "name": "AD Creative Coreyhaines31",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/ad-creative-coreyhaines31",
+      "description": "When the user wants to write or judge ad creative, or asks which ad, hook, or angle to run or kill: headlines, primary text, and variations for Google, Meta, LinkedIn, and TikTok, fresh angles when creative fatigues. Test hypotheses name the metric, comparison, and expected direction. No AI tells like 'it's not X, it's Y'. For campaign strategy, see ads. For landing pages, see copywriting.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to write or judge ad creative, or asks which ad, hook.",
+        "Can you do a AD Creative Coreyhaines31 for me?",
+        "Use the ad-creative-coreyhaines31 skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "attribution",
+      "name": "Attribution",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/attribution",
+      "description": "When the user wants to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust, or how to credit podcasts and dark social: attribution models, platforms that over-claim, MMM, incrementality and holdout tests, self-reported attribution. For tracking and UTMs, see analytics. For pixels and CAPI, see conversion-tracking. For CRM revenue, see revops. For AI search blind spots, see ai-seo.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to work out which marketing drives revenue, or asks whether a channel is really working, which numbers to trust."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "cold-email-coreyhaines31",
+      "name": "Cold Email Coreyhaines31",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/cold-email-coreyhaines31",
+      "description": "When the user wants to write or run B2B cold outbound, or asks whether an opener, reason to reach out, or email works or why nobody replies: cold emails, follow-ups, sending domains, deliverability, LinkedIn, cadences. Send from secondary domains, verify lists first, turn off open tracking, stop every channel when a prospect replies. No AI tells like 'it's not X, it's Y'. For the list, see prospecting. For lifecycle email, see emails. For call scripts, see sales-enablement.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to write or run B2B cold outbound, or asks whether an opener, reason to reach out.",
+        "Can you do a Cold Email Coreyhaines31 for me?",
+        "Use the cold-email-coreyhaines31 skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "conversion-tracking",
+      "name": "Conversion Tracking",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/conversion-tracking",
+      "description": "When the user wants to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok, or asks why conversions are missing or doubled: GTM, pixels, CAPI, Enhanced Conversions, offline imports. Fire on confirmed success, not the submit click; verify a test conversion arrives; diagnose before changing; offer free paths and disclose partner tools. For tracking plans, see analytics. For attribution, see attribution. For bidding, see ads.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to set up, audit, or fix conversion tracking to Google Ads, Meta, GA4, LinkedIn, and TikTok.",
+        "Can you do a Conversion Tracking for me?",
+        "Use the conversion-tracking skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "cro",
+      "name": "CRO",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/cro",
+      "description": "When the user wants more conversions from a page or form, or asks why a page isn't converting, what to change first, or whether to add or remove a field or element: landing and pricing pages, lead forms, or a URL shared for feedback. For signup flows, see signup. For activation, see onboarding. For popups, see popups. For running the test, see ab-testing.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want more conversions from a page or form, or asks why a page isn't converting, what to change first."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "marketing-ideas",
+      "name": "Marketing Ideas",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/marketing-ideas",
+      "description": "When the user wants marketing ideas or growth tactics for a software product, or asks what to try to get attention or the next customers with little time or budget, or after the obvious channels. Draws on a library of 139 ideas. For a specific channel, see that skill (ads, social, emails, and others). For a full plan, see marketing-plan.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want marketing ideas or growth tactics for a software product.",
+        "Can you do a Marketing Ideas for me?",
+        "Use the marketing-ideas skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "marketing-loops",
+      "name": "Marketing Loops",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/marketing-loops",
+      "description": "When the user wants a recurring marketing job an AI agent runs on a cadence or trigger, or asks what a weekly or daily automated check should do, remember, and when it should stop: SEO and ads checks, churn watches, outbound triage. For one-off ideas, see marketing-ideas. For the test loop, see ab-testing.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a recurring marketing job an AI agent runs on a cadence or trigger.",
+        "Can you do a Marketing Loops for me?",
+        "Use the marketing-loops skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "public-relations",
+      "name": "Public Relations",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/public-relations",
+      "description": "When the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches, press releases, media lists, HARO, op-eds, podcast guest prep, newsjacking (public relations, not pull requests). For directories, see directory-submissions. For launches, see launch. For cold outreach to prospects, see cold-email.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want press and media coverage, or asks what to say to a reporter, whether a story is newsworthy.",
+        "Can you do a Public Relations for me?",
+        "Use the public-relations skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "revops",
+      "name": "Revops",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/revops",
+      "description": "When the user wants to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality: lifecycle stages, MQL and SQL, scoring, routing, handoff, pipeline stages, CRM automation. For outbound copy, see cold-email. For email flows, see emails.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to design revenue operations, or asks when a lead is ready for sales or why sales and marketing disagree on lead quality: lifecycle stages."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "sales-enablement",
+      "name": "Sales Enablement",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/sales-enablement",
+      "description": "When the user wants sales collateral, or asks what to give a champion or rep, or how to answer an objection or make the case: decks, one-pagers, objection handling, demo scripts, talk tracks, battle cards, proposals, win-loss. For public comparison pages, see competitors. For buyer research, see customer-research. For website copy, see copywriting. For cold emails, see cold-email. For the offer, see offers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want sales collateral, or asks what to give a champion or rep.",
+        "Can you do a Sales Enablement for me?",
+        "Use the sales-enablement skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "schema",
+      "name": "Schema",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/schema",
+      "description": "When the user wants to add, fix, or validate schema markup (JSON-LD), or asks which type fits a page or whether some markup is allowed: product, review, recipe, FAQ, rich result eligibility (FAQ no longer earns Google rich results), Search Console errors. For broader SEO, see seo-audit. For AI search, see ai-seo.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to add, fix, or validate schema markup (JSON-LD)."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "social",
+      "name": "Social",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/social",
+      "description": "When the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, build-in-public posts from commits, listening. No AI tells like 'it's not X, it's Y' or broetry. For content strategy, see content-strategy. For paid ads, see ad-creative. For press, see public-relations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "video",
+      "name": "Video",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/coding/coreyhaines31-marketingskills/video",
+      "description": "When the user wants to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated, or templated) or how to make videos repeatably: product demos, AI generation (Veo, Sora, HeyGen), programmatic video with Remotion. For what to post, see social. For video ads, see ad-creative.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to create video with AI tools or code, or asks which approach to use (screen recording, AI avatar, generated."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+# SkilLab-test cases for sms. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/coreyhaines31-marketingskills/sms --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: 'I want SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned
+    cart, win-back, and promo texts.'
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Result:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

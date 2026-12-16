@@ -1,0 +1,134 @@
+id: grounded-claims-reviewer-nightflight6
+name: Grounded Claims Reviewer Nightflight6
+version: 1.0.0
+tier: handy
+category: nightflight6-open-agent-skills
+description: 从文章、报告、研究结果或其他内容中提取、分类、排序、核验和审查重要论断，保留不确定性、来源、适用范围与证据质量。适用于文章或报告的事实审核、论断提取、事实与证据核查、技术参数或数字验证、市场或竞争对手说法审查、无依据确定性与论断膨胀识别，以及论断台账或引用支持关系审计。不应作为普通文字编辑、无事实审核的改写、从零写作、SEO/GEO
+  策划、深度搜索意图或通用主题研究、简单单一事实查询、翻译、单纯总结、关键词研究或标题生成的主要 Skill。. Use when the user needs a 从文章、报告、研究结果或其他内容中提取、分类、排序、核验和审查重要论断，保留不确定性、来源、适用范围与证据质量。适用于文章或报告的事实审核、论断提取、事实与证据核查、技术参数或数字验证、市场或竞争对手说法审查、无依据确定性与论断膨胀识别，以及论断台账或引用支持关系审计。不应作为普通文字编辑、无事实审核的改写、从零写作、SEO/GEO
+  策划、深度搜索意图或通用主题研究、简单单一事实查询、翻译、单纯总结、关键词研究或标题生成的主要 Skill。.
+flagship: false
+origin: imported
+license: MIT
+triggers:
+  positive:
+  - Can you do a Grounded Claims Reviewer Nightflight6 for me?
+  - Use the grounded-claims-reviewer-nightflight6 skill on my request.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    audience:
+      type: string
+      description: Who the result is for.
+    tone:
+      type: string
+      description: Desired tone or style.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+  additionalProperties: true
+failure_modes:
+- id: wrong-voice
+  description: The tone, audience or format does not match what the user asked for.
+  mitigation: Confirm audience and tone, and mirror any sample the user provided.
+- id: off-scope-use
+  description: The skill is applied to a request outside its scope.
+  mitigation: Say the request is out of scope and suggest a better-suited skill or a plain answer.
+- id: missing-context
+  description: Work starts without a key input, so the result rests on guesses.
+  mitigation: Ask one targeted question, or state the assumption clearly before proceeding.
+- id: ungrounded-claims
+  description: Facts, figures, quotes or citations are stated that are not in the input or verifiable.
+  mitigation: Ground every claim in the input or mark it as an assumption to verify.
+prompt_template:
+  template: 'You are working as: Grounded Claims Reviewer Nightflight6 (SkilLab handy/nightflight6-open-agent-skills).
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+    Context: {{context}}
+
+    Constraints: {{constraints}}
+
+    Audience: {{audience}}
+
+    Tone: {{tone}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+  - name: audience
+    required: false
+    description: Who the result is for.
+  - name: tone
+    required: false
+    description: Desired tone or style.
+speech:
+  friendly: true
+  hints:
+  - The summary is safe to read aloud; keep it under 40 words.
+  - Read lists as at most three items.
+next_options:
+- Refine the result (shorter, more detailed, different tone or format).
+- Apply the same approach to the next item.
+- Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.
+source:
+  repo: Nightflight6/open-agent-skills
+  url: https://github.com/Nightflight6/open-agent-skills/tree/0f46355067d30f4ebaa0326bb1d2c3ab06fc1c03/skills/zh-CN/grounded-claims-reviewer
+  path: skills/zh-CN/grounded-claims-reviewer/SKILL.md
+  commit: 0f46355067d3
+  license: MIT
+  author: 2026 Nightflight6

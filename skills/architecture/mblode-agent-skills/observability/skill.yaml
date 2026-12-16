@@ -1,0 +1,146 @@
+id: observability
+name: Observability
+version: 1.0.0
+tier: architecture
+category: mblode-agent-skills
+description: Comprehensive guidance for logging, metrics, tracing, and alerting in the Mossback platform. Covers structured
+  logs, log levels, log fields, request ids, correlation ids, counters, gauges, histograms, metric names, metric labels, spans,
+  trace context, sampling, dashboards, alerts, alert thresholds, on-call routing, and service level objectives. Also covers
+  how logs and metrics are emitted from request handlers and jobs, how to add a dashboard panel, how to add or tune an alert,
+  and how to trace a slow request end to end. supports investigating an incident, finding why something is slow, adding instrumentation
+  to new code, and reducing noisy alerts. Use when the user mentions logs, logging, a metric, a dashboard, an alert, tracing,
+  monitoring, latency, an incident, on-call, or asks how to see what the system is doing. Always follows the Mossback platform
+  conventions, house style, and established best practices.
+flagship: false
+origin: imported
+license: MIT
+triggers:
+  positive:
+  - I mention logs, logging, a metric, a dashboard, an alert, tracing, monitoring, latency, an incident, on-call.
+  - Use the observability skill on my request.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    system_description:
+      type: string
+      description: The system, its users, data and current state.
+    constraints_detail:
+      type: string
+      description: Budget, compliance, region, team and timeline constraints.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+    tradeoffs:
+      type: array
+      items:
+        type: string
+      description: Trade-offs and alternatives considered.
+  additionalProperties: true
+failure_modes:
+- id: unstated-tradeoffs
+  description: A design is recommended without its trade-offs, costs or alternatives.
+  mitigation: List at least one alternative and the trade-offs behind the recommendation.
+- id: ignored-constraints
+  description: Stated constraints (budget, compliance, team skills, region) are not honoured.
+  mitigation: Restate the constraints up front and check the design against each one.
+- id: off-scope-use
+  description: The skill is applied to a request outside its scope.
+  mitigation: Say the request is out of scope and suggest a better-suited skill or a plain answer.
+- id: missing-context
+  description: Work starts without a key input, so the result rests on guesses.
+  mitigation: Ask one targeted question, or state the assumption clearly before proceeding.
+- id: ungrounded-claims
+  description: Facts, figures, quotes or citations are stated that are not in the input or verifiable.
+  mitigation: Ground every claim in the input or mark it as an assumption to verify.
+prompt_template:
+  template: 'You are working as: Observability (SkilLab architecture/mblode-agent-skills).
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+    Context: {{context}}
+
+    Constraints: {{constraints}}
+
+    System description: {{system_description}}
+
+    Constraints detail: {{constraints_detail}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+  - name: system_description
+    required: false
+    description: The system, its users, data and current state.
+  - name: constraints_detail
+    required: false
+    description: Budget, compliance, region, team and timeline constraints.
+speech:
+  friendly: true
+  hints:
+  - Speak the summary and the top recommendation; keep diagrams and tables for the screen.
+next_options:
+- Refine the result (shorter, more detailed, different tone or format).
+- Apply the same approach to the next item.
+- Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.
+source:
+  repo: mblode/agent-skills
+  url: https://github.com/mblode/agent-skills/tree/63e973e12d9bac2f69f10a7cda2bec2fbd399c5a/skills/agent-skills-creator/evals/fixtures/crowded-skill-listing/base/.agents/skills/observability
+  path: skills/agent-skills-creator/evals/fixtures/crowded-skill-listing/base/.agents/skills/observability/SKILL.md
+  commit: 63e973e12d9b
+  license: MIT
+  author: 2026 Matthew Blode

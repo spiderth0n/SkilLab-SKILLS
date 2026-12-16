@@ -18,6 +18,48 @@ The full licence texts are in licenses/.
 - anthropics/skills @ c82f95b - Apache License 2.0 (per-skill LICENSE.txt, copied unchanged into each skill folder)
   licenses/anthropics__skills-Apache-2.0.txt
 
+- addyosmani/agent-skills @ 57d90c8 - MIT License - Copyright (c) 2025 Addy Osmani
+  licenses/addyosmani__agent-skills-MIT.txt
+- blader/humanizer @ a7d8ee0 - MIT License - Copyright (c) 2025 Siqi Chen
+  licenses/blader__humanizer-MIT.txt
+- cloudflare/security-audit-skill @ 0f8d276 - MIT License - Copyright (c) 2025-2026 Cloudflare, Inc.
+  licenses/cloudflare__security-audit-skill-MIT.txt
+- coreyhaines31/marketingskills @ 913b902 - MIT License - Copyright (c) 2025 Corey Haines
+  licenses/coreyhaines31__marketingskills-MIT.txt
+- devinilabs/pro-skill @ 134f052 - MIT License - Copyright (c) 2026 Meng To
+  licenses/devinilabs__pro-skill-MIT.txt
+- evanwhl508/ai-agent-skills @ 178f40a - MIT License - Copyright (c) 2026 Evan Wong
+  licenses/evanwhl508__ai-agent-skills-MIT.txt
+- getpaidskills/skills @ 55b8840 - MIT License - Copyright (c) 2026 GetPaid Skills
+  licenses/getpaidskills__skills-MIT.txt
+- lc0rp/agent-skills @ ea65d6d - MIT License - Copyright (c) 2026 Luke (lc0rp)
+  licenses/lc0rp__agent-skills-MIT.txt
+- mattpocock/skills @ 0cf239c - MIT License - Copyright (c) 2026 Matt Pocock
+  licenses/mattpocock__skills-MIT.txt
+- mblode/agent-skills @ 63e973e - MIT License - Copyright (c) 2026 Matthew Blode
+  licenses/mblode__agent-skills-MIT.txt
+- MengTo/Skills @ 3025278 - MIT License - Copyright (c) 2026 Meng To
+  licenses/MengTo__Skills-MIT.txt
+- microsoft/skills @ a50fc3f - MIT License - Copyright (c) Microsoft Corporation
+  licenses/microsoft__skills-MIT.txt
+- mimukit/skills @ 70996fd - MIT License - Copyright (c) 2026 Mukitul Islam Mukit
+  licenses/mimukit__skills-MIT.txt
+- mindtheproduct/skills @ 3fb3d46 - MIT License - Copyright (c) 2026 Mind the Product
+  licenses/mindtheproduct__skills-MIT.txt
+- mvanhorn/last30days-skill @ 736e2ea - MIT License - Copyright (c) 2026 Matt Van Horn
+  licenses/mvanhorn__last30days-skill-MIT.txt
+- nextlevelbuilder/ui-ux-pro-max-skill @ 4c3e245 - MIT License - Copyright (c) 2024 Next Level Builder
+  licenses/nextlevelbuilder__ui-ux-pro-max-skill-MIT.txt
+- Nightflight6/open-agent-skills @ 0f46355 - MIT License - Copyright (c) 2026 Nightflight6
+  licenses/Nightflight6__open-agent-skills-MIT.txt
+- obra/superpowers @ 522986d - MIT License - Copyright (c) 2025 Jesse Vincent
+  licenses/obra__superpowers-MIT.txt
+- smkalami/skills @ 1f180f3 - MIT License - Copyright (c) 2026 Mostapha Kalami Heris
+  licenses/smkalami__skills-MIT.txt
+- TalentOS-AI/ai-agent-skills @ 3b167bc - MIT License - Copyright (c) 2026 Jimmy Wang
+  licenses/TalentOS-AI__ai-agent-skills-MIT.txt
+  (2026-12 batch; per-skill provenance in licenses/PROVENANCE-batch2.json)
+
 Apache-2.0 notice: the skills from anthropics/skills were modified (frontmatter metadata added, skill.yaml and
 cases.yaml added, a source and licence section appended). Their original LICENSE.txt is kept in each folder.
 

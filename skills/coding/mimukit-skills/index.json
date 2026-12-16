@@ -1,0 +1,490 @@
+{
+  "tier": "coding",
+  "category": "mimukit-skills",
+  "title": "Imported from mimukit/skills",
+  "count": 32,
+  "skills": [
+    {
+      "id": "afkkit",
+      "name": "Afkkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/afkkit",
+      "description": "Run a groomed `ready` GitHub issue, or a hotfix spec, through the whole build span unattended, covering worktree, implement, commit, QA plan, acceptance check, fix, and open PR, so the work reaches a reviewable PR with no human at the keyboard. Use when the user says 'run issue #N unattended', 'work the ready issues while the assistant'm away', or 'run this hotfix unattended'. It starts from a groomed issue or a written spec; planning and grooming stay attended.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"run issue #N unattended\", \"work the ready issues while I'm away\", or \"run this hotfix unattended\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "commitkit",
+      "name": "Commitkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/commitkit",
+      "description": "Commit this session's changes with Conventional Commits messages derived from the actual diff, then push them to origin. Use when the user asks to commit changes, says 'commit this', runs '/commitkit', runs '/commitkit all' to commit every change in the tree, or wants a well-formed commit message written for staged work, even if they don't spell out the format. Also use when the user says 'commit these, we'll review later' or 'the assistant reviewed the X plan', to stamp a doc for review or mark it reviewed.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to commit changes, says \"commit this\", runs \"/commitkit\", runs \"/commitkit all\" to commit every change in the tree."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dbkit",
+      "name": "Dbkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/dbkit",
+      "description": "Model database schemas, write and check migrations so they run safely on a live database, find why a query is slow from its plan, and audit a schema and its migration history, in four modes: design, migrate, tune, and audit. Use when the user says 'design the schema for …', 'write a migration to …', 'is this migration safe', 'check this migration', 'why is this query slow', 'explain this query plan', 'add an index for this query', or 'audit our database schema'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"design the schema for …\", \"write a migration to …\", \"is this migration safe\", \"check this migration\", \"why is this query slow\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "debugkit",
+      "name": "Debugkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/debugkit",
+      "description": "Chase a symptom to its true cause: reproduce it, shrink it, write falsifiable hypotheses, and prove the cause by toggling the symptom on and off, then hand over a failing reproduction instead of a fix. Use when the user says 'debug this', 'why is this failing', 'find the root cause', 'what's causing this bug', 'this test is flaky', 'it broke after the upgrade', 'it worked yesterday', 'this got slower', or '/debugkit'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"debug this\", \"why is this failing\", \"find the root cause\", \"what's causing this bug\", \"this test is flaky\", \"it broke after the upgrade\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "designkit",
+      "name": "Designkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/designkit",
+      "description": "Derive a project's design system from the UI it already ships and keep it true as the code moves, producing a spec-compliant DESIGN.md at the repo root, validated by the official linter. Use when the user says 'write a DESIGN.md', 'document our design system', 'extract our design tokens', 'our design system is out of date', 'audit our design tokens', 'what colors does this project actually use', 'sync DESIGN.md to our Tailwind theme', or '/designkit'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"write a DESIGN."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gitkit",
+      "name": "Gitkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/gitkit",
+      "description": "The shared git layer other skills borrow: the worktree path, name, and lifecycle, a worktree's declared setup and teardown, the base branch, rebase versus merge, branch sync, hotfix branches, merged-branch cleanup, lost-work recovery, and stacked branches. Use when the user says 'make me a worktree for #42', 'where's the worktree for this branch', 'tear down this worktree', 'set up this worktree', 'make this worktree's dev database', 'what's the base branch here', 'should the assistant rebase or merge', 'sync this branch with main', 'start a hotfix for the login crash', 'backport this hotfix', 'clean up my merged worktrees', 'the assistant lost a commit', 'stack this on #43', or runs '/gitkit', and whenever another skill needs any of those answers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"make me a worktree for #42\", \"where's the worktree for this branch\", \"tear down this worktree\", \"set up this worktree\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "grillkit",
+      "name": "Grillkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/grillkit",
+      "description": "Grill the user relentlessly about any idea, plan, or design, a round of unblocked decisions at a time, each with a recommended answer, until you both share the same picture. Use when the user wants to stress-test or pressure-test an idea, says 'grill me', 'grill this plan', 'poke holes in this', 'interrogate my design', or otherwise asks to interrogate a concept before committing to it, whether a rough idea, a plan file, an architecture, or a PR.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to stress-test or pressure-test an idea, says \"grill me\", \"grill this plan\", \"poke holes in this\", \"interrogate my design\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ideakit",
+      "name": "Ideakit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/ideakit",
+      "description": "Think an idea through across many sessions, with one ideas repo holding a folder per idea, a jotpad for the thoughts that have none, and one idea open at a time. Use when the user says 'jot this down', 'promote that jot', 'capture this idea', 'let's think about the <X> idea', 'where do my ideas stand', 'research <X> for this idea', 'is the <X> idea worth building', 'the assistant'm dropping the <X> idea', or runs '/ideakit'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"jot this down\", \"promote that jot\", \"capture this idea\", \"let's think about the <X> idea\", \"where do my ideas stand\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "implementkit",
+      "name": "Implementkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/implementkit",
+      "description": "Implement a plan, spec, or issue into working code in straight-through, tests-after, or TDD mode, then run the repo's test and build gate before declaring done. Use when the user says 'implement this plan', 'implement #42', 'do this TDD', 'build it, then add tests', 'apply these review findings', or 'make this failing test pass'. It runs attended; the unattended issue-to-PR span is afkkit's.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"implement this plan\", \"implement #42\", \"do this TDD\", \"build it, then add tests\", \"apply these review findings\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mergekit",
+      "name": "Mergekit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/mergekit",
+      "description": "Take an open GitHub PR and set it up for review on your machine (worktree, project running, review pack), then merge it once you say so, or service review feedback on a PR you authored. Use when you say 'pull PR #34 down so the assistant can test it', 'merge PR #34', 'address the review comments on my PR', or 'my PR is red, fix the CI'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you say \"pull PR #34 down so I can test it\", \"merge PR #34\", \"address the review comments on my PR\", or \"my PR is red, fix the CI\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "namekit",
+      "name": "Namekit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/namekit",
+      "description": "Name a project to a naming convention you already use, then prove the name is free on the domain, npm, and GitHub before you commit to it. Use when the user says 'name this project', 'what should the assistant call this', 'give me project name ideas', 'come up with a name for X', 'is <name> taken', 'check if this name is available', or '/namekit'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"name this project\", \"what should I call this\", \"give me project name ideas\", \"come up with a name for X\", \"is <name> taken\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "orcakit",
+      "name": "Orcakit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/orcakit",
+      "description": "Keep the Orca desktop app's workspace list honest about the git worktrees your workflow actually creates: link each one to its issue, keep its status current, and clean out the ones whose work already merged. Use when the user says 'orcakit', 'clean up my orca workspaces', 'my Orca sidebar is full of finished work', 'which workspaces are stale', 'link my worktrees to their issues', 'remove the workspaces for merged issues', or 'where should Orca put new worktrees'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"orcakit\", \"clean up my orca workspaces\", \"my Orca sidebar is full of finished work\", \"which workspaces are stale\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "paseokit",
+      "name": "Paseokit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/paseokit",
+      "description": "Push the git worktrees your workflow actually creates into Paseo's workspace registry, because Paseo discovers nothing on its own. Use when the user says 'paseokit', 'sync my worktrees to paseo', 'sync all my projects to paseo', 'my paseo sidebar is missing worktrees', 'paseo doesn't show my worktree', or 'where should paseo put new worktrees'. It also reaps the finished work and the dead rows: 'clean up the worktrees whose PRs merged', 'clean up my paseo workspaces', 'my paseo sidebar is full of dead entries'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"paseokit\", \"sync my worktrees to paseo\", \"sync all my projects to paseo\", \"my paseo sidebar is missing worktrees\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "plankit",
+      "name": "Plankit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/plankit",
+      "description": "Turn a rough feature or change into a structured plan document (docs/plans/NNNN-plan-<slug>-YYYY-MM-DD.md) before any code: brainstorm the approach, settle the big decisions, and write a plan that can be hardened and turned into issues. Use when the user says 'plan this feature' or 'brainstorm a plan/PRD/spec', the front of the plan → grill → file workflow.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"plan this feature\" or \"brainstorm a plan/PRD/spec\", the front of the plan → grill → file workflow."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "prkit",
+      "name": "Prkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/prkit",
+      "description": "Draft and open a GitHub pull request from your branch, with title, summary, and test plan written from the actual commits and diff, then created with the gh CLI, embedding verifykit proof artifacts inline when a bundle is present. Use when the user asks to open a PR, says 'create a pull request', 'raise a PR', 'submit this for review', or 'gh pr create', even if they don't spell out the title or body.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to open a PR, says \"create a pull request\", \"raise a PR\", \"submit this for review\".",
+        "Use the prkit skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "promptkit",
+      "name": "Promptkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/promptkit",
+      "description": "Sharpen the prompt before you send it, whether the one-shot instruction you're about to hand a coding agent or the system prompt your application ships. Use when the user says 'optimize this prompt', 'what's wrong with this prompt', 'write or rewrite the system prompt my app ships', or '/promptkit'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"optimize this prompt\", \"what's wrong with this prompt\", \"write or rewrite the system prompt my app ships\", or \"/promptkit\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "prototypekit",
+      "name": "Prototypekit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/prototypekit",
+      "description": "Build throwaway code that answers a question, whether an interactive state model you can drive, a script that measures one thing, or competing live UI variants to switch between in the app, then fold the answer into the decision and delete the code. Use when the user says 'prototype this', 'spike this', 'does this state model hold up', 'is this library fast enough', or 'try three live versions in the app'. Not a demo generator and never production code.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"prototype this\", \"spike this\", \"does this state model hold up\", \"is this library fast enough\", or \"try three live versions in the app\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "qakit",
+      "name": "Qakit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/qakit",
+      "description": "Generate a QA plan for a feature just implemented, grounded in the actual code changes: the agent runs every check with an observable result, in a headless browser when one is available, and leaves a short manual list of what needs human judgment, saved to docs/qa. Use when a coding session wraps and you want to hand-test the result, or the user says 'write a QA plan', 'make a manual test plan', 'how do the assistant test this', 'generate a testing plan for this feature', 'try to break this component', or runs /qakit.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a coding session wraps and you want to hand-test the result."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "refactorkit",
+      "name": "Refactorkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/refactorkit",
+      "description": "Survey an existing codebase for the structural change worth making, then rank the candidates, crown one, and write it up as a reviewable proposal. Use when the user says 'where should the assistant refactor', 'this code is hard to change', or 'audit the module boundaries'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"where should I refactor\", \"this code is hard to change\", or \"audit the module boundaries\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "releasekit",
+      "name": "Releasekit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/releasekit",
+      "description": "Cut a release from the Conventional Commits a repo already writes: derive the semver bump and a changelog from the commit range, bump the manifest, tag it, and publish a GitHub release, all behind a mandatory preview. Use when the user says 'cut a release', 'tag a version', 'release this', 'what's the next version', 'generate a changelog', 'ship v2', or '/releasekit'. It never publishes to a package registry and never moves a published tag.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"cut a release\", \"tag a version\", \"release this\", \"what's the next version\", \"generate a changelog\", \"ship v2\", or \"/releasekit\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "repokit",
+      "name": "Repokit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/repokit",
+      "description": "Configure a GitHub repo through gh in four modes: an inferred About description and topics, the workflow labels (issuekit's lifecycle and priority sets plus `ai-review`), a new-repo setup (house settings, baseline files, About, labels), and a docs/ renumbering into creation order. Use when the user says 'set the repo description', 'add topics', 'provision the workflow labels', 'set up this new repo', or 'renumber the docs'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"set the repo description\", \"add topics\", \"provision the workflow labels\", \"set up this new repo\", or \"renumber the docs\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "researchkit",
+      "name": "Researchkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/researchkit",
+      "description": "Research the credible options for a technical decision and recommend one (a tool, library, framework, architecture, or service) grounded in primary sources with cited, dated evidence. Use when the user asks 'which should the assistant use, A or B', 'compare X and Y', 'evaluate options for Z', 'what's the best tool/library/service for …', 'should we use X or Y', 'research X before we build', or runs '/researchkit', the decision research that front-runs a plan.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask \"which should I use, A or B\", \"compare X and Y\", \"evaluate options for Z\", \"what's the best tool/library/service for …\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "retrokit",
+      "name": "Retrokit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/retrokit",
+      "description": "Run a retrospective on a finished agent session: find the friction moments in its log, trace each one to a gap in the repo's environment or in a skill, and save a ranked report that routes every fix to the kit that owns it. Use when the user says 'retro this session', 'run a retro on the last afkkit run', or 'retro all sessions on this box' for a session from any repo.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"retro this session\", \"run a retro on the last afkkit run\", or \"retro all sessions on this box\" for a session from any repo."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "reviewkit",
+      "name": "Reviewkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/reviewkit",
+      "description": "Review AI-agent-implemented code specifically, in four ordered passes (convention-fit, agent-slop signatures, requirement-completeness, correctness) against the working tree or the branch diff, findings ranked by severity and backed by quoted evidence. Use when the user says 'review this code', 'review my changes', or 'check the agent's work' before commit or PR.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"review this code\", \"review my changes\", or \"check the agent's work\" before commit or PR."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "seokit",
+      "name": "Seokit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/seokit",
+      "description": "Audit a web page, or crawl a whole site, for SEO and AEO gaps (crawlability, on-page, structured data, Core Web Vitals, AI-crawler access, answer extractability), then write a prioritized fix report and a long-term search and AI-visibility plan. Use when the user says 'audit the SEO of <url>' (including a localhost URL), 'check SEO before the assistant deploy', 'crawl my site for SEO issues', 'why isn't this page ranking', 'is my site ready for AI search or ChatGPT', 'check my robots.txt for AI bots', or 'did my SEO fixes land'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"audit the SEO of <url>\" (including a localhost URL), \"check SEO before I deploy\", \"crawl my site for SEO issues\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "skillkit",
+      "name": "Skillkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/skillkit",
+      "description": "Create a new AI agent skill from scratch (kit-convention naming, drafting, trigger cases, live testing, publishing), or re-check an existing one after a change. Use when the user says 'help me make a skill for X', runs '/skillkit', or says 'the assistant changed this skill, check it'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"help me make a skill for X\", runs \"/skillkit\", or says \"I changed this skill, check it\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "testkit",
+      "name": "Testkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/testkit",
+      "description": "Retrofit an automated test suite onto a working codebase that has none: rank the untested surface, crown a slice, stand up a runner, and write tests that were each watched to fail before they were kept. Use when the user says 'this project has no tests', 'add test coverage' to code that already runs, or 'what should the assistant test first'. Tests for code still being built belong to implementkit.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"this project has no tests\", \"add test coverage\" to code that already runs, or \"what should I test first\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tutorkit",
+      "name": "Tutorkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/tutorkit",
+      "description": "Teach a topic across many sessions, with one learning repo holding a folder per topic, lessons pitched at what you already know, and spaced retrieval that makes it stick. Use when the user says 'explain how X works', 'teach me X', 'quiz me on what's due', 'am the assistant ready on X', 'where am the assistant with my learning', or runs '/tutorkit'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"explain how X works\", \"teach me X\", \"quiz me on what's due\", \"am I ready on X\", \"where am I with my learning\", or runs \"/tutorkit\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "uikit",
+      "name": "Uikit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/uikit",
+      "description": "Build production UI, audit shipped UI, or create and publish screen mockups. Use when the user says 'build this page', 'audit our UI', 'make the frontend look good', 'mock up this screen', 'show me a few options for this screen', 'publish this mockup round', or '/uikit'. Reads a project's DESIGN.md when one exists.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"build this page\", \"audit our UI\", \"make the frontend look good\", \"mock up this screen\", \"show me a few options for this screen\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "validatekit",
+      "name": "Validatekit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/validatekit",
+      "description": "Validate a SaaS or startup idea before you build it, with a few forcing questions, an optional market and competitor scan, an honest verdict graded on the evidence you can actually produce, the narrowest wedge worth testing, and one real-world assignment. Use when the user says 'validate my idea', 'should the assistant build this', 'will anyone pay for this', or runs '/validatekit'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"validate my idea\", \"should I build this\", \"will anyone pay for this\", or runs \"/validatekit\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "verifykit",
+      "name": "Verifykit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/verifykit",
+      "description": "Show a frontend change in a real browser, or prove it for a PR: drive the feature, capture screenshots (plus a short GIF for proof), and publish proof so a pull request can embed it inline; or set up the browser driver and the publish path on a machine. Use when a frontend change is built and you want to see it or want visual evidence it works before opening the PR: 'show me what it looks like', 'screenshot this', 'verify this feature', 'record the flow working', 'prove the UI change', '/verifykit', when a PR needs proof artifacts to attach, 'set up verifykit', or 'install the browser driver'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a frontend change is built and you want to see it.",
+        "Use the verifykit skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "wikikit",
+      "name": "Wikikit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mimukit-skills/wikikit",
+      "description": "Generate and maintain a project's reader-facing documentation in-repo (getting-started, how-to guides, architecture overview, runbooks), every command verified against the code, in four modes: init, update, audit, and an opt-in publish that mirrors the set to the GitHub wiki. Use when the user says 'write docs for this project', 'update the docs', 'our docs are stale', or 'sync the docs to the GitHub wiki'. Not an agent handoff, and not the glossary or ADRs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say \"write docs for this project\", \"update the docs\", \"our docs are stale\", or \"sync the docs to the GitHub wiki\"."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

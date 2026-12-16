@@ -1,0 +1,25 @@
+{
+  "tier": "architecture",
+  "category": "obra-superpowers",
+  "title": "Imported from obra/superpowers",
+  "count": 1,
+  "skills": [
+    {
+      "id": "subagent-driven-development",
+      "name": "Subagent Driven Development",
+      "category": "obra-superpowers",
+      "version": "1.0.0",
+      "path": "skills/architecture/obra-superpowers/subagent-driven-development",
+      "description": "Use when executing implementation plans with independent tasks in the current session.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with executing implementation plans with independent tasks in the current session.",
+        "Can you do a Subagent Driven Development for me?",
+        "Use the subagent-driven-development skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

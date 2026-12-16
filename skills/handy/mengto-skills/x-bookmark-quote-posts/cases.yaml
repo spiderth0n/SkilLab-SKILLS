@@ -1,0 +1,37 @@
+# SkilLab-test cases for x-bookmark-quote-posts. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/mengto-skills/x-bookmark-quote-posts --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need help with asked to review X bookmarks, create quote posts from bookmarks, refresh a bookmark quote queue,
+    run a bookmark quote automation.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Result:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Can you do a X Bookmark Quote Posts for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the x-bookmark-quote-posts skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

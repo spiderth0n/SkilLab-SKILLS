@@ -1,0 +1,74 @@
+{
+  "tier": "handy",
+  "category": "addyosmani-agent-skills",
+  "title": "Imported from addyosmani/agent-skills",
+  "count": 4,
+  "skills": [
+    {
+      "id": "accessibility-engineering",
+      "name": "Accessibility Engineering",
+      "category": "addyosmani-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/addyosmani-agent-skills/accessibility-engineering",
+      "description": "Audits existing interfaces for WCAG 2.2 AA conformance and remediates the violations found. Use when auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations, or checking screen reader and contrast issues before shipping.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with auditing a page or component for accessibility, running axe-core or pa11y, triaging a11y violations.",
+        "Can you do a Accessibility Engineering for me?",
+        "Use the accessibility-engineering skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "context-engineering",
+      "name": "Context Engineering",
+      "category": "addyosmani-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/addyosmani-agent-skills/context-engineering",
+      "description": "Optimizes agent context setup. Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with starting a new session, when agent output quality degrades, when switching between tasks.",
+        "Can you do a Context Engineering for me?",
+        "Use the context-engineering skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "planning-and-task-breakdown",
+      "name": "Planning And Task Breakdown",
+      "category": "addyosmani-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/addyosmani-agent-skills/planning-and-task-breakdown",
+      "description": "Breaks work into ordered tasks. Use when you have a spec or clear requirements and need to break work into implementable tasks. Use when a task feels too large to start, when you need to estimate scope, or when parallel work is possible.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you have a spec or clear requirements and need to break work into implementable tasks.",
+        "Can you do a Planning And Task Breakdown for me?",
+        "Use the planning-and-task-breakdown skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "using-agent-skills",
+      "name": "Using Agent Skills",
+      "category": "addyosmani-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/addyosmani-agent-skills/using-agent-skills",
+      "description": "Discovers and invokes agent skills. Use when starting a session, or when you need to decide which skill or workflow applies to the piece of work at hand. This is the meta-skill that governs how all other skills are discovered and invoked.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with starting a session, or when you need to decide which skill or workflow applies to the piece of work at hand."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

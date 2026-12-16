@@ -1,0 +1,93 @@
+{
+  "tier": "handy",
+  "category": "lc0rp-agent-skills",
+  "title": "Imported from lc0rp/agent-skills",
+  "count": 5,
+  "skills": [
+    {
+      "id": "asd-ste100-lang",
+      "name": "Asd Ste100 Lang",
+      "category": "lc0rp-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/lc0rp-agent-skills/asd-ste100-lang",
+      "description": "Alias for the natural-tech-lang skill. Use when the user invokes $asd-ste100-lang, requests ASD-STE100 language or Simplified Technical English, or asks for an ASD-STE100-aligned rewrite.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I invoke $asd-ste100-lang, requests ASD-STE100 language or Simplified Technical English, or asks for an ASD-STE100-aligned rewrite.",
+        "Can you do a Asd Ste100 Lang for me?",
+        "Use the asd-ste100-lang skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ios-simulator-screenshot",
+      "name": "IOS Simulator Screenshot",
+      "category": "lc0rp-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/lc0rp-agent-skills/ios-simulator-screenshot",
+      "description": "Capture viewport and stitched full-page screenshots from a booted iOS Simulator. Use when the user asks to show the current simulator screen, capture a specific iPhone UI, export a scrollable screen, or produce a stitched screenshot from multiple simulator viewports.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to show the current simulator screen, capture a specific iPhone UI, export a scrollable screen.",
+        "Can you do a IOS Simulator Screenshot for me?",
+        "Use the ios-simulator-screenshot skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "iso-24495-1-lang",
+      "name": "ISO 24495 1 Lang",
+      "category": "lc0rp-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/lc0rp-agent-skills/iso-24495-1-lang",
+      "description": "Alias for the plain-lang skill. Use when the user invokes $iso-24495-1-lang, requests ISO 24495-1 language, or asks for an ISO 24495-1-aligned plain-language rewrite.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I invoke $iso-24495-1-lang, requests ISO 24495-1 language, or asks for an ISO 24495-1-aligned plain-language rewrite.",
+        "Can you do a ISO 24495 1 Lang for me?",
+        "Use the iso-24495-1-lang skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "natural-tech-lang",
+      "name": "Natural Tech Lang",
+      "category": "lc0rp-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/lc0rp-agent-skills/natural-tech-lang",
+      "description": "Rewrite a separate copy of supplied or selected English technical content using ASD-STE100-aligned controlled natural language while preserving the original. Use whenever the user invokes or tags $natural-tech-lang, requests controlled technical English or Simplified Technical English, or marks, highlights, comments on, selects, or attaches a technical phrase, procedure, warning, maintenance instruction, description, manual, PDF, DOCX, slide, spreadsheet text, or other technical documentation for a controlled-language copy. Apply the rewrite only to the marked scope when a scope is identifiable; treat the whole supplied item as the scope otherwise.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I invoke or tags $natural-tech-lang, requests controlled technical English or Simplified Technical English.",
+        "Can you do a Natural Tech Lang for me?",
+        "Use the natural-tech-lang skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "plain-lang",
+      "name": "Plain Lang",
+      "category": "lc0rp-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/lc0rp-agent-skills/plain-lang",
+      "description": "Rewrite a separate copy of supplied or selected content using ISO 24495-1-aligned plain-language principles while preserving the original. Use whenever the user invokes or tags $plain-lang, asks for a plain-language version, or marks, highlights, comments on, selects, or attaches a phrase, passage, document, email, web page, PDF, DOCX, slide deck, spreadsheet text, or other text for a clearer reader-centred copy. Apply the rewrite only to the marked scope when a scope is identifiable; treat the whole supplied item as the scope otherwise.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I invoke or tags $plain-lang, asks for a plain-language version, or marks, highlights, comments on, selects.",
+        "Can you do a Plain Lang for me?",
+        "Use the plain-lang skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "tier": "sentinel",
   "description": "Healer skills that find where other skills fail and propose reviewed patches. Proposals only, never auto-merged.",
-  "count": 13,
+  "count": 20,
   "categories": [
     {
       "id": "drift",
@@ -27,6 +27,11 @@
       "id": "meta",
       "title": "Self-expanding healer",
       "count": 1
+    },
+    {
+      "id": "mengto-skills",
+      "title": "Imported from MengTo/Skills",
+      "count": 7
     }
   ],
   "skills": [
@@ -231,6 +236,125 @@
         "I need help with a handy skill shows hallucination in SkilLab-test results and the user wants a diagnosis and a patch proposal.",
         "Can you do a Hallucination Healer (Handy) for me?",
         "Use the hallucination-healer-handy skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "3d-falling-leaves",
+      "name": "3d Falling Leaves",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/sentinel/mengto-skills/3d-falling-leaves",
+      "description": "Build recognizable falling leaves in world space using instanced geometry, independent tumble, coupled sideways drift, shared wind, scene occlusion, and camera-aware recycling. Use for 3D autumn leaves or drifting foliage in Three.js and similar scenes; use falling-leaves for a 2D canvas overlay.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with 3D autumn leaves or drifting foliage in Three.",
+        "Can you do a 3d Falling Leaves for me?",
+        "Use the 3d-falling-leaves skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "3d-underwater-god-rays",
+      "name": "3d Underwater God Rays",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/sentinel/mengto-skills/3d-underwater-god-rays",
+      "description": "Add volumetric underwater god rays to a Three.js scene, marching one drifting swell field along every view ray at half resolution so the light shafts converge on the sun, parallax with the camera and carry rippling caustic streaks, with a shimmering surface underside, a sun that wobbles through the ripples, and the same light dappling fish as they swim through the beams. Use for underwater scenes, oceans seen from below, aquariums, reefs, kelp forests, diving and shipwreck scenes, schools of fish, sunbeams or light shafts through water, caustics, 'rays of light shining through the ocean', or watery ripples on a background. Includes a reusable module and the Blue Hour sardine-school demo.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with underwater scenes, oceans seen from below, aquariums, reefs, kelp forests, diving and shipwreck scenes, schools of fish.",
+        "Can you do a 3d Underwater God Rays for me?",
+        "Use the 3d-underwater-god-rays skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "atmosphere-background",
+      "name": "Atmosphere Background",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/sentinel/mengto-skills/atmosphere-background",
+      "description": "Create a dark atmospheric background with drifting vertical light folds, screen-blended glow, and a concentrated luminous corner or lower-edge bloom. Use when the user needs a create a dark atmospheric background with drifting vertical light folds, screen-blended glow, and a concentrated luminous corner or lower-edge bloom.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a create a dark atmospheric background with drifting vertical light folds, screen-blended glow.",
+        "Can you do a Atmosphere Background for me?",
+        "Use the atmosphere-background skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "background-grid-webgl",
+      "name": "Background Grid Webgl",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/sentinel/mengto-skills/background-grid-webgl",
+      "description": "Create a perspective WebGL background grid with fading lines, subtle particle haze, slow forward drift, and gentle camera parallax. Use when the user needs a create a perspective WebGL background grid with fading lines, subtle particle haze, slow forward drift, and gentle camera parallax.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a create a perspective WebGL background grid with fading lines, subtle particle haze, slow forward drift, and gentle camera parallax.",
+        "Can you do a Background Grid Webgl for me?",
+        "Use the background-grid-webgl skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "masked-reveal",
+      "name": "Masked Reveal",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/sentinel/mengto-skills/masked-reveal",
+      "description": "Create masked staggered word reveals on scroll with GSAP ScrollTrigger. Use when headings, hero copy, section titles, or editorial text should reveal word-by-word through an overflow mask as they enter the viewport.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with headings, hero copy, section titles, or editorial text should reveal word-by-word through an overflow mask as they enter the viewport.",
+        "Can you do a Masked Reveal for me?",
+        "Use the masked-reveal skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pollen-pointer-trail",
+      "name": "Pollen Pointer Trail",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/sentinel/mengto-skills/pollen-pointer-trail",
+      "description": "Emit a sparse, distance-spaced trail of airborne pollen from the pointer over a woodland scene, with depth drift, short lives and bounded particles. Use when the user needs a emit a sparse, distance-spaced trail of airborne pollen from the pointer over a woodland scene, with depth drift, short lives and bounded particles.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a emit a sparse, distance-spaced trail of airborne pollen from the pointer over a woodland scene, with depth drift.",
+        "Can you do a Pollen Pointer Trail for me?",
+        "Use the pollen-pointer-trail skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "texture-3d-game-landscapes",
+      "name": "Texture 3d Game Landscapes",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/sentinel/mengto-skills/texture-3d-game-landscapes",
+      "description": "Texture navigable 3D landscapes with grounded transitions between meadow, gravel, rock, water margins and snow. Use when terrain tiles repeat visibly, biome edges look painted on or shader and gameplay terrain drift apart.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with terrain tiles repeat visibly, biome edges look painted on or shader and gameplay terrain drift apart.",
+        "Can you do a Texture 3d Game Landscapes for me?",
+        "Use the texture-3d-game-landscapes skill on my request."
       ],
       "speech_friendly": false
     },

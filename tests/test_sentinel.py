@@ -15,7 +15,8 @@ def test_twelve_class_healers(manifest):
             assert s["category"] == cls
             assert s["origin"] == "original"
     assert "self-expanding-healer" in ids
-    assert len(ids) == 13
+    # The 13 original healers; imported skills that tier_cues() sorts into sentinel live in source-repo categories.
+    assert len([s for s in ids.values() if s["origin"] == "original"]) == 13
 
 
 def test_sentinel_flagships(manifest):
@@ -25,7 +26,7 @@ def test_sentinel_flagships(manifest):
 
 def test_healers_are_proposal_only(root, manifest):
     for s in manifest["skills"]:
-        if s["tier"] == "sentinel":
+        if s["tier"] == "sentinel" and s["origin"] == "original":
             md = (root / s["path"] / "SKILL.md").read_text(encoding="utf-8").lower()
             assert "diff" in md and "proposal" in md, s["id"]
             assert "never" in md, s["id"]

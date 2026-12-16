@@ -1,0 +1,37 @@
+# SkilLab-test cases for azure-local. They pass offline with the fake model;
+# run e.g. skillab-test test skills/coding/microsoft-skills/azure-local --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: 'I need a plan, deploy, operate, and troubleshoot Azure Local (formerly Azure Stack HCI): sizing and prerequisites,
+    Arc registration.'
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Code:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Can you do a Azure Local for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the azure-local skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

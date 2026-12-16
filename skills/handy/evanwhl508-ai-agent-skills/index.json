@@ -1,0 +1,25 @@
+{
+  "tier": "handy",
+  "category": "evanwhl508-ai-agent-skills",
+  "title": "Imported from evanwhl508/ai-agent-skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "genai-search-optimizer",
+      "name": "Genai Search Optimizer",
+      "category": "evanwhl508-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/evanwhl508-ai-agent-skills/genai-search-optimizer",
+      "description": "Audit and improve a page or site for visibility in Google's generative AI search (AI Overviews, AI Mode) and Google Search overall, grounded in Google Search Central's official guidance; use to evaluate content quality, diagnose technical SEO blockers, rewrite commodity content into non-commodity people-first content, review structured data and image/video SEO, check local and ecommerce signals, and refuse AEO/GEO myths such as llms.txt files, content chunking, AI-targeted rewrites, inauthentic mentions, and schema cargo-culting.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to evaluate content quality, diagnose technical SEO blockers, rewrite commodity content into non-commodity people-first content.",
+        "Act as my Genai Search Optimizer and take a look at this.",
+        "Use the genai-search-optimizer skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

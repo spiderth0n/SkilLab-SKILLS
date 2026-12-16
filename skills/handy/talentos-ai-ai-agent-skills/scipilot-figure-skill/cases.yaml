@@ -1,0 +1,37 @@
+# SkilLab-test cases for scipilot-figure-skill. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/talentos-ai-ai-agent-skills/scipilot-figure-skill --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: 'I need a use as a visualization advisor before or while revising scientific data figures: chart-type choice, anti-pattern
+    interception (dual Y, pie.'
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Result:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Can you do a Scipilot Figure Skill for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the scipilot-figure-skill skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

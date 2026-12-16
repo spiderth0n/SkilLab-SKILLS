@@ -1,0 +1,59 @@
+{
+  "tier": "architecture",
+  "category": "mattpocock-skills",
+  "title": "Imported from mattpocock/skills",
+  "count": 3,
+  "skills": [
+    {
+      "id": "domain-modeling",
+      "name": "Domain Modeling",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mattpocock-skills/domain-modeling",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with discussing codebase terminology, writing or editing a GLOSSARY.",
+        "Can you do a Domain Modeling for me?",
+        "Use the domain-modeling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "grill-with-docs",
+      "name": "Grill With Docs",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mattpocock-skills/grill-with-docs",
+      "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. Use when the user needs a a relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a a relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+        "Can you do a Grill With Docs for me?",
+        "Use the grill-with-docs skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "improve-codebase-architecture",
+      "name": "Improve Codebase Architecture",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mattpocock-skills/improve-codebase-architecture",
+      "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. Use when the user needs a scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+        "Can you do a Improve Codebase Architecture for me?",
+        "Use the improve-codebase-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

@@ -1,0 +1,242 @@
+{
+  "tier": "handy",
+  "category": "talentos-ai-ai-agent-skills",
+  "title": "Imported from TalentOS-AI/ai-agent-skills",
+  "count": 14,
+  "skills": [
+    {
+      "id": "acl-paper-figures",
+      "name": "Acl Paper Figures",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/acl-paper-figures",
+      "description": "Use when making or fixing data figures or a Figure-1 teaser for an ACL-style (ACL/EMNLP/NAACL/EACL/ARR/workshop) or other two-column paper: print-size matplotlib figures from result files, colour-blind and greyscale safe, with an automatic audit and a self-critique loop.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with making or fixing data figures or a Figure-1 teaser for an ACL-style (ACL/EMNLP/NAACL/EACL/ARR/workshop).",
+        "Can you do a Acl Paper Figures for me?",
+        "Use the acl-paper-figures skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "annotation-project",
+      "name": "Annotation Project",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/annotation-project",
+      "description": "Use when building a labeled dataset (annotation scheme, guidelines, LLM pre-annotation, human adjudication, inter-annotator agreement, data statement and licensing).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building a labeled dataset (annotation scheme, guidelines, LLM pre-annotation, human adjudication, inter-annotator agreement.",
+        "Can you do a Annotation Project for me?",
+        "Use the annotation-project skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "citation-audit",
+      "name": "Citation Audit",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/citation-audit",
+      "description": "Use it before sharing any reference list, related-work section, or proposal bibliography to verify every entry is real, correctly attributed, and supports the claim; complements citation-verification.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before sharing any reference list, related-work section.",
+        "Can you do a Citation Audit for me?",
+        "Use the citation-audit skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "citation-verification",
+      "name": "Citation Verification",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/citation-verification",
+      "description": "Use it before sharing any reference list, related-work section or BibTeX file, to resolve every citation against an authoritative source and flag the ones that cannot be verified.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before sharing any reference list, related-work section or BibTeX file.",
+        "Can you do a Citation Verification for me?",
+        "Use the citation-verification skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "deslop",
+      "name": "Deslop",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/deslop",
+      "description": "Use when reviewing or revising academic prose (esp. Chinese journal drafts) to remove AI writing tells: stacked connectives, antithetical boilerplate, defensive hedging, formulaic structures, filler transitions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with reviewing or revising academic prose (esp."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "literature-review-talentos-ai",
+      "name": "Literature Review Talentos AI",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/literature-review-talentos-ai",
+      "description": "Use when you need a systematic literature search or review on a research topic (finding papers, snowballing, building a review matrix) before choosing a topic or writing related work.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need a systematic literature search or review on a research topic (finding papers, snowballing.",
+        "Can you do a Literature Review Talentos AI for me?",
+        "Use the literature-review-talentos-ai skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "openalex",
+      "name": "Openalex",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/openalex",
+      "description": "Use when searching academic literature via OpenAlex for citation data, DOI metadata, affiliations, or funding—especially while building or verifying a review matrix.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with searching academic literature via OpenAlex for citation data, DOI metadata, affiliations."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "rebuttal-letter",
+      "name": "Rebuttal Letter",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/rebuttal-letter",
+      "description": "Use when responding to peer reviews (ARR/conference author response or journal response-to-reviewers letter).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with responding to peer reviews (ARR/conference author response or journal response-to-reviewers letter).",
+        "Act as my Rebuttal Letter and take a look at this.",
+        "Use the rebuttal-letter skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "research-skill-router",
+      "name": "Research Skill Router",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/research-skill-router",
+      "description": "Use at the start of any academic research task (literature search, citation check, stats, figures, paper writing, venue templates, mock review, rebuttal) to pick the right existing skill and install an external one on demand. Use when the user needs a use at the start of any academic research task (literature search, citation check, stats, figures, paper writing, venue templates, mock review, rebuttal) to pick the right existing skill and install an external one on demand.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a use at the start of any academic research task (literature search, citation check, stats, figures, paper writing, venue templates.",
+        "Act as my Research Skill Router and take a look at this.",
+        "Use the research-skill-router skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "sara-tool-authorization",
+      "name": "Sara Tool Authorization",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/sara-tool-authorization",
+      "description": "Use this when designing, reviewing, or hardening a tool-using / MCP / browser / email agent so untrusted tool Observations cannot silently become execution authority — based on SARA (arXiv:2608.27146).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing, reviewing, or hardening a tool-using / MCP / browser / email agent so untrusted tool Observations cannot silently become.",
+        "Can you do a Sara Tool Authorization for me?",
+        "Use the sara-tool-authorization skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "scientific-visualization",
+      "name": "Scientific Visualization",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/scientific-visualization",
+      "description": "Use it after drafting ACL/EACL/ARR paper figures (with acl-paper-figures) for post-figure QA: WCAG contrast and grayscale palette audit, file metadata (PDF fonts/DPI), journal export planning, and honesty checklists. Do not replace acl-paper-figures for ACL column widths or Okabe-Ito encoding.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help after drafting ACL/EACL/ARR paper figures (with acl-paper-figures) for post-figure QA: WCAG contrast and grayscale palette audit.",
+        "Can you do a Scientific Visualization for me?",
+        "Use the scientific-visualization skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "scipilot-figure-skill",
+      "name": "Scipilot Figure Skill",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/scipilot-figure-skill",
+      "description": "Use as a visualization advisor before or while revising scientific data figures: chart-type choice, anti-pattern interception (dual Y, pie, rainbow, truncated axes, mean bars with tiny n), and visual self-check checklists. Complements acl-paper-figures; does not replace ACL print-size style. Use when the user needs a use as a visualization advisor before or while revising scientific data figures: chart-type choice, anti-pattern interception (dual Y, pie, rainbow, truncated axes, mean bars with tiny n), and visual self-check checklists.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a use as a visualization advisor before or while revising scientific data figures: chart-type choice, anti-pattern interception (dual Y, pie.",
+        "Can you do a Scipilot Figure Skill for me?",
+        "Use the scipilot-figure-skill skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "semantic-scholar",
+      "name": "Semantic Scholar",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/semantic-scholar",
+      "description": "Use when searching published journal/conference papers via Semantic Scholar with citation counts and venue metadata, or looking up a paper by DOI while doing a literature review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with searching published journal/conference papers via Semantic Scholar with citation counts and venue metadata.",
+        "Can you do a Semantic Scholar for me?",
+        "Use the semantic-scholar skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "venue-deadlines",
+      "name": "Venue Deadlines",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/talentos-ai-ai-agent-skills/venue-deadlines",
+      "description": "Use when choosing where to submit a paper or tracking submission deadlines, to get official dates converted to local time plus sourced acceptance rates.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with choosing where to submit a paper or tracking submission deadlines.",
+        "Can you do a Venue Deadlines for me?",
+        "Use the venue-deadlines skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

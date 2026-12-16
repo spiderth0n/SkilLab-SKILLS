@@ -1,7 +1,7 @@
 {
   "tier": "architecture",
   "description": "System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.",
-  "count": 90,
+  "count": 228,
   "categories": [
     {
       "id": "security",
@@ -57,6 +57,71 @@
       "id": "assistants",
       "title": "PA and security assistant",
       "count": 2
+    },
+    {
+      "id": "coreyhaines31-marketingskills",
+      "title": "Imported from coreyhaines31/marketingskills",
+      "count": 4
+    },
+    {
+      "id": "evanwhl508-ai-agent-skills",
+      "title": "Imported from evanwhl508/ai-agent-skills",
+      "count": 2
+    },
+    {
+      "id": "getpaidskills-skills",
+      "title": "Imported from getpaidskills/skills",
+      "count": 1
+    },
+    {
+      "id": "lc0rp-agent-skills",
+      "title": "Imported from lc0rp/agent-skills",
+      "count": 1
+    },
+    {
+      "id": "mattpocock-skills",
+      "title": "Imported from mattpocock/skills",
+      "count": 3
+    },
+    {
+      "id": "mblode-agent-skills",
+      "title": "Imported from mblode/agent-skills",
+      "count": 6
+    },
+    {
+      "id": "mengto-skills",
+      "title": "Imported from MengTo/Skills",
+      "count": 42
+    },
+    {
+      "id": "microsoft-skills",
+      "title": "Imported from microsoft/skills",
+      "count": 71
+    },
+    {
+      "id": "mimukit-skills",
+      "title": "Imported from mimukit/skills",
+      "count": 1
+    },
+    {
+      "id": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "title": "Imported from nextlevelbuilder/ui-ux-pro-max-skill",
+      "count": 3
+    },
+    {
+      "id": "obra-superpowers",
+      "title": "Imported from obra/superpowers",
+      "count": 1
+    },
+    {
+      "id": "smkalami-skills",
+      "title": "Imported from smkalami/skills",
+      "count": 2
+    },
+    {
+      "id": "talentos-ai-ai-agent-skills",
+      "title": "Imported from TalentOS-AI/ai-agent-skills",
+      "count": 1
     }
   ],
   "skills": [
@@ -520,6 +585,68 @@
       "speech_friendly": true
     },
     {
+      "id": "analytics",
+      "name": "Analytics",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/architecture/coreyhaines31-marketingskills/analytics",
+      "description": "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period spend by partial-period results. For conversions in ad platforms, see conversion-tracking. For attribution or platforms that over-claim, see attribution. For tests, see ab-testing.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to set up or audit analytics, or asks whether a metric or number is calculated right, what to track."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "co-marketing",
+      "name": "Co Marketing",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/architecture/coreyhaines31-marketingskills/co-marketing",
+      "description": "When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integration partners, cross-promotion, co-branded content, joint webinars. For referral programs, see referrals. For launch partnerships, see launch. For running the event, see events.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "events",
+      "name": "Events",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/architecture/coreyhaines31-marketingskills/events",
+      "description": "When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, show-up rates, and follow-up into pipeline. For launches, see launch. For joint webinars, see co-marketing. For community programs, see community-marketing. For podcasts, see public-relations. For event emails, see emails.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to plan, run, sponsor, or speak at events."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "site-architecture",
+      "name": "Site Architecture",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/architecture/coreyhaines31-marketingskills/site-architecture",
+      "description": "When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal linking, website builders and migrations. Not XML sitemaps (see seo-audit). For structured data, see schema.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure.",
+        "Can you do a Site Architecture for me?",
+        "Use the site-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
       "id": "data-architecture",
       "name": "Data Architecture",
       "category": "data",
@@ -686,6 +813,57 @@
         "I work on enterprise architecture, application portfolio or target-state planning.",
         "Can you do a Enterprise Architecture for me?",
         "Use the enterprise-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "image-generation-infra",
+      "name": "Image Generation Infra",
+      "category": "evanwhl508-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/evanwhl508-ai-agent-skills/image-generation-infra",
+      "description": "Prepare or update the reusable infrastructure for AI image generation in an app, game, website, or creative project. Use this skill whenever the user wants to create asset manifests, visual style guides, reference-image structures, prompt templates, image QA rules, output folders, retry logs, or batch-generation workflows — including requests like 'prepare image generation for this project', 'create assets.yaml', 'organise my image references and prompts', or 'make this project ready for bulk image generation'. This skill sets up and audits the generation pipeline; it does not generate the final images itself.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to create asset manifests, visual style guides, reference-image structures, prompt templates, image QA rules, output folders, retry logs.",
+        "Can you do a Image Generation Infra for me?",
+        "Use the image-generation-infra skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "prompt-harness-architect",
+      "name": "Prompt Harness Architect",
+      "category": "evanwhl508-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/evanwhl508-ai-agent-skills/prompt-harness-architect",
+      "description": "Design system prompts for app or website chatbots, multimodal document/image review, and production LLM harnesses; use for context structure, response prefill, conversation history, uncertainty rules, and evals.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with context structure, response prefill, conversation history, uncertainty rules, and evals.",
+        "Act as my Prompt Harness Architect and take a look at this.",
+        "Use the prompt-harness-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "directory-launch-kit",
+      "name": "Directory Launch Kit",
+      "category": "getpaidskills-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/getpaidskills-skills/directory-launch-kit",
+      "description": "Prepares a product for submission to launch platforms and directories (Product Hunt, Show HN, BetaList, Uneed, Fazier, SaaSHub, TinyLaunch, AI tool directories, agent-skill marketplaces, Reddit, V2EX) without submitting any request itself. Picks only the directories the product fits, writes the copy for each form within its field limits from one product.json, resizes screenshots to each platform's sizes (Product Hunt 1270x760 gallery and 240x240 thumbnail, 1200x630 OG), builds a tracker CSV, re-checks prices and rules on the live pages, and later verifies which listings went live and whether their backlinks are follow or nofollow. Use when the user asks where to launch, how to submit to Product Hunt or AI directories, wants launch copy, a directory list, backlinks, or a launch tracker.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask where to launch, how to submit to Product Hunt or AI directories, wants launch copy, a directory list, backlinks, or a launch tracker.",
+        "Can you do a Directory Launch Kit for me?",
+        "Use the directory-launch-kit skill on my request."
       ],
       "speech_friendly": true
     },
@@ -907,6 +1085,2163 @@
         "I want a mock job interview, one question at a time.",
         "Act as my Mock Interviewer and take a look at this.",
         "Use the mock-interviewer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "android-ux-design",
+      "name": "Android UX Design",
+      "category": "lc0rp-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/lc0rp-agent-skills/android-ux-design",
+      "description": "Create strong native Android UI/UX inside Codex or GPT. Use this skill when building or redesigning Android screens, Jetpack Compose interfaces, Material 3 themes, adaptive layouts, large-screen flows, settings surfaces, onboarding, dashboards, forms, or any Android-native experience where generic mobile UI or web-shaped thinking is a risk. It improves visual direction, Android platform fit, Compose theming, adaptive navigation, accessibility, screenshot-driven iteration, and product-specific polish for non-designers and developers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or redesigning Android screens, Jetpack Compose interfaces, Material 3 themes, adaptive layouts, large-screen flows.",
+        "Can you do a Android UX Design for me?",
+        "Use the android-ux-design skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "domain-modeling",
+      "name": "Domain Modeling",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mattpocock-skills/domain-modeling",
+      "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with discussing codebase terminology, writing or editing a GLOSSARY.",
+        "Can you do a Domain Modeling for me?",
+        "Use the domain-modeling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "grill-with-docs",
+      "name": "Grill With Docs",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mattpocock-skills/grill-with-docs",
+      "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go. Use when the user needs a a relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a a relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+        "Can you do a Grill With Docs for me?",
+        "Use the grill-with-docs skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "improve-codebase-architecture",
+      "name": "Improve Codebase Architecture",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mattpocock-skills/improve-codebase-architecture",
+      "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick. Use when the user needs a scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
+        "Can you do a Improve Codebase Architecture for me?",
+        "Use the improve-codebase-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "background-jobs",
+      "name": "Background Jobs",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/background-jobs",
+      "description": "Comprehensive guidance for background processing in the Mossback platform. Covers jobs, workers, queues, schedules, cron expressions, retries, backoff, dead letters, idempotency, concurrency limits, timeouts, job payloads, job priorities, long-running tasks, batch processing, and fan-out. Also covers how a job is defined, how it is enqueued from a request handler, how it is registered with the scheduler, how failures are surfaced, and how to replay a failed job safely. supports adding a new job, debugging a stuck queue, making a job safe to run twice, and moving slow work out of a request. Use when the user mentions a job, a worker, a queue, a schedule, cron, a retry, async work, a background task, a batch, or any request that should happen later or on a timer. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention a job, a worker, a queue, a schedule, cron, a retry, async work, a background task, a batch.",
+        "Can you do a Background Jobs for me?",
+        "Use the background-jobs skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "eli5",
+      "name": "Eli5",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/eli5",
+      "description": "Picks the form that explains best and applies the house explanation style: plain prose, controlled English modelled on ASD-STE100, a diagram, an interactive HTML page, or a narrated explainer video. Use when asked for 'ELI5', 'plain English', 're-pitch that', 'stop using jargon', 'explain it in STE100', 'draw me a diagram of how this works', 'make an interactive explainer', or 'make a 3b1b style video on X'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked for \"ELI5\", \"plain English\", \"re-pitch that\", \"stop using jargon\", \"explain it in STE100\"."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "forecast-models",
+      "name": "Forecast Models",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/forecast-models",
+      "description": "Guidance for the demand forecasting models that predict parcel volume per depot for the Mossback capacity planner. Covers model training, model features, feature engineering, training data, holdout windows, model accuracy, error metrics, model retraining, model versions, model registry entries, model rollout, and model rollback. Also covers the nightly training job, the weekly accuracy report, how forecasts are written to the planner tables, and how a depot manager's manual override interacts with a forecast. supports adding a feature, diagnosing a bad forecast, retraining after a holiday period, and promoting a new model version. Use when the user mentions a forecast, the planner, demand, capacity, volume prediction, a model, training, accuracy, features, or retraining, or asks why a depot's forecast is wrong or how to improve it. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention a forecast, the planner, demand, capacity, volume prediction, a model, training, accuracy, features, or retraining.",
+        "Can you do a Forecast Models for me?",
+        "Use the forecast-models skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "multi-tenant-architecture",
+      "name": "Multi Tenant Architecture",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/multi-tenant-architecture",
+      "description": "Designs tenant isolation, hostname routing, custom-domain lifecycle, and plan limits on Cloudflare or Vercel. Use when asked to 'isolate tenant data', 'support custom domains', 'build a white-label platform', or assess PSL registration. For general module structure use codebase-architecture; for SEO content use seo.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"isolate tenant data\", \"support custom domains\", \"build a white-label platform\", or assess PSL registration.",
+        "Can you do a Multi Tenant Architecture for me?",
+        "Use the multi-tenant-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "observability",
+      "name": "Observability",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/observability",
+      "description": "Comprehensive guidance for logging, metrics, tracing, and alerting in the Mossback platform. Covers structured logs, log levels, log fields, request ids, correlation ids, counters, gauges, histograms, metric names, metric labels, spans, trace context, sampling, dashboards, alerts, alert thresholds, on-call routing, and service level objectives. Also covers how logs and metrics are emitted from request handlers and jobs, how to add a dashboard panel, how to add or tune an alert, and how to trace a slow request end to end. supports investigating an incident, finding why something is slow, adding instrumentation to new code, and reducing noisy alerts. Use when the user mentions logs, logging, a metric, a dashboard, an alert, tracing, monitoring, latency, an incident, on-call, or asks how to see what the system is doing. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention logs, logging, a metric, a dashboard, an alert, tracing, monitoring, latency, an incident, on-call.",
+        "Use the observability skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "prompt-tuning",
+      "name": "Prompt Tuning",
+      "category": "mblode-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mblode-agent-skills/prompt-tuning",
+      "description": "Guidance for working on the language model prompts that power the Mossback support assistant and the document summariser. Covers system prompts, prompt templates, few-shot examples, model selection, model parameters, temperature, token limits, context windows, tool definitions, structured output, response parsing, and prompt versioning. Also covers how prompts are stored, how a prompt change is rolled out behind a flag, how to compare two prompt versions on the saved transcript set, and how to read the comparison report. supports improving answer quality, reducing hallucination, shortening responses, and switching to a different model. Use when the user mentions a prompt, the assistant, the summariser, an LLM, a language model, a model, tokens, temperature, or AI behaviour, or asks why the assistant said something or how to make it respond differently. Always follows the Mossback platform conventions, house style, and established best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention a prompt, the assistant, the summariser, an LLM, a language model, a model, tokens, temperature, or AI behaviour.",
+        "Can you do a Prompt Tuning for me?",
+        "Use the prompt-tuning skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-construction-sequence",
+      "name": "3d Construction Sequence",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/3d-construction-sequence",
+      "description": "Animate existing Three.js architecture or equipment assembling from a structural wireframe into finished solids. Use for a replayable 3D build, fabrication sequence or staged reconstruction with rigid parts and synchronized shadows.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a replayable 3D build, fabrication sequence or staged reconstruction with rigid parts and synchronized shadows.",
+        "Can you do a 3d Construction Sequence for me?",
+        "Use the 3d-construction-sequence skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-floorplan-intro",
+      "name": "3d Floorplan Intro",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/3d-floorplan-intro",
+      "description": "Turn any Three.js 3D architectural or spatial scene into a floorplan-first loading intro that begins as a 1:1 drafted archival plan with animated ink/watercolor reveal and tactile 3D relief props, folds upward into shaded clay-and-ink geometry, sweeps into photoreal materials, and organically grows flora or details. Use when the user asks to start a 3D site as a floorplan/blueprint/parchment drawing, animate a 3D room folding up from a plan, or build a cinematic architectural 3D loader.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to start a 3D site as a floorplan/blueprint/parchment drawing, animate a 3D room folding up from a plan.",
+        "Can you do a 3d Floorplan Intro for me?",
+        "Use the 3d-floorplan-intro skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-four-seasons",
+      "name": "3d Four Seasons",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/3d-four-seasons",
+      "description": "Add coordinated spring, summer, fall, and winter states to a 3D scene, blending foliage, sunlight, sky, ground materials, snow, and particles without rebuilding the world. Use for seasonal controls, architectural walkthroughs, and outdoor scenes with four-season transitions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with seasonal controls, architectural walkthroughs, and outdoor scenes with four-season transitions.",
+        "Can you do a 3d Four Seasons for me?",
+        "Use the 3d-four-seasons skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-high-poly-models",
+      "name": "3d High Poly Models",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/3d-high-poly-models",
+      "description": "Create or integrate highly detailed 3D models with smooth silhouettes, shaped surfaces, believable bevels, and close-up geometry, then prepare suitable runtime LODs and loading. Use when a user requests high polygon counts, ultra-realistic models, detailed architectural assets, or removal of visibly faceted geometry.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a user requests high polygon counts, ultra-realistic models, detailed architectural assets, or removal of visibly faceted geometry.",
+        "Can you do a 3d High Poly Models for me?",
+        "Use the 3d-high-poly-models skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-high-resolution-textures",
+      "name": "3d High Resolution Textures",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/3d-high-resolution-textures",
+      "description": "Build sharp, physically coherent high-resolution materials for 3D rendering with appropriate PBR maps, texel density, UV direction, mipmaps, anisotropic filtering, and progressive asset delivery. Use for detailed wood, stone, fabric, foliage, and architectural close-ups without excessive download or GPU memory costs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with detailed wood, stone, fabric, foliage, and architectural close-ups without excessive download or GPU memory costs.",
+        "Can you do a 3d High Resolution Textures for me?",
+        "Use the 3d-high-resolution-textures skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-kasumidera-ultra-realism",
+      "name": "3d Kasumidera Ultra Realism",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/3d-kasumidera-ultra-realism",
+      "description": "Build or art-direct walkable Three.js environments in Kasumidera’s painterly ultra-realism style. Use for warm weathered architecture, layered mountain scenery, volumetric light, and close-up materials that hold up at player height and 200% optical zoom.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with warm weathered architecture, layered mountain scenery, volumetric light.",
+        "Can you do a 3d Kasumidera Ultra Realism for me?",
+        "Use the 3d-kasumidera-ultra-realism skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-sky-background",
+      "name": "3d Sky Background",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/3d-sky-background",
+      "description": "Create a camera-correct sky background for a 3D scene with a procedural atmosphere or panorama, horizon haze, aligned sunlight, and coherent environment lighting. Use for architectural skies, outdoor 3D backgrounds, golden hour, and day-to-night sky transitions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with architectural skies, outdoor 3D backgrounds, golden hour, and day-to-night sky transitions.",
+        "Can you do a 3d Sky Background for me?",
+        "Use the 3d-sky-background skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-sky-rays",
+      "name": "3d Sky Rays",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/3d-sky-rays",
+      "description": "Add sun shafts and crepuscular rays to a Three.js or equivalent 3D scene, using scene occlusion, a projected sun position, controlled foreground spill, and scalable post-processing. Use for rays of light from the sky, sunlight through trees or roofs, and golden-hour architectural scenes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with rays of light from the sky, sunlight through trees or roofs, and golden-hour architectural scenes.",
+        "Can you do a 3d Sky Rays for me?",
+        "Use the 3d-sky-rays skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-survey-scan",
+      "name": "3d Survey Scan",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/3d-survey-scan",
+      "description": "Add a replayable world-space survey pulse to an existing Three.js scene. Use for a cyan scanner that briefly traces mesh edges and passes over solid architecture, terrain or water while the camera and gameplay stay live.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a cyan scanner that briefly traces mesh edges and passes over solid architecture.",
+        "Can you do a 3d Survey Scan for me?",
+        "Use the 3d-survey-scan skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-virtual-tour",
+      "name": "3d Virtual Tour",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/3d-virtual-tour",
+      "description": "Build guided and interactive virtual tours through a 3D environment with authored camera paths, room and floor-plan navigation, orbit inspection, smooth mode handoffs, and progressive loading. Use for architectural walkthroughs, real-estate tours, museums, showrooms, and explorable spaces built with Three.js or a similar renderer.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with architectural walkthroughs, real-estate tours, museums, showrooms, and explorable spaces built with Three.",
+        "Can you do a 3d Virtual Tour for me?",
+        "Use the 3d-virtual-tour skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "animated-pixel-backgrounds",
+      "name": "Animated Pixel Backgrounds",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/animated-pixel-backgrounds",
+      "description": "Make a painted, pixel-art or procedural 2D background come alive: parallax depth with a slow camera drift, clouds moving behind architecture through a mask cut from the painting, ivy, chains and grass swaying from where they are fixed, rain in three depths with gusts, splashes, puddle rings, leaks and pour streams, wet floors and water with broken reflections and bars of light, breathing light shafts, lamps, candles, flickering windows, lightning that lights the scene, motes, fireflies, pollen, embers, fog sheets and a light post pass (bloom, aberration, grain). Use it whenever a title screen, menu backdrop, level background, parallax scene or pixel-art plate should feel alive, atmospheric or like a living painting, or someone asks for rain, storms, water reflections, wet streets, swaying foliage, god rays, fireflies, dust motes or fog in a 2D or pixel scene, even if they only say 'the background is too static' or 'add atmosphere'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a title screen, menu backdrop, level background, parallax scene or pixel-art plate should feel alive.",
+        "Can you do a Animated Pixel Backgrounds for me?",
+        "Use the animated-pixel-backgrounds skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "aura-asset-images",
+      "name": "Aura Asset Images",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/aura-asset-images",
+      "description": "Use when you need high-quality stock-style images from Aura Assets (aura.build/assets) similar to Unsplash for design mockups and marketing: backgrounds, abstract wallpapers, architecture, portraits, and headshots. Includes a workflow for searching by tag on aura.build/assets and returns 5 real image URLs per category plus practical guidance for using different resolutions and aspect ratios.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need high-quality stock-style images from Aura Assets (aura.",
+        "Can you do a Aura Asset Images for me?",
+        "Use the aura-asset-images skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "blue-cloudy-clean-modern",
+      "name": "Blue Cloudy Clean Modern",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/blue-cloudy-clean-modern",
+      "description": "Create a clean modern design system with a luminous blue sky atmosphere, soft drifting cloud light, minimal white framing, and serene premium typography. Use when the user needs a create a clean modern design system with a luminous blue sky atmosphere, soft drifting cloud light, minimal white framing, and serene premium typography.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a create a clean modern design system with a luminous blue sky atmosphere, soft drifting cloud light, minimal white framing.",
+        "Can you do a Blue Cloudy Clean Modern for me?",
+        "Use the blue-cloudy-clean-modern skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "build-point-cloud-scan",
+      "name": "Build Point Cloud Scan",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/build-point-cloud-scan",
+      "description": "Build animated 3D scans from actual mesh topology in Three.js or WebGL. Use for a city survey pulse, a staged construction reveal, or a character swap where dots and wireframe travel across the surface before it resolves.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a city survey pulse, a staged construction reveal.",
+        "Can you do a Build Point Cloud Scan for me?",
+        "Use the build-point-cloud-scan skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "build-threejs-scroll-worlds",
+      "name": "Build Threejs Scroll Worlds",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/build-threejs-scroll-worlds",
+      "description": "Build rich, scroll-controlled real-time Three.js experiences as one persistent 3D world whose camera, lighting, atmosphere, materials, objects, DOM story, and interactions evolve across authored chapters. Use for 3D scrollytelling, scroll-driven WebGL worlds, camera journeys, interactive portfolios, product stories, exhibitions, explainers, game or film microsites, spatial narratives, and multi-scene websites where native scroll should travel through one continuous place. Not limited to landing pages.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with 3D scrollytelling, scroll-driven WebGL worlds, camera journeys, interactive portfolios, product stories, exhibitions, explainers.",
+        "Can you do a Build Threejs Scroll Worlds for me?",
+        "Use the build-threejs-scroll-worlds skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "build-wireframe-scan-reveal",
+      "name": "Build Wireframe Scan Reveal",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/build-wireframe-scan-reveal",
+      "description": "Reveal Three.js geometry with an expanding world-space scan whose wire cage leads the solid surface, then burns away. Use for wireframe scanning, radial mesh reveals, survey pulses, holographic assembly, topology intros, and 3D model entrances where a plain opacity wipe does not explain the form.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with wireframe scanning, radial mesh reveals, survey pulses, holographic assembly, topology intros.",
+        "Can you do a Build Wireframe Scan Reveal for me?",
+        "Use the build-wireframe-scan-reveal skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cinematic-scroll-storytelling",
+      "name": "Cinematic Scroll Storytelling",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/cinematic-scroll-storytelling",
+      "description": "Create cinematic scroll-driven landing pages with Lenis smooth scrolling, GSAP ScrollTrigger, scroll-linked progression, staggered text reveals, sticky card stacks, parallax backgrounds, scroll-scrubbed transitions, footer reveals, and immersive preloaders. Use when analyzing or building premium editorial scroll experiences, sticky project stacks, kinetic typography, or section-by-section storytelling.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with analyzing or building premium editorial scroll experiences, sticky project stacks, kinetic typography.",
+        "Can you do a Cinematic Scroll Storytelling for me?",
+        "Use the cinematic-scroll-storytelling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "dark-glass-clean-layout",
+      "name": "Dark Glass Clean Layout",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/dark-glass-clean-layout",
+      "description": "Create a dark glass layout system with frosted premium shells, clean multi-column workspace structure, floating data cards, and restrained atmospheric depth. Use when the user needs a create a dark glass layout system with frosted premium shells, clean multi-column workspace structure, floating data cards, and restrained atmospheric depth.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a create a dark glass layout system with frosted premium shells, clean multi-column workspace structure, floating data cards.",
+        "Can you do a Dark Glass Clean Layout for me?",
+        "Use the dark-glass-clean-layout skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "design-first-ui-prompting",
+      "name": "Design First UI Prompting",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/design-first-ui-prompting",
+      "description": "Use when you need design-first, spec-driven, skimmable prompts for UI generation. Covers prompt structure, constraints, variations, typography/spacing rules, and iteration workflow for consistent UI outputs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need design-first, spec-driven, skimmable prompts for UI generation.",
+        "Can you do a Design First UI Prompting for me?",
+        "Use the design-first-ui-prompting skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "design-motion-for-shot-transitions",
+      "name": "Design Motion For Shot Transitions",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/design-motion-for-shot-transitions",
+      "description": "Design motion graphics and shot transitions driven by a prop, reflection, silhouette or gesture. Use for match cuts, directional blur and chromatic aberration in an edited film.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with match cuts, directional blur and chromatic aberration in an edited film.",
+        "Can you do a Design Motion For Shot Transitions for me?",
+        "Use the design-motion-for-shot-transitions skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "dither-background",
+      "name": "Dither Background",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/dither-background",
+      "description": "Create a dark monochrome procedural background with enlarged square pixels and visible Bayer-style ordered dithering. Use when a page needs an atmospheric near-black dither field, broad organic waves or cloud masses, and restrained gray-white highlights behind framed UI, hero content, or data overlays.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a page needs an atmospheric near-black dither field, broad organic waves or cloud masses.",
+        "Can you do a Dither Background for me?",
+        "Use the dither-background skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "documentary-brutalist-agency",
+      "name": "Documentary Brutalist Agency",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/documentary-brutalist-agency",
+      "description": "Create or redesign creative agency, production studio, architecture, culture, and portfolio websites with billboard typography, hard black-and-white chapters, exposed grids, documentary imagery, irregular collages, restrained parallax, brutalist navigation, and accessible FAQ controls. Use when the user needs a create or redesign creative agency, production studio, architecture, culture, and portfolio websites with billboard typography, hard black-and-white chapters, exposed grids, documentary imagery, irregular collages, restrained parallax, brutalist navigation, and accessible FAQ controls.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a create or redesign creative agency, production studio, architecture, culture, and portfolio websites with billboard typography.",
+        "Can you do a Documentary Brutalist Agency for me?",
+        "Use the documentary-brutalist-agency skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "falling-leaves",
+      "name": "Falling Leaves",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/falling-leaves",
+      "description": "Build falling leaves that read as leaves, with each one tumbling on its own axis so it presents a face, thins to an edge, and opens out again, and with its sideways slip driven by that same tumble. Covers the 2-D canvas build and the instanced-3-D variant, where leaves are recycled from, density-versus-count maths, depth layering, colour under a tone-mapped composite, reduced motion, and visibility pausing. Use for autumn maple, sakura petals, blossom, ash, snowfall shapes, or any drifting foliage where a generic particle field reads as confetti.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with autumn maple, sakura petals, blossom, ash, snowfall shapes, or any drifting foliage where a generic particle field reads as confetti.",
+        "Can you do a Falling Leaves for me?",
+        "Use the falling-leaves skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gooey-blob-system",
+      "name": "Gooey Blob System",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/gooey-blob-system",
+      "description": "Create a gooey blob system using SVG filters where multiple shapes merge into a single fluid form. Use overlapping circles combined with a Gaussian blur and color matrix filter to produce a continuous, organic mass. The forms should visually fuse and separate based on proximity. Focus on filter-driven merging (blur + threshold effect), soft organic boundaries with no hard edges, multiple independent shapes behaving as one system, and smooth continuous motion that feels fluid and cohesive. Use when the user needs a create a gooey blob system using SVG filters where multiple shapes merge into a single fluid form.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a create a gooey blob system using SVG filters where multiple shapes merge into a single fluid form.",
+        "Can you do a Gooey Blob System for me?",
+        "Use the gooey-blob-system skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gradient-border-flashlight",
+      "name": "Gradient Border Flashlight",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/gradient-border-flashlight",
+      "description": "Add a pointer-driven flashlight across card groups that lights both the surface and the nearest segment of each gradient border, including adjacent cards across gutters. Use for subtle page-wide hover interactions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with subtle page-wide hover interactions.",
+        "Can you do a Gradient Border Flashlight for me?",
+        "Use the gradient-border-flashlight skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "horizontal-scroll-scenes",
+      "name": "Horizontal Scroll Scenes",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/horizontal-scroll-scenes",
+      "description": "Build scene-by-scene chapters that advance left to right on one fixed stage while the user scrolls vertically, with native scroll as the only input. One pure function turns scrollY into scene, dwell and move, so forward, reverse, scrollbar drags, fast skips and reload at depth all land on the right frame. Covers dwell versus transition budgets, a burn-wipe or pan between scenes, chapter index and progress UI, glide-to-scene links that skip intermediate scenes, keyboard and reduced-motion behaviour. Use for horizontal scrollytelling, multi-scene product tours, 'scroll down to travel sideways', chapter carousels driven by the wheel, or any piece where a wheel-jacked slider keeps breaking on touch, keys, refresh or back.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with horizontal scrollytelling, multi-scene product tours, \"scroll down to travel sideways\", chapter carousels driven by the wheel.",
+        "Can you do a Horizontal Scroll Scenes for me?",
+        "Use the horizontal-scroll-scenes skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "paint-ink-on-scroll",
+      "name": "Paint Ink On Scroll",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/paint-ink-on-scroll",
+      "description": "Animate a transparent background drawing as it first enters the viewport. Use a subject-specific brush path, irregular bristles and wet-to-dry ink for maps, architecture and illustrations on scroll. Use when the user needs a animate a transparent background drawing as it first enters the viewport.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a animate a transparent background drawing as it first enters the viewport.",
+        "Can you do a Paint Ink On Scroll for me?",
+        "Use the paint-ink-on-scroll skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "performance-profiling",
+      "name": "Performance Profiling",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/performance-profiling",
+      "description": "Guide performance profiling for Apple platform apps with Instruments, Xcode diagnostics, and MetricKit. Use when investigating app hangs, stutters, high CPU, memory leaks, memory growth, OOM crashes, slow launch, battery drain, thermal issues, App Store performance readiness, or when adding os_signpost and measurement hooks.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with investigating app hangs, stutters, high CPU, memory leaks, memory growth, OOM crashes, slow launch, battery drain, thermal issues.",
+        "Can you do a Performance Profiling for me?",
+        "Use the performance-profiling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "pixel-game-shaders",
+      "name": "Pixel Game Shaders",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/pixel-game-shaders",
+      "description": "Build a WebGL2 post-processing chain for 2D canvas games and pixel-art UIs: shockwave ripples from a hit or a menu choice (with a ripple history so rings overlap), lens bends around spells, chromatic aberration (resting base plus event kicks), bloom from a bright pass and an emissive layer, a light map for pixel art, heat haze over fires, wet-floor shimmer, pixel-grid dithered fog, dithered effect alpha, grade, vignette, grain, flash and fade, driven by game events and decayed in a fixed-step loop. Ships a drop-in post.js, a character-select starter and a headless capture harness. Use when someone wants a canvas or pixel game to feel juicy, premium or alive: 'add post processing to my canvas game', 'ripple shader when the assistant select a character', 'screen distortion on hit', 'chromatic aberration', 'bloom for pixel art', 'light map', 'heat haze', 'dithered fog', 'screen flash', 'lens distortion', even if they name only one effect.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone wants a canvas or pixel game to feel juicy, premium or alive: 'add post processing to my canvas game'.",
+        "Can you do a Pixel Game Shaders for me?",
+        "Use the pixel-game-shaders skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "release-threeui-demo",
+      "name": "Release Threeui Demo",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/release-threeui-demo",
+      "description": "Release an interactive web project on ThreeUI with a direct HTML preview, a verified 4K60 MP4, open-source technique skills, and one Fil post with platform variants for X, Threads and LinkedIn. Use when the user needs a release an interactive web project on ThreeUI with a direct HTML preview, a verified 4K60 MP4, open-source technique skills, and one Fil post with platform variants for X, Threads and LinkedIn.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a release an interactive web project on ThreeUI with a direct HTML preview, a verified 4K60 MP4, open-source technique skills.",
+        "Can you do a Release Threeui Demo for me?",
+        "Use the release-threeui-demo skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "relight-layers-in-blender",
+      "name": "Relight Layers In Blender",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/relight-layers-in-blender",
+      "description": "Light and animate camera-projected scene layers in Blender with a moving raking key, mouse-driven cast shadows, wet reflections and a matching clay or dotted-scan breakdown. Use it after a scene has registered materials and depth geometry.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help after a scene has registered materials and depth geometry.",
+        "Act as my Relight Layers In Blender and take a look at this.",
+        "Use the relight-layers-in-blender skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "relight-painted-surfaces",
+      "name": "Relight Painted Surfaces",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/relight-painted-surfaces",
+      "description": "Add pointer-driven lighting to a 2D painting, sprite, or holographic card using separate depth, normal, and roughness maps. Use for moving highlights on illustrated metal, skin, cloth, or paper while the painted silhouette stays registered.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with moving highlights on illustrated metal, skin, cloth, or paper while the painted silhouette stays registered.",
+        "Can you do a Relight Painted Surfaces for me?",
+        "Use the relight-painted-surfaces skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ride-particles-and-clouds",
+      "name": "Ride Particles And Clouds",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/ride-particles-and-clouds",
+      "description": "Use for forward motion through pollen, seeds or rain below moving 3D cloud layers. Tie the atmosphere to the terrain and the light.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with forward motion through pollen, seeds or rain below moving 3D cloud layers.",
+        "Can you do a Ride Particles And Clouds for me?",
+        "Use the ride-particles-and-clouds skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "scroll-3d-scene-tour",
+      "name": "Scroll 3d Scene Tour",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/scroll-3d-scene-tour",
+      "description": "Turn any Three.js 3D scene into an editorial scroll-driven multi-chapter tour where scrolling smoothly glides the camera through distinct parts of the scene with per-chapter focal lengths, shallow-focus depth-of-field, continuous time-of-day mood morphing, alternating frosted glass cards, vertical chapter rail, and instant Free Orbit handoff. Use when the user asks to scroll through different parts of a 3D site, add scrollytelling camera chapters to a 3D scene, or shift lighting/time-of-day as you scroll.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to scroll through different parts of a 3D site, add scrollytelling camera chapters to a 3D scene, or shift lighting/time-of-day as you scroll.",
+        "Can you do a Scroll 3d Scene Tour for me?",
+        "Use the scroll-3d-scene-tour skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "scroll-mesh-survey",
+      "name": "Scroll Mesh Survey",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/scroll-mesh-survey",
+      "description": "Scrub a narrow topology scan across a visible 3D object and its companion editorial figures. Use when a scroll gesture should disclose surface structure in both directions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a scroll gesture should disclose surface structure in both directions.",
+        "Can you do a Scroll Mesh Survey for me?",
+        "Use the scroll-mesh-survey skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "scroll-progress-timeline",
+      "name": "Scroll Progress Timeline",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/scroll-progress-timeline",
+      "description": "Turn any ordered process into a data-driven vertical or horizontal scroll story with a base line, progress fill, active step states, responsive collapse, semantic fallback, and reduced-motion behavior. Use for onboarding, checkout, roadmaps, recipes, case studies, service processes, histories, or narratives where progress through the sequence should become visible while scrolling.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with onboarding, checkout, roadmaps, recipes, case studies, service processes, histories.",
+        "Can you do a Scroll Progress Timeline for me?",
+        "Use the scroll-progress-timeline skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "scroll-scrubbed-visual-sequence",
+      "name": "Scroll Scrubbed Visual Sequence",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/scroll-scrubbed-visual-sequence",
+      "description": "Build reversible scroll-controlled visual transformations with a pinned or sticky stage, normalized progress, and video, image-sequence, canvas, SVG, or DOM renderers. Use for hero transformations, product assembly, interface state walkthroughs, object rotation, diagrams, or photo sequences that must move forward and backward with native scrolling.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with hero transformations, product assembly, interface state walkthroughs, object rotation, diagrams.",
+        "Can you do a Scroll Scrubbed Visual Sequence for me?",
+        "Use the scroll-scrubbed-visual-sequence skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "scroll-world-storytelling",
+      "name": "Scroll World Storytelling",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/scroll-world-storytelling",
+      "description": "Turn an article, case study, brand narrative, product journey, or long-form story into a cinematic scroll-driven landing page using one of three renderers: scrubbed video, a real-time Three.js world, or semantic HTML/SVG data and typography. Use when the user asks for a scroll world, fly-through landing page, article-to-website transformation, animated planet, data scrollytelling, video-scrubbed page, connected visual journey, or story-led alternative to ordinary stacked sections.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for a scroll world, fly-through landing page, article-to-website transformation, animated planet, data scrollytelling, video-scrubbed page.",
+        "Can you do a Scroll World Storytelling for me?",
+        "Use the scroll-world-storytelling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "short-release",
+      "name": "Short Release",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/short-release",
+      "description": "Release a finished 9:16 short on Instagram, YouTube Shorts and TikTok and close the release out. One Fil post node with a variant per platform, the Instagram comment-keyword Auto-DM set ahead, the Short's Related video pointed at the full video, TikTok posted through TikTok Studio, then the after-post check (links, privacy, review state, DMs sent, labels), the free pack kept true, a ledger line for every public action, and a short list of what is still open. Use when someone says 'post the short', 'schedule the short everywhere', 'release the reel', 'post it now', 'did it post?', 'check the posts', 'is the automation on?', 'close out the release', 'what's left on this video?', or hands over a finished short of a sponsored or long video, even if they name only one platform or one of these steps. To make the short itself use room-short-9x16, room-short-portrait-face, techniques-short or long-video-to-short; for the long video use youtube-video-release; for the TikTok upload.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone says \"post the short\", \"schedule the short everywhere\", \"release the reel\", \"post it now\", \"did it post?\".",
+        "Can you do a Short Release for me?",
+        "Use the short-release skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "stage-3d-portraits",
+      "name": "Stage 3d Portraits",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/stage-3d-portraits",
+      "description": "Fit and light an interactive, shoulder-cropped 3D portrait in Blender and Three.js. Use when eyes, separate fingers and accessories must survive close inspection, natural blinking, limited orbit and pointer-driven lighting.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with eyes, separate fingers and accessories must survive close inspection, natural blinking, limited orbit and pointer-driven lighting.",
+        "Can you do a Stage 3d Portraits for me?",
+        "Use the stage-3d-portraits skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "threejs-towers",
+      "name": "Threejs Towers",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/threejs-towers",
+      "description": "Generate architecture procedurally in Three.js and film it assembling — a small geometry vocabulary that builds pagodas, castles, domes and spires from parameters instead of mesh files, hip roofs with flying eaves driven by a single profile function, and a clipping-plane build animation where the full scope below a rising line is finished work and scaffolding stands above it. Use for construction studies, architectural title sequences, procedural landmarks, or any hero object that should build itself rather than fade in.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with construction studies, architectural title sequences, procedural landmarks.",
+        "Can you do a Threejs Towers for me?",
+        "Use the threejs-towers skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "woodland-chapter-cameras",
+      "name": "Woodland Chapter Cameras",
+      "category": "mengto-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mengto-skills/woodland-chapter-cameras",
+      "description": "Stage a live Three.js valley with a creek, instanced trees and layered fog across a hero, story chapter and footer using distinct scroll-driven camera poses. Use when the user needs a stage a live Three.js valley with a creek, instanced trees and layered fog across a hero, story chapter and footer using distinct scroll-driven camera poses.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a stage a live Three.js valley with a creek, instanced trees and layered fog across a hero.",
+        "Can you do a Woodland Chapter Cameras for me?",
+        "Use the woodland-chapter-cameras skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "aks-gpu-inference",
+      "name": "Aks Gpu Inference",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/aks-gpu-inference",
+      "description": "Diagnose Day-2 AKS GPU and KAITO incidents using profile-aware, read-only evidence. WHEN: 'Insufficient nvidia.com/gpu', GPU pod Pending, model-load OOM, DCGM/VRAM, KAITO Workspace not ready, or GPU autoscaling. DO NOT USE FOR: setup (airunway-aks-setup), non-GPU incidents (aks-troubleshooting), standalone VM quota (azure-quotas), or generic cost (cost-analysis or cost-optimization from the optional azure-cost plugin).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a diagnose Day-2 AKS GPU and KAITO incidents using profile-aware, read-only evidence.",
+        "Can you do a Aks Gpu Inference for me?",
+        "Use the aks-gpu-inference skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "aks-network-capture",
+      "name": "Aks Network Capture",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/aks-network-capture",
+      "description": "Collects bounded packet captures from AKS nodes and Azure network configuration for wire-level evidence. WHEN: 'capture packets on an AKS node', 'take a pcap', 'run tcpdump on AKS', 'prove where packets drop'. Use for explicit packet-capture intent after read-only diagnostics, not general AKS connectivity or ingress troubleshooting.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with explicit packet-capture intent after read-only diagnostics, not general AKS connectivity or ingress troubleshooting.",
+        "Can you do a Aks Network Capture for me?",
+        "Use the aks-network-capture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "appinsights-instrumentation",
+      "name": "Appinsights Instrumentation",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/appinsights-instrumentation",
+      "description": "Guidance for instrumenting webapps with Azure Application Insights. Provides telemetry patterns, SDK setup, and configuration references. WHEN: how to instrument app, App Insights SDK, telemetry patterns, what is App Insights, Application Insights guidance, instrumentation examples, APM best practices. Use when the user needs a guidance for instrumenting webapps with Azure Application Insights.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a guidance for instrumenting webapps with Azure Application Insights.",
+        "Can you do a Appinsights Instrumentation for me?",
+        "Use the appinsights-instrumentation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-advisor",
+      "name": "Azure Advisor",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-advisor",
+      "description": "Use Azure Advisor. WHEN: 'show recommendations', 'top Advisor actions', 'prioritize recommendations', 'service retirements', 'update status'. Unused-resource discovery and Cost/IdleResources requests use azure-advisor-cost-optimization; generic Cost and cross-category requests stay here. DO NOT USE FOR: fixes (use azure-advisor-actionability).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a use Azure Advisor.",
+        "Act as my Azure Advisor and take a look at this.",
+        "Use the azure-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-advisor-actionability",
+      "name": "Azure Advisor Actionability",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-advisor-actionability",
+      "description": "Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, generate remediation commands. DO NOT USE FOR: unused-resource discovery, savings or deletion prevalidation (use azure-advisor-cost-optimization).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a get remediation instructions for selected Azure Advisor recommendations.",
+        "Can you do a Azure Advisor Actionability for me?",
+        "Use the azure-advisor-actionability skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-advisor-cost-optimization",
+      "name": "Azure Advisor Cost Optimization",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-advisor-cost-optimization",
+      "description": "Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. WHEN: 'find unused Azure resources', 'what resources am the assistant paying for but no longer using', 'idle-resource savings', 'historical idle-resource savings', 'are these idle resources safe to delete'. Generic Cost, other subcategories, and cross-category requests use azure-advisor. Use when the user needs a analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups.",
+        "Can you do a Azure Advisor Cost Optimization for me?",
+        "Use the azure-advisor-cost-optimization skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-contentsafety-py",
+      "name": "Azure AI Contentsafety Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-contentsafety-py",
+      "description": "Azure AI Content Safety SDK for Python. Use for detecting harmful content in text and images with multi-severity classification. Triggers: 'azure-ai-contentsafety', 'ContentSafetyClient', 'content moderation', 'harmful content', 'text analysis', 'image analysis'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with detecting harmful content in text and images with multi-severity classification.",
+        "Can you do a Azure AI Contentsafety Py for me?",
+        "Use the azure-ai-contentsafety-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-contentsafety-ts",
+      "name": "Azure AI Contentsafety Ts",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-contentsafety-ts",
+      "description": "Analyze text and images for harmful content using Azure AI Content Safety (@azure-rest/ai-content-safety). Use when moderating user-generated content, detecting hate speech, violence, sexual content, or self-harm, or managing custom blocklists.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with moderating user-generated content, detecting hate speech, violence, sexual content, or self-harm, or managing custom blocklists.",
+        "Can you do a Azure AI Contentsafety Ts for me?",
+        "Use the azure-ai-contentsafety-ts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-document-intelligence-dotnet",
+      "name": "Azure AI Document Intelligence Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-document-intelligence-dotnet",
+      "description": "Azure AI Document Intelligence SDK for .NET. Extract text, tables, and structured data from documents using prebuilt and custom models. Use for invoice processing, receipt extraction, ID document analysis, and custom document models. Triggers: 'Document Intelligence', 'DocumentIntelligenceClient', 'form recognizer', 'invoice extraction', 'receipt OCR', 'document analysis .NET'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with invoice processing, receipt extraction, ID document analysis, and custom document models.",
+        "Can you do a Azure AI Document Intelligence Dotnet for me?",
+        "Use the azure-ai-document-intelligence-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-document-intelligence-ts",
+      "name": "Azure AI Document Intelligence Ts",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-document-intelligence-ts",
+      "description": "Extract text, tables, and structured data from documents using Azure Document Intelligence (@azure-rest/ai-document-intelligence). Use when processing invoices, receipts, IDs, forms, or building custom document models.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with processing invoices, receipts, IDs, forms, or building custom document models.",
+        "Can you do a Azure AI Document Intelligence Ts for me?",
+        "Use the azure-ai-document-intelligence-ts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-textanalytics-py",
+      "name": "Azure AI Textanalytics Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-textanalytics-py",
+      "description": "Azure AI Text Analytics SDK for sentiment analysis, entity recognition, key phrases, language detection, PII, and healthcare NLP. Use for natural language processing on text. Triggers: 'text analytics', 'sentiment analysis', 'entity recognition', 'key phrase', 'PII detection', 'TextAnalyticsClient'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with natural language processing on text.",
+        "Can you do a Azure AI Textanalytics Py for me?",
+        "Use the azure-ai-textanalytics-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-translation-document-py",
+      "name": "Azure AI Translation Document Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-translation-document-py",
+      "description": "Azure AI Document Translation SDK for batch translation of documents with format preservation. Use for translating Word, PDF, Excel, PowerPoint, and other document formats at scale. Triggers: 'document translation', 'batch translation', 'translate documents', 'DocumentTranslationClient'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with translating Word, PDF, Excel, PowerPoint, and other document formats at scale.",
+        "Can you do a Azure AI Translation Document Py for me?",
+        "Use the azure-ai-translation-document-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-translation-text-py",
+      "name": "Azure AI Translation Text Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-translation-text-py",
+      "description": "Azure AI Text Translation SDK for real-time text translation, transliteration, language detection, and dictionary lookup. Use for translating text content in applications. Triggers: 'text translation', 'translator', 'translate text', 'transliterate', 'TextTranslationClient'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with translating text content in applications.",
+        "Can you do a Azure AI Translation Text Py for me?",
+        "Use the azure-ai-translation-text-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-vision-imageanalysis-py",
+      "name": "Azure AI Vision Imageanalysis Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-vision-imageanalysis-py",
+      "description": "Azure AI Vision Image Analysis SDK for captions, tags, objects, OCR, people detection, and smart cropping. Use for computer vision and image understanding tasks. Triggers: 'image analysis', 'computer vision', 'OCR', 'object detection', 'ImageAnalysisClient', 'image caption'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with computer vision and image understanding tasks.",
+        "Can you do a Azure AI Vision Imageanalysis Py for me?",
+        "Use the azure-ai-vision-imageanalysis-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-voicelive-dotnet",
+      "name": "Azure AI Voicelive Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-voicelive-dotnet",
+      "description": "Azure AI Voice Live SDK for .NET. Build real-time voice AI applications with bidirectional WebSocket communication. Use for voice assistants, conversational AI, real-time speech-to-speech, and voice-enabled chatbots. Triggers: 'voice live', 'real-time voice', 'VoiceLiveClient', 'VoiceLiveSession', 'voice assistant .NET', 'bidirectional audio', 'speech-to-speech'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with voice assistants, conversational AI, real-time speech-to-speech, and voice-enabled chatbots.",
+        "Can you do a Azure AI Voicelive Dotnet for me?",
+        "Use the azure-ai-voicelive-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-app-onboard",
+      "name": "Azure App Onboard",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-app-onboard",
+      "description": "End-to-end orchestrator: from a business idea, app idea, or existing app to running Azure deployment with cost estimates and pre-deploy approval. Analyzes your app, auto-detects the right Azure services, scaffolds infrastructure code, and deploys — tailored to your app, not a template. Handles moving existing apps to Azure without rewriting or with minimal changes. WHEN: bring your app to Azure, plan my app, cost to run, is my code ready to deploy, deploy my app to the cloud, deploy all my services, what Azure services do the assistant need, plan my Azure deployment, deploy my new app to Azure, one-click deploy, the assistant have an app and want it on Azure, migrate my app to Azure, help me get started, build an app, no code yet, starter project. DO NOT USE FOR: use azd for deployment(use azure-deploy), optimizing existing costs (use cost-optimization), code readiness checks only (use azure-app-onboard-prereq).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a end-to-end orchestrator: from a business idea, app idea.",
+        "Can you do a Azure App Onboard for me?",
+        "Use the azure-app-onboard skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-deploy",
+      "name": "Azure Deploy",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-deploy",
+      "description": "Execute Azure deployments for ALREADY-PREPARED applications that have existing .azure/deployment-plan.md and infrastructure files. DO NOT use this skill when the user asks to CREATE a new application — use azure-prepare instead. This skill runs azd up, azd deploy, terraform apply, and az deployment commands with built-in error recovery. Requires .azure/deployment-plan.md from azure-prepare and validated status from azure-validate. WHEN: 'run azd up', 'run azd deploy', 'execute deployment', 'push to production', 'push to cloud', 'go live', 'ship it', 'bicep deploy', 'terraform apply', 'publish to Azure', 'launch on Azure'. DO NOT USE WHEN: 'create and deploy', 'build and deploy', 'create a new app', 'set up infrastructure', 'create and deploy to Azure using Terraform' — use azure-prepare for these.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to CREATE a new application — use azure-prepare instead.",
+        "Can you do a Azure Deploy for me?",
+        "Use the azure-deploy skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-enterprise-infra-planner",
+      "name": "Azure Enterprise Infra Planner",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-enterprise-infra-planner",
+      "description": "Architect and provision enterprise Azure infrastructure from workload descriptions. For cloud architects and platform engineers planning networking, identity, security, compliance, and multi-resource topologies with WAF alignment. Generates Bicep or Terraform directly (no azd). WHEN: 'plan Azure infrastructure', 'architect Azure landing zone', 'design hub-spoke network', 'plan multi-region DR topology', 'set up VNets firewalls and private endpoints', 'subscription-scope Bicep deployment', 'Azure Backup for VM workloads'. PREFER azure-prepare FOR app-centric workflows. Use when the user needs a architect and provision enterprise Azure infrastructure from workload descriptions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a architect and provision enterprise Azure infrastructure from workload descriptions.",
+        "Act as my Azure Enterprise Infra Planner and take a look at this.",
+        "Use the azure-enterprise-infra-planner skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventgrid-dotnet",
+      "name": "Azure Eventgrid Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventgrid-dotnet",
+      "description": "Azure Event Grid SDK for .NET. Client library for publishing and consuming events with Azure Event Grid. Use for event-driven architectures, pub/sub messaging, CloudEvents, and EventGridEvents. Triggers: 'Event Grid', 'EventGridPublisherClient', 'CloudEvent', 'EventGridEvent', 'publish events .NET', 'event-driven', 'pub/sub'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with event-driven architectures, pub/sub messaging, CloudEvents, and EventGridEvents.",
+        "Can you do a Azure Eventgrid Dotnet for me?",
+        "Use the azure-eventgrid-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventgrid-java",
+      "name": "Azure Eventgrid Java",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventgrid-java",
+      "description": "Build event-driven applications with Azure Event Grid SDK for Java. Use when publishing events, implementing pub/sub patterns, or integrating with Azure services via events.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with publishing events, implementing pub/sub patterns, or integrating with Azure services via events.",
+        "Can you do a Azure Eventgrid Java for me?",
+        "Use the azure-eventgrid-java skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventgrid-py",
+      "name": "Azure Eventgrid Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventgrid-py",
+      "description": "Azure Event Grid SDK for Python. Use for publishing events, handling CloudEvents, and event-driven architectures. Triggers: 'event grid', 'EventGridPublisherClient', 'CloudEvent', 'EventGridEvent', 'publish events'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with publishing events, handling CloudEvents, and event-driven architectures.",
+        "Can you do a Azure Eventgrid Py for me?",
+        "Use the azure-eventgrid-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventhub-dotnet",
+      "name": "Azure Eventhub Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventhub-dotnet",
+      "description": "Azure Event Hubs SDK for .NET. Use for high-throughput event streaming: sending events (EventHubProducerClient, EventHubBufferedProducerClient), receiving events (EventProcessorClient with checkpointing), partition management, and real-time data ingestion. Triggers: 'Event Hubs', 'event streaming', 'EventHubProducerClient', 'EventProcessorClient', 'send events', 'receive events', 'checkpointing', 'partition'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with high-throughput event streaming: sending events (EventHubProducerClient, EventHubBufferedProducerClient).",
+        "Can you do a Azure Eventhub Dotnet for me?",
+        "Use the azure-eventhub-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventhub-java",
+      "name": "Azure Eventhub Java",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventhub-java",
+      "description": "Build real-time streaming applications with Azure Event Hubs SDK for Java. Use when implementing event streaming, high-throughput data ingestion, or building event-driven architectures.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing event streaming, high-throughput data ingestion, or building event-driven architectures.",
+        "Can you do a Azure Eventhub Java for me?",
+        "Use the azure-eventhub-java skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventhub-py",
+      "name": "Azure Eventhub Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventhub-py",
+      "description": "Azure Event Hubs SDK for Python streaming. Use for high-throughput event ingestion, producers, consumers, and checkpointing. Triggers: 'event hubs', 'EventHubProducerClient', 'EventHubConsumerClient', 'streaming', 'partitions'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with high-throughput event ingestion, producers, consumers, and checkpointing.",
+        "Can you do a Azure Eventhub Py for me?",
+        "Use the azure-eventhub-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventhub-ts",
+      "name": "Azure Eventhub Ts",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventhub-ts",
+      "description": "Build event streaming applications using Azure Event Hubs SDK for JavaScript (@azure/event-hubs). Use when implementing high-throughput event ingestion, real-time analytics, IoT telemetry, or event-driven architectures with partitioned consumers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing high-throughput event ingestion, real-time analytics, IoT telemetry.",
+        "Can you do a Azure Eventhub Ts for me?",
+        "Use the azure-eventhub-ts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-local-multi-rack",
+      "name": "Azure Local Multi Rack",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-local-multi-rack",
+      "description": "Plan, deploy, operate, and troubleshoot multi-rack (rack scale) deployments of Azure Local — preintegrated racks scaling to hundreds of machines, built on Network Fabric Controller, Cluster Manager, SAN storage, and managed network fabric. Use for the Microsoft.NetworkCloud and Microsoft.ManagedNetworkFabric control plane. NOT for standard 1-16 node Azure Local, and NOT for rack-aware clusters (two racks as availability zones, up to 8 nodes, synchronous replication) — those are standard scale. WHEN: multi-rack, rack scale Azure Local, aggregation rack, compute rack, Network Fabric Controller, NFC, Cluster Manager, network fabric, isolation domain, az networkcloud, az networkfabric, multi-rack logical network, multi-rack Arc VM.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "Can you do a Azure Local Multi Rack for me?",
+        "Use the azure-local-multi-rack skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-maps-search-dotnet",
+      "name": "Azure Maps Search Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-maps-search-dotnet",
+      "description": "Azure Maps SDK for .NET. Location-based services including geocoding, routing, rendering, geolocation, and weather. Use for address search, directions, map tiles, IP geolocation, and weather data. Triggers: 'Azure Maps', 'MapsSearchClient', 'MapsRoutingClient', 'MapsRenderingClient', 'geocoding .NET', 'route directions', 'map tiles', 'geolocation'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with address search, directions, map tiles, IP geolocation, and weather data.",
+        "Can you do a Azure Maps Search Dotnet for me?",
+        "Use the azure-maps-search-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-arizeaiobservabilityeval-dotnet",
+      "name": "Azure Mgmt Arizeaiobservabilityeval Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-arizeaiobservabilityeval-dotnet",
+      "description": "Azure Resource Manager SDK for Arize AI Observability and Evaluation (.NET). Use when managing Arize AI organizations on Azure via Azure Marketplace, creating/updating/deleting Arize resources, or integrating Arize ML observability into .NET applications. Triggers: 'Arize AI', 'ML observability', 'ArizeAIObservabilityEval', 'Arize organization'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with managing Arize AI organizations \non Azure via Azure Marketplace, creating/updating/deleting Arize resources.",
+        "Can you do a Azure Mgmt Arizeaiobservabilityeval Dotnet for me?",
+        "Use the azure-mgmt-arizeaiobservabilityeval-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-botservice-dotnet",
+      "name": "Azure Mgmt Botservice Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-botservice-dotnet",
+      "description": "Azure Resource Manager SDK for Bot Service in .NET. Management plane operations for creating and managing Azure Bot resources, channels (Teams, DirectLine, Slack), and connection settings. Triggers: 'Bot Service', 'BotResource', 'Azure Bot', 'DirectLine channel', 'Teams channel', 'bot management .NET', 'create bot'. Use when the user needs a azure Resource Manager SDK for Bot Service in .NET.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a azure Resource Manager SDK for Bot Service in .NET.",
+        "Can you do a Azure Mgmt Botservice Dotnet for me?",
+        "Use the azure-mgmt-botservice-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-fabric-dotnet",
+      "name": "Azure Mgmt Fabric Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-fabric-dotnet",
+      "description": "Azure Resource Manager SDK for Fabric in .NET. Use for MANAGEMENT PLANE operations: provisioning, scaling, suspending/resuming Microsoft Fabric capacities, checking name availability, and listing SKUs via Azure Resource Manager. Triggers: 'Fabric capacity', 'create capacity', 'suspend capacity', 'resume capacity', 'Fabric SKU', 'provision Fabric', 'ARM Fabric', 'FabricCapacityResource'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with MANAGEMENT PLANE operations: provisioning, scaling, suspending/resuming Microsoft Fabric capacities, checking name availability.",
+        "Can you do a Azure Mgmt Fabric Dotnet for me?",
+        "Use the azure-mgmt-fabric-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-fabric-py",
+      "name": "Azure Mgmt Fabric Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-fabric-py",
+      "description": "Azure Fabric Management SDK for Python. Use for managing Microsoft Fabric capacities and resources. Triggers: 'azure-mgmt-fabric', 'FabricMgmtClient', 'Fabric capacity', 'Microsoft Fabric', 'Power BI capacity'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with managing Microsoft Fabric capacities and resources.",
+        "Can you do a Azure Mgmt Fabric Py for me?",
+        "Use the azure-mgmt-fabric-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-mongodbatlas-dotnet",
+      "name": "Azure Mgmt Mongodbatlas Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-mongodbatlas-dotnet",
+      "description": "Manage MongoDB Atlas Organizations as Azure ARM resources using Azure.ResourceManager.MongoDBAtlas SDK. Use when creating, updating, listing, or deleting MongoDB Atlas organizations through Azure Marketplace integration. This SDK manages the Azure-side organization resource, not Atlas clusters/databases directly.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating, updating, listing, or deleting MongoDB Atlas organizations through Azure Marketplace integration.",
+        "Can you do a Azure Mgmt Mongodbatlas Dotnet for me?",
+        "Use the azure-mgmt-mongodbatlas-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-weightsandbiases-dotnet",
+      "name": "Azure Mgmt Weightsandbiases Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-weightsandbiases-dotnet",
+      "description": "Azure Weights & Biases SDK for .NET. ML experiment tracking and model management via Azure Marketplace. Use for creating W&B instances, managing SSO, marketplace integration, and ML observability. Triggers: 'Weights and Biases', 'W&B', 'WeightsAndBiases', 'ML experiment tracking', 'model registry', 'experiment management', 'wandb'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating W&B instances, managing SSO, marketplace integration, and ML observability.",
+        "Can you do a Azure Mgmt Weightsandbiases Dotnet for me?",
+        "Use the azure-mgmt-weightsandbiases-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-monitor-opentelemetry-ts",
+      "name": "Azure Monitor Opentelemetry Ts",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-monitor-opentelemetry-ts",
+      "description": "Instrument applications with Azure Monitor and OpenTelemetry for JavaScript (@azure/monitor-opentelemetry). Use when adding distributed tracing, metrics, and logs to Node.js applications with Application Insights.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding distributed tracing, metrics, and logs to Node.",
+        "Can you do a Azure Monitor Opentelemetry Ts for me?",
+        "Use the azure-monitor-opentelemetry-ts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-prepare",
+      "name": "Azure Prepare",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-prepare",
+      "description": "Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfiles for the Azure Developer CLI (azd) workflow. USE ONLY when the user explicitly wants to use azd as the deployment tool, or the project already has an azure.yaml file. DO NOT USE FOR: non-azd deployments, Linux App Service code-only deploys supported by azure-appservice-deploy, or cross-cloud migration (use azure-cloud-migrate). WHEN: prepare app for azd, create azure.yaml, set up azd infrastructure, modernize app for Azure with azd, deploy with azd, function app, timer trigger, service bus trigger, event-driven function, managed identity, generate Bicep, generate Terraform, create and deploy to Azure.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I explicitly wants to use azd as the deployment tool, or the project already has an azure.",
+        "Can you do a Azure Prepare for me?",
+        "Use the azure-prepare skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-quotas",
+      "name": "Azure Quotas",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-quotas",
+      "description": "Check/manage Azure quotas and usage across providers. For deployment planning, capacity validation, region selection. WHEN: 'check quotas', 'service limits', 'current usage', 'request quota increase', 'quota exceeded', 'validate capacity', 'regional availability', 'provisioning limits', 'vCPU limit', 'how many vCPUs available in my subscription'. Use when the user needs a check/manage Azure quotas and usage across providers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a check/manage Azure quotas and usage across providers.",
+        "Can you do a Azure Quotas for me?",
+        "Use the azure-quotas skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-reliability",
+      "name": "Azure Reliability",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-reliability",
+      "description": "Assess and improve the reliability posture of PaaS Applications (Azure Functions and Azure App Service). Scans deployed resources for zone redundancy, ZRS storage, health probes, and multi-region failover. Presents a feature-pivoted checklist, then drives staged remediation (CLI or IaC patches) end-to-end with user confirmation. WHEN: 'assess reliability', 'check reliability', 'zone redundant', 'multi-region failover', 'high availability', 'disaster recovery', 'single points of failure', 'reliability posture', 'resiliency'. Use when the user needs a assess and improve the reliability posture of PaaS Applications (Azure Functions and Azure App Service).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a assess and improve the reliability posture of PaaS Applications (Azure Functions and Azure App Service).",
+        "Can you do a Azure Reliability for me?",
+        "Use the azure-reliability skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-lookup",
+      "name": "Azure Resource Lookup",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-lookup",
+      "description": "List, find, and show Azure resources across subscriptions or resource groups. Handles prompts like 'list the websites in my subscription', 'list my web apps', 'show my app services', 'list virtual machines', 'list my VMs', 'show storage accounts', 'find container apps', and 'what resources do the assistant have'. USE FOR: list websites, list web apps, list app services, show websites in subscription, resource inventory, find resources by tag, tag analysis, orphaned resource discovery (not for cost analysis), unattached disks, count resources by type, cross-subscription lookup, and Azure Resource Graph queries. DO NOT USE FOR: deploying/changing resources (use azure-deploy), cost optimization (use cost-optimization from the optional azure-cost plugin), or non-Azure clouds.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a list, find, and show Azure resources across subscriptions or resource groups.",
+        "Can you do a Azure Resource Lookup for me?",
+        "Use the azure-resource-lookup skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-manager-cosmosdb-dotnet",
+      "name": "Azure Resource Manager Cosmosdb Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-manager-cosmosdb-dotnet",
+      "description": "Azure Resource Manager SDK for Cosmos DB in .NET. Use for MANAGEMENT PLANE operations: creating/managing Cosmos DB accounts, databases, containers, throughput settings, and RBAC via Azure Resource Manager. NOT for data plane operations (CRUD on documents) - use Microsoft.Azure.Cosmos for that. Triggers: 'Cosmos DB account', 'create Cosmos account', 'manage Cosmos resources', 'ARM Cosmos', 'CosmosDBAccountResource', 'provision Cosmos DB'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with MANAGEMENT PLANE operations: creating/managing Cosmos DB accounts, databases, containers, throughput settings.",
+        "Can you do a Azure Resource Manager Cosmosdb Dotnet for me?",
+        "Use the azure-resource-manager-cosmosdb-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-manager-durabletask-dotnet",
+      "name": "Azure Resource Manager Durabletask Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-manager-durabletask-dotnet",
+      "description": "Azure Resource Manager SDK for Durable Task Scheduler in .NET. Use for MANAGEMENT PLANE operations: creating/managing Durable Task Schedulers, Task Hubs, and retention policies via Azure Resource Manager. Triggers: 'Durable Task Scheduler', 'create scheduler', 'task hub', 'DurableTaskSchedulerResource', 'provision Durable Task', 'orchestration scheduler'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with MANAGEMENT PLANE operations: creating/managing Durable Task Schedulers, Task Hubs, and retention policies via Azure Resource Manager.",
+        "Can you do a Azure Resource Manager Durabletask Dotnet for me?",
+        "Use the azure-resource-manager-durabletask-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-manager-mysql-dotnet",
+      "name": "Azure Resource Manager Mysql Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-manager-mysql-dotnet",
+      "description": "Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: 'MySQL', 'MySqlFlexibleServer', 'MySQL Flexible Server', 'Azure Database for MySQL', 'MySQL database management', 'MySQL firewall', 'MySQL backup'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating servers, databases, firewall rules, configurations, backups, and high availability.",
+        "Can you do a Azure Resource Manager Mysql Dotnet for me?",
+        "Use the azure-resource-manager-mysql-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-manager-playwright-dotnet",
+      "name": "Azure Resource Manager Playwright Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-manager-playwright-dotnet",
+      "description": "Azure Resource Manager SDK for Microsoft Playwright Testing in .NET. Use for MANAGEMENT PLANE operations: creating/managing Playwright Testing workspaces, checking name availability, and managing workspace quotas via Azure Resource Manager. NOT for running Playwright tests - use Azure.Developer.MicrosoftPlaywrightTesting.NUnit for that. Triggers: 'Playwright workspace', 'create Playwright Testing workspace', 'manage Playwright resources', 'ARM Playwright', 'PlaywrightWorkspaceResource', 'provision Playwright Testing'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with MANAGEMENT PLANE operations: creating/managing Playwright Testing workspaces, checking name availability.",
+        "Can you do a Azure Resource Manager Playwright Dotnet for me?",
+        "Use the azure-resource-manager-playwright-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-manager-postgresql-dotnet",
+      "name": "Azure Resource Manager Postgresql Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-manager-postgresql-dotnet",
+      "description": "Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: 'PostgreSQL', 'PostgreSqlFlexibleServer', 'PostgreSQL Flexible Server', 'Azure Database for PostgreSQL', 'PostgreSQL database management', 'PostgreSQL firewall', 'PostgreSQL backup', 'Postgres'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating servers, databases, firewall rules, configurations, backups, and high availability.",
+        "Can you do a Azure Resource Manager Postgresql Dotnet for me?",
+        "Use the azure-resource-manager-postgresql-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-visualizer",
+      "name": "Azure Resource Visualizer",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-visualizer",
+      "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources. WHEN: create architecture diagram, visualize Azure resources, show resource relationships, generate Mermaid diagram, analyze resource group, diagram my resources, architecture visualization, resource topology, map Azure infrastructure. Use when the user needs a analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources.",
+        "Act as my Azure Resource Visualizer and take a look at this.",
+        "Use the azure-resource-visualizer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-search-documents-dotnet",
+      "name": "Azure Search Documents Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-search-documents-dotnet",
+      "description": "Azure AI Search SDK for .NET (Azure.Search.Documents). Use for building search applications with full-text, vector, semantic, and hybrid search. Covers SearchClient (queries, document CRUD), SearchIndexClient (index management), and SearchIndexerClient (indexers, skillsets). Triggers: 'Azure Search .NET', 'SearchClient', 'SearchIndexClient', 'vector search C#', 'semantic search .NET', 'hybrid search', 'Azure.Search.Documents'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building search applications with full-text, vector, semantic, and hybrid search.",
+        "Can you do a Azure Search Documents Dotnet for me?",
+        "Use the azure-search-documents-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-servicebus-dotnet",
+      "name": "Azure Servicebus Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-servicebus-dotnet",
+      "description": "Azure Service Bus SDK for .NET. Enterprise messaging with queues, topics, subscriptions, and sessions. Use for reliable message delivery, pub/sub patterns, dead letter handling, and background processing. Triggers: 'Service Bus', 'ServiceBusClient', 'ServiceBusSender', 'ServiceBusReceiver', 'ServiceBusProcessor', 'message queue', 'pub/sub .NET', 'dead letter queue'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with reliable message delivery, pub/sub patterns, dead letter handling, and background processing.",
+        "Can you do a Azure Servicebus Dotnet for me?",
+        "Use the azure-servicebus-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-servicebus-py",
+      "name": "Azure Servicebus Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-servicebus-py",
+      "description": "Azure Service Bus SDK for Python messaging. Use for queues, topics, subscriptions, and enterprise messaging patterns. Triggers: 'service bus', 'ServiceBusClient', 'queue', 'topic', 'subscription', 'message broker'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with queues, topics, subscriptions, and enterprise messaging patterns.",
+        "Can you do a Azure Servicebus Py for me?",
+        "Use the azure-servicebus-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-servicebus-ts",
+      "name": "Azure Servicebus Ts",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-servicebus-ts",
+      "description": "Build messaging applications using Azure Service Bus SDK for JavaScript (@azure/service-bus). Use when implementing queues, topics/subscriptions, message sessions, dead-letter handling, or enterprise messaging patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing queues, topics/subscriptions, message sessions, dead-letter handling, or enterprise messaging patterns.",
+        "Can you do a Azure Servicebus Ts for me?",
+        "Use the azure-servicebus-ts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-storage",
+      "name": "Azure Storage",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-storage",
+      "description": "Azure Storage Services including Blob Storage, File Shares, Queue Storage, Table Storage, and Data Lake. Answers questions about storage access tiers (hot, cool, cold, archive), when to use each tier, and tier comparison. Provides object storage, SMB file shares, async messaging, NoSQL key-value, and big data analytics. Includes lifecycle management. USE FOR: blob storage, file shares, queue storage, table storage, data lake, upload files, download blobs, storage accounts, access tiers, storage tiers, hot cool cold archive, storage tier comparison, when to use storage tiers, lifecycle management, Azure Storage concepts. DO NOT USE FOR: SQL databases, Cosmos DB (use azure-prepare), messaging with Event Hubs or Service Bus (use azure-messaging).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to use each tier, and tier comparison.",
+        "Can you do a Azure Storage for me?",
+        "Use the azure-storage skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-storage-file-share-py",
+      "name": "Azure Storage File Share Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-storage-file-share-py",
+      "description": "Azure Storage File Share SDK for Python. Use for SMB file shares, directories, and file operations in the cloud. Triggers: 'azure-storage-file-share', 'ShareServiceClient', 'ShareClient', 'file share', 'SMB'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with SMB file shares, directories, and file operations in the cloud.",
+        "Can you do a Azure Storage File Share Py for me?",
+        "Use the azure-storage-file-share-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-support",
+      "name": "Azure Support",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-support",
+      "description": "Run a structured Azure support session: check Service Health and Resource Health for outages, hand off diagnosis to azure-diagnostics and azure-quotas, score whether only Microsoft can resolve it, keep a session record, and prepare an approved support request. WHEN: get Azure support, is this Azure fault, is Azure down, Azure outage or platform issue, open a support ticket, create support request, escalate to Microsoft, troubleshooting stalled, stuck provisioning, AllocationFailed escalation. Use when the user needs a run a structured Azure support session: check Service Health and Resource Health for outages, hand off diagnosis to azure-diagnostics and azure-quotas, score whether only Microsoft can resolve it, keep a session record, and prepare an approved support request.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a run a structured Azure support session: check Service Health and Resource Health for outages.",
+        "Can you do a Azure Support for me?",
+        "Use the azure-support skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "capacity",
+      "name": "Capacity",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/capacity",
+      "description": "Discovers available Azure OpenAI model capacity across regions and projects. Analyzes quota limits, compares availability, and recommends optimal deployment locations based on capacity requirements. USE FOR: find capacity, check quota, where can the assistant deploy, capacity discovery, best region for capacity, multi-project capacity search, quota analysis, model availability, region comparison, check TPM availability. DO NOT USE FOR: actual deployment (hand off to preset or customize after discovery), quota increase requests (direct user to Azure Portal), listing existing deployments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a discovers available Azure OpenAI model capacity across regions and projects.",
+        "Use the capacity skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cloud-solution-architect",
+      "name": "Cloud Solution Architect",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/cloud-solution-architect",
+      "description": "Transform the agent into a Cloud Solution Architect following Azure Architecture Center best practices. Use when designing cloud architectures, reviewing system designs, selecting architecture styles, applying cloud design patterns, making technology choices, or conducting Well-Architected Framework reviews.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing cloud architectures, reviewing system designs, selecting architecture styles, applying cloud design patterns.",
+        "Act as my Cloud Solution Architect and take a look at this.",
+        "Use the cloud-solution-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cost-analysis",
+      "name": "Cost Analysis",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/cost-analysis",
+      "description": "Analyze actual Azure spend, bill changes, and AKS or AI costs. WHEN: 'Azure cost breakdown', 'most expensive resources', 'why did my bill increase', 'cost spike', 'unexpected charge', 'Cosmos DB charges', 'Foundry model costs', 'AKS cluster cost', 'namespace cost', 'enable AKS cost analysis', 'idle AKS capacity'. DO NOT USE FOR: forecasts, pricing estimates, rightsizing, commitments, or budgets.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a analyze actual Azure spend, bill changes, and AKS or AI costs.",
+        "Can you do a Cost Analysis for me?",
+        "Use the cost-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cost-estimation",
+      "name": "Cost Estimation",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/cost-estimation",
+      "description": "Forecast Azure spend and price planned resources or workloads. WHEN: 'forecast Azure spending', 'project next month cost', 'compare forecast to my planning target', 'how much will Azure cost', 'estimate VM cost', 'compare storage tiers', 'compare Azure regions', 'retail price', 'EA rate card', 'negotiated pricesheet'. DO NOT USE FOR: configured budget health or alerts, bill analysis, cost spikes, rightsizing, or commitments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a forecast Azure spend and price planned resources or workloads.",
+        "Can you do a Cost Estimation for me?",
+        "Use the cost-estimation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cost-governance",
+      "name": "Cost Governance",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/cost-governance",
+      "description": "Govern Azure costs with budgets, alerts, tags, and policy restrictions. WHEN: 'Azure budget health', 'configured budget overrun', 'list Azure budgets', 'create Azure budget', 'budget alerts', 'budget coverage', 'missing CostCenter tags', 'allowed VM SKUs', 'allowed Azure regions', 'would this SKU be denied', 'cost guardrails'. DO NOT USE FOR: planning-target forecasts, bill investigations, pricing, rightsizing, or commitments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a govern Azure costs with budgets, alerts, tags, and policy restrictions.",
+        "Can you do a Cost Governance for me?",
+        "Use the cost-governance skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cost-optimization",
+      "name": "Cost Optimization",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/cost-optimization",
+      "description": "Optimize existing Azure resources and analyze Reservations or Savings Plans. WHEN: 'optimize Azure costs', 'reduce cloud spending', 'rightsize resources', 'find idle resources', 'orphaned disk', 'deleted VM still charged', 'public IP still charging', 'reservation utilization', 'Savings Plan coverage', 'commitment recommendation', 'why is pay-as-you-go still charged'. DO NOT USE FOR: cost spikes, forecasts, pricing estimates, budgets, or governance.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a optimize existing Azure resources and analyze Reservations or Savings Plans.",
+        "Can you do a Cost Optimization for me?",
+        "Use the cost-optimization skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "customize",
+      "name": "Customize",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/customize",
+      "description": "Interactive guided deployment flow for Azure OpenAI models with full customization control. Step-by-step selection of model version, SKU (GlobalStandard/Standard/ProvisionedManaged), capacity, RAI policy (content filter), and advanced options (dynamic quota, priority processing, spillover). USE FOR: custom deployment, customize model deployment, choose version, select SKU, set capacity, configure content filter, RAI policy, deployment options, detailed deployment, advanced deployment, PTU deployment, provisioned throughput. DO NOT USE FOR: quick deployment to optimal region (use preset).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a interactive guided deployment flow for Azure OpenAI models with full customization control."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "debugview",
+      "name": "Debugview",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/debugview",
+      "description": "Sysinternals DebugView CLI (DbgViewCli) for capturing and analyzing usermode and kernel-mode Windows debug output from the command line. USE FOR: capturing OutputDebugString output, kernel DbgPrint/KdPrint capture, boot-time debug logging, remote debug monitoring, filtering debug output by PID or process name, crash dump analysis, automated debug capture with bounded execution. DO NOT USE FOR: non-Windows platforms, application-level logging frameworks (log4j, serilog), Azure Monitor or cloud telemetry, ETW tracing (use WPR/xperf instead), user-mode crash dumps (use WinDbg). Triggers: 'debug output', 'DbgView', 'DebugView', 'kernel debug', 'capture debug logs', 'boot logging', 'OutputDebugString', 'DbgPrint', 'KdPrint', 'remote debug monitor', 'debug capture CLI'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a sysinternals DebugView CLI (DbgViewCli) for capturing and analyzing usermode and kernel-mode Windows debug output from the command line."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "deploy-model",
+      "name": "Deploy Model",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/deploy-model",
+      "description": "Unified Azure OpenAI model deployment skill with intelligent intent-based routing. Handles quick preset deployments, fully customized deployments (version/SKU/capacity/RAI policy), and capacity discovery across regions and projects. USE FOR: deploy model, deploy gpt, create deployment, model deployment, deploy openai model, set up model, provision model, find capacity, check model availability, where can the assistant deploy, best region for model, capacity analysis. DO NOT USE FOR: listing existing deployments (use foundry_models_deployments_list MCP tool), deleting deployments, agent creation (use agent/create), project creation (use project/create).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a unified Azure OpenAI model deployment skill with intelligent intent-based routing.",
+        "Can you do a Deploy Model for me?",
+        "Use the deploy-model skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "discover-azure-skills",
+      "name": "Discover Azure Skills",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/discover-azure-skills",
+      "description": "Searches the Azure skills catalog and recommends installable agent skills by matching an Azure task to skill metadata and plugin installation guidance. WHEN: before starting any task that involves an Azure or Microsoft-cloud service, product, or data source, when no currently loaded skill or tool already covers it. Use when no currently loaded skill or tool already covers it.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with no currently loaded skill or tool already covers it.",
+        "Can you do a Discover Azure Skills for me?",
+        "Use the discover-azure-skills skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "entra-agent-id",
+      "name": "Entra Agent Id",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/entra-agent-id",
+      "description": "Provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agent Identities via Microsoft Graph, and configure OAuth 2.0 token exchange (fmi_path, OBO, cross-tenant) including the Microsoft Entra SDK for AgentID sidecar. USE FOR: Agent Identity Blueprint, BlueprintPrincipal, agent OAuth, fmi_path token exchange, agent OBO, Workload Identity Federation for agents, polyglot agent auth, Microsoft.Identity.Web.AgentIdentities. DO NOT USE FOR: standard Entra app registration (use entra-app-registration), Microsoft Foundry agent authoring (use microsoft-foundry).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agent Identities via Microsoft Graph."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "foundry-iq",
+      "name": "Foundry Iq",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/foundry-iq",
+      "description": "Use for Azure AI Search, Foundry IQ, document-grounded agents and graphs built over documents. WHEN: search, indexes, queries, access/connectivity failures, ingestion/freshness failures, retrieval quality, grounding, guidance or REST payloads; entity knowledge graphs (entities, relationships, multi-hop questions), topic graphs (corpus-wide themes), graph-backed grounding passages, ontologies (OWL drafts, versions, validation, export), or a Foundry IQ graph demo. Invoke before answering or making calls, even without Azure access. Covers vector/semantic/BM25 search. Not for other Azure products, Microsoft Graph API, or continuous evaluation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with Azure AI Search, Foundry IQ, document-grounded agents and graphs built over documents."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "microsoft-azure-webjobs-extensions-authentication-events-dotn",
+      "name": "Microsoft Azure Webjobs Extensions Authentication Events Dotn",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/microsoft-azure-webjobs-extensions-authentication-events-dotn",
+      "description": "Microsoft Entra Authentication Events SDK for .NET. Azure Functions triggers for custom authentication extensions. Use for token enrichment, custom claims, attribute collection, and OTP customization in Entra ID. Triggers: 'Authentication Events', 'WebJobsAuthenticationEventsTrigger', 'OnTokenIssuanceStart', 'OnAttributeCollectionStart', 'custom claims', 'token enrichment', 'Entra custom extension', 'authentication extension'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with token enrichment, custom claims, attribute collection, and OTP customization in Entra ID.",
+        "Can you do a Microsoft Azure Webjobs Extensions Authentication Events Dotn for me?",
+        "Use the microsoft-azure-webjobs-extensions-authentication-events-dotn skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "microsoft-foundry",
+      "name": "Microsoft Foundry",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/microsoft-foundry",
+      "description": "Build, deploy, evaluate, optimize, fine-tune, and manage Microsoft Foundry agents, models, and resources end to end. USE FOR: foundry, azd ai agent, azd provision/deploy, hosted agent scaffold/develop/run/deploy/troubleshoot, prompt agent, managed harness agent, Copilot harness, voice agent, create/update/invoke/evaluate agent, add tool to agent, agent insights, batch/continuous eval, continuous monitoring, agent CI/CD, optimize/improve prompt, optimize agent instructions, Agent Optimizer, dataset curation from traces, deploy model, model fine-tuning (SFT/DPO/RFT), Foundry project, RBAC, role assignment, permissions, quota, capacity, region, deployment failure, AI Services, create Foundry resource, knowledge index, customize deployment, onboard, availability, training-data, grader, distillation, large file upload. DO NOT USE FOR: Azure Functions, App Service, general Azure deploy (use azure-deploy), general Azure prep (use azure-prepare).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a build, deploy, evaluate, optimize, fine-tune, and manage Microsoft Foundry agents, models, and resources end to end.",
+        "Can you do a Microsoft Foundry for me?",
+        "Use the microsoft-foundry skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "preset",
+      "name": "Preset",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/preset",
+      "description": "Intelligently deploys Azure OpenAI models to optimal regions by analyzing capacity across all available regions. Automatically checks current region first and shows alternatives if needed. USE FOR: quick deployment, optimal region, best region, automatic region selection, fast setup, multi-region capacity check, high availability deployment, deploy to best location. DO NOT USE FOR: custom SKU selection (use customize), specific version selection (use customize), custom capacity configuration (use customize), PTU deployments (use customize).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a intelligently deploys Azure OpenAI models to optimal regions by analyzing capacity across all available regions."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "slack-to-teams",
+      "name": "Slack To Teams",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/slack-to-teams",
+      "description": "Sub-skill of microsoft-365-agents-toolkit. Routed expert system with 100+ micro-expert files for migrating Slack bots to Teams, cross-platform bridging, and dual-platform bot development. USE FOR: migrating Slack bot to Teams, adding Teams support to Slack bot, building dual-platform bots, converting Block Kit to Adaptive Cards, identity/OAuth bridging, deploying bots to Azure or AWS, configuring AI model providers. DO NOT USE FOR: general web development, non-bot projects, standalone Teams development without Slack (use parent skill instead).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a sub-skill of microsoft-365-agents-toolkit.",
+        "Can you do a Slack To Teams for me?",
+        "Use the slack-to-teams skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "teams-app-developer",
+      "name": "Teams App Developer",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/teams-app-developer",
+      "description": "Builds, tests, and deploys Microsoft 365 apps and agents for Teams and Copilot. Includes sub-skills for project creation, local testing, cloud deployment, troubleshooting, and Slack-to-Teams migration. USE FOR: Teams agent, bot, tab, message extension, Declarative Agents, Custom Engine Agents, local testing, Agents Playground, Azure resource provision, remote deployment, Slack to Teams migration, cross-platform bot development, Block Kit to Adaptive Cards conversion. DO NOT USE FOR: general web development, non-bot/non-Teams projects.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a builds, tests, and deploys Microsoft 365 apps and agents for Teams and Copilot.",
+        "Act as my Teams App Developer and take a look at this.",
+        "Use the teams-app-developer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "wiki-architect",
+      "name": "Wiki Architect",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/wiki-architect",
+      "description": "Analyzes code repositories and generates hierarchical documentation structures with onboarding guides. Use when the user wants to create a wiki, generate documentation, map a codebase structure, or understand a project's architecture at a high level.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to create a wiki, generate documentation, map a codebase structure, or understand a project's architecture at a high level.",
+        "Act as my Wiki Architect and take a look at this.",
+        "Use the wiki-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "wiki-researcher",
+      "name": "Wiki Researcher",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/wiki-researcher",
+      "description": "Conducts multi-turn iterative deep research on specific topics within a codebase with zero tolerance for shallow analysis. Use when the user wants an in-depth investigation, needs to understand how something works across multiple files, or asks for comprehensive analysis of a specific system or pattern.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an in-depth investigation, needs to understand how something works across multiple files.",
+        "Act as my Wiki Researcher and take a look at this.",
+        "Use the wiki-researcher skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "wiki-vitepress",
+      "name": "Wiki Vitepress",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/wiki-vitepress",
+      "description": "Packages generated wiki Markdown into a VitePress static site with dark theme, dark-mode Mermaid diagrams with click-to-zoom, and production build output. Use when the user wants to create a browsable website from generated wiki pages.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to create a browsable website from generated wiki pages.",
+        "Can you do a Wiki Vitepress for me?",
+        "Use the wiki-vitepress skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "domainkit",
+      "name": "Domainkit",
+      "category": "mimukit-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/mimukit-skills/domainkit",
+      "description": "Maintain a project's domain model as a consented record of settled understanding: the CONTEXT.md overview and glossary of the ubiquitous language, and docs/adr/ decision records. Use when a domain term needs pinning down, when a hard-to-reverse trade-off decision gets settled, when the user says 'update the glossary' or 'write an ADR', or when another skill needs the domain model kept current; when the user says 'set up CONTEXT.md' or 'write the project overview'; or when the user asks 'is CONTEXT.md still accurate' or says 'audit the glossary'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a domain term needs pinning down, when a hard-to-reverse trade-off decision gets settled."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "banner-design",
+      "name": "Banner Design",
+      "category": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "version": "1.0.0",
+      "path": "skills/architecture/nextlevelbuilder-ui-ux-pro-max-skill/banner-design",
+      "description": "Design banners for social media, ads, website heroes, creative assets, and print. Multiple art direction options with optional generated or supplied visuals. Actions: design, create, generate banner. Platforms: Facebook, Twitter/X, LinkedIn, YouTube, Instagram, Google Display, website hero, print. Styles: minimalist, gradient, bold typography, photo-based, illustrated, geometric, retro, glassmorphism, 3D, neon, duotone, editorial, collage. Use when the user needs a design banners for social media, ads, website heroes, creative assets, and print.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a design banners for social media, ads, website heroes, creative assets, and print.",
+        "Can you do a Banner Design for me?",
+        "Use the banner-design skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "design",
+      "name": "Design",
+      "category": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "version": "1.0.0",
+      "path": "skills/architecture/nextlevelbuilder-ui-ux-pro-max-skill/design",
+      "description": "Comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform). Actions: design logo, create CIP, generate mockups, build slides, design banner, generate icon, create social photos, social media images, brand identity, design system. Platforms: Facebook, Twitter, LinkedIn, YouTube, Instagram, Pinterest, TikTok, Threads, Google Ads. Use when the user needs a comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "design-system",
+      "name": "Design System",
+      "category": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "version": "1.0.0",
+      "path": "skills/architecture/nextlevelbuilder-ui-ux-pro-max-skill/design-system",
+      "description": "Token architecture, component specifications, and slide generation. Three-layer tokens (primitive→semantic→component), CSS variables, spacing/typography scales, component specs, strategic slide creation. Use for design tokens, systematic design, brand-compliant presentations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with design tokens, systematic design, brand-compliant presentations.",
+        "Can you do a Design System for me?",
+        "Use the design-system skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "subagent-driven-development",
+      "name": "Subagent Driven Development",
+      "category": "obra-superpowers",
+      "version": "1.0.0",
+      "path": "skills/architecture/obra-superpowers/subagent-driven-development",
+      "description": "Use when executing implementation plans with independent tasks in the current session.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with executing implementation plans with independent tasks in the current session.",
+        "Can you do a Subagent Driven Development for me?",
+        "Use the subagent-driven-development skill on my request."
       ],
       "speech_friendly": true
     },
@@ -1400,6 +3735,40 @@
       "speech_friendly": true
     },
     {
+      "id": "evo-search",
+      "name": "Evo Search",
+      "category": "smkalami-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/smkalami-skills/evo-search",
+      "description": "Solves complex, open-ended problems using an evolutionary search mechanism inspired by genetic algorithms. Generates a diverse population of candidate answers, scores them against a rubric, then iteratively applies selection, crossover, and mutation to breed progressively better solutions. Use this skill whenever the user wants to explore a solution space deeply, asks for the 'best' answer to a subjective or multi-dimensional problem, wants to evaluate competing approaches and distill the strongest, or uses any of these triggers: 'evolutionary search', 'genetic algorithm', 'evolve an answer', 'breed solutions', 'population-based search', or phrases like 'give me multiple approaches and refine the best one'. Also trigger when the problem is complex, open-ended, or has no obvious single correct answer and the user wants a high-quality, well-explored result, not just a quick response.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to explore a solution space deeply, asks for the \"best\" answer to a subjective or multi-dimensional problem.",
+        "Can you do a Evo Search for me?",
+        "Use the evo-search skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "tournament-search",
+      "name": "Tournament Search",
+      "category": "smkalami-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/smkalami-skills/tournament-search",
+      "description": "Solves complex, open-ended problems using a knockout tournament mechanism. Generates an initial population of diverse candidate answers, pairs them into head-to-head matches, produces a hybrid 'child' solution from each pair, and advances the best of the three through a bracket until a winner emerges. Use this skill whenever the user wants to competitively select the best answer from a field of alternatives, asks for a 'tournament' or 'bracket' style search, wants a faster alternative to full evolutionary search, or uses phrases like: 'run a tournament on this', 'bracket-style search', 'let solutions compete', 'knockout search', 'find the best answer by elimination', or 'which solution wins?'. Also trigger when the problem is open-ended and the user wants a clear winner quickly rather than a deep multi-generation refinement.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to competitively select the best answer from a field of alternatives, asks for a \"tournament\" or \"bracket\" style search.",
+        "Can you do a Tournament Search for me?",
+        "Use the tournament-search skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
       "id": "architect-reviewer",
       "name": "Architect Reviewer",
       "category": "solution",
@@ -1583,6 +3952,23 @@
         "I ask which framework to pick, X vs Y, whether to switch stacks, or if a migration is worth it.",
         "Act as my Tech Stack Evaluator and take a look at this.",
         "Use the tech-stack-evaluator skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "openai-agents-sdk-sandbox",
+      "name": "Openai Agents Sdk Sandbox",
+      "category": "talentos-ai-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/talentos-ai-ai-agent-skills/openai-agents-sdk-sandbox",
+      "description": "Use this when building or reviewing multi-agent workflows with the OpenAI Agents SDK — especially SandboxAgent workspace work, MCP tools, guardrails, handoffs, Realtime voice, or choosing vs LangGraph / Microsoft Agent Framework.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or reviewing multi-agent workflows with the OpenAI Agents SDK — especially SandboxAgent workspace work, MCP tools.",
+        "Can you do a Openai Agents Sdk Sandbox for me?",
+        "Use the openai-agents-sdk-sandbox skill on my request."
       ],
       "speech_friendly": true
     }

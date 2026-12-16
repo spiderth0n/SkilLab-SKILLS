@@ -1,0 +1,42 @@
+{
+  "tier": "architecture",
+  "category": "evanwhl508-ai-agent-skills",
+  "title": "Imported from evanwhl508/ai-agent-skills",
+  "count": 2,
+  "skills": [
+    {
+      "id": "image-generation-infra",
+      "name": "Image Generation Infra",
+      "category": "evanwhl508-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/evanwhl508-ai-agent-skills/image-generation-infra",
+      "description": "Prepare or update the reusable infrastructure for AI image generation in an app, game, website, or creative project. Use this skill whenever the user wants to create asset manifests, visual style guides, reference-image structures, prompt templates, image QA rules, output folders, retry logs, or batch-generation workflows — including requests like 'prepare image generation for this project', 'create assets.yaml', 'organise my image references and prompts', or 'make this project ready for bulk image generation'. This skill sets up and audits the generation pipeline; it does not generate the final images itself.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to create asset manifests, visual style guides, reference-image structures, prompt templates, image QA rules, output folders, retry logs.",
+        "Can you do a Image Generation Infra for me?",
+        "Use the image-generation-infra skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "prompt-harness-architect",
+      "name": "Prompt Harness Architect",
+      "category": "evanwhl508-ai-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/evanwhl508-ai-agent-skills/prompt-harness-architect",
+      "description": "Design system prompts for app or website chatbots, multimodal document/image review, and production LLM harnesses; use for context structure, response prefill, conversation history, uncertainty rules, and evals.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with context structure, response prefill, conversation history, uncertainty rules, and evals.",
+        "Act as my Prompt Harness Architect and take a look at this.",
+        "Use the prompt-harness-architect skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

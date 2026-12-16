@@ -1,0 +1,55 @@
+{
+  "tier": "handy",
+  "category": "nextlevelbuilder-ui-ux-pro-max-skill",
+  "title": "Imported from nextlevelbuilder/ui-ux-pro-max-skill",
+  "count": 3,
+  "skills": [
+    {
+      "id": "brand",
+      "name": "Brand",
+      "category": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "version": "1.0.0",
+      "path": "skills/handy/nextlevelbuilder-ui-ux-pro-max-skill/brand",
+      "description": "Brand voice, visual identity, messaging frameworks, asset management, brand consistency. Activate for branded content, tone of voice, marketing assets, brand compliance, style guides. Use when the user needs a brand voice, visual identity, messaging frameworks, asset management, brand consistency.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a brand voice, visual identity, messaging frameworks, asset management, brand consistency."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "slides",
+      "name": "Slides",
+      "category": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "version": "1.0.0",
+      "path": "skills/handy/nextlevelbuilder-ui-ux-pro-max-skill/slides",
+      "description": "Create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies. Use when the user needs a create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ui-ux-pro-max",
+      "name": "UI UX Pro Max",
+      "category": "nextlevelbuilder-ui-ux-pro-max-skill",
+      "version": "1.0.0",
+      "path": "skills/handy/nextlevelbuilder-ui-ux-pro-max-skill/ui-ux-pro-max",
+      "description": "UI/UX design intelligence for web, mobile, and desktop. This skill should be used when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation. Searchable local data: 80 searchable styles (51 active), 194 product palettes and reasoning profiles, 74 font pairings, 141 UX guidelines, 105 icons, 20 GSAP presets, 25 chart types, and 23 stacks. Use when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing, building, reviewing.",
+        "Can you do a UI UX Pro Max for me?",
+        "Use the ui-ux-pro-max skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

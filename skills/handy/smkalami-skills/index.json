@@ -1,0 +1,25 @@
+{
+  "tier": "handy",
+  "category": "smkalami-skills",
+  "title": "Imported from smkalami/skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "prompt-decorators",
+      "name": "Prompt Decorators",
+      "category": "smkalami-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/smkalami-skills/prompt-decorators",
+      "description": "Activates a structured decorator framework that modifies how Claude reasons, responds, and formats output. Trigger this skill whenever a prompt contains one or more markers prefixed with +++, such as +++Reasoning, +++StepByStep, +++Tone(style=formal), or any other +++ marker, regardless of what follows in the prompt. Also trigger when the user asks to activate, list, or clear decorators, references the prompt decorator framework, or uses phrases like 'use decorator', 'apply +++', or 'what decorators are available'. This skill must be active for any +++ marker to take effect.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to activate, list, or clear decorators, references the prompt decorator framework, or uses phrases like \"use decorator\", \"apply +++\".",
+        "Can you do a Prompt Decorators for me?",
+        "Use the prompt-decorators skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

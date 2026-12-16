@@ -1,0 +1,42 @@
+{
+  "tier": "architecture",
+  "category": "smkalami-skills",
+  "title": "Imported from smkalami/skills",
+  "count": 2,
+  "skills": [
+    {
+      "id": "evo-search",
+      "name": "Evo Search",
+      "category": "smkalami-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/smkalami-skills/evo-search",
+      "description": "Solves complex, open-ended problems using an evolutionary search mechanism inspired by genetic algorithms. Generates a diverse population of candidate answers, scores them against a rubric, then iteratively applies selection, crossover, and mutation to breed progressively better solutions. Use this skill whenever the user wants to explore a solution space deeply, asks for the 'best' answer to a subjective or multi-dimensional problem, wants to evaluate competing approaches and distill the strongest, or uses any of these triggers: 'evolutionary search', 'genetic algorithm', 'evolve an answer', 'breed solutions', 'population-based search', or phrases like 'give me multiple approaches and refine the best one'. Also trigger when the problem is complex, open-ended, or has no obvious single correct answer and the user wants a high-quality, well-explored result, not just a quick response.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to explore a solution space deeply, asks for the \"best\" answer to a subjective or multi-dimensional problem.",
+        "Can you do a Evo Search for me?",
+        "Use the evo-search skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "tournament-search",
+      "name": "Tournament Search",
+      "category": "smkalami-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/smkalami-skills/tournament-search",
+      "description": "Solves complex, open-ended problems using a knockout tournament mechanism. Generates an initial population of diverse candidate answers, pairs them into head-to-head matches, produces a hybrid 'child' solution from each pair, and advances the best of the three through a bracket until a winner emerges. Use this skill whenever the user wants to competitively select the best answer from a field of alternatives, asks for a 'tournament' or 'bracket' style search, wants a faster alternative to full evolutionary search, or uses phrases like: 'run a tournament on this', 'bracket-style search', 'let solutions compete', 'knockout search', 'find the best answer by elimination', or 'which solution wins?'. Also trigger when the problem is open-ended and the user wants a clear winner quickly rather than a deep multi-generation refinement.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to competitively select the best answer from a field of alternatives, asks for a \"tournament\" or \"bracket\" style search.",
+        "Can you do a Tournament Search for me?",
+        "Use the tournament-search skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

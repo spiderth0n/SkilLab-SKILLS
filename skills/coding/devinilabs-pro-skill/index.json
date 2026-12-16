@@ -1,0 +1,42 @@
+{
+  "tier": "coding",
+  "category": "devinilabs-pro-skill",
+  "title": "Imported from devinilabs/pro-skill",
+  "count": 2,
+  "skills": [
+    {
+      "id": "elevenlabs-tts-devinilabs",
+      "name": "Elevenlabs Tts Devinilabs",
+      "category": "devinilabs-pro-skill",
+      "version": "1.0.0",
+      "path": "skills/coding/devinilabs-pro-skill/elevenlabs-tts-devinilabs",
+      "description": "Generate ElevenLabs text-to-speech audio from scripts or inline text using local voice profiles. Use when the user asks for ElevenLabs, text-to-speech, TTS, narration, voiceover, speech audio, or voice generation; load voice names, voice ids, emails, owners, and account-specific defaults only from local config outside the skill.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for ElevenLabs, text-to-speech, TTS, narration, voiceover, speech audio.",
+        "Can you do a Elevenlabs Tts Devinilabs for me?",
+        "Use the elevenlabs-tts-devinilabs skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "write-like-meng-on-x-devinilabs",
+      "name": "Write Like Meng On X Devinilabs",
+      "category": "devinilabs-pro-skill",
+      "version": "1.0.0",
+      "path": "skills/coding/devinilabs-pro-skill/write-like-meng-on-x-devinilabs",
+      "description": "Write, rewrite, review, or continuously refine X/Twitter posts in Meng To's current voice using his deduplicated authored-post corpus, personal and product context, shared resources, and Content repo evidence. Use when asked to improve a tweet in Meng's tone, draft an original post, reply, thread, resource share, or quote post as Meng, check whether an angle repeats an earlier post, study Meng's writing style, ingest another 20-50 authored posts, or hone the reusable Meng X voice profile.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to improve a tweet in Meng's tone, draft an original post, reply, thread, resource share.",
+        "Can you do a Write Like Meng On X Devinilabs for me?",
+        "Use the write-like-meng-on-x-devinilabs skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

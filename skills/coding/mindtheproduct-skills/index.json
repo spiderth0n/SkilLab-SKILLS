@@ -1,0 +1,23 @@
+{
+  "tier": "coding",
+  "category": "mindtheproduct-skills",
+  "title": "Imported from mindtheproduct/skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "make-the-call",
+      "name": "Make The Call",
+      "category": "mindtheproduct-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/mindtheproduct-skills/make-the-call",
+      "description": "A 3-stage practice for clarifying a hard product decision — translate stakeholder asks into the actual problems underneath, stress-test those problems, then pick what matters. Use when the user needs a a 3-stage practice for clarifying a hard product decision — translate stakeholder asks into the actual problems underneath, stress-test those problems, then pick what matters.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a a 3-stage practice for clarifying a hard product decision — translate stakeholder asks into the actual problems underneath."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

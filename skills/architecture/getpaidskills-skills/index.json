@@ -1,0 +1,25 @@
+{
+  "tier": "architecture",
+  "category": "getpaidskills-skills",
+  "title": "Imported from getpaidskills/skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "directory-launch-kit",
+      "name": "Directory Launch Kit",
+      "category": "getpaidskills-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/getpaidskills-skills/directory-launch-kit",
+      "description": "Prepares a product for submission to launch platforms and directories (Product Hunt, Show HN, BetaList, Uneed, Fazier, SaaSHub, TinyLaunch, AI tool directories, agent-skill marketplaces, Reddit, V2EX) without submitting any request itself. Picks only the directories the product fits, writes the copy for each form within its field limits from one product.json, resizes screenshots to each platform's sizes (Product Hunt 1270x760 gallery and 240x240 thumbnail, 1200x630 OG), builds a tracker CSV, re-checks prices and rules on the live pages, and later verifies which listings went live and whether their backlinks are follow or nofollow. Use when the user asks where to launch, how to submit to Product Hunt or AI directories, wants launch copy, a directory list, backlinks, or a launch tracker.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask where to launch, how to submit to Product Hunt or AI directories, wants launch copy, a directory list, backlinks, or a launch tracker.",
+        "Can you do a Directory Launch Kit for me?",
+        "Use the directory-launch-kit skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

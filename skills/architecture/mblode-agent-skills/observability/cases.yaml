@@ -1,0 +1,33 @@
+# SkilLab-test cases for observability. They pass offline with the fake model;
+# run e.g. skillab-test test skills/architecture/mblode-agent-skills/observability --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I mention logs, logging, a metric, a dashboard, an alert, tracing, monitoring, latency, an incident, on-call.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Design:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Use the observability skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

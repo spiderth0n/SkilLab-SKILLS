@@ -1,0 +1,37 @@
+# SkilLab-test cases for improve-codebase-architecture. They pass offline with the fake model;
+# run e.g. skillab-test test skills/architecture/mattpocock-skills/improve-codebase-architecture --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need a scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever
+    one you pick.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Design:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Can you do a Improve Codebase Architecture for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the improve-codebase-architecture skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

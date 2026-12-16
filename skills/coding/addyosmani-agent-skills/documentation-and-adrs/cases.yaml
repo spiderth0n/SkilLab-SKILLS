@@ -1,0 +1,37 @@
+# SkilLab-test cases for documentation-and-adrs. They pass offline with the fake model;
+# run e.g. skillab-test test skills/coding/addyosmani-agent-skills/documentation-and-adrs --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need help with you need to document an architecture decision (ADR) or the reasoning behind a design choice, when
+    changing public APIs.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Code:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Can you do a Documentation And Adrs for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the documentation-and-adrs skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

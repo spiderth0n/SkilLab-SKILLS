@@ -3,7 +3,7 @@
 [![CI](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml/badge.svg)](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**The skills library for SkilLab.** 500+ professional agent skills in four tiers (handy, coding, architecture and
+**The skills library for SkilLab.** 1,300+ professional agent skills in four tiers (handy, coding, architecture and
 sentinel), each one a SKILL.md with JSON Schema inputs and outputs, trigger phrases, failure modes, a prompt template
 and SkilLab-test cases. SPEEK routes requests with one generated file, `skills.manifest.json`.
 
@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**534 skills**: handy 247, coding 184, architecture 90, sentinel 13. 12 flagship templates, 56 original, 478 imported with attribution.
+**1334 skills**: handy 553, coding 533, architecture 228, sentinel 20. 12 flagship templates, 56 original, 1278 imported with attribution.
 
-### Handy (247)
+### Handy (553)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -63,8 +63,26 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Health and fitness (general information)](skills/handy/health-fitness/) | 7 | desk-worker-fitness, health-info-explainer, healthcare-admin, meal-planning |
 | [Product management](skills/handy/product-management/) | 17 | agile-product-owner, assumption-mapping, backlog-grooming, business-idea-scoring |
 | [Leadership and strategy](skills/handy/leadership/) | 24 | board-deck-builder, board-meeting-summary, business-risk-scenarios, ceo-advisor |
+| [Imported from addyosmani/agent-skills](skills/handy/addyosmani-agent-skills/) | 4 | accessibility-engineering, context-engineering, planning-and-task-breakdown, using-agent-skills |
+| [Imported from blader/humanizer](skills/handy/blader-humanizer/) | 1 | humanizer |
+| [Imported from coreyhaines31/marketingskills](skills/handy/coreyhaines31-marketingskills/) | 35 | ads, ai-seo, aso, churn-prevention-coreyhaines31 |
+| [Imported from devinilabs/pro-skill](skills/handy/devinilabs-pro-skill/) | 1 | browser-video-recording-devinilabs |
+| [Imported from evanwhl508/ai-agent-skills](skills/handy/evanwhl508-ai-agent-skills/) | 1 | genai-search-optimizer |
+| [Imported from getpaidskills/skills](skills/handy/getpaidskills-skills/) | 1 | legal-pages |
+| [Imported from lc0rp/agent-skills](skills/handy/lc0rp-agent-skills/) | 5 | asd-ste100-lang, ios-simulator-screenshot, iso-24495-1-lang, natural-tech-lang |
+| [Imported from mattpocock/skills](skills/handy/mattpocock-skills/) | 18 | claude-handoff, grill-me, handoff, implement |
+| [Imported from mblode/agent-skills](skills/handy/mblode-agent-skills/) | 23 | agent-skills-creator, agents-md, ax-audit, blog-drafts |
+| [Imported from MengTo/Skills](skills/handy/mengto-skills/) | 176 | 3d-cloth-material, 3d-feature-objects, 3d-metal-material, 3d-modular-buildings |
+| [Imported from microsoft/skills](skills/handy/microsoft-skills/) | 3 | m365-agents-dotnet, wiki-llms-txt, wiki-onboarding |
+| [Imported from mimukit/skills](skills/handy/mimukit-skills/) | 5 | handoffkit, humankit, issuekit, motionkit |
+| [Imported from mvanhorn/last30days-skill](skills/handy/mvanhorn-last30days-skill/) | 1 | last30days |
+| [Imported from nextlevelbuilder/ui-ux-pro-max-skill](skills/handy/nextlevelbuilder-ui-ux-pro-max-skill/) | 3 | brand, slides, ui-ux-pro-max |
+| [Imported from Nightflight6/open-agent-skills](skills/handy/nightflight6-open-agent-skills/) | 9 | geo-content-optimizer, geo-content-optimizer-nightflight6, grounded-claims-reviewer, grounded-claims-reviewer-nightflight6 |
+| [Imported from obra/superpowers](skills/handy/obra-superpowers/) | 5 | brainstorming, dispatching-parallel-agents, executing-plans, using-superpowers |
+| [Imported from smkalami/skills](skills/handy/smkalami-skills/) | 1 | prompt-decorators |
+| [Imported from TalentOS-AI/ai-agent-skills](skills/handy/talentos-ai-ai-agent-skills/) | 14 | acl-paper-figures, annotation-project, citation-audit, citation-verification |
 
-### Coding (184)
+### Coding (533)
 
 Software engineering, one skill per language, framework or engineering practice.
 
@@ -90,8 +108,23 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Developer experience and docs](skills/coding/developer-experience/) | 28 | anti-overengineering, api-documenter, build-engineer, changelog-generator |
 | [Game development](skills/coding/game-dev/) | 5 | blender-python-addons, game-developer, gamemaker-gml, godot-gdscript |
 | [Embedded, blockchain, fintech and robotics](skills/coding/specialized/) | 8 | blockchain-developer, embedded-systems, fintech-engineer, iot-engineer |
+| [Imported from addyosmani/agent-skills](skills/coding/addyosmani-agent-skills/) | 22 | api-and-interface-design, browser-testing-with-devtools, ci-cd-and-automation, code-review-and-quality |
+| [Imported from cloudflare/security-audit-skill](skills/coding/cloudflare-security-audit-skill/) | 2 | security-audit, security-audit-cloudflare |
+| [Imported from coreyhaines31/marketingskills](skills/coding/coreyhaines31-marketingskills/) | 14 | ab-testing, ad-creative-coreyhaines31, attribution, cold-email-coreyhaines31 |
+| [Imported from devinilabs/pro-skill](skills/coding/devinilabs-pro-skill/) | 2 | elevenlabs-tts-devinilabs, write-like-meng-on-x-devinilabs |
+| [Imported from getpaidskills/skills](skills/coding/getpaidskills-skills/) | 3 | agents-md-starter, launch-checklist, og-image-kit |
+| [Imported from lc0rp/agent-skills](skills/coding/lc0rp-agent-skills/) | 1 | ios-ux-design |
+| [Imported from mattpocock/skills](skills/coding/mattpocock-skills/) | 16 | ask-matt, code-review, codebase-design, diagnosing-bugs |
+| [Imported from mblode/agent-skills](skills/coding/mblode-agent-skills/) | 32 | access-control, add-api-route, agent-ready-repo, agent-ready-site |
+| [Imported from MengTo/Skills](skills/coding/mengto-skills/) | 72 | 3d-harbour-water, 3d-realism-with-dream-loop, add-shader-cursor-trail, animate-ashwyrm-moves |
+| [Imported from microsoft/skills](skills/coding/microsoft-skills/) | 140 | agent-framework-azure-ai-py, airunway-aks-setup, aks-cost-optimization, aks-known-issues |
+| [Imported from mimukit/skills](skills/coding/mimukit-skills/) | 32 | afkkit, commitkit, dbkit, debugkit |
+| [Imported from mindtheproduct/skills](skills/coding/mindtheproduct-skills/) | 1 | make-the-call |
+| [Imported from Nightflight6/open-agent-skills](skills/coding/nightflight6-open-agent-skills/) | 1 | search-intent-research |
+| [Imported from obra/superpowers](skills/coding/obra-superpowers/) | 9 | diagnosing-superpowers, finishing-a-development-branch, receiving-code-review, requesting-code-review |
+| [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
 
-### Architecture (90)
+### Architecture (228)
 
 System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.
 
@@ -108,8 +141,21 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Diagram and org-chart fetch modes](skills/architecture/diagrams/) | 4 | **infra-diagram-fetch**, excalidraw-diagram, mermaid-diagram, org-chart-fetch |
 | [Interview design](skills/architecture/interviews/) | 4 | **interview-designer**, interview-system-designer, interviewer-technique-analysis, mock-interviewer |
 | [PA and security assistant](skills/architecture/assistants/) | 2 | personal-assistant, security-assistant |
+| [Imported from coreyhaines31/marketingskills](skills/architecture/coreyhaines31-marketingskills/) | 4 | analytics, co-marketing, events, site-architecture |
+| [Imported from evanwhl508/ai-agent-skills](skills/architecture/evanwhl508-ai-agent-skills/) | 2 | image-generation-infra, prompt-harness-architect |
+| [Imported from getpaidskills/skills](skills/architecture/getpaidskills-skills/) | 1 | directory-launch-kit |
+| [Imported from lc0rp/agent-skills](skills/architecture/lc0rp-agent-skills/) | 1 | android-ux-design |
+| [Imported from mattpocock/skills](skills/architecture/mattpocock-skills/) | 3 | domain-modeling, grill-with-docs, improve-codebase-architecture |
+| [Imported from mblode/agent-skills](skills/architecture/mblode-agent-skills/) | 6 | background-jobs, eli5, forecast-models, multi-tenant-architecture |
+| [Imported from MengTo/Skills](skills/architecture/mengto-skills/) | 42 | 3d-construction-sequence, 3d-floorplan-intro, 3d-four-seasons, 3d-high-poly-models |
+| [Imported from microsoft/skills](skills/architecture/microsoft-skills/) | 71 | aks-gpu-inference, aks-network-capture, appinsights-instrumentation, azure-advisor |
+| [Imported from mimukit/skills](skills/architecture/mimukit-skills/) | 1 | domainkit |
+| [Imported from nextlevelbuilder/ui-ux-pro-max-skill](skills/architecture/nextlevelbuilder-ui-ux-pro-max-skill/) | 3 | banner-design, design, design-system |
+| [Imported from obra/superpowers](skills/architecture/obra-superpowers/) | 1 | subagent-driven-development |
+| [Imported from smkalami/skills](skills/architecture/smkalami-skills/) | 2 | evo-search, tournament-search |
+| [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 
-### Sentinel (13)
+### Sentinel (20)
 
 Healer skills that find where other skills fail and propose reviewed patches. Proposals only, never auto-merged.
 
@@ -120,6 +166,7 @@ Healer skills that find where other skills fail and propose reviewed patches. Pr
 | [Format-loss healers](skills/sentinel/format-loss/) | 3 | **format-loss-healer-coding**, format-loss-healer-architecture, format-loss-healer-handy |
 | [Context-overflow healers](skills/sentinel/context-overflow/) | 3 | context-overflow-healer-architecture, context-overflow-healer-coding, context-overflow-healer-handy |
 | [Self-expanding healer](skills/sentinel/meta/) | 1 | **self-expanding-healer** |
+| [Imported from MengTo/Skills](skills/sentinel/mengto-skills/) | 7 | 3d-falling-leaves, 3d-underwater-god-rays, atmosphere-background, background-grid-webgl |
 
 **Bold** = flagship template. Full list with descriptions: [docs/CATALOG.md](docs/CATALOG.md).
 <!-- END GENERATED: tiers -->
@@ -230,7 +277,7 @@ server. See [docs/exporting.md](docs/exporting.md).
 
 ~~~text
 tools/importers/     curation list, category map, importers and generators (maintainers only)
-skills/              534 skill folders + generated index.json files
+skills/              1334 skill folders + generated index.json files
 schemas/             skill.schema.json, manifest.schema.json
 tools/validate.py    structural validator        tools/build_manifest.py  manifest/index/catalog generator
 tools/mcp_server.py  MCP server                  tools/ecosystem_check.py SkilLab-hub lint + SkilLab-test run

@@ -1,0 +1,293 @@
+{
+  "tier": "handy",
+  "category": "mattpocock-skills",
+  "title": "Imported from mattpocock/skills",
+  "count": 18,
+  "skills": [
+    {
+      "id": "claude-handoff",
+      "name": "Claude Handoff",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/claude-handoff",
+      "description": "Hand the current conversation off to a fresh background agent that picks up the work immediately. Use when the user needs a hand the current conversation off to a fresh background agent that picks up the work immediately.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a hand the current conversation off to a fresh background agent that picks up the work immediately.",
+        "Can you do a Claude Handoff for me?",
+        "Use the claude-handoff skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "grill-me",
+      "name": "Grill Me",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/grill-me",
+      "description": "A relentless interview to sharpen a plan or design. Use when the user needs a a relentless interview to sharpen a plan or design.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a a relentless interview to sharpen a plan or design."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "handoff",
+      "name": "Handoff",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/handoff",
+      "description": "Compact the current conversation into a handoff document for another agent to pick up. Use when the user needs a compact the current conversation into a handoff document for another agent to pick up.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a compact the current conversation into a handoff document for another agent to pick up."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "implement",
+      "name": "Implement",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/implement",
+      "description": "Implement a piece of work based on a spec or set of tickets. Use when the user needs a implement a piece of work based on a spec or set of tickets.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a implement a piece of work based on a spec or set of tickets."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "loop-me",
+      "name": "Loop Me",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/loop-me",
+      "description": "Grill me about specs for the workflows the assistant want to build, within this workspace. Use when the user needs a grill me about specs for the workflows I want to build, within this workspace.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a grill me about specs for the workflows I want to build, within this workspace."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "prototype",
+      "name": "Prototype",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/prototype",
+      "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to sanity-check whether a state model or logic feels right, or explore what a UI should look like."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "software-factory",
+      "name": "Software Factory",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/software-factory",
+      "description": "Shared language for designing a software factory: the tasks it runs and the services it plugs into. Use when the user needs a shared language for designing a software factory: the tasks it runs and the services it plugs into.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a shared language for designing a software factory: the tasks it runs and the services it plugs into.",
+        "Can you do a Software Factory for me?",
+        "Use the software-factory skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "teach",
+      "name": "Teach",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/teach",
+      "description": "Teach the user a new skill or concept, within this workspace. Use when the user needs a teach the user a new skill or concept, within this workspace.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a teach the user a new skill or concept, within this workspace."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "to-questionnaire",
+      "name": "To Questionnaire",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/to-questionnaire",
+      "description": "Turn a decision you can't fully answer into a questionnaire for someone else to fill in. Use when the user needs a turn a decision you can't fully answer into a questionnaire for someone else to fill in.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a turn a decision you can't fully answer into a questionnaire for someone else to fill in."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "to-spec",
+      "name": "To Spec",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/to-spec",
+      "description": "Turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed. Use when the user needs a turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a turn the current conversation into a spec and publish it to the project issue tracker: no interview."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "to-tickets",
+      "name": "To Tickets",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/to-tickets",
+      "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker). Use when the user needs a break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "triage",
+      "name": "Triage",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/triage",
+      "description": "Move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs. Use when the user needs a move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a move issues and external PRs through a state machine of triage roles, categorise, verify, grill if needed, and write agent-ready briefs."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "wait-what",
+      "name": "Wait What",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/wait-what",
+      "description": "Stop. That last message did not land: re-pitch it. Use when the user needs a stop.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "Wait What: Stop. That last message did not land: re-pitch it",
+        "I need a stop.",
+        "Can you do a Wait What for me?",
+        "Use the wait-what skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "wayfinder",
+      "name": "Wayfinder",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/wayfinder",
+      "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear. Use when the user needs a plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "writing-beats",
+      "name": "Writing Beats",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/writing-beats",
+      "description": "Writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it. Use when the user needs a writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a writing, exploit; assemble raw material into a journey of beats, grounding each term before a beat leans on it.",
+        "Can you do a Writing Beats for me?",
+        "Use the writing-beats skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "writing-for-agents",
+      "name": "Writing For Agents",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/writing-for-agents",
+      "description": "Writing documents for agents. Use when creating or editing skills, or modifying AGENTS.md or CLAUDE.md.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating or editing skills, or modifying AGENTS.",
+        "Can you do a Writing For Agents for me?",
+        "Use the writing-for-agents skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "writing-fragments",
+      "name": "Writing Fragments",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/writing-fragments",
+      "description": "Writing, explore: mine raw fragments, no structure yet. Use when the user needs a writing, explore: mine raw fragments, no structure yet.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a writing, explore: mine raw fragments, no structure yet.",
+        "Can you do a Writing Fragments for me?",
+        "Use the writing-fragments skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "writing-shape",
+      "name": "Writing Shape",
+      "category": "mattpocock-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/mattpocock-skills/writing-shape",
+      "description": "Writing, exploit: shape raw material into an article, paragraph by paragraph. Use when the user needs a writing, exploit: shape raw material into an article, paragraph by paragraph.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a writing, exploit: shape raw material into an article, paragraph by paragraph.",
+        "Can you do a Writing Shape for me?",
+        "Use the writing-shape skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

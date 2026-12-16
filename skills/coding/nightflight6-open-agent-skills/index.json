@@ -1,0 +1,25 @@
+{
+  "tier": "coding",
+  "category": "nightflight6-open-agent-skills",
+  "title": "Imported from Nightflight6/open-agent-skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "search-intent-research",
+      "name": "Search Intent Research",
+      "category": "nightflight6-open-agent-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/nightflight6-open-agent-skills/search-intent-research",
+      "description": "Build an evidence-backed, traceable library of real user questions and search intents from observable search behavior, communities, social platforms, first-party feedback, and other accessible sources. Use this skill for real-question research, cross-platform question collection, public and first-party aggregation, normalization, deduplication, clustering, and intent analysis. Do not use as the primary skill for brainstorming hypothetical questions, keyword generation only, writing SEO articles, title generation, answering one question, generic content ideation, summarization only, or sentiment analysis only.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with real-question research, cross-platform question collection, public and first-party aggregation, normalization, deduplication.",
+        "Can you do a Search Intent Research for me?",
+        "Use the search-intent-research skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

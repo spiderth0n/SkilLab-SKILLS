@@ -1,0 +1,70 @@
+{
+  "tier": "architecture",
+  "category": "coreyhaines31-marketingskills",
+  "title": "Imported from coreyhaines31/marketingskills",
+  "count": 4,
+  "skills": [
+    {
+      "id": "analytics",
+      "name": "Analytics",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/architecture/coreyhaines31-marketingskills/analytics",
+      "description": "When the user wants to set up or audit analytics, or asks whether a metric or number is calculated right, what to track, or how to name events: tracking plans, GA4, GTM, Mixpanel, PostHog, UTMs. Rate metrics divide matching closed windows, never full-period spend by partial-period results. For conversions in ad platforms, see conversion-tracking. For attribution or platforms that over-claim, see attribution. For tests, see ab-testing.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to set up or audit analytics, or asks whether a metric or number is calculated right, what to track."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "co-marketing",
+      "name": "Co Marketing",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/architecture/coreyhaines31-marketingskills/co-marketing",
+      "description": "When the user wants co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters, or how to split work and leads: integration partners, cross-promotion, co-branded content, joint webinars. For referral programs, see referrals. For launch partnerships, see launch. For running the event, see events.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want co-marketing partners or joint campaigns, or asks whether a partner fits, a size mismatch matters."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "events",
+      "name": "Events",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/architecture/coreyhaines31-marketingskills/events",
+      "description": "When the user wants to plan, run, sponsor, or speak at events, or asks whether an event or booth is worth the money: webinars, conferences, booths, meetups, show-up rates, and follow-up into pipeline. For launches, see launch. For joint webinars, see co-marketing. For community programs, see community-marketing. For podcasts, see public-relations. For event emails, see emails.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to plan, run, sponsor, or speak at events."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "site-architecture",
+      "name": "Site Architecture",
+      "category": "coreyhaines31-marketingskills",
+      "version": "1.0.0",
+      "path": "skills/architecture/coreyhaines31-marketingskills/site-architecture",
+      "description": "When the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal linking, website builders and migrations. Not XML sitemaps (see seo-audit). For structured data, see schema.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure.",
+        "Can you do a Site Architecture for me?",
+        "Use the site-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

@@ -1,0 +1,1203 @@
+{
+  "tier": "architecture",
+  "category": "microsoft-skills",
+  "title": "Imported from microsoft/skills",
+  "count": 71,
+  "skills": [
+    {
+      "id": "aks-gpu-inference",
+      "name": "Aks Gpu Inference",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/aks-gpu-inference",
+      "description": "Diagnose Day-2 AKS GPU and KAITO incidents using profile-aware, read-only evidence. WHEN: 'Insufficient nvidia.com/gpu', GPU pod Pending, model-load OOM, DCGM/VRAM, KAITO Workspace not ready, or GPU autoscaling. DO NOT USE FOR: setup (airunway-aks-setup), non-GPU incidents (aks-troubleshooting), standalone VM quota (azure-quotas), or generic cost (cost-analysis or cost-optimization from the optional azure-cost plugin).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a diagnose Day-2 AKS GPU and KAITO incidents using profile-aware, read-only evidence.",
+        "Can you do a Aks Gpu Inference for me?",
+        "Use the aks-gpu-inference skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "aks-network-capture",
+      "name": "Aks Network Capture",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/aks-network-capture",
+      "description": "Collects bounded packet captures from AKS nodes and Azure network configuration for wire-level evidence. WHEN: 'capture packets on an AKS node', 'take a pcap', 'run tcpdump on AKS', 'prove where packets drop'. Use for explicit packet-capture intent after read-only diagnostics, not general AKS connectivity or ingress troubleshooting.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with explicit packet-capture intent after read-only diagnostics, not general AKS connectivity or ingress troubleshooting.",
+        "Can you do a Aks Network Capture for me?",
+        "Use the aks-network-capture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "appinsights-instrumentation",
+      "name": "Appinsights Instrumentation",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/appinsights-instrumentation",
+      "description": "Guidance for instrumenting webapps with Azure Application Insights. Provides telemetry patterns, SDK setup, and configuration references. WHEN: how to instrument app, App Insights SDK, telemetry patterns, what is App Insights, Application Insights guidance, instrumentation examples, APM best practices. Use when the user needs a guidance for instrumenting webapps with Azure Application Insights.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a guidance for instrumenting webapps with Azure Application Insights.",
+        "Can you do a Appinsights Instrumentation for me?",
+        "Use the appinsights-instrumentation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-advisor",
+      "name": "Azure Advisor",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-advisor",
+      "description": "Use Azure Advisor. WHEN: 'show recommendations', 'top Advisor actions', 'prioritize recommendations', 'service retirements', 'update status'. Unused-resource discovery and Cost/IdleResources requests use azure-advisor-cost-optimization; generic Cost and cross-category requests stay here. DO NOT USE FOR: fixes (use azure-advisor-actionability).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a use Azure Advisor.",
+        "Act as my Azure Advisor and take a look at this.",
+        "Use the azure-advisor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-advisor-actionability",
+      "name": "Azure Advisor Actionability",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-advisor-actionability",
+      "description": "Get remediation instructions for selected Azure Advisor recommendations. WHEN: fix a selected recommendation, generate remediation commands. DO NOT USE FOR: unused-resource discovery, savings or deletion prevalidation (use azure-advisor-cost-optimization).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a get remediation instructions for selected Azure Advisor recommendations.",
+        "Can you do a Azure Advisor Actionability for me?",
+        "Use the azure-advisor-actionability skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-advisor-cost-optimization",
+      "name": "Azure Advisor Cost Optimization",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-advisor-cost-optimization",
+      "description": "Analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups. WHEN: 'find unused Azure resources', 'what resources am the assistant paying for but no longer using', 'idle-resource savings', 'historical idle-resource savings', 'are these idle resources safe to delete'. Generic Cost, other subcategories, and cross-category requests use azure-advisor. Use when the user needs a analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a analyze Azure Advisor Cost/IdleResources findings and prevalidate deletion safety, including Service Groups.",
+        "Can you do a Azure Advisor Cost Optimization for me?",
+        "Use the azure-advisor-cost-optimization skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-contentsafety-py",
+      "name": "Azure AI Contentsafety Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-contentsafety-py",
+      "description": "Azure AI Content Safety SDK for Python. Use for detecting harmful content in text and images with multi-severity classification. Triggers: 'azure-ai-contentsafety', 'ContentSafetyClient', 'content moderation', 'harmful content', 'text analysis', 'image analysis'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with detecting harmful content in text and images with multi-severity classification.",
+        "Can you do a Azure AI Contentsafety Py for me?",
+        "Use the azure-ai-contentsafety-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-contentsafety-ts",
+      "name": "Azure AI Contentsafety Ts",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-contentsafety-ts",
+      "description": "Analyze text and images for harmful content using Azure AI Content Safety (@azure-rest/ai-content-safety). Use when moderating user-generated content, detecting hate speech, violence, sexual content, or self-harm, or managing custom blocklists.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with moderating user-generated content, detecting hate speech, violence, sexual content, or self-harm, or managing custom blocklists.",
+        "Can you do a Azure AI Contentsafety Ts for me?",
+        "Use the azure-ai-contentsafety-ts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-document-intelligence-dotnet",
+      "name": "Azure AI Document Intelligence Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-document-intelligence-dotnet",
+      "description": "Azure AI Document Intelligence SDK for .NET. Extract text, tables, and structured data from documents using prebuilt and custom models. Use for invoice processing, receipt extraction, ID document analysis, and custom document models. Triggers: 'Document Intelligence', 'DocumentIntelligenceClient', 'form recognizer', 'invoice extraction', 'receipt OCR', 'document analysis .NET'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with invoice processing, receipt extraction, ID document analysis, and custom document models.",
+        "Can you do a Azure AI Document Intelligence Dotnet for me?",
+        "Use the azure-ai-document-intelligence-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-document-intelligence-ts",
+      "name": "Azure AI Document Intelligence Ts",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-document-intelligence-ts",
+      "description": "Extract text, tables, and structured data from documents using Azure Document Intelligence (@azure-rest/ai-document-intelligence). Use when processing invoices, receipts, IDs, forms, or building custom document models.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with processing invoices, receipts, IDs, forms, or building custom document models.",
+        "Can you do a Azure AI Document Intelligence Ts for me?",
+        "Use the azure-ai-document-intelligence-ts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-textanalytics-py",
+      "name": "Azure AI Textanalytics Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-textanalytics-py",
+      "description": "Azure AI Text Analytics SDK for sentiment analysis, entity recognition, key phrases, language detection, PII, and healthcare NLP. Use for natural language processing on text. Triggers: 'text analytics', 'sentiment analysis', 'entity recognition', 'key phrase', 'PII detection', 'TextAnalyticsClient'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with natural language processing on text.",
+        "Can you do a Azure AI Textanalytics Py for me?",
+        "Use the azure-ai-textanalytics-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-translation-document-py",
+      "name": "Azure AI Translation Document Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-translation-document-py",
+      "description": "Azure AI Document Translation SDK for batch translation of documents with format preservation. Use for translating Word, PDF, Excel, PowerPoint, and other document formats at scale. Triggers: 'document translation', 'batch translation', 'translate documents', 'DocumentTranslationClient'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with translating Word, PDF, Excel, PowerPoint, and other document formats at scale.",
+        "Can you do a Azure AI Translation Document Py for me?",
+        "Use the azure-ai-translation-document-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-translation-text-py",
+      "name": "Azure AI Translation Text Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-translation-text-py",
+      "description": "Azure AI Text Translation SDK for real-time text translation, transliteration, language detection, and dictionary lookup. Use for translating text content in applications. Triggers: 'text translation', 'translator', 'translate text', 'transliterate', 'TextTranslationClient'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with translating text content in applications.",
+        "Can you do a Azure AI Translation Text Py for me?",
+        "Use the azure-ai-translation-text-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-vision-imageanalysis-py",
+      "name": "Azure AI Vision Imageanalysis Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-vision-imageanalysis-py",
+      "description": "Azure AI Vision Image Analysis SDK for captions, tags, objects, OCR, people detection, and smart cropping. Use for computer vision and image understanding tasks. Triggers: 'image analysis', 'computer vision', 'OCR', 'object detection', 'ImageAnalysisClient', 'image caption'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with computer vision and image understanding tasks.",
+        "Can you do a Azure AI Vision Imageanalysis Py for me?",
+        "Use the azure-ai-vision-imageanalysis-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-ai-voicelive-dotnet",
+      "name": "Azure AI Voicelive Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-ai-voicelive-dotnet",
+      "description": "Azure AI Voice Live SDK for .NET. Build real-time voice AI applications with bidirectional WebSocket communication. Use for voice assistants, conversational AI, real-time speech-to-speech, and voice-enabled chatbots. Triggers: 'voice live', 'real-time voice', 'VoiceLiveClient', 'VoiceLiveSession', 'voice assistant .NET', 'bidirectional audio', 'speech-to-speech'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with voice assistants, conversational AI, real-time speech-to-speech, and voice-enabled chatbots.",
+        "Can you do a Azure AI Voicelive Dotnet for me?",
+        "Use the azure-ai-voicelive-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-app-onboard",
+      "name": "Azure App Onboard",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-app-onboard",
+      "description": "End-to-end orchestrator: from a business idea, app idea, or existing app to running Azure deployment with cost estimates and pre-deploy approval. Analyzes your app, auto-detects the right Azure services, scaffolds infrastructure code, and deploys — tailored to your app, not a template. Handles moving existing apps to Azure without rewriting or with minimal changes. WHEN: bring your app to Azure, plan my app, cost to run, is my code ready to deploy, deploy my app to the cloud, deploy all my services, what Azure services do the assistant need, plan my Azure deployment, deploy my new app to Azure, one-click deploy, the assistant have an app and want it on Azure, migrate my app to Azure, help me get started, build an app, no code yet, starter project. DO NOT USE FOR: use azd for deployment(use azure-deploy), optimizing existing costs (use cost-optimization), code readiness checks only (use azure-app-onboard-prereq).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a end-to-end orchestrator: from a business idea, app idea.",
+        "Can you do a Azure App Onboard for me?",
+        "Use the azure-app-onboard skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-deploy",
+      "name": "Azure Deploy",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-deploy",
+      "description": "Execute Azure deployments for ALREADY-PREPARED applications that have existing .azure/deployment-plan.md and infrastructure files. DO NOT use this skill when the user asks to CREATE a new application — use azure-prepare instead. This skill runs azd up, azd deploy, terraform apply, and az deployment commands with built-in error recovery. Requires .azure/deployment-plan.md from azure-prepare and validated status from azure-validate. WHEN: 'run azd up', 'run azd deploy', 'execute deployment', 'push to production', 'push to cloud', 'go live', 'ship it', 'bicep deploy', 'terraform apply', 'publish to Azure', 'launch on Azure'. DO NOT USE WHEN: 'create and deploy', 'build and deploy', 'create a new app', 'set up infrastructure', 'create and deploy to Azure using Terraform' — use azure-prepare for these.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to CREATE a new application — use azure-prepare instead.",
+        "Can you do a Azure Deploy for me?",
+        "Use the azure-deploy skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-enterprise-infra-planner",
+      "name": "Azure Enterprise Infra Planner",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-enterprise-infra-planner",
+      "description": "Architect and provision enterprise Azure infrastructure from workload descriptions. For cloud architects and platform engineers planning networking, identity, security, compliance, and multi-resource topologies with WAF alignment. Generates Bicep or Terraform directly (no azd). WHEN: 'plan Azure infrastructure', 'architect Azure landing zone', 'design hub-spoke network', 'plan multi-region DR topology', 'set up VNets firewalls and private endpoints', 'subscription-scope Bicep deployment', 'Azure Backup for VM workloads'. PREFER azure-prepare FOR app-centric workflows. Use when the user needs a architect and provision enterprise Azure infrastructure from workload descriptions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a architect and provision enterprise Azure infrastructure from workload descriptions.",
+        "Act as my Azure Enterprise Infra Planner and take a look at this.",
+        "Use the azure-enterprise-infra-planner skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventgrid-dotnet",
+      "name": "Azure Eventgrid Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventgrid-dotnet",
+      "description": "Azure Event Grid SDK for .NET. Client library for publishing and consuming events with Azure Event Grid. Use for event-driven architectures, pub/sub messaging, CloudEvents, and EventGridEvents. Triggers: 'Event Grid', 'EventGridPublisherClient', 'CloudEvent', 'EventGridEvent', 'publish events .NET', 'event-driven', 'pub/sub'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with event-driven architectures, pub/sub messaging, CloudEvents, and EventGridEvents.",
+        "Can you do a Azure Eventgrid Dotnet for me?",
+        "Use the azure-eventgrid-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventgrid-java",
+      "name": "Azure Eventgrid Java",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventgrid-java",
+      "description": "Build event-driven applications with Azure Event Grid SDK for Java. Use when publishing events, implementing pub/sub patterns, or integrating with Azure services via events.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with publishing events, implementing pub/sub patterns, or integrating with Azure services via events.",
+        "Can you do a Azure Eventgrid Java for me?",
+        "Use the azure-eventgrid-java skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventgrid-py",
+      "name": "Azure Eventgrid Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventgrid-py",
+      "description": "Azure Event Grid SDK for Python. Use for publishing events, handling CloudEvents, and event-driven architectures. Triggers: 'event grid', 'EventGridPublisherClient', 'CloudEvent', 'EventGridEvent', 'publish events'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with publishing events, handling CloudEvents, and event-driven architectures.",
+        "Can you do a Azure Eventgrid Py for me?",
+        "Use the azure-eventgrid-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventhub-dotnet",
+      "name": "Azure Eventhub Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventhub-dotnet",
+      "description": "Azure Event Hubs SDK for .NET. Use for high-throughput event streaming: sending events (EventHubProducerClient, EventHubBufferedProducerClient), receiving events (EventProcessorClient with checkpointing), partition management, and real-time data ingestion. Triggers: 'Event Hubs', 'event streaming', 'EventHubProducerClient', 'EventProcessorClient', 'send events', 'receive events', 'checkpointing', 'partition'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with high-throughput event streaming: sending events (EventHubProducerClient, EventHubBufferedProducerClient).",
+        "Can you do a Azure Eventhub Dotnet for me?",
+        "Use the azure-eventhub-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventhub-java",
+      "name": "Azure Eventhub Java",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventhub-java",
+      "description": "Build real-time streaming applications with Azure Event Hubs SDK for Java. Use when implementing event streaming, high-throughput data ingestion, or building event-driven architectures.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing event streaming, high-throughput data ingestion, or building event-driven architectures.",
+        "Can you do a Azure Eventhub Java for me?",
+        "Use the azure-eventhub-java skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventhub-py",
+      "name": "Azure Eventhub Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventhub-py",
+      "description": "Azure Event Hubs SDK for Python streaming. Use for high-throughput event ingestion, producers, consumers, and checkpointing. Triggers: 'event hubs', 'EventHubProducerClient', 'EventHubConsumerClient', 'streaming', 'partitions'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with high-throughput event ingestion, producers, consumers, and checkpointing.",
+        "Can you do a Azure Eventhub Py for me?",
+        "Use the azure-eventhub-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-eventhub-ts",
+      "name": "Azure Eventhub Ts",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-eventhub-ts",
+      "description": "Build event streaming applications using Azure Event Hubs SDK for JavaScript (@azure/event-hubs). Use when implementing high-throughput event ingestion, real-time analytics, IoT telemetry, or event-driven architectures with partitioned consumers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing high-throughput event ingestion, real-time analytics, IoT telemetry.",
+        "Can you do a Azure Eventhub Ts for me?",
+        "Use the azure-eventhub-ts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-local-multi-rack",
+      "name": "Azure Local Multi Rack",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-local-multi-rack",
+      "description": "Plan, deploy, operate, and troubleshoot multi-rack (rack scale) deployments of Azure Local — preintegrated racks scaling to hundreds of machines, built on Network Fabric Controller, Cluster Manager, SAN storage, and managed network fabric. Use for the Microsoft.NetworkCloud and Microsoft.ManagedNetworkFabric control plane. NOT for standard 1-16 node Azure Local, and NOT for rack-aware clusters (two racks as availability zones, up to 8 nodes, synchronous replication) — those are standard scale. WHEN: multi-rack, rack scale Azure Local, aggregation rack, compute rack, Network Fabric Controller, NFC, Cluster Manager, network fabric, isolation domain, az networkcloud, az networkfabric, multi-rack logical network, multi-rack Arc VM.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "Can you do a Azure Local Multi Rack for me?",
+        "Use the azure-local-multi-rack skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-maps-search-dotnet",
+      "name": "Azure Maps Search Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-maps-search-dotnet",
+      "description": "Azure Maps SDK for .NET. Location-based services including geocoding, routing, rendering, geolocation, and weather. Use for address search, directions, map tiles, IP geolocation, and weather data. Triggers: 'Azure Maps', 'MapsSearchClient', 'MapsRoutingClient', 'MapsRenderingClient', 'geocoding .NET', 'route directions', 'map tiles', 'geolocation'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with address search, directions, map tiles, IP geolocation, and weather data.",
+        "Can you do a Azure Maps Search Dotnet for me?",
+        "Use the azure-maps-search-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-arizeaiobservabilityeval-dotnet",
+      "name": "Azure Mgmt Arizeaiobservabilityeval Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-arizeaiobservabilityeval-dotnet",
+      "description": "Azure Resource Manager SDK for Arize AI Observability and Evaluation (.NET). Use when managing Arize AI organizations on Azure via Azure Marketplace, creating/updating/deleting Arize resources, or integrating Arize ML observability into .NET applications. Triggers: 'Arize AI', 'ML observability', 'ArizeAIObservabilityEval', 'Arize organization'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with managing Arize AI organizations \non Azure via Azure Marketplace, creating/updating/deleting Arize resources.",
+        "Can you do a Azure Mgmt Arizeaiobservabilityeval Dotnet for me?",
+        "Use the azure-mgmt-arizeaiobservabilityeval-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-botservice-dotnet",
+      "name": "Azure Mgmt Botservice Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-botservice-dotnet",
+      "description": "Azure Resource Manager SDK for Bot Service in .NET. Management plane operations for creating and managing Azure Bot resources, channels (Teams, DirectLine, Slack), and connection settings. Triggers: 'Bot Service', 'BotResource', 'Azure Bot', 'DirectLine channel', 'Teams channel', 'bot management .NET', 'create bot'. Use when the user needs a azure Resource Manager SDK for Bot Service in .NET.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a azure Resource Manager SDK for Bot Service in .NET.",
+        "Can you do a Azure Mgmt Botservice Dotnet for me?",
+        "Use the azure-mgmt-botservice-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-fabric-dotnet",
+      "name": "Azure Mgmt Fabric Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-fabric-dotnet",
+      "description": "Azure Resource Manager SDK for Fabric in .NET. Use for MANAGEMENT PLANE operations: provisioning, scaling, suspending/resuming Microsoft Fabric capacities, checking name availability, and listing SKUs via Azure Resource Manager. Triggers: 'Fabric capacity', 'create capacity', 'suspend capacity', 'resume capacity', 'Fabric SKU', 'provision Fabric', 'ARM Fabric', 'FabricCapacityResource'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with MANAGEMENT PLANE operations: provisioning, scaling, suspending/resuming Microsoft Fabric capacities, checking name availability.",
+        "Can you do a Azure Mgmt Fabric Dotnet for me?",
+        "Use the azure-mgmt-fabric-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-fabric-py",
+      "name": "Azure Mgmt Fabric Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-fabric-py",
+      "description": "Azure Fabric Management SDK for Python. Use for managing Microsoft Fabric capacities and resources. Triggers: 'azure-mgmt-fabric', 'FabricMgmtClient', 'Fabric capacity', 'Microsoft Fabric', 'Power BI capacity'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with managing Microsoft Fabric capacities and resources.",
+        "Can you do a Azure Mgmt Fabric Py for me?",
+        "Use the azure-mgmt-fabric-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-mongodbatlas-dotnet",
+      "name": "Azure Mgmt Mongodbatlas Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-mongodbatlas-dotnet",
+      "description": "Manage MongoDB Atlas Organizations as Azure ARM resources using Azure.ResourceManager.MongoDBAtlas SDK. Use when creating, updating, listing, or deleting MongoDB Atlas organizations through Azure Marketplace integration. This SDK manages the Azure-side organization resource, not Atlas clusters/databases directly.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating, updating, listing, or deleting MongoDB Atlas organizations through Azure Marketplace integration.",
+        "Can you do a Azure Mgmt Mongodbatlas Dotnet for me?",
+        "Use the azure-mgmt-mongodbatlas-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-mgmt-weightsandbiases-dotnet",
+      "name": "Azure Mgmt Weightsandbiases Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-mgmt-weightsandbiases-dotnet",
+      "description": "Azure Weights & Biases SDK for .NET. ML experiment tracking and model management via Azure Marketplace. Use for creating W&B instances, managing SSO, marketplace integration, and ML observability. Triggers: 'Weights and Biases', 'W&B', 'WeightsAndBiases', 'ML experiment tracking', 'model registry', 'experiment management', 'wandb'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating W&B instances, managing SSO, marketplace integration, and ML observability.",
+        "Can you do a Azure Mgmt Weightsandbiases Dotnet for me?",
+        "Use the azure-mgmt-weightsandbiases-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-monitor-opentelemetry-ts",
+      "name": "Azure Monitor Opentelemetry Ts",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-monitor-opentelemetry-ts",
+      "description": "Instrument applications with Azure Monitor and OpenTelemetry for JavaScript (@azure/monitor-opentelemetry). Use when adding distributed tracing, metrics, and logs to Node.js applications with Application Insights.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding distributed tracing, metrics, and logs to Node.",
+        "Can you do a Azure Monitor Opentelemetry Ts for me?",
+        "Use the azure-monitor-opentelemetry-ts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-prepare",
+      "name": "Azure Prepare",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-prepare",
+      "description": "Prepare azd-based Azure projects for deployment: generates azure.yaml, infrastructure (Bicep/Terraform), and Dockerfiles for the Azure Developer CLI (azd) workflow. USE ONLY when the user explicitly wants to use azd as the deployment tool, or the project already has an azure.yaml file. DO NOT USE FOR: non-azd deployments, Linux App Service code-only deploys supported by azure-appservice-deploy, or cross-cloud migration (use azure-cloud-migrate). WHEN: prepare app for azd, create azure.yaml, set up azd infrastructure, modernize app for Azure with azd, deploy with azd, function app, timer trigger, service bus trigger, event-driven function, managed identity, generate Bicep, generate Terraform, create and deploy to Azure.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I explicitly wants to use azd as the deployment tool, or the project already has an azure.",
+        "Can you do a Azure Prepare for me?",
+        "Use the azure-prepare skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-quotas",
+      "name": "Azure Quotas",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-quotas",
+      "description": "Check/manage Azure quotas and usage across providers. For deployment planning, capacity validation, region selection. WHEN: 'check quotas', 'service limits', 'current usage', 'request quota increase', 'quota exceeded', 'validate capacity', 'regional availability', 'provisioning limits', 'vCPU limit', 'how many vCPUs available in my subscription'. Use when the user needs a check/manage Azure quotas and usage across providers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a check/manage Azure quotas and usage across providers.",
+        "Can you do a Azure Quotas for me?",
+        "Use the azure-quotas skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-reliability",
+      "name": "Azure Reliability",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-reliability",
+      "description": "Assess and improve the reliability posture of PaaS Applications (Azure Functions and Azure App Service). Scans deployed resources for zone redundancy, ZRS storage, health probes, and multi-region failover. Presents a feature-pivoted checklist, then drives staged remediation (CLI or IaC patches) end-to-end with user confirmation. WHEN: 'assess reliability', 'check reliability', 'zone redundant', 'multi-region failover', 'high availability', 'disaster recovery', 'single points of failure', 'reliability posture', 'resiliency'. Use when the user needs a assess and improve the reliability posture of PaaS Applications (Azure Functions and Azure App Service).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a assess and improve the reliability posture of PaaS Applications (Azure Functions and Azure App Service).",
+        "Can you do a Azure Reliability for me?",
+        "Use the azure-reliability skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-lookup",
+      "name": "Azure Resource Lookup",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-lookup",
+      "description": "List, find, and show Azure resources across subscriptions or resource groups. Handles prompts like 'list the websites in my subscription', 'list my web apps', 'show my app services', 'list virtual machines', 'list my VMs', 'show storage accounts', 'find container apps', and 'what resources do the assistant have'. USE FOR: list websites, list web apps, list app services, show websites in subscription, resource inventory, find resources by tag, tag analysis, orphaned resource discovery (not for cost analysis), unattached disks, count resources by type, cross-subscription lookup, and Azure Resource Graph queries. DO NOT USE FOR: deploying/changing resources (use azure-deploy), cost optimization (use cost-optimization from the optional azure-cost plugin), or non-Azure clouds.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a list, find, and show Azure resources across subscriptions or resource groups.",
+        "Can you do a Azure Resource Lookup for me?",
+        "Use the azure-resource-lookup skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-manager-cosmosdb-dotnet",
+      "name": "Azure Resource Manager Cosmosdb Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-manager-cosmosdb-dotnet",
+      "description": "Azure Resource Manager SDK for Cosmos DB in .NET. Use for MANAGEMENT PLANE operations: creating/managing Cosmos DB accounts, databases, containers, throughput settings, and RBAC via Azure Resource Manager. NOT for data plane operations (CRUD on documents) - use Microsoft.Azure.Cosmos for that. Triggers: 'Cosmos DB account', 'create Cosmos account', 'manage Cosmos resources', 'ARM Cosmos', 'CosmosDBAccountResource', 'provision Cosmos DB'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with MANAGEMENT PLANE operations: creating/managing Cosmos DB accounts, databases, containers, throughput settings.",
+        "Can you do a Azure Resource Manager Cosmosdb Dotnet for me?",
+        "Use the azure-resource-manager-cosmosdb-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-manager-durabletask-dotnet",
+      "name": "Azure Resource Manager Durabletask Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-manager-durabletask-dotnet",
+      "description": "Azure Resource Manager SDK for Durable Task Scheduler in .NET. Use for MANAGEMENT PLANE operations: creating/managing Durable Task Schedulers, Task Hubs, and retention policies via Azure Resource Manager. Triggers: 'Durable Task Scheduler', 'create scheduler', 'task hub', 'DurableTaskSchedulerResource', 'provision Durable Task', 'orchestration scheduler'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with MANAGEMENT PLANE operations: creating/managing Durable Task Schedulers, Task Hubs, and retention policies via Azure Resource Manager.",
+        "Can you do a Azure Resource Manager Durabletask Dotnet for me?",
+        "Use the azure-resource-manager-durabletask-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-manager-mysql-dotnet",
+      "name": "Azure Resource Manager Mysql Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-manager-mysql-dotnet",
+      "description": "Azure MySQL Flexible Server SDK for .NET. Database management for MySQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: 'MySQL', 'MySqlFlexibleServer', 'MySQL Flexible Server', 'Azure Database for MySQL', 'MySQL database management', 'MySQL firewall', 'MySQL backup'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating servers, databases, firewall rules, configurations, backups, and high availability.",
+        "Can you do a Azure Resource Manager Mysql Dotnet for me?",
+        "Use the azure-resource-manager-mysql-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-manager-playwright-dotnet",
+      "name": "Azure Resource Manager Playwright Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-manager-playwright-dotnet",
+      "description": "Azure Resource Manager SDK for Microsoft Playwright Testing in .NET. Use for MANAGEMENT PLANE operations: creating/managing Playwright Testing workspaces, checking name availability, and managing workspace quotas via Azure Resource Manager. NOT for running Playwright tests - use Azure.Developer.MicrosoftPlaywrightTesting.NUnit for that. Triggers: 'Playwright workspace', 'create Playwright Testing workspace', 'manage Playwright resources', 'ARM Playwright', 'PlaywrightWorkspaceResource', 'provision Playwright Testing'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with MANAGEMENT PLANE operations: creating/managing Playwright Testing workspaces, checking name availability.",
+        "Can you do a Azure Resource Manager Playwright Dotnet for me?",
+        "Use the azure-resource-manager-playwright-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-manager-postgresql-dotnet",
+      "name": "Azure Resource Manager Postgresql Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-manager-postgresql-dotnet",
+      "description": "Azure PostgreSQL Flexible Server SDK for .NET. Database management for PostgreSQL Flexible Server deployments. Use for creating servers, databases, firewall rules, configurations, backups, and high availability. Triggers: 'PostgreSQL', 'PostgreSqlFlexibleServer', 'PostgreSQL Flexible Server', 'Azure Database for PostgreSQL', 'PostgreSQL database management', 'PostgreSQL firewall', 'PostgreSQL backup', 'Postgres'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating servers, databases, firewall rules, configurations, backups, and high availability.",
+        "Can you do a Azure Resource Manager Postgresql Dotnet for me?",
+        "Use the azure-resource-manager-postgresql-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-resource-visualizer",
+      "name": "Azure Resource Visualizer",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-resource-visualizer",
+      "description": "Analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources. WHEN: create architecture diagram, visualize Azure resources, show resource relationships, generate Mermaid diagram, analyze resource group, diagram my resources, architecture visualization, resource topology, map Azure infrastructure. Use when the user needs a analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a analyze Azure resource groups and generate detailed Mermaid architecture diagrams showing the relationships between individual resources.",
+        "Act as my Azure Resource Visualizer and take a look at this.",
+        "Use the azure-resource-visualizer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-search-documents-dotnet",
+      "name": "Azure Search Documents Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-search-documents-dotnet",
+      "description": "Azure AI Search SDK for .NET (Azure.Search.Documents). Use for building search applications with full-text, vector, semantic, and hybrid search. Covers SearchClient (queries, document CRUD), SearchIndexClient (index management), and SearchIndexerClient (indexers, skillsets). Triggers: 'Azure Search .NET', 'SearchClient', 'SearchIndexClient', 'vector search C#', 'semantic search .NET', 'hybrid search', 'Azure.Search.Documents'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building search applications with full-text, vector, semantic, and hybrid search.",
+        "Can you do a Azure Search Documents Dotnet for me?",
+        "Use the azure-search-documents-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-servicebus-dotnet",
+      "name": "Azure Servicebus Dotnet",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-servicebus-dotnet",
+      "description": "Azure Service Bus SDK for .NET. Enterprise messaging with queues, topics, subscriptions, and sessions. Use for reliable message delivery, pub/sub patterns, dead letter handling, and background processing. Triggers: 'Service Bus', 'ServiceBusClient', 'ServiceBusSender', 'ServiceBusReceiver', 'ServiceBusProcessor', 'message queue', 'pub/sub .NET', 'dead letter queue'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with reliable message delivery, pub/sub patterns, dead letter handling, and background processing.",
+        "Can you do a Azure Servicebus Dotnet for me?",
+        "Use the azure-servicebus-dotnet skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-servicebus-py",
+      "name": "Azure Servicebus Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-servicebus-py",
+      "description": "Azure Service Bus SDK for Python messaging. Use for queues, topics, subscriptions, and enterprise messaging patterns. Triggers: 'service bus', 'ServiceBusClient', 'queue', 'topic', 'subscription', 'message broker'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with queues, topics, subscriptions, and enterprise messaging patterns.",
+        "Can you do a Azure Servicebus Py for me?",
+        "Use the azure-servicebus-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-servicebus-ts",
+      "name": "Azure Servicebus Ts",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-servicebus-ts",
+      "description": "Build messaging applications using Azure Service Bus SDK for JavaScript (@azure/service-bus). Use when implementing queues, topics/subscriptions, message sessions, dead-letter handling, or enterprise messaging patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing queues, topics/subscriptions, message sessions, dead-letter handling, or enterprise messaging patterns.",
+        "Can you do a Azure Servicebus Ts for me?",
+        "Use the azure-servicebus-ts skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-storage",
+      "name": "Azure Storage",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-storage",
+      "description": "Azure Storage Services including Blob Storage, File Shares, Queue Storage, Table Storage, and Data Lake. Answers questions about storage access tiers (hot, cool, cold, archive), when to use each tier, and tier comparison. Provides object storage, SMB file shares, async messaging, NoSQL key-value, and big data analytics. Includes lifecycle management. USE FOR: blob storage, file shares, queue storage, table storage, data lake, upload files, download blobs, storage accounts, access tiers, storage tiers, hot cool cold archive, storage tier comparison, when to use storage tiers, lifecycle management, Azure Storage concepts. DO NOT USE FOR: SQL databases, Cosmos DB (use azure-prepare), messaging with Event Hubs or Service Bus (use azure-messaging).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to use each tier, and tier comparison.",
+        "Can you do a Azure Storage for me?",
+        "Use the azure-storage skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-storage-file-share-py",
+      "name": "Azure Storage File Share Py",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-storage-file-share-py",
+      "description": "Azure Storage File Share SDK for Python. Use for SMB file shares, directories, and file operations in the cloud. Triggers: 'azure-storage-file-share', 'ShareServiceClient', 'ShareClient', 'file share', 'SMB'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with SMB file shares, directories, and file operations in the cloud.",
+        "Can you do a Azure Storage File Share Py for me?",
+        "Use the azure-storage-file-share-py skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "azure-support",
+      "name": "Azure Support",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/azure-support",
+      "description": "Run a structured Azure support session: check Service Health and Resource Health for outages, hand off diagnosis to azure-diagnostics and azure-quotas, score whether only Microsoft can resolve it, keep a session record, and prepare an approved support request. WHEN: get Azure support, is this Azure fault, is Azure down, Azure outage or platform issue, open a support ticket, create support request, escalate to Microsoft, troubleshooting stalled, stuck provisioning, AllocationFailed escalation. Use when the user needs a run a structured Azure support session: check Service Health and Resource Health for outages, hand off diagnosis to azure-diagnostics and azure-quotas, score whether only Microsoft can resolve it, keep a session record, and prepare an approved support request.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a run a structured Azure support session: check Service Health and Resource Health for outages.",
+        "Can you do a Azure Support for me?",
+        "Use the azure-support skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "capacity",
+      "name": "Capacity",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/capacity",
+      "description": "Discovers available Azure OpenAI model capacity across regions and projects. Analyzes quota limits, compares availability, and recommends optimal deployment locations based on capacity requirements. USE FOR: find capacity, check quota, where can the assistant deploy, capacity discovery, best region for capacity, multi-project capacity search, quota analysis, model availability, region comparison, check TPM availability. DO NOT USE FOR: actual deployment (hand off to preset or customize after discovery), quota increase requests (direct user to Azure Portal), listing existing deployments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a discovers available Azure OpenAI model capacity across regions and projects.",
+        "Use the capacity skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cloud-solution-architect",
+      "name": "Cloud Solution Architect",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/cloud-solution-architect",
+      "description": "Transform the agent into a Cloud Solution Architect following Azure Architecture Center best practices. Use when designing cloud architectures, reviewing system designs, selecting architecture styles, applying cloud design patterns, making technology choices, or conducting Well-Architected Framework reviews.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing cloud architectures, reviewing system designs, selecting architecture styles, applying cloud design patterns.",
+        "Act as my Cloud Solution Architect and take a look at this.",
+        "Use the cloud-solution-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cost-analysis",
+      "name": "Cost Analysis",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/cost-analysis",
+      "description": "Analyze actual Azure spend, bill changes, and AKS or AI costs. WHEN: 'Azure cost breakdown', 'most expensive resources', 'why did my bill increase', 'cost spike', 'unexpected charge', 'Cosmos DB charges', 'Foundry model costs', 'AKS cluster cost', 'namespace cost', 'enable AKS cost analysis', 'idle AKS capacity'. DO NOT USE FOR: forecasts, pricing estimates, rightsizing, commitments, or budgets.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a analyze actual Azure spend, bill changes, and AKS or AI costs.",
+        "Can you do a Cost Analysis for me?",
+        "Use the cost-analysis skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cost-estimation",
+      "name": "Cost Estimation",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/cost-estimation",
+      "description": "Forecast Azure spend and price planned resources or workloads. WHEN: 'forecast Azure spending', 'project next month cost', 'compare forecast to my planning target', 'how much will Azure cost', 'estimate VM cost', 'compare storage tiers', 'compare Azure regions', 'retail price', 'EA rate card', 'negotiated pricesheet'. DO NOT USE FOR: configured budget health or alerts, bill analysis, cost spikes, rightsizing, or commitments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a forecast Azure spend and price planned resources or workloads.",
+        "Can you do a Cost Estimation for me?",
+        "Use the cost-estimation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cost-governance",
+      "name": "Cost Governance",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/cost-governance",
+      "description": "Govern Azure costs with budgets, alerts, tags, and policy restrictions. WHEN: 'Azure budget health', 'configured budget overrun', 'list Azure budgets', 'create Azure budget', 'budget alerts', 'budget coverage', 'missing CostCenter tags', 'allowed VM SKUs', 'allowed Azure regions', 'would this SKU be denied', 'cost guardrails'. DO NOT USE FOR: planning-target forecasts, bill investigations, pricing, rightsizing, or commitments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a govern Azure costs with budgets, alerts, tags, and policy restrictions.",
+        "Can you do a Cost Governance for me?",
+        "Use the cost-governance skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cost-optimization",
+      "name": "Cost Optimization",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/cost-optimization",
+      "description": "Optimize existing Azure resources and analyze Reservations or Savings Plans. WHEN: 'optimize Azure costs', 'reduce cloud spending', 'rightsize resources', 'find idle resources', 'orphaned disk', 'deleted VM still charged', 'public IP still charging', 'reservation utilization', 'Savings Plan coverage', 'commitment recommendation', 'why is pay-as-you-go still charged'. DO NOT USE FOR: cost spikes, forecasts, pricing estimates, budgets, or governance.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a optimize existing Azure resources and analyze Reservations or Savings Plans.",
+        "Can you do a Cost Optimization for me?",
+        "Use the cost-optimization skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "customize",
+      "name": "Customize",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/customize",
+      "description": "Interactive guided deployment flow for Azure OpenAI models with full customization control. Step-by-step selection of model version, SKU (GlobalStandard/Standard/ProvisionedManaged), capacity, RAI policy (content filter), and advanced options (dynamic quota, priority processing, spillover). USE FOR: custom deployment, customize model deployment, choose version, select SKU, set capacity, configure content filter, RAI policy, deployment options, detailed deployment, advanced deployment, PTU deployment, provisioned throughput. DO NOT USE FOR: quick deployment to optimal region (use preset).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a interactive guided deployment flow for Azure OpenAI models with full customization control."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "debugview",
+      "name": "Debugview",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/debugview",
+      "description": "Sysinternals DebugView CLI (DbgViewCli) for capturing and analyzing usermode and kernel-mode Windows debug output from the command line. USE FOR: capturing OutputDebugString output, kernel DbgPrint/KdPrint capture, boot-time debug logging, remote debug monitoring, filtering debug output by PID or process name, crash dump analysis, automated debug capture with bounded execution. DO NOT USE FOR: non-Windows platforms, application-level logging frameworks (log4j, serilog), Azure Monitor or cloud telemetry, ETW tracing (use WPR/xperf instead), user-mode crash dumps (use WinDbg). Triggers: 'debug output', 'DbgView', 'DebugView', 'kernel debug', 'capture debug logs', 'boot logging', 'OutputDebugString', 'DbgPrint', 'KdPrint', 'remote debug monitor', 'debug capture CLI'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a sysinternals DebugView CLI (DbgViewCli) for capturing and analyzing usermode and kernel-mode Windows debug output from the command line."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "deploy-model",
+      "name": "Deploy Model",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/deploy-model",
+      "description": "Unified Azure OpenAI model deployment skill with intelligent intent-based routing. Handles quick preset deployments, fully customized deployments (version/SKU/capacity/RAI policy), and capacity discovery across regions and projects. USE FOR: deploy model, deploy gpt, create deployment, model deployment, deploy openai model, set up model, provision model, find capacity, check model availability, where can the assistant deploy, best region for model, capacity analysis. DO NOT USE FOR: listing existing deployments (use foundry_models_deployments_list MCP tool), deleting deployments, agent creation (use agent/create), project creation (use project/create).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a unified Azure OpenAI model deployment skill with intelligent intent-based routing.",
+        "Can you do a Deploy Model for me?",
+        "Use the deploy-model skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "discover-azure-skills",
+      "name": "Discover Azure Skills",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/discover-azure-skills",
+      "description": "Searches the Azure skills catalog and recommends installable agent skills by matching an Azure task to skill metadata and plugin installation guidance. WHEN: before starting any task that involves an Azure or Microsoft-cloud service, product, or data source, when no currently loaded skill or tool already covers it. Use when no currently loaded skill or tool already covers it.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with no currently loaded skill or tool already covers it.",
+        "Can you do a Discover Azure Skills for me?",
+        "Use the discover-azure-skills skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "entra-agent-id",
+      "name": "Entra Agent Id",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/entra-agent-id",
+      "description": "Provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agent Identities via Microsoft Graph, and configure OAuth 2.0 token exchange (fmi_path, OBO, cross-tenant) including the Microsoft Entra SDK for AgentID sidecar. USE FOR: Agent Identity Blueprint, BlueprintPrincipal, agent OAuth, fmi_path token exchange, agent OBO, Workload Identity Federation for agents, polyglot agent auth, Microsoft.Identity.Web.AgentIdentities. DO NOT USE FOR: standard Entra app registration (use entra-app-registration), Microsoft Foundry agent authoring (use microsoft-foundry).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a provision Microsoft Entra Agent Identity Blueprints, BlueprintPrincipals, and per-instance Agent Identities via Microsoft Graph."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "foundry-iq",
+      "name": "Foundry Iq",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/foundry-iq",
+      "description": "Use for Azure AI Search, Foundry IQ, document-grounded agents and graphs built over documents. WHEN: search, indexes, queries, access/connectivity failures, ingestion/freshness failures, retrieval quality, grounding, guidance or REST payloads; entity knowledge graphs (entities, relationships, multi-hop questions), topic graphs (corpus-wide themes), graph-backed grounding passages, ontologies (OWL drafts, versions, validation, export), or a Foundry IQ graph demo. Invoke before answering or making calls, even without Azure access. Covers vector/semantic/BM25 search. Not for other Azure products, Microsoft Graph API, or continuous evaluation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with Azure AI Search, Foundry IQ, document-grounded agents and graphs built over documents."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "microsoft-azure-webjobs-extensions-authentication-events-dotn",
+      "name": "Microsoft Azure Webjobs Extensions Authentication Events Dotn",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/microsoft-azure-webjobs-extensions-authentication-events-dotn",
+      "description": "Microsoft Entra Authentication Events SDK for .NET. Azure Functions triggers for custom authentication extensions. Use for token enrichment, custom claims, attribute collection, and OTP customization in Entra ID. Triggers: 'Authentication Events', 'WebJobsAuthenticationEventsTrigger', 'OnTokenIssuanceStart', 'OnAttributeCollectionStart', 'custom claims', 'token enrichment', 'Entra custom extension', 'authentication extension'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with token enrichment, custom claims, attribute collection, and OTP customization in Entra ID.",
+        "Can you do a Microsoft Azure Webjobs Extensions Authentication Events Dotn for me?",
+        "Use the microsoft-azure-webjobs-extensions-authentication-events-dotn skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "microsoft-foundry",
+      "name": "Microsoft Foundry",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/microsoft-foundry",
+      "description": "Build, deploy, evaluate, optimize, fine-tune, and manage Microsoft Foundry agents, models, and resources end to end. USE FOR: foundry, azd ai agent, azd provision/deploy, hosted agent scaffold/develop/run/deploy/troubleshoot, prompt agent, managed harness agent, Copilot harness, voice agent, create/update/invoke/evaluate agent, add tool to agent, agent insights, batch/continuous eval, continuous monitoring, agent CI/CD, optimize/improve prompt, optimize agent instructions, Agent Optimizer, dataset curation from traces, deploy model, model fine-tuning (SFT/DPO/RFT), Foundry project, RBAC, role assignment, permissions, quota, capacity, region, deployment failure, AI Services, create Foundry resource, knowledge index, customize deployment, onboard, availability, training-data, grader, distillation, large file upload. DO NOT USE FOR: Azure Functions, App Service, general Azure deploy (use azure-deploy), general Azure prep (use azure-prepare).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a build, deploy, evaluate, optimize, fine-tune, and manage Microsoft Foundry agents, models, and resources end to end.",
+        "Can you do a Microsoft Foundry for me?",
+        "Use the microsoft-foundry skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "preset",
+      "name": "Preset",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/preset",
+      "description": "Intelligently deploys Azure OpenAI models to optimal regions by analyzing capacity across all available regions. Automatically checks current region first and shows alternatives if needed. USE FOR: quick deployment, optimal region, best region, automatic region selection, fast setup, multi-region capacity check, high availability deployment, deploy to best location. DO NOT USE FOR: custom SKU selection (use customize), specific version selection (use customize), custom capacity configuration (use customize), PTU deployments (use customize).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a intelligently deploys Azure OpenAI models to optimal regions by analyzing capacity across all available regions."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "slack-to-teams",
+      "name": "Slack To Teams",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/slack-to-teams",
+      "description": "Sub-skill of microsoft-365-agents-toolkit. Routed expert system with 100+ micro-expert files for migrating Slack bots to Teams, cross-platform bridging, and dual-platform bot development. USE FOR: migrating Slack bot to Teams, adding Teams support to Slack bot, building dual-platform bots, converting Block Kit to Adaptive Cards, identity/OAuth bridging, deploying bots to Azure or AWS, configuring AI model providers. DO NOT USE FOR: general web development, non-bot projects, standalone Teams development without Slack (use parent skill instead).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a sub-skill of microsoft-365-agents-toolkit.",
+        "Can you do a Slack To Teams for me?",
+        "Use the slack-to-teams skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "teams-app-developer",
+      "name": "Teams App Developer",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/teams-app-developer",
+      "description": "Builds, tests, and deploys Microsoft 365 apps and agents for Teams and Copilot. Includes sub-skills for project creation, local testing, cloud deployment, troubleshooting, and Slack-to-Teams migration. USE FOR: Teams agent, bot, tab, message extension, Declarative Agents, Custom Engine Agents, local testing, Agents Playground, Azure resource provision, remote deployment, Slack to Teams migration, cross-platform bot development, Block Kit to Adaptive Cards conversion. DO NOT USE FOR: general web development, non-bot/non-Teams projects.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a builds, tests, and deploys Microsoft 365 apps and agents for Teams and Copilot.",
+        "Act as my Teams App Developer and take a look at this.",
+        "Use the teams-app-developer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "wiki-architect",
+      "name": "Wiki Architect",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/wiki-architect",
+      "description": "Analyzes code repositories and generates hierarchical documentation structures with onboarding guides. Use when the user wants to create a wiki, generate documentation, map a codebase structure, or understand a project's architecture at a high level.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to create a wiki, generate documentation, map a codebase structure, or understand a project's architecture at a high level.",
+        "Act as my Wiki Architect and take a look at this.",
+        "Use the wiki-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "wiki-researcher",
+      "name": "Wiki Researcher",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/wiki-researcher",
+      "description": "Conducts multi-turn iterative deep research on specific topics within a codebase with zero tolerance for shallow analysis. Use when the user wants an in-depth investigation, needs to understand how something works across multiple files, or asks for comprehensive analysis of a specific system or pattern.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an in-depth investigation, needs to understand how something works across multiple files.",
+        "Act as my Wiki Researcher and take a look at this.",
+        "Use the wiki-researcher skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "wiki-vitepress",
+      "name": "Wiki Vitepress",
+      "category": "microsoft-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/microsoft-skills/wiki-vitepress",
+      "description": "Packages generated wiki Markdown into a VitePress static site with dark theme, dark-mode Mermaid diagrams with click-to-zoom, and production build output. Use when the user wants to create a browsable website from generated wiki pages.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to create a browsable website from generated wiki pages.",
+        "Can you do a Wiki Vitepress for me?",
+        "Use the wiki-vitepress skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}
