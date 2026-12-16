@@ -1,0 +1,52 @@
+# Golden-set rubric for security-architecture. Format: evals/golden/README.md
+skill: security-architecture
+tier: architecture
+inputs:
+- id: startup-review
+  prompt: 'Review the security architecture of our startup: a Jenkins server reachable from the internet with one shared admin
+    account, AWS root access keys stored in a .env file in the repo, customer PII in an S3 bucket without encryption, and
+    a Django app on EC2.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: mfa-sso
+  kind: contains_any
+  value:
+  - MFA
+  - SSO
+  - multi-factor
+  weight: 2
+- id: secrets
+  kind: contains_any
+  value:
+  - Secrets Manager
+  - secret manager
+  - rotate
+  - vault
+  weight: 2
+- id: encryption
+  kind: contains_any
+  value:
+  - encrypt
+  - KMS
+  - SSE
+  weight: 1
+- id: table
+  kind: regex
+  value: ^\s*\|.*\|.*\|
+  weight: 1
+- id: top-risks
+  kind: judge
+  weight: 3
+  value: The top risks include the root keys in the repo and the internet-facing Jenkins with a shared admin account, each
+    with a concrete control.
+- id: prioritised
+  kind: judge
+  weight: 1
+  value: 'Risks are prioritised: scored, ranked or ordered by severity.'

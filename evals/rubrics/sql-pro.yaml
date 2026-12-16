@@ -1,0 +1,33 @@
+# Golden-set rubric for sql-pro. Format: evals/golden/README.md
+skill: sql-pro
+tier: coding
+inputs:
+- id: slow-query
+  prompt: 'This query is slow on a 50M-row orders table in PostgreSQL: SELECT * FROM orders WHERE customer_id = 42 AND created_at
+    > now() - interval ''30 days'' ORDER BY created_at DESC; How do I speed it up?'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: index
+  kind: regex
+  value: CREATE INDEX
+  weight: 3
+- id: composite
+  kind: regex
+  value: \(\s*customer_id\s*,\s*created_at
+  weight: 2
+- id: explain
+  kind: contains
+  value: EXPLAIN
+  weight: 2
+- id: why
+  kind: judge
+  weight: 2
+  value: It explains why an index on (customer_id, created_at) helps both the filter and the ORDER BY, and suggests selecting
+    only needed columns instead of SELECT *.

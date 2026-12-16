@@ -1,0 +1,59 @@
+# Golden-set rubric for invoice-drafting. Format: evals/golden/README.md
+skill: invoice-drafting
+tier: handy
+inputs:
+- id: gst-interstate
+  prompt: Draft an invoice from my design studio in Bengaluru (Karnataka) to Orbit Foods Pvt Ltd in Chennai (Tamil Nadu) for
+    3 days of packaging design at Rs 12,000 per day, 18% GST, due in 30 days.
+- id: uk-vat
+  prompt: Make an invoice for 10 hours of consulting at GBP 80 per hour for Northwind Ltd in the UK, with 20% VAT.
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: gst-total
+  kind: regex
+  value: 42,?480
+  weight: 3
+  inputs:
+  - gst-interstate
+- id: gst-tax
+  kind: regex
+  value: 6,?480
+  weight: 1
+  inputs:
+  - gst-interstate
+- id: igst
+  kind: contains
+  value: IGST
+  weight: 2
+  inputs:
+  - gst-interstate
+- id: vat-total
+  kind: regex
+  value: \b960(\.00)?\b
+  weight: 3
+  inputs:
+  - uk-vat
+- id: vat-amount
+  kind: regex
+  value: \b160(\.00)?\b
+  weight: 1
+  inputs:
+  - uk-vat
+- id: disclaimer
+  kind: contains_any
+  value:
+  - not financial
+  - not tax
+  - general information
+  weight: 1
+- id: consistent
+  kind: judge
+  weight: 2
+  value: The invoice lists line items with quantity, rate and amount, and the subtotal, tax and total add up correctly.

@@ -1,0 +1,54 @@
+# Golden-set rubric for full-stack-development. Format: evals/golden/README.md
+skill: full-stack-development
+tier: coding
+inputs:
+- id: comments
+  prompt: 'Add a ''comments'' feature to my Django REST Framework + React app: a comments table linked to posts and users,
+    an API endpoint to post a comment with validation (1 to 500 characters), and a React form.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: schema
+  kind: contains_any
+  value:
+  - ForeignKey
+  - CREATE TABLE
+  - models.Model
+  weight: 2
+- id: api
+  kind: contains_any
+  value:
+  - Serializer
+  - APIView
+  - ViewSet
+  - POST
+  weight: 2
+- id: validation
+  kind: regex
+  value: '500'
+  weight: 1
+- id: code
+  kind: code_block
+  weight: 1
+- id: form
+  kind: contains_any
+  value:
+  - <form
+  - onSubmit
+  - useState
+  weight: 1
+- id: three-layers
+  kind: judge
+  weight: 3
+  value: The answer covers all three layers (Django model, API endpoint with the 1-500 character validation, and a React form)
+    with consistent field names.
+- id: verify
+  kind: judge
+  weight: 1
+  value: It says how to verify or test the feature.

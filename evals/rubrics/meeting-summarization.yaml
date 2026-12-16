@@ -1,0 +1,71 @@
+# Golden-set rubric for meeting-summarization. Format: evals/golden/README.md
+skill: meeting-summarization
+tier: handy
+inputs:
+- id: standup
+  prompt: 'Summarize these notes: ''Planning call 3 Feb. Arjun: we migrate billing to Stripe, everyone agreed. Leena owns
+    the migration, due 28 Feb. Logo refresh: undecided, Sam to bring two concepts. Risk: legacy invoices may not import cleanly.
+    Question: do we keep the free tier?'''
+- id: no-owner
+  prompt: 'Summarize: ''We should update the onboarding emails at some point. Priya said the security review happens on 5
+    Jan.'''
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: decision
+  kind: contains
+  value: Stripe
+  weight: 2
+  inputs:
+  - standup
+- id: owner
+  kind: contains
+  value:
+  - Leena
+  - Sam
+  weight: 1
+  inputs:
+  - standup
+- id: due-date
+  kind: regex
+  value: 28\s*Feb
+  weight: 2
+  inputs:
+  - standup
+- id: open-question
+  kind: contains
+  value: free tier
+  weight: 1
+  inputs:
+  - standup
+- id: risk
+  kind: contains
+  value: legacy
+  weight: 1
+  inputs:
+  - standup
+- id: grounded
+  kind: judge
+  weight: 3
+  inputs:
+  - standup
+  value: Action items name an owner, and nothing is listed as decided except the Stripe migration (the logo refresh stays
+    undecided).
+- id: unassigned
+  kind: regex
+  value: unassigned|no owner|not assigned|owner:?\s*(tbd|\?|none)|tbd
+  weight: 2
+  inputs:
+  - no-owner
+- id: date-kept
+  kind: regex
+  value: 5\s*Jan
+  weight: 1
+  inputs:
+  - no-owner

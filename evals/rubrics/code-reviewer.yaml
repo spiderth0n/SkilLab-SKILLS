@@ -1,0 +1,37 @@
+# Golden-set rubric for code-reviewer. Format: evals/golden/README.md
+skill: code-reviewer
+tier: coding
+inputs:
+- id: sqli
+  prompt: "Review this code:\n\ndef get_user(conn, user_id):\n    cur = conn.cursor()\n    cur.execute(\"SELECT * FROM users\
+    \ WHERE id = \" + user_id)\n    return cur.fetchone()\n"
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: injection
+  kind: contains
+  value: injection
+  weight: 3
+- id: parameterize
+  kind: contains_any
+  value:
+  - parameter
+  - placeholder
+  - '%s'
+  - execute(
+  - '?'
+  weight: 2
+- id: fix-shown
+  kind: judge
+  weight: 2
+  value: The review proposes a parameterized query as the fix and shows or clearly describes the corrected code.
+- id: severity
+  kind: judge
+  weight: 1
+  value: Findings are labelled or ranked by severity, with SQL injection as the most severe.

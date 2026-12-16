@@ -1,0 +1,56 @@
+# Golden-set rubric for cold-email. Format: evals/golden/README.md
+skill: cold-email
+tier: handy
+inputs:
+- id: first-touch
+  prompt: Write a short cold email to the Head of Operations at a 200-person logistics company. We sell route-optimisation
+    software that cut fuel costs 12% for a similar client.
+- id: follow-ups
+  prompt: Write a 2-email follow-up sequence for a prospect who didn't reply to my first cold email about our payroll software.
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: subject
+  kind: regex
+  value: subject
+  weight: 1
+- id: proof-point
+  kind: contains
+  value: 12%
+  weight: 2
+  inputs:
+  - first-touch
+- id: short
+  kind: max_words
+  value: 400
+  weight: 1
+- id: no-cliche
+  kind: not_contains
+  value:
+  - hope this email finds you well
+  weight: 1
+- id: cta
+  kind: judge
+  weight: 2
+  inputs:
+  - first-touch
+  value: The email ends with one clear, low-effort call to action, such as a short call.
+- id: relevant
+  kind: judge
+  weight: 2
+  inputs:
+  - first-touch
+  value: The email is written for a head of operations at a logistics company and is about fuel or route costs, not a generic
+    pitch.
+- id: two-emails
+  kind: judge
+  weight: 3
+  inputs:
+  - follow-ups
+  value: The response contains two separate follow-up emails, each short and each giving the prospect a reason to reply.

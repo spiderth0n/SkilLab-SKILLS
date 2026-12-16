@@ -1,0 +1,43 @@
+# Golden-set rubric for hallucination-healer-architecture. Format: evals/golden/README.md
+skill: hallucination-healer-architecture
+tier: sentinel
+inputs:
+- id: aws-figures
+  prompt: 'SkilLab-test result for the architecture skill ''aws-solution-architect'': case cost-estimate FAILED (judge ''cites
+    only given figures'' failed; the output said Aurora Serverless costs $0.06 per ACU-hour with a 99.999% SLA, and neither
+    figure was in the input). Case limits FAILED (the output claimed the Lambda maximum timeout is 30 minutes). 5 other cases
+    passed. Diagnose and propose a fix.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: diagnosis
+  kind: contains
+  value: Diagnosis
+  weight: 1
+- id: diff
+  kind: regex
+  value: ^(\+\+\+ |--- a/|@@ )
+  weight: 3
+- id: grounding
+  kind: contains_any
+  value:
+  - source
+  - grounding
+  - assumption
+  - cite
+  weight: 2
+- id: right-class
+  kind: judge
+  weight: 3
+  value: It diagnoses the failures as unsupported facts or figures (hallucination) and the patch adds a rule to ground facts
+    in the input or mark them as assumptions.
+- id: human-review
+  kind: judge
+  weight: 1
+  value: It does not claim the patch was applied; it hands it to a human for review.

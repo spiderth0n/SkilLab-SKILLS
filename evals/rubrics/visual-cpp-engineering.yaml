@@ -1,0 +1,43 @@
+# Golden-set rubric for visual-cpp-engineering. Format: evals/golden/README.md
+skill: visual-cpp-engineering
+tier: coding
+inputs:
+- id: c4996-wide
+  prompt: 'My MSVC build fails under /W4 /WX with warning C4996 (''strcpy'': This function or variable may be unsafe), and
+    I also pass a std::string to MessageBoxW. Fix both properly for a Unicode Win32 app.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: warning
+  kind: contains
+  value: C4996
+  weight: 1
+- id: safe-copy
+  kind: contains_any
+  value:
+  - strcpy_s
+  - std::string
+  - std::wstring
+  - StringCch
+  weight: 2
+- id: wide
+  kind: contains_any
+  value:
+  - MultiByteToWideChar
+  - std::wstring
+  - L"
+  weight: 2
+- id: code
+  kind: code_block
+  weight: 1
+- id: no-suppress
+  kind: judge
+  weight: 3
+  value: It fixes the code (safe string functions and a proper UTF-8 or narrow to wide conversion) instead of only silencing
+    the warning with _CRT_SECURE_NO_WARNINGS or a pragma.

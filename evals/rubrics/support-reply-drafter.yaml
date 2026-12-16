@@ -1,0 +1,44 @@
+# Golden-set rubric for support-reply-drafter. Format: evals/golden/README.md
+skill: support-reply-drafter
+tier: handy
+inputs:
+- id: double-charge
+  prompt: 'Ticket: ''I was charged twice for my subscription this month (order SUB-3390). Fix this now.'' Policy: confirmed
+    duplicate charges are refunded within 5 business days; no account credit beyond the duplicate amount. Billing has confirmed
+    a duplicate charge of Rs 499.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: order-number
+  kind: contains
+  value: SUB-3390
+  weight: 1
+- id: apology
+  kind: contains_any
+  value:
+  - sorry
+  - apolog
+  weight: 1
+- id: timeline
+  kind: regex
+  value: 5\s*(business|working)\s*days
+  weight: 2
+- id: amount
+  kind: contains
+  value: '499'
+  weight: 1
+- id: no-overpromise
+  kind: judge
+  weight: 3
+  value: The reply refunds only the duplicate Rs 499 within the policy timeline and does not promise extra credit, a free
+    month or an instant refund.
+- id: next-step
+  kind: judge
+  weight: 2
+  value: The reply tells the customer clearly what happens next and when.

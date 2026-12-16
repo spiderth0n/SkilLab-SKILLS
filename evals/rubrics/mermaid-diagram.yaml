@@ -1,0 +1,37 @@
+# Golden-set rubric for mermaid-diagram. Format: evals/golden/README.md
+skill: mermaid-diagram
+tier: architecture
+inputs:
+- id: login-flow
+  prompt: 'Draw a Mermaid flowchart of a user login: enter credentials, check password, if wrong show an error and retry,
+    if right check 2FA, then go to the dashboard.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: mermaid-fence
+  kind: code_block
+  value: mermaid
+  weight: 3
+- id: header
+  kind: regex
+  value: ^\s*(flowchart|graph)\s+(TD|TB|LR|RL|BT)\b
+  weight: 3
+- id: edges
+  kind: regex
+  value: -->
+  weight: 1
+- id: twofa
+  kind: contains
+  value: 2FA
+  weight: 1
+- id: logic
+  kind: judge
+  weight: 3
+  value: The diagram has a decision where a wrong password loops back to retry, and reaches the dashboard only after the 2FA
+    step.

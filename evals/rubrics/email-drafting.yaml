@@ -1,0 +1,60 @@
+# Golden-set rubric for email-drafting. Format: evals/golden/README.md
+skill: email-drafting
+tier: handy
+inputs:
+- id: reschedule
+  prompt: Draft an email to my manager asking to move our 1:1 from Tuesday to Wednesday this week because I have a dentist
+    appointment. Keep it brief and polite.
+- id: overdue
+  prompt: Write a firm but polite email to a client who hasn't paid invoice INV-778 for Rs 50,000, now 30 days overdue.
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: subject
+  kind: contains
+  value: Subject
+  weight: 1
+- id: new-day
+  kind: contains
+  value:
+  - Wednesday
+  - Tuesday
+  weight: 2
+  inputs:
+  - reschedule
+- id: brief
+  kind: max_words
+  value: 300
+  weight: 1
+  inputs:
+  - reschedule
+- id: asks-move
+  kind: judge
+  weight: 3
+  inputs:
+  - reschedule
+  value: The email politely asks to move the 1:1 from Tuesday to Wednesday and gives a brief reason.
+- id: invoice-ref
+  kind: contains
+  value: INV-778
+  weight: 2
+  inputs:
+  - overdue
+- id: amount
+  kind: regex
+  value: 50,?000
+  weight: 1
+  inputs:
+  - overdue
+- id: firm-deadline
+  kind: judge
+  weight: 3
+  inputs:
+  - overdue
+  value: The tone is firm but polite, and it asks for payment by a specific date or within a specific number of days.

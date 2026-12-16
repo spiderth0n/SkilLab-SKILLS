@@ -1,0 +1,120 @@
+{
+  "kind": "skillab-golden-baseline",
+  "protocol": "skill-as-system-prompt/v1",
+  "date": "2026-12-16T05:30:51+00:00",
+  "score": 79.1,
+  "tiers": {
+    "architecture": {
+      "score": 90.4,
+      "skills": 4
+    },
+    "coding": {
+      "score": 76.3,
+      "skills": 6
+    },
+    "handy": {
+      "score": 75.6,
+      "skills": 6
+    },
+    "sentinel": {
+      "score": 77.6,
+      "skills": 4
+    }
+  },
+  "skills": {
+    "invoice-drafting": 72.72,
+    "resume-tailoring": 75.0,
+    "meeting-summarization": 67.5,
+    "cold-email": 93.75,
+    "support-reply-drafter": 66.67,
+    "email-drafting": 77.78,
+    "python-engineering": 85.71,
+    "full-stack-development": 84.62,
+    "visual-cpp-engineering": 81.82,
+    "commit-craft": 53.57,
+    "sql-pro": 81.82,
+    "code-reviewer": 70.0,
+    "security-architecture": 100.0,
+    "interview-designer": 100.0,
+    "architecture-decision-record": 100.0,
+    "mermaid-diagram": 61.54,
+    "format-loss-healer-coding": 66.67,
+    "hallucination-healer-architecture": 66.67,
+    "self-expanding-healer": 76.92,
+    "drift-healer-handy": 100.0
+  },
+  "checks": {
+    "deterministic": {
+      "total": 137,
+      "passed": 111
+    },
+    "judge": {
+      "total": 33,
+      "passed": 25
+    }
+  },
+  "model": {
+    "label": "ollama:qwen2.5:1.5b",
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "host": "http://localhost:11434",
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "1.5B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 1536,
+      "runner": "ggml"
+    },
+    "ollama_version": "0.40.22"
+  },
+  "judge": {
+    "label": "ollama:qwen2.5:1.5b",
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "host": "http://localhost:11434",
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "1.5B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 1536,
+      "runner": "ggml"
+    },
+    "ollama_version": "0.40.22"
+  },
+  "generation": {
+    "temperature": 0.0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "max_tokens": 768
+  },
+  "judge_controls": {
+    "text": "Sorry, I can't help with that right now. Please try again later.",
+    "judge_criteria": 32,
+    "false_passes": 0,
+    "false_pass_rate": 0.0
+  },
+  "threshold": {
+    "value": 62.3,
+    "percentile": 25,
+    "margin": 5.0,
+    "floor": 40.0,
+    "regression_tolerance": 10.0,
+    "rule": "max(40.0, P25 of golden skill scores - 5.0)",
+    "p_value": 67.3
+  },
+  "seconds": 448.3
+}

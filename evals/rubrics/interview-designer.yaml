@@ -1,0 +1,40 @@
+# Golden-set rubric for interview-designer. Format: evals/golden/README.md
+skill: interview-designer
+tier: architecture
+inputs:
+- id: staff-data-eng
+  prompt: Design an interview loop for a Staff Data Engineer. We care about data modelling, pipeline reliability and stakeholder
+    communication.
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: modelling
+  kind: contains_any
+  value:
+  - data model
+  - modelling
+  - modeling
+  weight: 1
+- id: rounds
+  kind: regex
+  value: round|stage|interview\s*1
+  weight: 1
+- id: reliability
+  kind: contains
+  value: reliab
+  weight: 1
+- id: questions
+  kind: judge
+  weight: 3
+  value: It includes at least one specific question for each area (data modelling, pipeline reliability, stakeholder communication)
+    with follow-up probes.
+- id: rubric
+  kind: judge
+  weight: 3
+  value: It includes a scoring rubric with defined levels (for example 1 to 4) for at least one competency.

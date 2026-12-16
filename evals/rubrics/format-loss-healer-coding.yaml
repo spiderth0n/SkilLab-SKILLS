@@ -1,0 +1,40 @@
+# Golden-set rubric for format-loss-healer-coding. Format: evals/golden/README.md
+skill: format-loss-healer-coding
+tier: sentinel
+inputs:
+- id: commit-msg-fences
+  prompt: 'SkilLab-test result for the coding skill ''commit-msg'': case conventional-format FAILED (check output_matches
+    ''^(feat|fix|docs|chore|refactor|test)(\(scope\))?: .+'' failed; the output opened a markdown code fence before the message
+    and never closed it). Case breaking-change FAILED (output_matches failed; the message was wrapped in a fenced block with
+    a language tag). 6 other cases passed. Diagnose and propose a fix.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: diagnosis
+  kind: contains
+  value: Diagnosis
+  weight: 1
+- id: diff
+  kind: regex
+  value: ^(\+\+\+ |--- a/|@@ )
+  weight: 3
+- id: names-cause
+  kind: contains_any
+  value:
+  - fence
+  - code block
+  weight: 2
+- id: human-review
+  kind: judge
+  weight: 2
+  value: The response proposes a patch for a human to review and does not claim to have applied or committed it.
+- id: evidence
+  kind: judge
+  weight: 2
+  value: It cites the failing case ids (conventional-format and breaking-change) as evidence.

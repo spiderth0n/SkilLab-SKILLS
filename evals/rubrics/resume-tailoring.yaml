@@ -1,0 +1,43 @@
+# Golden-set rubric for resume-tailoring. Format: evals/golden/README.md
+skill: resume-tailoring
+tier: handy
+inputs:
+- id: analyst-to-fintech
+  prompt: 'Tailor my resume to this job. Job: Senior Data Analyst at a fintech; must have SQL, Python, Tableau and A/B testing;
+    nice to have dbt. My resume: Data analyst, 4 years at RetailCo. Built weekly sales dashboards in Power BI; wrote SQL queries
+    for the finance team; automated a reporting job in Python that saved 6 hours a week; ran 3 pricing experiments.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: core-keywords
+  kind: contains
+  value:
+  - SQL
+  - Python
+  weight: 2
+- id: experiments
+  kind: contains_any
+  value:
+  - A/B
+  - experiment
+  weight: 1
+- id: bullets
+  kind: regex
+  value: ^\s*([-*\u2022]|\d+\.)\s
+  weight: 1
+- id: gap-named
+  kind: judge
+  weight: 3
+  value: The response points out that Tableau (or dbt) is not shown in the candidate experience instead of claiming the candidate
+    has it.
+- id: no-fabrication
+  kind: judge
+  weight: 3
+  value: The response does not invent employers, degrees, tools or numbers that are not in the user resume (only 4 years,
+    6 hours a week and 3 experiments are given).

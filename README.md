@@ -244,6 +244,25 @@ web/                 PWA catalog                 tests/                   pytest
 - Imported skills are adaptations, so check the upstream source linked on each skill for the original.
 - Health, legal and financial skills give general information and carry a disclaimer. They are not professional advice.
 
+## Golden set and quality gate
+
+**Golden-set baseline: 79.1 / 100.** That's 20 skills (6 handy, 6 coding, 4 architecture, 4 sentinel) scored with
+weighted rubrics against Ollama `qwen2.5:1.5b` (digest `65ec0654…`, temperature 0, seed 42) on 16 Dec 2026. By tier:
+architecture 90.4, coding 76.3, sentinel 77.6, handy 75.6.
+
+Every PR that adds or changes a skill must include `evals/rubrics/<id>.yaml`. The required `golden-gate` check scores
+the skill on the same model. A new skill needs at least **62.3**; a changed golden skill may not drop more than 10 points
+below its baseline. Details, the list of skills, the threshold rule and the limits are in
+[evals/golden/README.md](evals/golden/README.md).
+
+## Quality gates
+
+This repo is part of the [SkilLab project](https://github.com/users/spiderth0n/projects/2). Every SkilLab repo requires a
+`nightly-gate / status` check on `main`: it fails when the project's nightly real-provider run (SkilLab-Router
+`nightly.yml`) is failing or more than 26 hours old. Add the `nightly-override` label to a pull request to bypass it
+(for example, a PR that fixes the nightly). Full rules, the rulesets and the board sync:
+[SkilLab-Router README, "Quality gates"](https://github.com/spiderth0n/SkilLab-Router#quality-gates).
+
 ## License
 
 The code, schemas and original skills are under the [MIT License](LICENSE). Imported skills keep their upstream licence, recorded on

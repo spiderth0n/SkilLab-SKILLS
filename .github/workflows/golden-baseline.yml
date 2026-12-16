@@ -1,0 +1,40 @@
+name: golden-baseline
+
+# Recompute the golden-set baseline on the same runner type the gate uses (manual). Download the artifact, review it,
+# and commit evals/golden/baseline.json + baseline-results.json in a PR to change the baseline.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  OLLAMA_VERSION: "0.40.22"
+  GOLDEN_MODEL: "qwen2.5:1.5b"
+
+jobs:
+  baseline:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install "skillab-test @ git+https://github.com/spiderth0n/SkilLab-test@main"
+      - uses: actions/cache@v4
+        with:
+          path: ~/.ollama-ci
+          key: ollama-${{ env.OLLAMA_VERSION }}-${{ env.GOLDEN_MODEL }}
+      - run: bash tools/ci/setup_ollama.sh "$GOLDEN_MODEL"
+      - name: Run the golden set
+        run: |
+          skillab-test golden run --model "ollama:$GOLDEN_MODEL" --out baseline-results.json | tee -a "$GITHUB_STEP_SUMMARY"
+          skillab-test golden baseline baseline-results.json --out baseline.json | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: golden-baseline
+          path: |
+            baseline.json
+            baseline-results.json

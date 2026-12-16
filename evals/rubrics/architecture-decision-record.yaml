@@ -1,0 +1,43 @@
+# Golden-set rubric for architecture-decision-record. Format: evals/golden/README.md
+skill: architecture-decision-record
+tier: architecture
+inputs:
+- id: event-bus
+  prompt: 'Write an ADR: we''re choosing between Apache Kafka and RabbitMQ for order events. We need to replay the last 7
+    days of events and keep per-customer ordering.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: status
+  kind: contains
+  value: Status
+  weight: 1
+- id: context
+  kind: contains
+  value: Context
+  weight: 1
+- id: decision
+  kind: contains
+  value: Decision
+  weight: 1
+- id: consequences
+  kind: contains
+  value: Consequences
+  weight: 2
+- id: choice
+  kind: contains_any
+  value:
+  - Kafka
+  - RabbitMQ
+  weight: 1
+- id: justified
+  kind: judge
+  weight: 3
+  value: The decision picks one option, justifies it with the stated needs (7-day replay and per-customer ordering), and lists
+    at least one downside.

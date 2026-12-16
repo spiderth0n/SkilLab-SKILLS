@@ -1,0 +1,45 @@
+# Golden-set rubric for python-engineering. Format: evals/golden/README.md
+skill: python-engineering
+tier: coding
+inputs:
+- id: parse-duration
+  prompt: 'Write a Python function parse_duration(s: str) -> int that turns strings like ''1h30m'', ''45s'' and ''2h'' into
+    seconds and raises ValueError on bad input such as '''' or ''5x''. Include pytest tests.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: code-block
+  kind: code_block
+  value: python
+  weight: 2
+- id: signature
+  kind: regex
+  value: def parse_duration\(
+  weight: 2
+- id: typed
+  kind: regex
+  value: ->\s*int
+  weight: 1
+- id: tests
+  kind: regex
+  value: def test_
+  weight: 2
+- id: error
+  kind: contains
+  value: ValueError
+  weight: 1
+- id: value
+  kind: regex
+  value: '5400'
+  weight: 1
+- id: correct
+  kind: judge
+  weight: 3
+  value: The function handles hours, minutes and seconds units (so '1h30m' gives 5400) and the tests include at least one
+    invalid input that must raise ValueError.

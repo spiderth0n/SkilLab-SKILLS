@@ -1,0 +1,36 @@
+# SkilLab golden set: 20 skills across the four tiers, scored with weighted rubrics against one cheap real model.
+# Consumed by SkilLab-test:  skillab-test golden run|score|baseline|gate|validate  (see evals/golden/README.md)
+version: 1
+protocol: skill-as-system-prompt/v1
+rubrics: ../rubrics          # one <skill-id>.yaml per skill (golden and gated skills share this folder)
+skills_root: ../..           # where skills/<tier>/<category>/<id>/SKILL.md live
+baseline: baseline.json
+model: ollama:qwen2.5:1.5b   # pinned by digest in baseline.json
+generation: {temperature: 0.0, seed: 42, num_ctx: 8192, max_tokens: 768}
+threshold: {percentile: 25, margin: 5.0, floor: 40.0, regression_tolerance: 10.0}
+skills:
+  # handy (6)
+  - {id: invoice-drafting, tier: handy, flagship: true, why: "Flagship. Arithmetic and tax rules (IGST vs VAT) give exact, checkable totals."}
+  - {id: resume-tailoring, tier: handy, flagship: true, why: "Flagship. Tests grounding: must map real experience and name gaps without inventing facts."}
+  - {id: meeting-summarization, tier: handy, flagship: true, why: "Flagship. Extraction of decisions, owners and dates is checkable; the second input tests 'unassigned' honesty."}
+  - {id: cold-email, tier: handy, why: "The router's demo request and the largest imported handy skill (16 KB); tests length limits and a proof point."}
+  - {id: support-reply-drafter, tier: handy, why: "Policy-bound reply: checks it does not over-promise beyond the stated refund policy."}
+  - {id: email-drafting, tier: handy, why: "Generic, high-traffic writing skill with the template output shape; two tones (polite, firm)."}
+  # coding (6)
+  - {id: python-engineering, tier: coding, flagship: true, why: "Flagship. Code plus tests with a fixed signature; mostly deterministic checks."}
+  - {id: full-stack-development, tier: coding, flagship: true, why: "Flagship. Multi-layer answer (schema, API, UI) tests completeness."}
+  - {id: visual-cpp-engineering, tier: coding, flagship: true, why: "Flagship. Niche platform knowledge (Win32 handles, RAII, MSVC flags)."}
+  - {id: commit-craft, tier: coding, why: "Strict format (Conventional Commits regex) and a safety behaviour (refuse to commit a staged .env)."}
+  - {id: sql-pro, tier: coding, why: "Concrete performance fix with an expected answer (composite index on customer_id, created_at, EXPLAIN)."}
+  - {id: code-reviewer, tier: coding, why: "Must find a planted SQL injection; a classic, unambiguous review target."}
+  # architecture (4)
+  - {id: security-architecture, tier: architecture, flagship: true, why: "Flagship. Planted risks (password-only admin, shared DB user) must be found and prioritised."}
+  - {id: interview-designer, tier: architecture, flagship: true, why: "Flagship. Structured output: loop, questions with probes, anchored rubric."}
+  - {id: architecture-decision-record, tier: architecture, why: "Fixed document format (Status, Context, Decision, Consequences) with a defensible choice."}
+  - {id: mermaid-diagram, tier: architecture, why: "Machine-checkable output: a mermaid fence and a valid flowchart header, plus loop logic."}
+  # (infra-diagram-fetch, the third architecture flagship, is left out: it is about fetching diagrams from external tools, not a single-reply task.)
+  # sentinel (4)
+  - {id: format-loss-healer-coding, tier: sentinel, flagship: true, why: "Flagship healer. Must diagnose unclosed fences and emit a unified-diff patch for human review."}
+  - {id: hallucination-healer-architecture, tier: sentinel, flagship: true, why: "Flagship healer. Must classify unsupported figures as hallucination and add a grounding rule."}
+  - {id: self-expanding-healer, tier: sentinel, flagship: true, why: "Flagship meta-healer. Must cluster unclassified failures correctly and queue, not activate, the draft."}
+  - {id: drift-healer-handy, tier: sentinel, why: "Covers the drift family (the most common failure class) on the handy tier."}

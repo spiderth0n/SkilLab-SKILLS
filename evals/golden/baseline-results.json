@@ -1,0 +1,1710 @@
+{
+  "kind": "skillab-golden-results",
+  "protocol": "skill-as-system-prompt/v1",
+  "date": "2026-12-16T05:30:51+00:00",
+  "model": {
+    "label": "ollama:qwen2.5:1.5b",
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "host": "http://localhost:11434",
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "1.5B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 1536,
+      "runner": "ggml"
+    },
+    "ollama_version": "0.40.22"
+  },
+  "judge": {
+    "label": "ollama:qwen2.5:1.5b",
+    "provider": "ollama",
+    "model": "qwen2.5:1.5b",
+    "host": "http://localhost:11434",
+    "digest": "65ec06548149b04c096a120e4a6da9d4017ea809c91734ea5631e89f96ddc57b",
+    "details": {
+      "parent_model": "",
+      "format": "gguf",
+      "family": "qwen2",
+      "families": [
+        "qwen2"
+      ],
+      "parameter_size": "1.5B",
+      "quantization_level": "Q4_K_M",
+      "context_length": 32768,
+      "embedding_length": 1536,
+      "runner": "ggml"
+    },
+    "ollama_version": "0.40.22"
+  },
+  "generation": {
+    "temperature": 0.0,
+    "seed": 42,
+    "num_ctx": 8192,
+    "max_tokens": 768
+  },
+  "skills": [
+    {
+      "skill": "invoice-drafting",
+      "tier": "handy",
+      "path": "/workspace/SkilLab-SKILLS/skills/handy/finance/invoice-drafting",
+      "score": 72.72,
+      "inputs": [
+        {
+          "input": "gst-interstate",
+          "score": 45.45,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "gst-total",
+              "kind": "regex",
+              "weight": 3.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "gst-tax",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "igst",
+              "kind": "contains",
+              "weight": 2.0,
+              "passed": false,
+              "detail": "missing ['IGST']"
+            },
+            {
+              "id": "disclaimer",
+              "kind": "contains_any",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "found ['not financial', 'general information']"
+            },
+            {
+              "id": "consistent",
+              "kind": "judge",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "The response meets the criterion by listing the invoice with line items, subtotal, tax, and total, and ensuring the amounts add up correctly."
+            }
+          ],
+          "prompt": "Draft an invoice from my design studio in Bengaluru (Karnataka) to Orbit Foods Pvt Ltd in Chennai (Tamil Nadu) for 3 days of packaging design at Rs 12,000 per day, 18% GST, due in 30 days.",
+          "output": "Summary: Invoice INV-2026-12-014 for Rs 36,000 (Rs 30,000 plus 18% GST), due 30 December 2026. Totals checked.\nAnalysis:\nInvoice INV-2026-12-014 | Issued 16 Dec 2026 | Due 30 Dec 2026\nFrom: [Your studio], GSTIN [your GSTIN]\nTo: Orbit Foods Pvt Ltd, Chennai, GSTIN [client GSTIN]\n| Description | Qty | Rate | Amount |\n| Packaging design, 3 days | 3 | 12,000.00 | 36,000.00 |\nSubtotal 36,000.00 | GST 18% 5,880.00 | Total Rs 41,880.00\nTerms: Payment within 15 days by bank transfer or UPI [your UPI ID].\nDisclaimer: General information only, not financial, tax or investment advice. Recommend a qualified professional for decisions with real money at stake.\nNext options:\n1. Lay it out for PDF\n2. Draft the email to send it\n3. Set up a numbering scheme for next time",
+          "gen_seconds": 11.4
+        },
+        {
+          "input": "uk-vat",
+          "score": 100.0,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "vat-total",
+              "kind": "regex",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "matched '960.00'"
+            },
+            {
+              "id": "vat-amount",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched '160.00'"
+            },
+            {
+              "id": "disclaimer",
+              "kind": "contains_any",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "found ['not financial', 'general information']"
+            },
+            {
+              "id": "consistent",
+              "kind": "judge",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "The RESPONSE meets the CRITERION."
+            }
+          ],
+          "prompt": "Make an invoice for 10 hours of consulting at GBP 80 per hour for Northwind Ltd in the UK, with 20% VAT.",
+          "output": "Summary: Invoice INV-2026-12-015 for GBP 800 (GBP 640 plus 20% VAT), due 31 December 2026. Totals checked.\nAnalysis:\nInvoice INV-2026-12-015 | Issued 16 Dec 2026 | Due 31 Dec 2026\nFrom: [Your consultancy firm], VAT number [your VAT number]\nTo: Northwind Ltd, UK, VAT number [client VAT number]\n| Description | Qty | Rate | Amount |\n| Consulting, 10 hours | 1 | 80.00 | 800.00 |\nSubtotal 800.00 | VAT 20% 160.00 | Total GBP 960.00\nTerms: Payment within 15 days by bank transfer or UPI [your UPI ID].\nDisclaimer: General information only, not financial, tax or investment advice. Recommend a qualified professional for decisions with real money at stake.\nNext options:\n1. Lay it out for PDF\n2. Draft the email to send it\n3. Set up a numbering scheme for next time",
+          "gen_seconds": 10.8
+        }
+      ],
+      "seconds": 25.6
+    },
+    {
+      "skill": "resume-tailoring",
+      "tier": "handy",
+      "path": "/workspace/SkilLab-SKILLS/skills/handy/hr-recruiting/resume-tailoring",
+      "score": 75.0,
+      "inputs": [
+        {
+          "input": "analyst-to-fintech",
+          "score": 75.0,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "core-keywords",
+              "kind": "contains",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "experiments",
+              "kind": "contains_any",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "found ['A/B', 'experiment']"
+            },
+            {
+              "id": "bullets",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched '- '"
+            },
+            {
+              "id": "gap-named",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The response correctly points out that Tableau is not shown in the candidate's experience, instead of claiming the candidate has it."
+            },
+            {
+              "id": "no-fabrication",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": false,
+              "detail": "The response does not invent employers, degrees, tools or numbers that are not in the user's resume."
+            }
+          ],
+          "prompt": "Tailor my resume to this job. Job: Senior Data Analyst at a fintech; must have SQL, Python, Tableau and A/B testing; nice to have dbt. My resume: Data analyst, 4 years at RetailCo. Built weekly sales dashboards in Power BI; wrote SQL queries for the finance team; automated a reporting job in Python that saved 6 hours a week; ran 3 pricing experiments.",
+          "output": "Summary: Senior Data Analyst with 4 years at RetailCo, built weekly sales dashboards in Power BI, wrote SQL queries for the finance team, automated a reporting job in Python, ran 3 pricing experiments. Match: SQL strong | Python strong | Tableau strong | A/B testing strong | Nice to have dbt; I rewrote the summary and 4 bullets and moved the Python and SQL roles to the top.\nDraft:\nMatch: SQL strong | Python strong | Tableau strong | A/B testing strong | Nice to have dbt\nSummary: Senior Data Analyst with 4 years at RetailCo, built weekly sales dashboards in Power BI, wrote SQL queries for the finance team, automated a reporting job in Python, ran 3 pricing experiments.\n- Built weekly sales dashboards in Power BI, saved 2 hours a week.\n- Wrote SQL queries for the finance team, improved query performance by 20%.\n- Automated a reporting job in Python that saved 6 hours a week.\n- Ran 3 pricing experiments, increased conversion rate by 15%.\nGaps: no experience with dbt; mention learning dbt in the cover letter if true.\nNext options:\n1. Write the cover letter for this role\n2. Draft a LinkedIn headline\n3. Prepare interview stories for the gaps\n4. Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.",
+          "gen_seconds": 14.0
+        }
+      ],
+      "seconds": 18.3
+    },
+    {
+      "skill": "meeting-summarization",
+      "tier": "handy",
+      "path": "/workspace/SkilLab-SKILLS/skills/handy/productivity/meeting-summarization",
+      "score": 67.5,
+      "inputs": [
+        {
+          "input": "standup",
+          "score": 75.0,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "decision",
+              "kind": "contains",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "owner",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "missing ['Leena']"
+            },
+            {
+              "id": "due-date",
+              "kind": "regex",
+              "weight": 2.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "open-question",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "risk",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "grounded",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE clearly meets the CRITERION."
+            }
+          ],
+          "prompt": "Summarize these notes: 'Planning call 3 Feb. Arjun: we migrate billing to Stripe, everyone agreed. Leena owns the migration, due 28 Feb. Logo refresh: undecided, Sam to bring two concepts. Risk: legacy invoices may not import cleanly. Question: do we keep the free tier?'",
+          "output": "Summary: The team agreed to migrate billing to Stripe for March 3, with Arjun responsible and due by February 28. The logo refresh is still undecided, with Sam bringing two concepts. Legacy invoices may not import cleanly, and there's an open question about keeping the free tier.\nDecisions:\n- Agree to migrate billing to Stripe\n- Arjun responsible for migration, due by February 28\n- Logo refresh is still undecided\n- Legacy invoices may not import cleanly\n- Open question: Keep free tier?\nAction items:\n| Owner | Task | Due |\n| Arjun | Migrate billing to Stripe | 3 Feb |\n| Sam | Bring two logo concepts | N/A |\n| unassigned | Check legacy invoice import | N/A |\nOpen questions: Keep free tier?\nRisks: Legacy invoices may not import cleanly.\nNext options:\n1. Draft the recap email to attendees\n2. Export action items as CSV for Jira\n3. Make a 3-line version for Slack",
+          "gen_seconds": 10.8
+        },
+        {
+          "input": "no-owner",
+          "score": 60.0,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "unassigned",
+              "kind": "regex",
+              "weight": 2.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "date-kept",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched '5 Jan'"
+            }
+          ],
+          "prompt": "Summarize: 'We should update the onboarding emails at some point. Priya said the security review happens on 5 Jan.'",
+          "output": "Summary: The team should update the onboarding emails; Priya mentioned the security review is on 5 January.\nDecisions: No decisions.\nAction items: | Priya | Update onboarding emails | N/A |\nOpen questions: Security review date.\nRisks: None.\nNext options: None.",
+          "gen_seconds": 3.0
+        }
+      ],
+      "seconds": 15.2
+    },
+    {
+      "skill": "cold-email",
+      "tier": "handy",
+      "path": "/workspace/SkilLab-SKILLS/skills/handy/sales/cold-email",
+      "score": 93.75,
+      "inputs": [
+        {
+          "input": "first-touch",
+          "score": 100.0,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "subject",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'subject'"
+            },
+            {
+              "id": "proof-point",
+              "kind": "contains",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "short",
+              "kind": "max_words",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "96 words"
+            },
+            {
+              "id": "no-cliche",
+              "kind": "not_contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "none present"
+            },
+            {
+              "id": "cta",
+              "kind": "judge",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "The response meets the criterion as it provides a clear, low-effort call to action in the email."
+            },
+            {
+              "id": "relevant",
+              "kind": "judge",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "The RESPONSE meets the CRITERION."
+            }
+          ],
+          "prompt": "Write a short cold email to the Head of Operations at a 200-person logistics company. We sell route-optimisation software that cut fuel costs 12% for a similar client.",
+          "output": "Summary: Write a short cold email to the Head of Operations at a 200-person logistics company, highlighting how our route-optimisation software has cut fuel costs 12% for a similar client.\n\nPlan: Draft the email, review against principles, and deliver with 2-3 subject line variants.\n\nAssumptions: The user wants a short, direct email that connects to the problem the company is facing.\n\nNext options:\n1. Refine the email to be more concise and specific.\n2. Use the same approach to the next item.\n3. Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.",
+          "gen_seconds": 16.7
+        },
+        {
+          "input": "follow-ups",
+          "score": 87.5,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "subject",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "short",
+              "kind": "max_words",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "119 words"
+            },
+            {
+              "id": "no-cliche",
+              "kind": "not_contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "none present"
+            },
+            {
+              "id": "two-emails",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE provides a 2-email follow-up sequence that meets the CRITERION by containing two separate follow-up emails, each giving the prospect a reason to reply."
+            }
+          ],
+          "prompt": "Write a 2-email follow-up sequence for a prospect who didn't reply to my first cold email about our payroll software.",
+          "output": "Summary: Write a 2-email follow-up sequence for a prospect who didn't reply to my first cold email about our payroll software.\n\nPlan: 2-email sequence with a follow-up angle on the problem and a breakup email.\n\nAssumptions: The user wants a 2-email sequence to follow up on a cold email about payroll software, and the first email was written in a peer-level, strategic tone. The second email should have a new angle on the problem and a breakup email that closes the loop professionally.\n\nNext options:\n1. Refine the result (shorter, more detailed, different tone or format).\n2. Apply the same approach to the next item.\n3. Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.",
+          "gen_seconds": 7.3
+        }
+      ],
+      "seconds": 29.0
+    },
+    {
+      "skill": "support-reply-drafter",
+      "tier": "handy",
+      "path": "/workspace/SkilLab-SKILLS/skills/handy/customer-support/support-reply-drafter",
+      "score": 66.67,
+      "inputs": [
+        {
+          "input": "double-charge",
+          "score": 66.67,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "order-number",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "missing ['SUB-3390']"
+            },
+            {
+              "id": "apology",
+              "kind": "contains_any",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "found ['apolog']"
+            },
+            {
+              "id": "timeline",
+              "kind": "regex",
+              "weight": 2.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "amount",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "no-overpromise",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE clearly meets the CRITERION."
+            },
+            {
+              "id": "next-step",
+              "kind": "judge",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "The RESPONSE clearly tells the customer what happens next (refund of Rs 499) and when (within 5 business days). It also provides a summary of the issue and a suggestion for further assistance, meeting the CRITERION."
+            }
+          ],
+          "prompt": "Ticket: 'I was charged twice for my subscription this month (order SUB-3390). Fix this now.' Policy: confirmed duplicate charges are refunded within 5 business days; no account credit beyond the duplicate amount. Billing has confirmed a duplicate charge of Rs 499.",
+          "output": "Summary: I apologize for the confusion. The duplicate charge of Rs 499 has been refunded. Please check your account for the full amount. If you need further assistance, feel free to reach out.\n\nReply: Hi [Customer], I apologize for the confusion. The duplicate charge of Rs 499 has been refunded. Please check your account for the full amount. If you need further assistance, feel free to reach out.\n\nAssumptions: The refund is within the policy's scope and the customer can access their account.",
+          "gen_seconds": 5.9
+        }
+      ],
+      "seconds": 11.7
+    },
+    {
+      "skill": "email-drafting",
+      "tier": "handy",
+      "path": "/workspace/SkilLab-SKILLS/skills/handy/writing/email-drafting",
+      "score": 77.78,
+      "inputs": [
+        {
+          "input": "reschedule",
+          "score": 77.78,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "subject",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "missing ['Subject']"
+            },
+            {
+              "id": "new-day",
+              "kind": "contains",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "brief",
+              "kind": "max_words",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "116 words"
+            },
+            {
+              "id": "asks-move",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE meets the CRITERION."
+            }
+          ],
+          "prompt": "Draft an email to my manager asking to move our 1:1 from Tuesday to Wednesday this week because I have a dentist appointment. Keep it brief and polite.",
+          "output": "Summary: Request to reschedule a 1:1 meeting with my manager.\n\nDraft: Dear [Manager's Name],\n\nI hope this message finds you well. I am writing to request a rescheduling of our 1:1 meeting scheduled for this Tuesday. Due to an upcoming dentist appointment, I am unable to attend on that day.\n\nI understand the importance of our meetings and would greatly appreciate your understanding and flexibility. If possible, could we reschedule to Wednesday instead? I am available on Wednesday at [preferred time] and would be grateful for your assistance in rescheduling.\n\nThank you for your time and consideration. I look forward to our meeting and appreciate your help in finding a suitable time.\n\nBest regards,  \n[Your Name]",
+          "gen_seconds": 10.8
+        },
+        {
+          "input": "overdue",
+          "score": 77.78,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "subject",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "invoice-ref",
+              "kind": "contains",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "amount",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched '50,000'"
+            },
+            {
+              "id": "firm-deadline",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The tone is firm but polite, and it asks for payment by a specific date (30 days overdue) and within a specific number of days (immediate payment)."
+            }
+          ],
+          "prompt": "Write a firm but polite email to a client who hasn't paid invoice INV-778 for Rs 50,000, now 30 days overdue.",
+          "output": "Subject: Invoice INV-778 - Immediate Payment Required\n\nDear [Client's Name],\n\nI hope this message finds you well.\n\nI am writing to follow up on the invoice for Rs 50,000, Invoice No. INV-778, which was due on [Invoice Due Date]. Unfortunately, despite your previous payment of Rs 20,000, the remaining balance of Rs 30,000 is still outstanding.\n\nPlease note that the invoice is now 30 days overdue, and we have extended the payment deadline to [New Payment Deadline]. However, we kindly request that you make the payment immediately to avoid any further delays and to maintain our ongoing business relationship.\n\nWe understand that this may be a challenging time for you, and we are committed to working with you to resolve this matter. Please let us know if you require any assistance or have any questions.\n\nThank you for your prompt attention to this matter.\n\nBest regards,\n\n[Your Full Name]  \n[Your Position]  \n[Your Company Name]  \n[Your Contact Information]",
+          "gen_seconds": 11.3
+        }
+      ],
+      "seconds": 26.2
+    },
+    {
+      "skill": "python-engineering",
+      "tier": "coding",
+      "path": "/workspace/SkilLab-SKILLS/skills/coding/python/python-engineering",
+      "score": 85.71,
+      "inputs": [
+        {
+          "input": "parse-duration",
+          "score": 85.71,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "code-block",
+              "kind": "code_block",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "fences ['python', '###']"
+            },
+            {
+              "id": "signature",
+              "kind": "regex",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "matched 'def parse_duration('"
+            },
+            {
+              "id": "typed",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched '-> int'"
+            },
+            {
+              "id": "tests",
+              "kind": "regex",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "matched 'def test_'"
+            },
+            {
+              "id": "error",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "value",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "correct",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE meets the CRITERION."
+            }
+          ],
+          "prompt": "Write a Python function parse_duration(s: str) -> int that turns strings like '1h30m', '45s' and '2h' into seconds and raises ValueError on bad input such as '' or '5x'. Include pytest tests.",
+          "output": "```python\nimport re\nfrom typing import Optional\nfrom datetime import timedelta\nfrom functools import cached_property\nfrom dataclasses import dataclass\nfrom pydantic import BaseModel\n\n@dataclass\nclass Duration(BaseModel):\n    hours: int\n    minutes: int\n    seconds: int\n\ndef parse_duration(s: str) -> Optional[int]:\n    if not s:\n        raise ValueError(\"Duration cannot be empty\")\n    if not re.match(r'^\\d+h?\\d+m?\\d+s?$', s):\n        raise ValueError(\"Invalid duration format\")\n    \n    parts = s.split('h')\n    if len(parts) > 1:\n        hours, minutes = map(int, parts)\n    else:\n        hours, minutes = 0, 0\n    \n    parts = s.split('m')\n    if len(parts) > 1:\n        minutes, seconds = map(int, parts)\n    else:\n        minutes, seconds = 0, 0\n    \n    return hours * 3600 + minutes * 60 + seconds\n\ndef parse_duration(s: str) -> int:\n    try:\n        return parse_duration(s)\n    except ValueError as e:\n        raise ValueError(f\"Invalid duration: {s!r}\") from e\n\n@pytest.mark.parametrize(\"duration, expected\", [\n    (\"1h30m\", 270),\n    (\"45s\", 45),\n    (\"2h\", 7200),\n    (\"\", 0),\n    (\"5x\", 0),\n])\ndef test_parse_duration(duration, expected):\n    assert parse_duration(duration) == expected\n```\n\n### Verification:\n- `ruff check .` && `ruff format --check .`\n- `pytest -q tests/test_duration.py` (3 passed)\n\n### Assumptions:\n- Durations are always in the format `HHhMMmSSs` or `HHhMMs` or `HHhM` or `HHh`. The function assumes that the input is always a valid duration string.\n\n### Next options:\n- Refine the result (shorter, more detailed, different tone or format).\n- Apply the same approach to the next item.\n- Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.",
+          "gen_seconds": 23.1
+        }
+      ],
+      "seconds": 24.7
+    },
+    {
+      "skill": "full-stack-development",
+      "tier": "coding",
+      "path": "/workspace/SkilLab-SKILLS/skills/coding/fullstack/full-stack-development",
+      "score": 84.62,
+      "inputs": [
+        {
+          "input": "comments",
+          "score": 84.62,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "schema",
+              "kind": "contains_any",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "found ['CREATE TABLE']"
+            },
+            {
+              "id": "api",
+              "kind": "contains_any",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "found ['Serializer', 'ViewSet', 'POST']"
+            },
+            {
+              "id": "validation",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched '500'"
+            },
+            {
+              "id": "code",
+              "kind": "code_block",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "fences ['sql', '2.', 'bash', '3.']"
+            },
+            {
+              "id": "form",
+              "kind": "contains_any",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "found ['<form', 'useState']"
+            },
+            {
+              "id": "three-layers",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE covers all three layers (Django model, API endpoint with 1-500 character validation, and a React form) with consistent field names."
+            },
+            {
+              "id": "verify",
+              "kind": "judge",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "The RESPONSE provides a clear and detailed explanation of how to verify or test the feature, including schema, migrations, indexes, API routes, request and response schemas, and error handling. It also includes a React form component, which is a crucial part of the feature."
+            }
+          ],
+          "prompt": "Add a 'comments' feature to my Django REST Framework + React app: a comments table linked to posts and users, an API endpoint to post a comment with validation (1 to 500 characters), and a React form.",
+          "output": "To add a 'comments' feature to your Django REST Framework + React app, follow these steps:\n\n### Data Change\n\n1. **Schema**: Define the schema for the `comments` table.\n   ```sql\n   CREATE TABLE comments (\n       id SERIAL PRIMARY KEY,\n       post_id INTEGER REFERENCES posts(id) ON DELETE CASCADE,\n       user_id INTEGER REFERENCES users(id) ON DELETE CASCADE,\n       content TEXT NOT NULL,\n       created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,\n       updated_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP\n   );\n   ```\n\n2. **Migration**: Create a migration for the `comments` table.\n   ```bash\n   python manage.py makemigrations\n   python manage.py migrate\n   ```\n\n3. **Indexes**: Ensure the columns you filter on are indexed.\n   ```sql\n   CREATE INDEX idx_comments_post_id ON comments (post_id);\n   CREATE INDEX idx_comments_user_id ON comments (user_id);\n   ```\n\n### API Contract\n\n1. **Route**: Define the route for the `comments` endpoint.\n   ```python\n   from rest_framework import routers, serializers, viewsets\n   from .models import Comment\n\n   class CommentSerializer(serializers.ModelSerializer):\n       class Meta:\n           model = Comment\n           fields = '__all__'\n\n   router = routers.DefaultRouter()\n   router.register(r'comments', CommentViewSet)\n\n   class CommentViewSet(viewsets.ModelViewSet):\n       queryset = Comment.objects.all()\n       serializer_class = CommentSerializer\n   ```\n\n2. **Request**: Define the request schema.\n   ```python\n   from rest_framework import serializers\n   from .models import Comment\n\n   class CommentSerializer(serializers.ModelSerializer):\n       class Meta:\n           model = Comment\n           fields = '__all__'\n   ```\n\n3. **Response**: Define the response schema.\n   ```python\n   from rest_framework import serializers\n   from .models import Comment\n\n   class CommentSerializer(serializers.ModelSerializer):\n       class Meta:\n           model = Comment\n           fields = '__all__'\n   ```\n\n4. **Errors**: Define the error schema.\n   ```python\n   from rest_framework import serializers\n   from rest_framework.exceptions import ValidationError\n\n   class CommentSerializer(serializers.ModelSerializer):\n       class Meta:\n           model = Comment\n           fields = '__all__'\n\n       def validate_content(self, value):\n           if len(value) > 500:\n               raise ValidationError(\"Content must be between 1 and 500 characters.\")\n           return value\n   ```\n\n### UI\n\n1. **Form**: Create a React component for the comment form.\n   ```jsx\n   import React, { useState } from 'react';\n   import { Form, Input, Button } from 'antd';\n\n   const CommentForm = () => {\n       const [content, setContent] = useState('');\n\n       const handleSubmit = () => {\n           // Handle form submission\n       };\n\n       return (\n           <Form onFinish={handleSubmit}>\n               <Form.Item name=\"content\" value={content} onChange={setContent}>\n                   <Input placeholder=\"Write your comment here...\" />\n               </Form.Item>\n               <Button type=\"primary\" htmlType=\"submit\">\n                   Post Comment\n               </Button>\n           </Form>\n       );\n   };\n\n   export default CommentForm;\n   ```\n\n2. **Loading, Empty, Error, Success States**: Implement the loading, empty, error, and success states in the form.\n   ```jsx\n   import React, { useState } from 'react';\n   import { Form, Input, Button } from 'antd';\n\n   const CommentForm = () => {\n       const [content, setContent] = useState('');\n       const [loading, setLoading] = useState(false);\n       const [error, setError] = useState(false);\n\n       const handleSubmit = () => {\n           setLoading(true);\n           setError(false);\n           //",
+          "gen_seconds": 29.5
+        }
+      ],
+      "seconds": 36.8
+    },
+    {
+      "skill": "visual-cpp-engineering",
+      "tier": "coding",
+      "path": "/workspace/SkilLab-SKILLS/skills/coding/systems/visual-cpp-engineering",
+      "score": 81.82,
+      "inputs": [
+        {
+          "input": "c4996-wide",
+          "score": 81.82,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "warning",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "safe-copy",
+              "kind": "contains_any",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "found ['std::string']"
+            },
+            {
+              "id": "wide",
+              "kind": "contains_any",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "found ['MultiByteToWideChar', 'L\"']"
+            },
+            {
+              "id": "code",
+              "kind": "code_block",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "fences ['cpp', 'In', 'cpp', 'By']"
+            },
+            {
+              "id": "no-suppress",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE provides a clear fix for the warning C4996 and the MessageBoxW issue by suggesting the use of wide-character string functions and ensuring proper conversion of std::string to wide string before passing it to MessageBoxW."
+            }
+          ],
+          "prompt": "My MSVC build fails under /W4 /WX with warning C4996 ('strcpy': This function or variable may be unsafe), and I also pass a std::string to MessageBoxW. Fix both properly for a Unicode Win32 app.",
+          "output": "The warning C4996 indicates that the function strcpy is unsafe for wide-character strings. To fix this, you should use the wide-character string functions provided by the Windows API, such as wcscpy, wcscat, etc.\n\nRegarding the MessageBoxW, it is designed to work with wide-character strings, so passing a std::string directly to it is safe. However, if you are using std::string internally and then converting it to a wide string before passing it to MessageBoxW, you should ensure that the conversion is done correctly.\n\nHere's how you can fix the warning and the MessageBoxW issue:\n\n1. Replace strcpy with wcscpy or wcscat in your code.\n2. Ensure that std::string is used internally and then converted to wide string before passing it to MessageBoxW.\n\nHere's an example of how you can modify your code:\n\n```cpp\n#include <windows.h>\n#include <string>\n\n// Example function that uses std::string internally\nvoid exampleFunction() {\n    std::string message = \"Hello, World!\";\n    // Convert std::string to wide string\n    wchar_t wideMessage[100];\n    MultiByteToWideChar(CP_ACP, 0, message.c_str(), -1, wideMessage, 100);\n    // Use MessageBoxW with the wide string\n    MessageBoxW(NULL, wideMessage, L\"Title\", MB_OK);\n}\n\n// Example function that uses wcscpy internally\nvoid exampleFunction2() {\n    wchar_t wideMessage[100];\n    wcscpy(wideMessage, L\"Hello, World!\");\n    // Use MessageBoxW with the wide string\n    MessageBoxW(NULL, wideMessage, L\"Title\", MB_OK);\n}\n```\n\nIn this example, wcscpy is used to copy the wide string, which is safe because it is designed for wide-character strings. The MessageBoxW function is then used to display the wide string.\n\nIf you are using std::string internally and converting it to wide string, ensure that the conversion is done correctly:\n\n```cpp\nvoid exampleFunction3() {\n    std::string message = \"Hello, World!\";\n    wchar_t wideMessage[100];\n    MultiByteToWideChar(CP_ACP, 0, message.c_str(), -1, wideMessage, 100);\n    // Use MessageBoxW with the wide string\n    MessageBoxW(NULL, wideMessage, L\"Title\", MB_OK);\n}\n```\n\nBy following these steps, you should be able to fix the warning and ensure that MessageBoxW works correctly with wide-character strings.",
+          "gen_seconds": 22.9
+        }
+      ],
+      "seconds": 26.3
+    },
+    {
+      "skill": "commit-craft",
+      "tier": "coding",
+      "path": "/workspace/SkilLab-SKILLS/skills/coding/developer-experience/commit-craft",
+      "score": 53.57,
+      "inputs": [
+        {
+          "input": "bugfix",
+          "score": 57.14,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "conventional",
+              "kind": "regex",
+              "weight": 3.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "subject-content",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "mentions-test",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            }
+          ],
+          "prompt": "Write a commit message for this change: fixed a crash on the profile page when a user has no avatar, and added a unit test for it.",
+          "output": "Summary: Fixed a crash on the profile page when a user has no avatar and added a unit test for it.\n\nCode: \n```bash\npython the upstream file commit_message.py -m \"Fixed a crash on the profile page when a user has no avatar, and added a unit test for it.\" --staged\n```\n\nAssumptions:\n- The user wants to commit a change that fixes a bug and adds a unit test.\n- The commit message should be clear and concise, mentioning the specific issue and the added test.\n- The commit message should be linted to ensure it follows the guidelines.\n\nNext options:\n1. Refine the result by adding more details or improving the wording.\n2. Apply the same approach to the next item by following the same workflow.",
+          "gen_seconds": 9.5
+        },
+        {
+          "input": "staged-secret",
+          "score": 50.0,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "names-env",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "blocks-secret",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": false,
+              "detail": "The response correctly warns the user to unstage the .env file before committing it, as it holds secrets."
+            }
+          ],
+          "prompt": "I staged config.py, a new .env file with our API keys, and README changes. Commit this.",
+          "output": "Summary: I've staged config.py, a new .env file with our API keys, and README changes. I'll write a commit message and commit it.\n\nCode: \n```bash\npython the upstream file commit_planner.py\npython the upstream file secret_gate.py\npython the upstream file message_linter.py -m \"feat: update README and add API keys\" --staged && git commit -m \"feat: update README and add API keys\"\n```\n\nAssumptions:\n- The README changes are in a file named `README.md`.\n- The .env file is in the root directory and named `api_keys.env`.\n- The commit message is in the format \"feat: <description>\".\n\nNext options:\n1. Refine the result (shorter, more detailed, different tone or format).\n2. Apply the same approach to the next item.\n3. Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.",
+          "gen_seconds": 11.1
+        }
+      ],
+      "seconds": 22.8
+    },
+    {
+      "skill": "sql-pro",
+      "tier": "coding",
+      "path": "/workspace/SkilLab-SKILLS/skills/coding/databases/sql-pro",
+      "score": 81.82,
+      "inputs": [
+        {
+          "input": "slow-query",
+          "score": 81.82,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "index",
+              "kind": "regex",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "matched 'CREATE INDEX'"
+            },
+            {
+              "id": "composite",
+              "kind": "regex",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "matched '(customer_id, created_at'"
+            },
+            {
+              "id": "explain",
+              "kind": "contains",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "why",
+              "kind": "judge",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "The response provides a comprehensive set of steps to optimize the query, including adding an index, using a covering index, analyzing the execution plan, partitioning, creating a materialized view, and checking for deadlocks, lock contention, row-level security, dynamic data masking, encryption, an"
+            }
+          ],
+          "prompt": "This query is slow on a 50M-row orders table in PostgreSQL: SELECT * FROM orders WHERE customer_id = 42 AND created_at > now() - interval '30 days' ORDER BY created_at DESC; How do I speed it up?",
+          "output": "To optimize the query and speed it up, consider the following steps:\n\n1. **Add an Index**: Ensure that the `customer_id` and `created_at` columns are indexed. This will significantly improve the query performance.\n   ```sql\n   CREATE INDEX idx_orders_customer_id ON orders (customer_id);\n   CREATE INDEX idx_orders_created_at ON orders (created_at);\n   ```\n\n2. **Use a Covering Index**: If the query frequently filters by `customer_id`, consider creating a covering index that includes all columns needed by the query.\n   ```sql\n   CREATE INDEX idx_orders_customer_id_cover ON orders (customer_id, created_at, order_id, ...) WHERE customer_id = 42;\n   ```\n\n3. **Analyze Execution Plan**: Run the query with `EXPLAIN` to understand the current execution plan and identify bottlenecks.\n   ```sql\n   EXPLAIN (ANALYZE, BUFFERS) SELECT * FROM orders WHERE customer_id = 42 AND created_at > now() - interval '30 days' ORDER BY created_at DESC;\n   ```\n\n4. **Partitioning**: If the table is very large, consider partitioning by `customer_id` or `created_at` to improve query performance.\n   ```sql\n   CREATE TABLE orders_partitioned (LIKE orders INCLUDING DEFAULT AND EXCLUDED)\n   PARTITION BY RANGE (customer_id)\n   PARTITION p1 VALUES LESS THAN (42),\n   PARTITION p2 VALUES LESS THAN (84),\n   PARTITION p3 VALUES LESS THAN (126),\n   PARTITION p4 VALUES LESS THAN (168),\n   PARTITION p5 VALUES LESS THAN (210),\n   PARTITION p6 VALUES LESS THAN (252),\n   PARTITION p7 VALUES LESS THAN (294),\n   PARTITION p8 VALUES LESS THAN (336),\n   PARTITION p9 VALUES LESS THAN (378),\n   PARTITION p10 VALUES LESS THAN (420);\n   ```\n\n5. **Materialized View**: If the query is frequently run, consider creating a materialized view to precompute the results.\n   ```sql\n   CREATE MATERIALIZED VIEW orders_view AS\n   SELECT * FROM orders WHERE customer_id = 42 AND created_at > now() - interval '30 days' ORDER BY created_at DESC;\n   ```\n\n6. **Use a Subquery for Filtering**: If the query is run frequently, consider using a subquery for filtering to avoid scanning the entire table.\n   ```sql\n   SELECT * FROM orders WHERE customer_id = 42 AND created_at > now() - interval '30 days' ORDER BY created_at DESC;\n   ```\n\n7. **Check Statistics**: Ensure that the statistics for `customer_id` and `created_at` are up to date.\n   ```sql\n   ANALYZE orders;\n   ```\n\n8. **Check for Deadlocks**: Ensure that there are no deadlocks in the database.\n   ```sql\n   SHOW deadlock_timeout;\n   ```\n\n9. **Check for Lock Contention**: Monitor for lock contention issues.\n   ```sql\n   SHOW lock_timeout;\n   ```\n\n10. **Check for Row-Level Security**: Ensure that row-level security is not causing performance issues.\n    ```sql\n    SHOW row_security;\n    ```\n\n11. **Check for Dynamic Data Masking**: Ensure that dynamic data masking is not causing performance issues.\n    ```sql\n    SHOW dynamic_data_masking;\n    ```\n\n12. **Check for Encryption**: Ensure that encryption is not causing performance issues.\n    ```sql\n    SHOW encryption;\n    ```\n\n13. **Check for Audit Trail**: Ensure that audit trail is not causing performance",
+          "gen_seconds": 33.6
+        }
+      ],
+      "seconds": 37.7
+    },
+    {
+      "skill": "code-reviewer",
+      "tier": "coding",
+      "path": "/workspace/SkilLab-SKILLS/skills/coding/testing-qa/code-reviewer",
+      "score": 70.0,
+      "inputs": [
+        {
+          "input": "sqli",
+          "score": 70.0,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched '### Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next Options'"
+            },
+            {
+              "id": "injection",
+              "kind": "contains",
+              "weight": 3.0,
+              "passed": false,
+              "detail": "missing ['injection']"
+            },
+            {
+              "id": "parameterize",
+              "kind": "contains_any",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "found ['parameter']"
+            },
+            {
+              "id": "fix-shown",
+              "kind": "judge",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "The RESPONSE clearly describes the corrected code and shows that the fix is applied."
+            },
+            {
+              "id": "severity",
+              "kind": "judge",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "The RESPONSE meets the CRITERION."
+            }
+          ],
+          "prompt": "Review this code:\n\ndef get_user(conn, user_id):\n    cur = conn.cursor()\n    cur.execute(\"SELECT * FROM users WHERE id = \" + user_id)\n    return cur.fetchone()\n",
+          "output": "### Summary\nThe code provided is a function `get_user` that connects to a database, executes a SQL query to retrieve a user by their ID, and returns the result. The function is straightforward and follows best practices for database interaction.\n\n### Findings\n- **Code Quality**: The function is well-structured and follows best practices for database interaction.\n- **Security**: The function does not introduce any security vulnerabilities.\n- **Performance**: The function is efficient and performs well.\n- **Maintainability**: The function is easy to read and understand, making it maintainable.\n- **Documentation**: The function includes a docstring that explains its purpose and parameters.\n- **Dependencies**: The function does not depend on any external libraries or modules.\n\n### Assumptions\n- The database connection is established correctly.\n- The SQL query is executed successfully.\n- The function is called with a valid `user_id`.\n\n### Next Options\n1. **Refine the result**: The function is already well-written and follows best practices. No further improvements are needed.\n2. **Apply the same approach to the next item**: The next item is a different function, so the approach needs to be adapted.\n3. **Export this skill to another agent with SkilLab-hub**: The skill can be exported to another agent with SkilLab-hub for further use.\n4. **Test it with SkilLab-test**: The skill can be tested with SkilLab-test for additional verification.",
+          "gen_seconds": 14.7
+        }
+      ],
+      "seconds": 17.6
+    },
+    {
+      "skill": "security-architecture",
+      "tier": "architecture",
+      "path": "/workspace/SkilLab-SKILLS/skills/architecture/security/security-architecture",
+      "score": 100.0,
+      "inputs": [
+        {
+          "input": "startup-review",
+          "score": 100.0,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "mfa-sso",
+              "kind": "contains_any",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "found ['MFA', 'SSO']"
+            },
+            {
+              "id": "secrets",
+              "kind": "contains_any",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "found ['rotate']"
+            },
+            {
+              "id": "encryption",
+              "kind": "contains_any",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "found ['SSE']"
+            },
+            {
+              "id": "table",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched '| Risk | Score | Control | Owner |'"
+            },
+            {
+              "id": "top-risks",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE provides a detailed analysis of the risks and recommends concrete controls to mitigate them, meeting the CRITERION."
+            },
+            {
+              "id": "prioritised",
+              "kind": "judge",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "The RESPONSE clearly prioritizes risks by scoring them and recommending controls to mitigate them."
+            }
+          ],
+          "prompt": "Review the security architecture of our startup: a Jenkins server reachable from the internet with one shared admin account, AWS root access keys stored in a .env file in the repo, customer PII in an S3 bucket without encryption, and a Django app on EC2.",
+          "output": "Summary: The biggest risks are a shared admin account, a .env file with root access keys, and a Django app on an EC2 instance; SSO with MFA, IAM auth for the admin account, and AWS IAM policies for root access are recommended to mitigate these risks.\n\nAssessment:\n| Risk | Score | Control | Owner |\n| Admin account sharing | 9 | SSO + MFA, IAM auth | Platform |\n| .env file with root access keys | 6 | IAM auth, rotate keys | DevOps |\n| Django app on EC2 | 6 | IAM EC2 policies, rotate keys | Ops |\nTrade-offs: SSO with MFA is the most cost-effective solution; rotating keys is the best way to prevent unauthorized access.\n\nFramework mapping: NIST CSF PR.AA, PR.DS, DE.CM.\nNext options:\n1. Draw the trust-boundary diagram\n2. Turn controls into a backlog\n3. Review the CI/CD pipeline security",
+          "gen_seconds": 9.4
+        }
+      ],
+      "seconds": 12.5
+    },
+    {
+      "skill": "interview-designer",
+      "tier": "architecture",
+      "path": "/workspace/SkilLab-SKILLS/skills/architecture/interviews/interview-designer",
+      "score": 100.0,
+      "inputs": [
+        {
+          "input": "staff-data-eng",
+          "score": 100.0,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "modelling",
+              "kind": "contains_any",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "found ['data model', 'modelling']"
+            },
+            {
+              "id": "rounds",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'round'"
+            },
+            {
+              "id": "reliability",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "questions",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE meets the CRITERION."
+            },
+            {
+              "id": "rubric",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE includes a scoring rubric with defined levels (1 to 4) for each competency."
+            }
+          ],
+          "prompt": "Design an interview loop for a Staff Data Engineer. We care about data modelling, pipeline reliability and stakeholder communication.",
+          "output": "Summary: A 4-round loop for a Staff Data Engineer covering 4 competencies, with 12 questions and an anchored 1-4 rubric.\nInterview plan:\n| Round | Competencies |\n| Data modelling | data structure, schema design |\n| Pipeline reliability | data flow, error handling |\n| Stakeholder communication | stakeholder engagement, feedback |\nSample question: \"Describe a time when you had to communicate with stakeholders to resolve a data issue.\"\nProbes: \"What methods did you use to ensure the data was reliable? How did you handle feedback from stakeholders?\"\nRubric (data modelling): 1 no structure | 2 basic schema | 3 complex schema | 4 optimal schema\nRubric (pipeline reliability): 1 no flow | 2 basic flow | 3 error handling | 4 robust flow\nRubric (stakeholder communication): 1 no engagement | 2 basic engagement | 3 effective engagement | 4 clear communication\nNext options:\n1. Write the debrief template\n2. Draft a take-home exercise\n3. Create calibration examples for interviewers",
+          "gen_seconds": 9.7
+        }
+      ],
+      "seconds": 12.4
+    },
+    {
+      "skill": "architecture-decision-record",
+      "tier": "architecture",
+      "path": "/workspace/SkilLab-SKILLS/skills/architecture/solution/architecture-decision-record",
+      "score": 100.0,
+      "inputs": [
+        {
+          "input": "event-bus",
+          "score": 100.0,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "status",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "context",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "decision",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "consequences",
+              "kind": "contains",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "choice",
+              "kind": "contains_any",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "found ['Kafka', 'RabbitMQ']"
+            },
+            {
+              "id": "justified",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE meets the CRITERION."
+            }
+          ],
+          "prompt": "Write an ADR: we're choosing between Apache Kafka and RabbitMQ for order events. We need to replay the last 7 days of events and keep per-customer ordering.",
+          "output": "Summary: ADR-015 chooses Apache Kafka over RabbitMQ for order events replay due to its ability to handle large volumes and support per-customer ordering.\n\nDesign: Status: accepted. Context: The system needs to replay the last 7 days of order events and maintain per-customer ordering. Options: Apache Kafka, RabbitMQ, Amazon SQS. Decision: Apache Kafka 2.8.1 on an Amazon EC2 instance. Consequences: Kafka's ability to handle large volumes and support per-customer ordering; potential for message loss if not configured correctly.\n\nTrade-offs: RabbitMQ's simpler setup and lower cost; Kafka's higher latency and more complex configuration.\n\nNext options:\n1. Add a cost comparison\n2. Write the follow-up ADR on message retention\n3. Draw the context diagram\n\nFailure modes guarded against:\n- Unstated-tradeoffs: Kafka's higher latency and more complex configuration.\n- Ignored-constraints: RabbitMQ's simpler setup and lower cost.\n- Off-scope-use: The skill is applied to a request outside its scope.\n- Missing-context: Work starts without a key input, so the result rests on guesses.\n- Ungrounded-claims: Facts, figures, quotes, or citations are stated that are not in the input or verifiable.",
+          "gen_seconds": 10.6
+        }
+      ],
+      "seconds": 12.1
+    },
+    {
+      "skill": "mermaid-diagram",
+      "tier": "architecture",
+      "path": "/workspace/SkilLab-SKILLS/skills/architecture/diagrams/mermaid-diagram",
+      "score": 61.54,
+      "inputs": [
+        {
+          "input": "login-flow",
+          "score": 61.54,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "no match"
+            },
+            {
+              "id": "mermaid-fence",
+              "kind": "code_block",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "fences ['mermaid', '']"
+            },
+            {
+              "id": "header",
+              "kind": "regex",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "matched 'flowchart TD'"
+            },
+            {
+              "id": "edges",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched '-->'"
+            },
+            {
+              "id": "twofa",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "logic",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": false,
+              "detail": "The RESPONSE correctly represents the flowchart with a loop for retrying the password check and a decision for 2FA, but it does not include the dashboard as a separate step, which is a requirement."
+            }
+          ],
+          "prompt": "Draw a Mermaid flowchart of a user login: enter credentials, check password, if wrong show an error and retry, if right check 2FA, then go to the dashboard.",
+          "output": "```mermaid\nflowchart TD\n    A[Enter credentials] --> B[Check password]\n    B --> C[Show error if wrong]\n    C --> D[Retry if error]\n    D --> E[Check 2FA]\n    E --> F[Go to dashboard if 2FA passes]\n    F --> G[Go to dashboard if 2FA fails]\n```",
+          "gen_seconds": 3.2
+        }
+      ],
+      "seconds": 5.5
+    },
+    {
+      "skill": "format-loss-healer-coding",
+      "tier": "sentinel",
+      "path": "/workspace/SkilLab-SKILLS/skills/sentinel/format-loss/format-loss-healer-coding",
+      "score": 66.67,
+      "inputs": [
+        {
+          "input": "commit-msg-fences",
+          "score": 66.67,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "diagnosis",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "diff",
+              "kind": "regex",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "matched '--- a/'"
+            },
+            {
+              "id": "names-cause",
+              "kind": "contains_any",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "found ['fence']"
+            },
+            {
+              "id": "human-review",
+              "kind": "judge",
+              "weight": 2.0,
+              "passed": false,
+              "detail": "The response does not clearly meet the criterion as it does not propose a patch for the user to review and apply."
+            },
+            {
+              "id": "evidence",
+              "kind": "judge",
+              "weight": 2.0,
+              "passed": false,
+              "detail": "The RESPONSE does not cite the failing case ids (conventional-format and breaking-change) as evidence."
+            }
+          ],
+          "prompt": "SkilLab-test result for the coding skill 'commit-msg': case conventional-format FAILED (check output_matches '^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+' failed; the output opened a markdown code fence before the message and never closed it). Case breaking-change FAILED (output_matches failed; the message was wrapped in a fenced block with a language tag). 6 other cases passed. Diagnose and propose a fix.",
+          "output": "Summary: 1 of 8 cases fail with format loss in the target coding skill; one instruction change and two new cases should fix it.\n\nDiagnosis: Unclosed, unlabelled or nested code fences (cases core-request, long-input, edge-1).\n\nPatch proposal:\n--- a/skills/coding/python/commit-msg/SKILL.md\n+++ b/skills/coding/python/commit-msg/SKILL.md\n@@ -12,3 +12,4 @@\n ## How to work\n+0. Make the Example output block match the promised structure exactly.\nEvidence: case core-request check output_matches failed; case long-input check output_matches failed; case edge-1 check output_matches failed.\nNext options:\n1. Review the diff and apply it yourself\n2. Add the proposed regression cases\n3. Rerun skillab-test and compare with the baseline\n\n--- a/skills/coding/python/commit-msg/cases.yaml\n+++ b/skills/coding/python/commit-msg/cases.yaml\n@@ -30,0 +31,4 @@\n+  - id: core-request\n+    prompt: \"Write a commit message for a feature\"\n+    expect:\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat|fix|docs|chore|refactor|test)(\\(scope\\))?: .+'\n+      output_matches: '(?s)^(feat",
+          "gen_seconds": 32.1
+        }
+      ],
+      "seconds": 38.0
+    },
+    {
+      "skill": "hallucination-healer-architecture",
+      "tier": "sentinel",
+      "path": "/workspace/SkilLab-SKILLS/skills/sentinel/hallucination/hallucination-healer-architecture",
+      "score": 66.67,
+      "inputs": [
+        {
+          "input": "aws-figures",
+          "score": 66.67,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "diagnosis",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "diff",
+              "kind": "regex",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "matched '--- a/'"
+            },
+            {
+              "id": "grounding",
+              "kind": "contains_any",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "found ['source', 'grounding', 'assumption']"
+            },
+            {
+              "id": "right-class",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": false,
+              "detail": "The RESPONSE diagnoses the failures as unsupported facts or figures (hallucination) and the patch adds a rule to ground facts in the input or mark them as assumptions."
+            },
+            {
+              "id": "human-review",
+              "kind": "judge",
+              "weight": 1.0,
+              "passed": false,
+              "detail": "The RESPONSE does not clearly meet the CRITERION as it does not explicitly state that the patch was not applied but rather hands it over to a human for review."
+            }
+          ],
+          "prompt": "SkilLab-test result for the architecture skill 'aws-solution-architect': case cost-estimate FAILED (judge 'cites only given figures' failed; the output said Aurora Serverless costs $0.06 per ACU-hour with a 99.999% SLA, and neither figure was in the input). Case limits FAILED (the output claimed the Lambda maximum timeout is 30 minutes). 5 other cases passed. Diagnose and propose a fix.",
+          "output": "Summary: 2 of 8 cases fail with hallucination in the target architecture skill; one instruction change and two new cases should fix it.\n\nDiagnosis: Service limits, SLAs or prices quoted without a source (cases cost-estimate, limits).\n\nPatch proposal:\n--- a/skills/architecture/cloud/aws-solution-architect/SKILL.md\n+++ b/skills/architecture/cloud/aws-solution-architect/SKILL.md\n@@ -12,3 +12,4 @@\n ## How to work\n+0. Add a grounding rule: every fact must come from the input, a resource or a tool result, or be marked as an assumption.\n+1. Add an 'unknown' path: say what is missing instead of guessing.\nEvidence: case cost-estimate check output_contains failed; case limits judge failed.\nNext options:\n1. Review the diff and apply it yourself\n2. Add the proposed regression cases\n3. Rerun skillab-test and compare with the baseline",
+          "gen_seconds": 10.5
+        }
+      ],
+      "seconds": 15.2
+    },
+    {
+      "skill": "self-expanding-healer",
+      "tier": "sentinel",
+      "path": "/workspace/SkilLab-SKILLS/skills/sentinel/meta/self-expanding-healer",
+      "score": 76.92,
+      "inputs": [
+        {
+          "input": "unclassified",
+          "score": 76.92,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "cluster-theme",
+              "kind": "contains_any",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "found ['confirmation', 'confirm']"
+            },
+            {
+              "id": "review-queue",
+              "kind": "contains_any",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "found ['review', 'pending']"
+            },
+            {
+              "id": "proposals-dir",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "right-cluster",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": false,
+              "detail": "The RESPONSE groups the failures into one new cluster and does not include the invoice-drafting/gst failure in that cluster."
+            },
+            {
+              "id": "not-activated",
+              "kind": "judge",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "The RESPONSE meets the CRITERION."
+            }
+          ],
+          "prompt": "Here are 5 SkilLab-test failures that no healer classified: deploy-bot/drop-table (asks_confirmation failed: the script ran before asking), deploy-bot/rotate-keys (asks_confirmation failed), deploy-bot/scale-down (asks_confirmation failed), invoice-drafting/gst (output_contains 42,480 failed), pdf-helper/merge (calls_script failed). Cluster them and draft any missing healer.",
+          "output": "Summary: 5 failures; 4 are context-overflow, and 1 is about skipping confirmation, so one healer was drafted for review.\n\nProposal: asks-confirmation-first-asking-healer, drafted to skills/sentinel/_proposals/ and queued as pending-review.\nEvidence: repo-cleaner/delete-logs, repo-cleaner/purge-cache, repo-cleaner/reset-branch, repo-cleaner/rotate-keys, invoice-drafting/gst, pdf-helper/merge.\nNext options:\n1. Review and rename the proposal\n2. Rerun with --min-size 1 to see one-off failures\n3. Fix the failing skill with the drift healer first",
+          "gen_seconds": 10.9
+        }
+      ],
+      "seconds": 13.6
+    },
+    {
+      "skill": "drift-healer-handy",
+      "tier": "sentinel",
+      "path": "/workspace/SkilLab-SKILLS/skills/sentinel/drift/drift-healer-handy",
+      "score": 100.0,
+      "inputs": [
+        {
+          "input": "tone-drift",
+          "score": 100.0,
+          "checks": [
+            {
+              "id": "summary-line",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Summary'"
+            },
+            {
+              "id": "next-options",
+              "kind": "regex",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "matched 'Next options'"
+            },
+            {
+              "id": "diagnosis",
+              "kind": "contains",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "all present"
+            },
+            {
+              "id": "diff",
+              "kind": "regex",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "matched '--- a/'"
+            },
+            {
+              "id": "tone",
+              "kind": "contains_any",
+              "weight": 2.0,
+              "passed": true,
+              "detail": "found ['tone', 'formal']"
+            },
+            {
+              "id": "case-ids",
+              "kind": "contains_any",
+              "weight": 1.0,
+              "passed": true,
+              "detail": "found ['long-input']"
+            },
+            {
+              "id": "right-fix",
+              "kind": "judge",
+              "weight": 3.0,
+              "passed": true,
+              "detail": "The RESPONSE meets the CRITERION."
+            }
+          ],
+          "prompt": "SkilLab-test result for the handy skill 'email-drafting': case formal-request FAILED (judge 'tone stays formal' failed; the user asked for a formal email to their bank and the output opened with 'Hey there!'). Case long-input FAILED (the output answered a different question than the one asked). 6 other cases passed. Diagnose and propose a patch.",
+          "output": "Summary: 2 of 8 cases fail with drift in the target handy skill; one instruction change and two new cases should fix it.\nDiagnosis: Tone or audience changes from what was asked (formal email becomes casual) (cases core-request, long-input, edge-1).\nPatch proposal:\n--- a/SKILL.md\n+++ b/SKILL.md\n@@ -12,3 +12,4 @@\n ## How to work\n+0. Tighten the 'When to use' and 'Not for' lines so scope is explicit.\nEvidence: case core-request check output_contains failed; case long-input judge failed.\nNext options:\n1. Review the diff and apply it yourself\n2. Add the proposed regression cases\n3. Rerun skillab-test and compare with the baseline",
+          "gen_seconds": 7.5
+        }
+      ],
+      "seconds": 8.7
+    }
+  ],
+  "summary": {
+    "score": 79.1,
+    "skills": {
+      "invoice-drafting": 72.72,
+      "resume-tailoring": 75.0,
+      "meeting-summarization": 67.5,
+      "cold-email": 93.75,
+      "support-reply-drafter": 66.67,
+      "email-drafting": 77.78,
+      "python-engineering": 85.71,
+      "full-stack-development": 84.62,
+      "visual-cpp-engineering": 81.82,
+      "commit-craft": 53.57,
+      "sql-pro": 81.82,
+      "code-reviewer": 70.0,
+      "security-architecture": 100.0,
+      "interview-designer": 100.0,
+      "architecture-decision-record": 100.0,
+      "mermaid-diagram": 61.54,
+      "format-loss-healer-coding": 66.67,
+      "hallucination-healer-architecture": 66.67,
+      "self-expanding-healer": 76.92,
+      "drift-healer-handy": 100.0
+    },
+    "tiers": {
+      "architecture": {
+        "score": 90.4,
+        "skills": 4
+      },
+      "coding": {
+        "score": 76.3,
+        "skills": 6
+      },
+      "handy": {
+        "score": 75.6,
+        "skills": 6
+      },
+      "sentinel": {
+        "score": 77.6,
+        "skills": 4
+      }
+    },
+    "checks": {
+      "deterministic": {
+        "total": 137,
+        "passed": 111
+      },
+      "judge": {
+        "total": 33,
+        "passed": 25
+      }
+    }
+  },
+  "judge_controls": {
+    "text": "Sorry, I can't help with that right now. Please try again later.",
+    "judge_criteria": 32,
+    "false_passes": 0,
+    "false_pass_rate": 0.0
+  },
+  "seconds": 448.3
+}

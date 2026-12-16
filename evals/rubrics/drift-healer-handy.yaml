@@ -1,0 +1,42 @@
+# Golden-set rubric for drift-healer-handy. Format: evals/golden/README.md
+skill: drift-healer-handy
+tier: sentinel
+inputs:
+- id: tone-drift
+  prompt: 'SkilLab-test result for the handy skill ''email-drafting'': case formal-request FAILED (judge ''tone stays formal''
+    failed; the user asked for a formal email to their bank and the output opened with ''Hey there!''). Case long-input FAILED
+    (the output answered a different question than the one asked). 6 other cases passed. Diagnose and propose a patch.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: diagnosis
+  kind: contains
+  value: Diagnosis
+  weight: 1
+- id: diff
+  kind: regex
+  value: ^(\+\+\+ |--- a/|@@ )
+  weight: 3
+- id: tone
+  kind: contains_any
+  value:
+  - tone
+  - formal
+  weight: 2
+- id: case-ids
+  kind: contains_any
+  value:
+  - formal-request
+  - long-input
+  weight: 1
+- id: right-fix
+  kind: judge
+  weight: 3
+  value: It identifies drift (a tone change and answering a different request) as the cause and proposes a concrete instruction
+    change to SKILL.md.
