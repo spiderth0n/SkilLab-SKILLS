@@ -23,7 +23,7 @@ jobs:
         with:
           python-version: ${{ matrix.python }}
       - name: Install
-        run: python -m pip install pyyaml jsonschema pytest ruff
+        run: python -m pip install pyyaml jsonschema pytest ruff "skillab-malskill @ https://github.com/spiderth0n/SkilLab-MalSkill/archive/refs/heads/main.zip"
       - name: Ruff
         run: python -m ruff check tools tests
       - name: Validate skills

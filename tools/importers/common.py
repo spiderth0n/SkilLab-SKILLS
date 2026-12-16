@@ -2,8 +2,11 @@
 
 from __future__ import annotations
 
+import os
 import re
 import shutil
+import sys
+import tempfile
 from pathlib import Path
 
 import yaml
@@ -253,7 +256,7 @@ def prompt_template(spec: dict) -> dict:
     return {"template": "\n".join(lines) + "\n", "variables": variables}
 
 
-def write_skill(spec: dict) -> Path:
+def _write_skill_unchecked(spec: dict) -> Path:
     tier, cat_key = spec["tier"], spec["category"]
     cat = CATEGORIES[tier + "/" + cat_key]
     dest = SKILLS / tier / cat_key / spec["id"]
@@ -273,6 +276,7 @@ def write_skill(spec: dict) -> Path:
     if overlap(pos[0], text_for_overlap) < 2:
         pos.insert(0, "%s: %s" % (spec["title"], description.split(". Use when")[0][:160]))
     friendly, hints = SPEECH[tier]
+    hints = spec.get("speech_hints", hints)
     src = spec.get("source")
     version = spec.get("version", "1.0.0")
 
@@ -290,7 +294,7 @@ def write_skill(spec: dict) -> Path:
         body += ["> %s skill. Original work in SkilLab-SKILLS, MIT licence.%s" % (
             cat["title"], " Flagship template: copy its structure when writing new skills." if spec.get("flagship") else ""), ""]
     body += ["## When to use", "", "- " + when_sentence(spec["use"]),
-             "- Not for: requests outside %s. Say so and suggest a better-suited skill." % cat["title"].lower(), ""]
+             "- Not for: " + (spec.get("not_for") or "requests outside %s. Say so and suggest a better-suited skill." % cat["title"].lower()), ""]
     body += ["## Inputs", ""]
     for k, v in inp["properties"].items():
         body.append("- **%s**%s: %s" % (k, " (required)" if k in inp["required"] else "", v["description"]))
@@ -360,3 +364,51 @@ def write_skill(spec: dict) -> Path:
     (dest / "cases.yaml").write_text(header + yaml.safe_dump(cases, sort_keys=False, allow_unicode=True, width=120),
                                      encoding="utf-8", newline="\n")
     return dest
+
+
+# --- MalSkill pre-import gate (mandatory) ---------------------------------------------------------------------------
+MALSKILL_INSTALL = 'pip install "skillab-malskill @ https://github.com/spiderth0n/SkilLab-MalSkill/archive/refs/heads/main.zip"'
+
+
+class MalSkillBlocked(RuntimeError):
+    """A skill failed the MalSkill gate during import. It was not written (any earlier version was restored)."""
+
+    def __init__(self, skill_id: str, report) -> None:
+        super().__init__("MalSkill blocked %s (%s, risk %d/100): %s" % (skill_id, report.verdict, report.score, report.reason))
+        self.skill_id, self.report = skill_id, report
+
+
+def malskill_fail_on() -> set[str]:
+    """Verdicts that stop an import: malicious by default; MALSKILL_IMPORT_FAIL_ON=suspicious also stops suspicious."""
+    return {"suspicious", "malicious"} if os.environ.get("MALSKILL_IMPORT_FAIL_ON", "").lower() == "suspicious" else {"malicious"}
+
+
+def _malskill():
+    try:
+        import skillab_malskill
+    except ImportError as exc:  # the gate is mandatory: no MalSkill, no import
+        raise SystemExit("MalSkill is the mandatory pre-import gate and is not installed. Install it: " + MALSKILL_INSTALL) from exc
+    return skillab_malskill
+
+
+def write_skill(spec: dict) -> Path:
+    """Write a skill, then gate it with MalSkill. A skill that fails is rolled back and MalSkillBlocked is raised."""
+    ms = _malskill()
+    dest = SKILLS / spec["tier"] / spec["category"] / spec["id"]
+    tmp = Path(tempfile.mkdtemp(prefix="malskill-import-"))
+    backup = tmp / "previous"
+    try:
+        if dest.exists():
+            shutil.copytree(dest, backup)
+        out = _write_skill_unchecked(spec)
+        rep = ms.scan(out)
+        if rep.verdict in malskill_fail_on():
+            shutil.rmtree(out)
+            if backup.exists():
+                shutil.copytree(backup, dest)
+            raise MalSkillBlocked(spec["id"], rep)
+        if rep.verdict != "safe":
+            print("MalSkill: %s imported but %s (risk %d/100): %s" % (spec["id"], rep.verdict, rep.score, rep.reason), file=sys.stderr)
+        return out
+    finally:
+        shutil.rmtree(tmp, ignore_errors=True)

@@ -1,6 +1,7 @@
 # Sentinel: the self-healing tier
 
-Sentinel skills watch SkilLab-test results and propose fixes. They never change a skill themselves.
+Sentinel has 14 healers. Thirteen watch SkilLab-test results and propose fixes; MalSkill flags skills with malicious
+intent for the operator. None of them changes a skill on its own.
 
 ## Healers
 
@@ -13,7 +14,7 @@ One healer per failure class per tier, each tuned to that tier's typical symptom
 | Format loss (schema, headings, code fences or tables broken) | format-loss-healer-handy | **format-loss-healer-coding** | format-loss-healer-architecture |
 | Context overflow (long inputs truncated, instructions dropped) | context-overflow-healer-handy | context-overflow-healer-coding | context-overflow-healer-architecture |
 
-Plus **self-expanding-healer** (sentinel/meta). Bold = flagship.
+Plus **self-expanding-healer** (sentinel/meta) and **malskill** (sentinel/security). Bold = flagship.
 
 ## Safety model
 
@@ -41,3 +42,31 @@ python $S/scripts/cluster_failures.py results.json --write skills/sentinel/_prop
 
 It routes failures that match the four known classes to their healers, groups the rest by check kind and shared
 words, and drafts one proposed healer (SKILL.md, skill.yaml, cases.yaml) per cluster of at least two failures.
+
+## MalSkill: the 14th healer
+
+`skills/sentinel/security/malskill` is the skill form of [SkilLab-MalSkill](https://github.com/spiderth0n/SkilLab-MalSkill).
+It scans a skill's prompt text, embedded code, tool calls, MCP configs, API calls and data-retention behaviour, and returns a
+risk score, a verdict (safe, suspicious or malicious), a plain-language reason and the offending lines in diff style.
+
+It works differently from the other healers. It does not write patch proposals. The flow is human in the loop:
+
+1. MalSkill flags the skill and states the reason. Nothing else happens.
+2. The operator who manages the library sees a **Fix it** action: `malskill fix <skill> --operator <name>`, HTTP
+   `POST /v1/fix`, or the Fix it option in SkilLab-Router's chat.
+3. Fix it generates a completely new skill: every flagged line, flagged MCP server and auto-approve setting is left out, and
+   everything else stays. The replacement is rescanned and kept only if it scans safe, under the original name or `<id>-clean`.
+4. The flagged original moves unchanged to `_quarantine/<id>@<sha8>/` at the repo root (outside `skills/`, so the validator,
+   manifest and catalog never see it). It is never deleted. `_quarantine/quarantine.json` and `_quarantine/audit.jsonl` record
+   the operator, the time, the reason and both hashes.
+5. SkilLab-Router never routes or runs a quarantined skill, and SkilLab-hub never adds, converts, installs or exports one.
+
+Where it runs:
+
+- **Import gate (mandatory):** `write_skill()` in `tools/importers/common.py` scans each skill it writes. A malicious skill
+  is rolled back (an earlier version is restored) and `MalSkillBlocked` stops the import.
+- **Router pre-execution check:** on by default in SkilLab-Router; `SKILLAB_ROUTER_MALSKILL=0` turns it off.
+- **Golden set:** `evals/rubrics/malskill.yaml` gates the skill on the golden-set model (66.7 against the 61.7 ship threshold).
+
+Regenerate it with the other originals: `python tools/importers/build_originals.py`.
+

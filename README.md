@@ -39,7 +39,7 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1334 skills**: handy 553, coding 533, architecture 228, sentinel 20. 12 flagship templates, 56 original, 1278 imported with attribution.
+**1335 skills**: handy 553, coding 533, architecture 228, sentinel 21. 12 flagship templates, 57 original, 1278 imported with attribution.
 
 ### Handy (553)
 
@@ -155,9 +155,9 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from smkalami/skills](skills/architecture/smkalami-skills/) | 2 | evo-search, tournament-search |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 
-### Sentinel (20)
+### Sentinel (21)
 
-Healer skills that find where other skills fail and propose reviewed patches. Proposals only, never auto-merged.
+Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.
 
 | Category | Skills | Examples |
 | --- | ---: | --- |
@@ -167,6 +167,7 @@ Healer skills that find where other skills fail and propose reviewed patches. Pr
 | [Context-overflow healers](skills/sentinel/context-overflow/) | 3 | context-overflow-healer-architecture, context-overflow-healer-coding, context-overflow-healer-handy |
 | [Self-expanding healer](skills/sentinel/meta/) | 1 | **self-expanding-healer** |
 | [Imported from MengTo/Skills](skills/sentinel/mengto-skills/) | 7 | 3d-falling-leaves, 3d-underwater-god-rays, atmosphere-background, background-grid-webgl |
+| [Security healers](skills/sentinel/security/) | 1 | malskill |
 
 **Bold** = flagship template. Full list with descriptions: [docs/CATALOG.md](docs/CATALOG.md).
 <!-- END GENERATED: tiers -->
@@ -205,9 +206,11 @@ if it drifts from the skill folders. The spec is [docs/manifest-spec.md](docs/ma
 
 ## Sentinel: self-healing, proposals only
 
-The sentinel tier has 12 healers, one for each failure class (drift, hallucination, format loss and context overflow) in each tier
-(handy, coding and architecture). Each one is tuned to the symptoms typical of its tier. There is also a **self-expanding healer**. It clusters
-SkilLab-test failures that no healer recognises and drafts new healers for a person to review.
+Sentinel has 14 healers. Twelve cover one failure class each (drift, hallucination, format loss and context overflow) in each tier
+(handy, coding and architecture), tuned to the symptoms typical of that tier. The **self-expanding healer** clusters
+SkilLab-test failures that no healer recognises and drafts new healers for a person to review. **MalSkill**
+([SkilLab-MalSkill](https://github.com/spiderth0n/SkilLab-MalSkill)) flags skills with malicious intent and leaves the
+**Fix it** action (quarantine the original, keep a clean replacement) to the operator.
 
 Safety model ([docs/sentinel.md](docs/sentinel.md)):
 
@@ -222,6 +225,11 @@ S=skills/sentinel/meta/self-expanding-healer
 python $S/scripts/cluster_failures.py $S/data/sample-results.json            # dry run
 python $S/scripts/cluster_failures.py results/ --write skills/sentinel/_proposals
 ~~~
+
+**MalSkill import gate.** `tools/importers/common.py` scans every skill it writes with MalSkill (mandatory; install it with
+`pip install -e ".[dev]"`). A malicious skill is rolled back and the import stops with `MalSkillBlocked`; a suspicious one is
+imported with a warning (`MALSKILL_IMPORT_FAIL_ON=suspicious` blocks those too). Scan the whole library any time with
+`malskill review .`, and see [docs/sentinel.md](docs/sentinel.md#malskill-the-14th-healer) for the Fix it flow.
 
 ## Testing
 

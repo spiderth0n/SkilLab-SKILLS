@@ -8,7 +8,7 @@ requires-python = ">=3.11"
 dependencies = ["pyyaml>=6", "jsonschema>=4.18"]
 
 [project.optional-dependencies]
-dev = ["pytest>=7", "ruff>=0.5"]
+dev = ["pytest>=7", "ruff>=0.5", "skillab-malskill @ https://github.com/spiderth0n/SkilLab-MalSkill/archive/refs/heads/main.zip"]
 ecosystem = [
   "skillab-hub @ git+https://github.com/spiderth0n/SkilLab-hub",
   "skillab-test @ git+https://github.com/spiderth0n/SkilLab-test",

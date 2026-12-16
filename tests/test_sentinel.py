@@ -7,16 +7,16 @@ TIERS = ["handy", "coding", "architecture"]
 HEALER = "skills/sentinel/meta/self-expanding-healer"
 
 
-def test_twelve_class_healers(manifest):
-    ids = {s["id"]: s for s in manifest["skills"] if s["tier"] == "sentinel"}
+def test_fourteen_healers(manifest):
+    ids = {s["id"]: s for s in manifest["skills"] if s["tier"] == "sentinel" and s["origin"] == "original"}
     for cls in CLASSES:
         for tier in TIERS:
             s = ids["%s-healer-%s" % (cls, tier)]
             assert s["category"] == cls
             assert s["origin"] == "original"
     assert "self-expanding-healer" in ids
-    # The 13 original healers; imported skills that tier_cues() sorts into sentinel live in source-repo categories.
-    assert len([s for s in ids.values() if s["origin"] == "original"]) == 13
+    assert "malskill" in ids
+    assert len(ids) == 14  # 12 class healers + self-expanding healer + MalSkill; imported sentinel-tier skills are not healers
 
 
 def test_sentinel_flagships(manifest):
@@ -26,7 +26,7 @@ def test_sentinel_flagships(manifest):
 
 def test_healers_are_proposal_only(root, manifest):
     for s in manifest["skills"]:
-        if s["tier"] == "sentinel" and s["origin"] == "original":
+        if s["tier"] == "sentinel" and s["origin"] == "original" and s["id"] != "malskill":  # MalSkill: see test_malskill_gate.py
             md = (root / s["path"] / "SKILL.md").read_text(encoding="utf-8").lower()
             assert "diff" in md and "proposal" in md, s["id"]
             assert "never" in md, s["id"]

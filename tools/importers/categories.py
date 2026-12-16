@@ -6,7 +6,7 @@ TIERS = {
     "handy": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
     "coding": "Software engineering, one skill per language, framework or engineering practice.",
     "architecture": "System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.",
-    "sentinel": "Healer skills that find where other skills fail and propose reviewed patches. Proposals only, never auto-merged.",
+    "sentinel": "Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.",
 }
 
 CATEGORIES: dict[str, dict] = {
@@ -115,6 +115,7 @@ CATEGORIES: dict[str, dict] = {
     "architecture/talentos-ai-ai-agent-skills": {"title": "Imported from TalentOS-AI/ai-agent-skills", "label": "Design"},
     "sentinel/mengto-skills": {"title": "Imported from MengTo/Skills", "label": "Findings"},
     # END GENERATED: batch2 categories
+    "sentinel/security": {"title": "Security healers", "label": "Verdict"},
 }
 
 DISCLAIMERS = {

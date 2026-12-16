@@ -1,0 +1,26 @@
+{
+  "tier": "sentinel",
+  "category": "security",
+  "title": "Security healers",
+  "count": 1,
+  "skills": [
+    {
+      "id": "malskill",
+      "name": "MalSkill (Malicious Skill Healer)",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/sentinel/security/malskill",
+      "description": "Scans a skill's prompt text, embedded code, tool calls, MCP configs, API calls and data-retention behaviour for malicious intent, gives a risk score, a plain-language verdict and the offending lines, and surfaces flagged skills to the library operator with a Fix it action that quarantines the original and keeps a clean replacement. Use when a skill must be checked for malicious intent before import or execution, or an operator wants a flagged skill quarantined and replaced.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a skill must be checked for malicious intent before import or execution.",
+        "Can you do a MalSkill (Malicious Skill Healer) for me?",
+        "Scan this skill for malicious intent before I import it.",
+        "Check whether this skill's MCP config exfiltrates credentials."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

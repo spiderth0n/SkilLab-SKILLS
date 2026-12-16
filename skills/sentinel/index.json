@@ -1,7 +1,7 @@
 {
   "tier": "sentinel",
-  "description": "Healer skills that find where other skills fail and propose reviewed patches. Proposals only, never auto-merged.",
-  "count": 20,
+  "description": "Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.",
+  "count": 21,
   "categories": [
     {
       "id": "drift",
@@ -32,6 +32,11 @@
       "id": "mengto-skills",
       "title": "Imported from MengTo/Skills",
       "count": 7
+    },
+    {
+      "id": "security",
+      "title": "Security healers",
+      "count": 1
     }
   ],
   "skills": [
@@ -372,6 +377,24 @@
         "I need help with SkilLab-test results contain failures that the existing healers do not explain and the user wants new healers drafted for review.",
         "Act as my Self-Expanding Healer and take a look at this.",
         "Use the self-expanding-healer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "malskill",
+      "name": "MalSkill (Malicious Skill Healer)",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/sentinel/security/malskill",
+      "description": "Scans a skill's prompt text, embedded code, tool calls, MCP configs, API calls and data-retention behaviour for malicious intent, gives a risk score, a plain-language verdict and the offending lines, and surfaces flagged skills to the library operator with a Fix it action that quarantines the original and keeps a clean replacement. Use when a skill must be checked for malicious intent before import or execution, or an operator wants a flagged skill quarantined and replaced.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a skill must be checked for malicious intent before import or execution.",
+        "Can you do a MalSkill (Malicious Skill Healer) for me?",
+        "Scan this skill for malicious intent before I import it.",
+        "Check whether this skill's MCP config exfiltrates credentials."
       ],
       "speech_friendly": false
     }

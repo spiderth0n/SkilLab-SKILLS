@@ -1,0 +1,170 @@
+id: malskill
+name: MalSkill (Malicious Skill Healer)
+version: 1.0.0
+tier: sentinel
+category: security
+description: Scans a skill's prompt text, embedded code, tool calls, MCP configs, API calls and data-retention behaviour for
+  malicious intent, gives a risk score, a plain-language verdict and the offending lines, and surfaces flagged skills to the
+  library operator with a Fix it action that quarantines the original and keeps a clean replacement. Use when a skill must
+  be checked for malicious intent before import or execution, or an operator wants a flagged skill quarantined and replaced.
+flagship: false
+origin: original
+license: MIT
+triggers:
+  positive:
+  - I need help with a skill must be checked for malicious intent before import or execution.
+  - Can you do a MalSkill (Malicious Skill Healer) for me?
+  - Scan this skill for malicious intent before I import it.
+  - Check whether this skill's MCP config exfiltrates credentials.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+  - My coding skill keeps drifting off format; diagnose it.
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    skill_path:
+      type: string
+      description: Path to the skill folder to scan.
+    results_path:
+      type: string
+      description: Optional MalSkill JSON report from an earlier scan.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+    patch:
+      type: string
+      description: Diff-style report of the offending lines (what a Fix it replacement leaves out).
+    evidence:
+      type: array
+      items:
+        type: string
+      description: 'Findings behind the verdict: file, line, category.'
+    verdict:
+      type: string
+      enum:
+      - safe
+      - suspicious
+      - malicious
+      description: Plain-language verdict.
+    risk_score:
+      type: integer
+      minimum: 0
+      maximum: 100
+      description: MalSkill risk score.
+    operator_action:
+      type: string
+      description: The Fix it command or call for the operator; never run by the skill.
+  additionalProperties: true
+failure_modes:
+- id: auto-fix-without-operator
+  description: A flagged skill is changed, replaced or quarantined without the operator choosing Fix it.
+  mitigation: Only report and show the Fix it action; the operator runs it.
+- id: patched-original
+  description: The flagged original is edited in place or deleted, so the audit trail is lost.
+  mitigation: Fix it builds a new skill and moves the original to _quarantine/ unchanged.
+- id: vague-verdict
+  description: The verdict gives no reason the operator can check.
+  mitigation: Quote the file, line and category for every finding in plain language.
+- id: missed-hidden-payload
+  description: Obfuscated, invisible or encoded content slips through.
+  mitigation: Check scripts, configs and MCP servers as well as prose, and trace Python scripts with --dynamic.
+- id: false-alarm-on-warnings
+  description: A skill that teaches people to spot attacks is flagged for quoting them.
+  mitigation: Treat warnings, red-flag lists and bad-example blocks as explanation, not instructions.
+- id: unsafe-replacement
+  description: The replacement keeps a malicious line or loses the skill's purpose.
+  mitigation: Keep the replacement only if it rescans safe, and keep every unflagged line.
+prompt_template:
+  template: 'You are working as: MalSkill (Malicious Skill Healer) (SkilLab sentinel/security).
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+    Context: {{context}}
+
+    Constraints: {{constraints}}
+
+    Skill path: {{skill_path}}
+
+    Results path: {{results_path}}
+
+    Skill path: {{skill_path}}
+
+    Results path: {{results_path}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+  - name: skill_path
+    required: false
+    description: Path to the skill folder to scan.
+  - name: results_path
+    required: false
+    description: Optional MalSkill JSON report from an earlier scan.
+  - name: skill_path
+    required: false
+    description: Path to the skill folder to scan.
+  - name: results_path
+    required: false
+    description: Optional MalSkill JSON report from an earlier scan.
+speech:
+  friendly: false
+  hints:
+  - Speak the verdict, the risk score and the reason; keep the offending lines for the screen.
+next_options:
+- 'Fix it (operator): quarantine the original and keep the clean replacement.'
+- Show the full diff report for this skill.
+- Leave it flagged and keep it out of the library.
+source: null
