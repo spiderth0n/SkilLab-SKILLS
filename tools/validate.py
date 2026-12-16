@@ -209,7 +209,10 @@ def main(argv: list[str] | None = None) -> int:
         for path, errs in list(report["errors"].items())[:40]:
             for e in errs:
                 print("  %s: %s" % (path, e))
-        print("Next options: fix the errors above, run python tools/build_manifest.py, or run make test.")
+        if report["ok"]:
+            print("Next options: run python tools/build_manifest.py, run make test, or add a skill.")
+        else:
+            print("Next options: fix the errors above, then rerun python tools/validate.py.")
     return 0 if report["ok"] else 1
 
 

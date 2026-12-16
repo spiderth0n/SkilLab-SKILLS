@@ -1,0 +1,26 @@
+SkilLab-SKILLS
+Copyright (c) 2026 spiderth0n and SkilLab-SKILLS contributors. Licensed under the MIT License (LICENSE).
+
+This repository includes adapted material from the following projects. Each imported skill records its
+exact source URL (pinned to the commit below), licence and author in its SKILL.md frontmatter and skill.yaml.
+The full licence texts are in licenses/.
+
+- VoltAgent/awesome-claude-code-subagents @ d58092e - MIT License - Copyright (c) VoltAgent
+  licenses/VoltAgent__awesome-claude-code-subagents-MIT.txt
+- alirezarezvani/claude-skills @ 40b19f3 - MIT License - Copyright (c) Alireza Rezvani
+  licenses/alirezarezvani__claude-skills-MIT.txt
+- danielmiessler/fabric @ 0ba0e07 - MIT License - Copyright (c) Daniel Miessler
+  licenses/danielmiessler__fabric-MIT.txt
+- PatrickJS/awesome-cursorrules @ b044f95 - CC0 1.0 Universal (public domain dedication)
+  licenses/PatrickJS__awesome-cursorrules-CC0-1.0.txt
+- f/awesome-chatgpt-prompts @ 0b5fb18 - prompts.csv under CC0 1.0 Universal
+  licenses/f__awesome-chatgpt-prompts-CC0-1.0.txt
+- anthropics/skills @ c82f95b - Apache License 2.0 (per-skill LICENSE.txt, copied unchanged into each skill folder)
+  licenses/anthropics__skills-Apache-2.0.txt
+
+Apache-2.0 notice: the skills from anthropics/skills were modified (frontmatter metadata added, skill.yaml and
+cases.yaml added, a source and licence section appended). Their original LICENSE.txt is kept in each folder.
+
+Imported content was normalised (descriptions rewritten as skill descriptions, agent-protocol sections removed,
+headings demoted, links to files that were not imported turned into plain text). Any errors introduced by that
+adaptation are ours, not the upstream authors'.

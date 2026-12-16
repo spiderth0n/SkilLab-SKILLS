@@ -78,7 +78,7 @@
       "category": "reliability",
       "version": "1.0.0",
       "path": "skills/architecture/reliability/log-analysis",
-      "description": "Delivers server or application logs analysed for errors, patterns and root causes, with expert guidance and a structured result. Use when the user wants server or application logs analysed for errors, patterns and root causes.",
+      "description": "Analyses server or application logs for errors, patterns and root causes, with expert guidance and a structured result. Use when the user wants server or application logs analysed for errors, patterns and root causes.",
       "flagship": false,
       "origin": "imported",
       "license": "MIT",

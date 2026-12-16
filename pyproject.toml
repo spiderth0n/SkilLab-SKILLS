@@ -1,0 +1,34 @@
+[project]
+name = "skillab-skills"
+version = "1.0.0"
+description = "Tiered, licensed agent skills library and manifest for SkilLab and SPEEK."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+dependencies = ["pyyaml>=6", "jsonschema>=4.18"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "ruff>=0.5"]
+ecosystem = [
+  "skillab-hub @ git+https://github.com/spiderth0n/SkilLab-hub",
+  "skillab-test @ git+https://github.com/spiderth0n/SkilLab-test",
+]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = []
+
+[tool.ruff]
+line-length = 140
+target-version = "py311"
+extend-exclude = ["skills", ".venv"]
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E501", "UP031", "UP032", "B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

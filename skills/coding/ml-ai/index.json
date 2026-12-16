@@ -242,7 +242,7 @@
       "category": "ml-ai",
       "version": "1.0.0",
       "path": "skills/coding/ml-ai/prompt-improver",
-      "description": "Delivers an LLM prompt rewritten so it is clearer, tighter and gets better results, with expert guidance and a structured result. Use when the user wants an LLM prompt rewritten so it is clearer, tighter and gets better results.",
+      "description": "Rewrites an LLM prompt so it is clearer, tighter and gets better results, with expert guidance and a structured result. Use when the user wants an LLM prompt rewritten so it is clearer, tighter and gets better results.",
       "flagship": false,
       "origin": "imported",
       "license": "MIT",

@@ -7,9 +7,17 @@ import shutil
 from pathlib import Path
 
 import yaml
-
-from categories import (ADVICE_FAILURE, BASE_FAILURES, CATEGORIES, DISCLAIMERS, INPUT_EXTRAS, OUTPUT_EXTRAS,
-                        SECURITY_FAILURE, SPEECH, TIER_FAILURES)
+from categories import (
+    ADVICE_FAILURE,
+    BASE_FAILURES,
+    CATEGORIES,
+    DISCLAIMERS,
+    INPUT_EXTRAS,
+    OUTPUT_EXTRAS,
+    SECURITY_FAILURE,
+    SPEECH,
+    TIER_FAILURES,
+)
 
 ROOT = Path(__file__).resolve().parents[2]
 SKILLS = ROOT / "skills"

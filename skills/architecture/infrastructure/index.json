@@ -112,7 +112,7 @@
       "category": "infrastructure",
       "version": "1.0.0",
       "path": "skills/architecture/infrastructure/terraform-plan-review",
-      "description": "Delivers a Terraform plan reviewed for risk, cost and security impact, with expert guidance and a structured result. Use when the user wants a Terraform plan reviewed for risk, cost and security impact.",
+      "description": "Reviews a Terraform plan for risk, cost and security impact, with expert guidance and a structured result. Use when the user wants a Terraform plan reviewed for risk, cost and security impact.",
       "flagship": false,
       "origin": "imported",
       "license": "MIT",

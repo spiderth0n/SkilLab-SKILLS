@@ -112,7 +112,7 @@
       "category": "health-fitness",
       "version": "1.0.0",
       "path": "skills/handy/health-fitness/yoga-practice-guide",
-      "description": "Delivers a gentle yoga practice suggested, with general safety notes, with expert guidance and a structured result. Use when the user wants a gentle yoga practice suggested, with general safety notes.",
+      "description": "Suggests a gentle yoga practice, with general safety notes, with expert guidance and a structured result. Use when the user wants a gentle yoga practice suggested, with general safety notes.",
       "flagship": false,
       "origin": "imported",
       "license": "MIT",

@@ -15,7 +15,7 @@ TIER_ORDER = ["handy", "coding", "architecture", "sentinel"]
 FM_RE = re.compile(r"\A---[ \t]*\n(.*?)\n---[ \t]*(?:\n|\Z)", re.S)
 
 sys.path.insert(0, str(Path(__file__).parent / "importers"))
-from categories import CATEGORIES, TIERS  # noqa: E402
+from categories import CATEGORIES, TIERS  # noqa: E402, F401  (TIERS is re-exported)
 
 
 @dataclass

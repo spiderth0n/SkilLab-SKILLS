@@ -80,7 +80,7 @@ def signature(kind: str, items: list[dict]) -> str:
     counts: Counter = Counter()
     for f in items:
         counts.update(words_of(f))
-    shared = [w for w, c in counts.most_common() if c * 2 >= len(items)][:2]
+    shared = [w for w, c in sorted(counts.items(), key=lambda kv: (-kv[1], kv[0])) if c * 2 >= len(items)][:2]
     return "-".join([kind] + shared).replace("_", "-")[:48].strip("-")
 
 

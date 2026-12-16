@@ -110,7 +110,7 @@
       "category": "design",
       "version": "1.0.0",
       "path": "skills/handy/design/logo-prompt",
-      "description": "Delivers a simple, elegant logo concept described as an image-model prompt, with expert guidance and a structured result. Use when the user wants a simple, elegant logo concept described as an image-model prompt.",
+      "description": "Describes a simple, elegant logo concept as an image-model prompt, with expert guidance and a structured result. Use when the user wants a simple, elegant logo concept described as an image-model prompt.",
       "flagship": false,
       "origin": "imported",
       "license": "MIT",

@@ -1,0 +1,70 @@
+import json
+import subprocess
+import sys
+
+CLASSES = ["drift", "hallucination", "format-loss", "context-overflow"]
+TIERS = ["handy", "coding", "architecture"]
+HEALER = "skills/sentinel/meta/self-expanding-healer"
+
+
+def test_twelve_class_healers(manifest):
+    ids = {s["id"]: s for s in manifest["skills"] if s["tier"] == "sentinel"}
+    for cls in CLASSES:
+        for tier in TIERS:
+            s = ids["%s-healer-%s" % (cls, tier)]
+            assert s["category"] == cls
+            assert s["origin"] == "original"
+    assert "self-expanding-healer" in ids
+    assert len(ids) == 13
+
+
+def test_sentinel_flagships(manifest):
+    flag = sorted(s["id"] for s in manifest["skills"] if s["tier"] == "sentinel" and s["flagship"])
+    assert flag == ["format-loss-healer-coding", "hallucination-healer-architecture", "self-expanding-healer"]
+
+
+def test_healers_are_proposal_only(root, manifest):
+    for s in manifest["skills"]:
+        if s["tier"] == "sentinel":
+            md = (root / s["path"] / "SKILL.md").read_text(encoding="utf-8").lower()
+            assert "diff" in md and "proposal" in md, s["id"]
+            assert "never" in md, s["id"]
+
+
+def test_proposals_folder_is_not_a_skill(root, manifest):
+    assert (root / "skills/sentinel/_proposals/REVIEW_QUEUE.md").is_file()
+    queue = json.loads((root / "skills/sentinel/_proposals/review-queue.json").read_text(encoding="utf-8"))
+    assert queue == {"queue": []}
+    assert not any("_proposals" in s["path"] for s in manifest["skills"])
+
+
+def cluster(root, *args):
+    cmd = [sys.executable, str(root / HEALER / "scripts/cluster_failures.py"), str(root / HEALER / "data/sample-results.json"), *args]
+    return subprocess.run(cmd, cwd=root, capture_output=True, text=True, encoding="utf-8")
+
+
+def test_cluster_dry_run_writes_nothing(root):
+    before = sorted(p.name for p in (root / "skills/sentinel/_proposals").iterdir())
+    r = cluster(root)
+    assert r.returncode == 0, r.stderr
+    assert "context-overflow=1" in r.stdout
+    assert "asks-confirmation-asking-first-healer" in r.stdout
+    assert "dry run" in r.stdout
+    assert sorted(p.name for p in (root / "skills/sentinel/_proposals").iterdir()) == before
+
+
+def test_cluster_write_and_never_overwrite(root, tmp_path):
+    r = cluster(root, "--write", str(tmp_path))
+    assert r.returncode == 0, r.stderr
+    draft = tmp_path / "asks-confirmation-asking-first-healer"
+    for name in ("SKILL.md", "skill.yaml", "cases.yaml"):
+        assert (draft / name).is_file()
+    assert "proposed" in (draft / "skill.yaml").read_text(encoding="utf-8")
+    queue = json.loads((tmp_path / "review-queue.json").read_text(encoding="utf-8"))["queue"]
+    assert [q["id"] for q in queue] == ["asks-confirmation-asking-first-healer"]
+    assert queue[0]["status"] == "pending-review"
+    (draft / "SKILL.md").write_text("edited by a reviewer", encoding="utf-8")
+    r2 = cluster(root, "--write", str(tmp_path))
+    assert "not overwritten" in r2.stdout
+    assert (draft / "SKILL.md").read_text(encoding="utf-8") == "edited by a reviewer"
+    assert len(json.loads((tmp_path / "review-queue.json").read_text(encoding="utf-8"))["queue"]) == 1

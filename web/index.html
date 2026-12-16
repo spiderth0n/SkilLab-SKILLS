@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkilLab-SKILLS catalog</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f172a">
+<style>
+  :root { --bg:#0f172a; --card:#1e293b; --fg:#e2e8f0; --muted:#94a3b8; --accent:#38bdf8; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif; background:var(--bg); color:var(--fg); }
+  header { position:sticky; top:0; background:var(--bg); padding:12px 16px; border-bottom:1px solid #334155; }
+  h1 { font-size:1.15rem; margin:0 0 8px; }
+  input, select { width:100%; padding:10px; border-radius:8px; border:1px solid #334155; background:var(--card); color:var(--fg); font-size:1rem; }
+  .filters { display:grid; grid-template-columns:1fr; gap:8px; }
+  @media (min-width: 720px) { .filters { grid-template-columns: 2fr 1fr 1fr; } main { max-width: 1100px; margin: 0 auto; } }
+  main { padding:12px 16px; }
+  .count { color:var(--muted); font-size:.9rem; margin:8px 0; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fill, minmax(280px, 1fr)); gap:12px; }
+  .card { background:var(--card); border-radius:10px; padding:12px; }
+  .card h2 { font-size:1rem; margin:0 0 4px; }
+  .tag { display:inline-block; font-size:.75rem; color:var(--bg); background:var(--accent); border-radius:999px; padding:1px 8px; margin-right:4px; }
+  .tag.flag { background:#fbbf24; }
+  .card p { color:var(--muted); font-size:.9rem; margin:6px 0 0; }
+  a { color:var(--accent); }
+</style>
+</head>
+<body>
+<header>
+  <h1>SkilLab-SKILLS</h1>
+  <div class="filters">
+    <input id="q" type="search" placeholder="Search skills, e.g. invoice, terraform, threat model" aria-label="Search skills">
+    <select id="tier" aria-label="Tier"><option value="">All tiers</option></select>
+    <select id="cat" aria-label="Category"><option value="">All categories</option></select>
+  </div>
+</header>
+<main>
+  <div class="count" id="count">Loading the manifest...</div>
+  <div class="grid" id="grid"></div>
+</main>
+<script>
+const REPO = "https://github.com/spiderth0n/SkilLab-SKILLS/blob/main/";
+let skills = [];
+async function load() {
+  for (const url of ["skills.manifest.json", "../skills.manifest.json"]) {
+    try { const r = await fetch(url); if (r.ok) return (await r.json()).skills; } catch (e) {}
+  }
+  throw new Error("manifest not found");
+}
+function opts(sel, values) { for (const v of values) { const o = document.createElement("option"); o.value = v; o.textContent = v; sel.appendChild(o); } }
+function render() {
+  const q = document.getElementById("q").value.toLowerCase().split(/\s+/).filter(Boolean);
+  const tier = document.getElementById("tier").value, cat = document.getElementById("cat").value;
+  const rows = skills.filter(s => (!tier || s.tier === tier) && (!cat || s.category === cat) &&
+    q.every(w => (s.id + " " + s.description + " " + s.triggers.positive.join(" ")).toLowerCase().includes(w)));
+  document.getElementById("count").textContent = rows.length + " of " + skills.length + " skills";
+  const grid = document.getElementById("grid");
+  grid.replaceChildren(...rows.slice(0, 300).map(s => {
+    const d = document.createElement("article"); d.className = "card";
+    const h = document.createElement("h2"); const a = document.createElement("a");
+    a.href = REPO + s.path + "/SKILL.md"; a.textContent = s.name; h.appendChild(a); d.appendChild(h);
+    for (const t of [s.tier, s.category].concat(s.flagship ? ["flagship"] : [])) {
+      const span = document.createElement("span"); span.className = "tag" + (t === "flagship" ? " flag" : ""); span.textContent = t; d.appendChild(span);
+    }
+    const p = document.createElement("p"); p.textContent = s.description; d.appendChild(p);
+    return d;
+  }));
+}
+load().then(list => {
+  skills = list;
+  opts(document.getElementById("tier"), [...new Set(skills.map(s => s.tier))]);
+  opts(document.getElementById("cat"), [...new Set(skills.map(s => s.tier + "/" + s.category))].sort().map(v => v.split("/")[1]));
+  for (const id of ["q", "tier", "cat"]) document.getElementById(id).addEventListener("input", render);
+  render();
+}).catch(e => { document.getElementById("count").textContent = "Could not load skills.manifest.json: " + e.message; });
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
+<\/script>
+</body>
+</html>
