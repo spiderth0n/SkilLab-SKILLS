@@ -1,0 +1,37 @@
+# SkilLab-test cases for tech-debt-tracker. They pass offline with the fake model;
+# run e.g. skillab-test test skills/coding/developer-experience/tech-debt-tracker --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I ask what to refactor first, plans a cleanup sprint, modernizes legacy code or wants to know how messy the code
+    is.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Code:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Act as my Tech Debt Tracker and take a look at this.
+  expect_skill: true
+- id: positive-2
+  prompt: Use the tech-debt-tracker skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

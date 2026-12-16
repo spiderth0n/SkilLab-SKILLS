@@ -1,0 +1,480 @@
+# Curated imports: src | upstream name | tier/category | our id (optional) | use phrase (optional)
+# Only sources with redistribution-friendly licences (MIT, Apache-2.0, CC0-1.0) appear here.
+volt | api-designer | coding/backend-api
+volt | auth-integration-engineer | coding/security-engineering
+volt | backend-developer | coding/backend-api
+volt | electron-pro | coding/frontend | electron-desktop-apps
+volt | frontend-developer | coding/frontend
+volt | graphql-architect | coding/backend-api
+volt | microservices-architect | architecture/solution
+volt | mobile-developer | coding/mobile
+volt | ui-designer | handy/design
+volt | webhook-engineer | coding/backend-api
+volt | websocket-engineer | coding/backend-api
+volt | angular-architect | coding/frontend
+volt | cpp-pro | coding/systems | modern-cpp
+volt | csharp-developer | coding/dotnet | csharp-engineering
+volt | django-developer | coding/python | django-engineering
+volt | dotnet-core-expert | coding/dotnet
+volt | dotnet-framework-4.8-expert | coding/dotnet | dotnet-framework-48
+volt | elixir-expert | coding/web-frameworks
+volt | expo-react-native-expert | coding/mobile | react-native-expo
+volt | fastapi-developer | coding/python
+volt | flutter-expert | coding/mobile
+volt | golang-pro | coding/systems | go-engineering
+volt | java-architect | coding/jvm
+volt | javascript-pro | coding/javascript-typescript
+volt | kotlin-specialist | coding/jvm
+volt | laravel-specialist | coding/web-frameworks
+volt | nextjs-developer | coding/frontend
+volt | node-specialist | coding/javascript-typescript | nodejs-engineering
+volt | php-pro | coding/web-frameworks
+volt | powershell-7-expert | coding/scripting
+volt | powershell-5.1-expert | coding/scripting | powershell-51-expert
+volt | rails-expert | coding/web-frameworks
+volt | react-specialist | coding/frontend | react-engineering
+volt | rust-engineer | coding/systems | rust-engineering
+volt | spring-boot-engineer | coding/jvm | spring-boot-engineering
+volt | sql-pro | coding/databases
+volt | swift-expert | coding/mobile | swift-ios
+volt | symfony-specialist | coding/web-frameworks
+volt | typescript-pro | coding/javascript-typescript
+volt | vue-expert | coding/frontend
+volt | azure-infra-engineer | architecture/cloud
+volt | cloud-architect | architecture/cloud
+volt | database-administrator | coding/databases
+volt | deployment-engineer | coding/devops
+volt | devops-engineer | coding/devops
+volt | incident-responder | architecture/reliability
+volt | docker-expert | coding/devops
+volt | kubernetes-specialist | coding/devops
+volt | network-engineer | architecture/infrastructure
+volt | platform-engineer | architecture/infrastructure
+volt | production-debugger | coding/testing-qa
+volt | security-engineer | coding/security-engineering
+volt | sre-engineer | architecture/reliability
+volt | terraform-engineer | architecture/infrastructure
+volt | terragrunt-expert | architecture/infrastructure | terragrunt-expert | the user manages multi-environment Terraform with Terragrunt stacks, units and dependencies
+volt | windows-infra-admin | architecture/infrastructure
+volt | accessibility-tester | coding/testing-qa
+volt | ad-security-reviewer | architecture/security
+volt | ai-writing-auditor | handy/writing
+volt | architect-reviewer | architecture/solution
+volt | chaos-engineer | architecture/reliability
+volt | code-reviewer | coding/testing-qa
+volt | compliance-auditor | architecture/compliance-governance
+volt | debugger | coding/testing-qa
+volt | error-detective | coding/testing-qa
+volt | gdpr-ccpa-compliance | handy/legal-compliance
+volt | launch-readiness-auditor | architecture/reliability
+volt | penetration-tester | coding/security-engineering
+volt | performance-engineer | coding/testing-qa
+volt | powershell-security-hardening | coding/security-engineering
+volt | qa-expert | coding/testing-qa
+volt | security-auditor | architecture/security
+volt | test-automator | coding/testing-qa
+volt | ui-ux-tester | coding/testing-qa
+volt | ai-engineer | coding/ml-ai
+volt | data-analyst | handy/data-analysis
+volt | data-engineer | coding/data-engineering
+volt | data-scientist | coding/ml-ai
+volt | database-optimizer | coding/databases
+volt | llm-architect | architecture/data
+volt | machine-learning-engineer | coding/ml-ai
+volt | mlops-engineer | coding/ml-ai
+volt | nlp-engineer | coding/ml-ai
+volt | postgres-pro | coding/databases
+volt | prompt-engineer | coding/ml-ai
+volt | reinforcement-learning-engineer | coding/ml-ai
+volt | build-engineer | coding/developer-experience
+volt | cli-developer | coding/developer-experience
+volt | dependency-manager | coding/developer-experience
+volt | docs-drift-editor | coding/developer-experience
+volt | documentation-engineer | coding/developer-experience
+volt | dx-optimizer | coding/developer-experience
+volt | git-workflow-manager | coding/developer-experience
+volt | legacy-modernizer | architecture/solution
+volt | mcp-developer | coding/developer-experience
+volt | powershell-module-architect | coding/scripting
+volt | powershell-ui-architect | coding/scripting
+volt | readme-generator | coding/developer-experience
+volt | refactoring-specialist | coding/developer-experience
+volt | slack-expert | coding/developer-experience | slack-app-development
+volt | tooling-engineer | coding/developer-experience
+volt | visual-asset-generator | handy/design
+volt | api-documenter | coding/developer-experience
+volt | blockchain-developer | coding/specialized
+volt | email-deliverability-engineer | handy/marketing
+volt | embedded-systems | coding/specialized
+volt | fintech-engineer | coding/specialized
+volt | game-developer | coding/game-dev
+volt | healthcare-admin | handy/health-fitness
+volt | hipaa-compliance | architecture/compliance-governance
+volt | iot-engineer | coding/specialized
+volt | m365-admin | architecture/infrastructure
+volt | motion-director | handy/design
+volt | payment-integration | coding/backend-api
+volt | quant-analyst | handy/finance
+volt | risk-manager | handy/finance
+volt | seo-specialist | handy/marketing
+volt | aeo-visibility-auditor | handy/marketing
+volt | assumption-mapping | handy/product-management
+volt | backlog-grooming | handy/product-management
+volt | business-analyst | handy/operations
+volt | content-marketer | handy/marketing
+volt | content-quality-editor | handy/writing
+volt | customer-success-manager | handy/customer-support
+volt | growth-loops | handy/marketing
+volt | landing-page-copywriter | handy/marketing
+volt | legal-advisor | handy/legal-compliance
+volt | license-engineer | handy/legal-compliance
+volt | product-manager | handy/product-management
+volt | project-manager | handy/operations
+volt | sales-engineer | handy/sales
+volt | scrum-master | handy/operations
+volt | technical-writer | handy/writing
+volt | ux-microcopy-reviewer | handy/design
+volt | ux-researcher | handy/design
+volt | wordpress-master | coding/web-frameworks
+volt | knowledge-synthesizer | handy/research
+volt | ab-test-analysis | handy/data-analysis
+volt | cohort-analysis | handy/data-analysis
+volt | competitive-analyst | handy/research
+volt | data-researcher | handy/research
+volt | first-principles-thinking | handy/productivity
+volt | market-researcher | handy/research
+volt | project-idea-validator | handy/product-management
+volt | research-analyst | handy/research
+volt | scientific-literature-researcher | handy/research
+volt | search-specialist | handy/research
+volt | trend-analyst | handy/research
+alireza | contract-and-proposal-writer | handy/sales
+alireza | revenue-operations | handy/sales
+alireza | support-ops | handy/customer-support
+alireza | capacity-planner | handy/operations
+alireza | knowledge-ops | handy/operations
+alireza | process-mapper | handy/operations
+alireza | procurement-optimizer | handy/operations
+alireza | vendor-management | handy/operations
+alireza | ceo-advisor | handy/leadership
+alireza | cfo-advisor | handy/leadership
+alireza | cto-advisor | handy/leadership
+alireza | ciso-advisor | handy/leadership
+alireza | cmo-advisor | handy/leadership
+alireza | coo-advisor | handy/leadership
+alireza | cpo-advisor | handy/leadership
+alireza | cro-advisor | handy/leadership
+alireza | chro-advisor | handy/leadership
+alireza | chief-data-officer-advisor | handy/leadership
+alireza | chief-ai-officer-advisor | handy/leadership
+alireza | chief-customer-officer-advisor | handy/leadership
+alireza | general-counsel-advisor | handy/legal-compliance
+alireza | board-deck-builder | handy/leadership
+alireza | change-management | handy/leadership
+alireza | chief-of-staff | handy/leadership
+alireza | culture-architect | handy/hr-recruiting
+alireza | decision-logger | handy/productivity
+alireza | founder-coach | handy/leadership
+alireza | intl-expansion | handy/leadership
+alireza | ma-playbook | handy/finance
+alireza | org-health-diagnostic | handy/hr-recruiting
+alireza | scenario-war-room | handy/leadership
+alireza | strategic-alignment | handy/leadership
+alireza | competitive-intel | handy/research
+alireza | postmortem | handy/operations
+alireza | executive-mentor | handy/leadership
+alireza | channel-economics | handy/sales
+alireza | commercial-forecaster | handy/sales
+alireza | deal-desk | handy/sales
+alireza | partnerships-architect | handy/sales
+alireza | pricing-strategist | handy/sales
+alireza | rfp-responder | handy/sales
+alireza | agent-memory | coding/ml-ai
+alireza | agent-regression-evals | coding/ml-ai
+alireza | cloud-finops | architecture/cloud
+alireza | commit-craft | coding/developer-experience
+alireza | data-quality-auditor | coding/data-engineering
+alireza | feature-flags-architect | architecture/solution
+alireza | helm-chart-builder | coding/devops
+alireza | i18n-localization | coding/frontend
+alireza | kubernetes-operator | coding/devops
+alireza | llm-cost-optimizer | coding/ml-ai
+alireza | mobile-release | coding/mobile
+alireza | prompt-governance | coding/ml-ai
+alireza | agent-designer | coding/ml-ai
+alireza | api-design-reviewer | coding/backend-api
+alireza | api-test-suite-builder | coding/testing-qa
+alireza | browser-automation | coding/testing-qa
+alireza | changelog-generator | coding/developer-experience
+alireza | ci-cd-pipeline-builder | coding/devops
+alireza | codebase-onboarding | coding/developer-experience
+alireza | database-designer | coding/databases
+alireza | dependency-auditor | coding/security-engineering
+alireza | env-secrets-manager | coding/security-engineering
+alireza | interview-system-designer | architecture/interviews
+alireza | migration-architect | architecture/data
+alireza | monorepo-navigator | coding/developer-experience
+alireza | observability-designer | architecture/reliability
+alireza | performance-profiler | coding/testing-qa
+alireza | pr-review-expert | coding/testing-qa
+alireza | rag-architect | architecture/data
+alireza | runbook-generator | architecture/reliability
+alireza | secrets-vault-manager | architecture/security
+alireza | spec-driven-workflow | coding/developer-experience
+alireza | sql-database-assistant | coding/databases
+alireza | tech-debt-tracker | coding/developer-experience
+alireza | statistical-analyst | handy/data-analysis | statistical-analyst | the user asks whether an A/B lift is real, which variant won or how large a sample a test needs
+alireza | universal-scraping-architect | coding/data-engineering | web-scraping-architect
+alireza | aws-solution-architect | architecture/cloud
+alireza | azure-cloud-architect | architecture/cloud
+alireza | gcp-cloud-architect | architecture/cloud
+alireza | ai-security | architecture/security
+alireza | cloud-security | architecture/security
+alireza | incident-commander | architecture/reliability
+alireza | red-team | architecture/security
+alireza | senior-architect | architecture/solution
+alireza | senior-computer-vision | coding/ml-ai | computer-vision-engineering
+alireza | senior-secops | architecture/security | secops
+alireza | tdd-guide | coding/testing-qa
+alireza | tech-stack-evaluator | architecture/solution
+alireza | threat-detection | architecture/security
+alireza | snowflake-development | coding/data-engineering
+alireza | email-template-builder | handy/marketing
+alireza | adversarial-reviewer | coding/testing-qa
+alireza | month-end-close | handy/finance
+alireza | financial-analyst | handy/finance
+alireza | saas-metrics-coach | handy/finance
+alireza | business-investment-advisor | handy/finance
+alireza | linkedin-content | handy/marketing
+alireza | linkedin-profile | handy/hr-recruiting | linkedin-profile-optimizer
+alireza | ab-test-setup | handy/marketing
+alireza | ad-creative | handy/marketing
+alireza | analytics-tracking | handy/marketing
+alireza | app-store-optimization | handy/marketing
+alireza | churn-prevention | handy/customer-support
+alireza | cold-email | handy/sales
+alireza | content-strategy | handy/marketing
+alireza | copy-editing | handy/writing
+alireza | copywriting | handy/writing
+alireza | email-sequence | handy/marketing
+alireza | form-cro | handy/marketing
+alireza | launch-strategy | handy/marketing
+alireza | local-seo-manager | handy/marketing
+alireza | marketing-psychology | handy/marketing
+alireza | onboarding-cro | handy/marketing
+alireza | page-cro | handy/marketing
+alireza | paid-ads | handy/marketing
+alireza | programmatic-seo | handy/marketing
+alireza | referral-program | handy/marketing
+alireza | schema-markup | handy/marketing
+alireza | seo-audit | handy/marketing
+alireza | social-content | handy/marketing
+alireza | webinar-marketing | handy/marketing
+alireza | video-content-strategist | handy/marketing
+alireza | content-humanizer | handy/writing
+alireza | cinematic-shot-prompting | handy/design
+alireza | agile-product-owner | handy/product-management
+alireza | code-to-prd | handy/product-management
+alireza | competitive-teardown | handy/product-management
+alireza | experiment-designer | handy/product-management
+alireza | product-analytics | handy/data-analysis
+alireza | product-discovery | handy/product-management
+alireza | roadmap-communicator | handy/product-management
+alireza | apple-hig-expert | handy/design
+alireza | design-qa | handy/design
+alireza | research-summarizer | handy/research
+alireza | product-strategist | handy/product-management
+alireza | deep-work | handy/productivity
+alireza | inbox-triage | handy/productivity
+alireza | weekly-review | handy/productivity
+alireza | confluence-expert | handy/operations
+alireza | jira-expert | handy/operations
+alireza | senior-pm | handy/operations | program-management
+alireza | team-communications | handy/writing
+alireza | capa-officer | architecture/compliance-governance
+alireza | cmmc-readiness | architecture/compliance-governance
+alireza | cra-readiness | architecture/compliance-governance
+alireza | dora-readiness | architecture/compliance-governance
+alireza | nis2-readiness | architecture/compliance-governance
+alireza | eu-ai-act-specialist | architecture/compliance-governance
+alireza | iso42001-specialist | architecture/compliance-governance
+alireza | gdpr-dsgvo-expert | architecture/compliance-governance
+alireza | information-security-manager-iso27001 | architecture/compliance-governance | iso27001-isms
+alireza | medical-device-software | architecture/compliance-governance
+alireza | mdr-745-specialist | architecture/compliance-governance
+alireza | qms-audit-expert | architecture/compliance-governance
+alireza | quality-manager-qms-iso13485 | architecture/compliance-governance | iso13485-qms
+alireza | regulatory-affairs-head | architecture/compliance-governance
+alireza | risk-management-specialist | architecture/compliance-governance
+alireza | soc2-compliance | architecture/compliance-governance
+alireza | fda-consultant-specialist | architecture/compliance-governance
+alireza | access-lifecycle | architecture/security
+alireza | grants | handy/research | grant-writing
+alireza | litreview | handy/research | literature-review
+alireza | patent | handy/legal-compliance | patent-research
+alireza | syllabus | handy/education | syllabus-design
+alireza | dossier | handy/research | research-dossier
+alireza | clinical-research | handy/research
+fabric | improve_writing | handy/writing | improve-writing | the user wants a draft's clarity, flow and grammar improved without changing its meaning
+fabric | improve_academic_writing | handy/writing | academic-writing | the user wants an academic paper, thesis or abstract rewritten in a clear scholarly register
+fabric | write_essay | handy/writing | essay-writing | the user wants a well-argued essay drafted on a topic
+fabric | write_micro_essay | handy/writing | micro-essay | the user wants a very short, punchy essay or opinion piece
+fabric | write_latex | handy/writing | latex-writing | the user wants text or a document produced as compilable LaTeX
+fabric | clean_text | handy/writing | clean-text | the user wants messy pasted text fixed: broken line breaks, stray characters and odd spacing
+fabric | create_newsletter_entry | handy/marketing | newsletter-entry | the user wants an article or link turned into a short newsletter item
+fabric | create_academic_paper | handy/research | academic-paper | the user wants research notes turned into a structured academic paper
+fabric | convert_to_markdown | handy/productivity | convert-to-markdown | the user wants content converted into clean Markdown without losing any text
+fabric | create_keynote | handy/productivity | slide-outlining | the user wants a talk or presentation outlined slide by slide with speaker notes
+fabric | analyze_paper | handy/research | paper-analysis | the user wants a scientific paper assessed for findings, methods quality and rigor
+fabric | summarize_paper | handy/research | paper-summary | the user wants an academic paper summarized for a non-specialist
+fabric | analyze_claims | handy/research | claim-analysis | the user wants the truth claims in an argument or article rated with supporting and refuting evidence
+fabric | extract_wisdom | handy/research | extract-wisdom | the user wants ideas, insights, quotes and recommendations pulled from a talk, podcast or article
+fabric | extract_insights | handy/research | extract-insights | the user wants the most powerful insights distilled from long content
+fabric | find_logical_fallacies | handy/research | logical-fallacy-finder | the user wants an argument checked for logical fallacies
+fabric | check_falsifiability | handy/research | falsifiability-check | the user wants to know whether a claim or hypothesis can be tested and falsified
+fabric | analyze_debate | handy/research | debate-analysis | the user wants a debate transcript analysed for arguments, agreements and who argued better
+fabric | compare_and_contrast | handy/research | compare-and-contrast | the user wants two or more items compared in a table of similarities and differences
+fabric | extract_predictions | handy/research | extract-predictions | the user wants the predictions in content listed with dates, confidence and how to verify them
+fabric | extract_references | handy/research | extract-references | the user wants the books, papers, tools and other references mentioned in content listed
+fabric | explain_terms | handy/education | explain-terms | the user wants the jargon in a text listed and explained in plain words
+fabric | create_quiz | handy/education | quiz-builder | the user wants a quiz with answers generated from study material
+fabric | to_flashcards | handy/education | flashcards | the user wants study material turned into question-and-answer flashcards
+fabric | create_mnemonic_phrases | handy/education | mnemonic-builder | the user wants mnemonics to memorise a list of words or facts
+fabric | summarize_lecture | handy/education | lecture-summary | the user wants a lecture transcript turned into notes, key terms and timestamps
+fabric | dialog_with_socrates | handy/education | socratic-dialogue | the user wants to examine a belief or idea through Socratic questioning
+fabric | create_reading_plan | handy/education | reading-plan | the user wants a structured reading plan on a subject
+fabric | summarize_legislation | handy/legal-compliance | legislation-summary | the user wants a bill or law summarized with its practical effects
+fabric | check_agreement | handy/legal-compliance | agreement-review | the user wants a contract or agreement summarized with its notable and risky clauses flagged
+fabric | analyze_patent | handy/legal-compliance | patent-analysis | the user wants a patent explained: problem, solution, novelty and claims
+fabric | analyze_candidates | handy/hr-recruiting | candidate-comparison | the user wants candidates for a role compared on strengths, weaknesses and fit
+fabric | extract_skills | handy/hr-recruiting | skills-extractor | the user wants the hard and soft skills extracted from a job description or CV
+fabric | answer_interview_question | handy/hr-recruiting | interview-answer-coach | the user wants help answering a technical or behavioural interview question
+fabric | analyze_interviewer_techniques | architecture/interviews | interviewer-technique-analysis | the user wants an interview transcript analysed for how well the interviewer asked questions
+fabric | eisenhower_matrix | handy/productivity | eisenhower-matrix | the user wants a task list sorted into urgent and important quadrants
+fabric | create_recursive_outline | handy/productivity | recursive-outline | the user wants a large project or document broken into a nested outline of small parts
+fabric | analyze_sales_call | handy/sales | sales-call-analysis | the user wants a sales call transcript reviewed for pitch, objections and next steps
+fabric | create_hormozi_offer | handy/sales | offer-builder | the user wants an irresistible product or service offer designed
+fabric | create_prd | handy/product-management | prd-writer | the user wants a product requirements document drafted
+fabric | create_user_story | handy/product-management | user-story-writer | the user wants user stories with acceptance criteria written for a feature
+fabric | identify_job_stories | handy/product-management | job-stories | the user wants jobs-to-be-done style job stories identified for a product
+fabric | analyze_product_feedback | handy/product-management | product-feedback-analysis | the user wants customer feedback grouped into themes with priorities
+fabric | create_logo | handy/design | logo-prompt | the user wants a simple, elegant logo concept described as an image-model prompt
+fabric | create_mermaid_visualization | architecture/diagrams | mermaid-diagram | the user wants a concept, flow or system drawn as a Mermaid diagram
+fabric | create_excalidraw_visualization | architecture/diagrams | excalidraw-diagram | the user wants a concept drawn as an Excalidraw diagram
+fabric | create_conceptmap | handy/education | concept-map | the user wants an interactive concept map of a topic
+fabric | create_stride_threat_model | architecture/security | stride-threat-model | the user wants a STRIDE threat model for a system design
+fabric | create_threat_scenarios | architecture/security | threat-scenarios | the user wants realistic threat scenarios and defences for a person, system or plan
+fabric | analyze_threat_report | architecture/security | threat-report-analysis | the user wants a cybersecurity threat report summarized with trends and recommendations
+fabric | analyze_malware | architecture/security | malware-analysis | the user wants a malware sample report analysed for indicators and behaviour
+fabric | analyze_incident | architecture/security | security-incident-analysis | the user wants a security breach article or incident report broken down
+fabric | analyze_email_headers | architecture/security | email-header-analysis | the user wants raw email headers checked for SPF, DKIM, DMARC and phishing signs
+fabric | create_sigma_rules | coding/security-engineering | sigma-rules | the user wants Sigma detection rules written from attack details
+fabric | write_semgrep_rule | coding/security-engineering | semgrep-rule | the user wants a Semgrep rule written to catch a code pattern
+fabric | write_nuclei_template_rule | coding/security-engineering | nuclei-template | the user wants a Nuclei template written to detect a vulnerability
+fabric | write_hackerone_report | coding/security-engineering | bug-bounty-report | the user wants a bug bounty vulnerability report written
+fabric | ask_secure_by_design_questions | architecture/security | secure-by-design-questions | the user wants security design questions to ask about a system or project
+fabric | create_security_update | architecture/security | security-update-digest | the user wants security news turned into a concise update digest
+fabric | create_report_finding | architecture/security | security-finding-writer | the user wants a security assessment finding written up with risk and remediation
+fabric | analyze_risk | architecture/security | vendor-risk-assessment | the user wants a third-party vendor's security posture assessed
+fabric | analyze_logs | architecture/reliability | log-analysis | the user wants server or application logs analysed for errors, patterns and root causes
+fabric | analyze_terraform_plan | architecture/infrastructure | terraform-plan-review | the user wants a Terraform plan reviewed for risk, cost and security impact
+fabric | create_network_threat_landscape | architecture/security | network-threat-landscape | the user wants a network threat landscape built from port scan or service data
+fabric | create_design_document | architecture/solution | design-document | the user wants a C4-style software design document written
+fabric | review_design | architecture/solution | design-review | the user wants an architecture design reviewed for gaps, risks and improvements
+fabric | create_loe_document | architecture/solution | level-of-effort-estimate | the user wants a level-of-effort estimate for a project or feature
+fabric | explain_code | coding/developer-experience | code-explainer | the user wants a piece of code, config or tool output explained
+fabric | summarize_git_diff | coding/developer-experience | git-diff-summary | the user wants a git diff summarized as a commit message or change list
+fabric | write_pull-request | coding/developer-experience | pull-request-writer | the user wants a pull request description written from a diff
+fabric | improve_prompt | coding/ml-ai | prompt-improver | the user wants an LLM prompt rewritten so it is clearer, tighter and gets better results
+fabric | prepare_7s_strategy | handy/leadership | mckinsey-7s-analysis | the user wants a company analysed with the McKinsey 7S framework
+fabric | summarize_board_meeting | handy/leadership | board-meeting-summary | the user wants board meeting notes turned into formal minutes with decisions and actions
+fabric | recommend_yoga_practice | handy/health-fitness | yoga-practice-guide | the user wants a gentle yoga practice suggested, with general safety notes
+cursorrules | android-jetpack-compose-cursorrules-prompt-file | coding/mobile | android-jetpack-compose | the user is building Android UI with Jetpack Compose
+cursorrules | astro-typescript-cursorrules-prompt-file | coding/frontend | astro-typescript | the user is building an Astro site with TypeScript
+cursorrules | chrome-extension-dev-js-typescript-cursorrules-pro | coding/javascript-typescript | chrome-extension-development | the user is building a Chrome browser extension
+cursorrules | cypress-e2e-testing-cursorrules-prompt-file | coding/testing-qa | cypress-e2e-testing | the user writes end-to-end tests with Cypress
+cursorrules | playwright-e2e-testing-cursorrules-prompt-file | coding/testing-qa | playwright-e2e-testing | the user writes end-to-end tests with Playwright
+cursorrules | jest-unit-testing-cursorrules-prompt-file | coding/testing-qa | jest-unit-testing | the user writes JavaScript or TypeScript unit tests with Jest
+cursorrules | vitest-unit-testing-cursorrules-prompt-file | coding/testing-qa | vitest-unit-testing | the user writes unit tests with Vitest
+cursorrules | gherkin-style-testing-cursorrules-prompt-file | coding/testing-qa | gherkin-bdd-testing | the user writes BDD scenarios in Gherkin
+cursorrules | htmx-basic-cursorrules-prompt-file | coding/frontend | htmx | the user builds hypermedia web pages with htmx
+cursorrules | kotlin-ktor-development-cursorrules-prompt-file | coding/jvm | kotlin-ktor | the user builds a Kotlin backend with Ktor
+cursorrules | go-servemux-rest-api-cursorrules-prompt-file | coding/systems | go-rest-api | the user builds a REST API in Go with net/http ServeMux
+cursorrules | pandas-scikit-learn-guide-cursorrules-prompt-file | coding/ml-ai | pandas-scikit-learn | the user analyses data with pandas or trains models with scikit-learn
+cursorrules | pytorch-scikit-learn-cursorrules-prompt-file | coding/ml-ai | pytorch | the user trains deep learning models with PyTorch
+cursorrules | tensorflow-deep-learning-cursorrules-prompt-file | coding/ml-ai | tensorflow | the user builds deep learning models with TensorFlow or Keras
+cursorrules | pyspark-etl-best-practices-cursorrules-prompt-file | coding/data-engineering | pyspark-etl | the user writes PySpark ETL jobs
+cursorrules | snowflake-snowpark-dbt-cursorrules-prompt-file | coding/data-engineering | dbt-snowpark | the user builds dbt models or Snowpark pipelines
+cursorrules | scala-kafka-cursorrules-prompt-file | coding/data-engineering | scala-kafka | the user builds Kafka streaming apps in Scala
+cursorrules | salesforce-apex-cursorrules-prompt-file | coding/specialized | salesforce-apex | the user writes Salesforce Apex or Lightning code
+cursorrules | shopify-theme-dev-liquid-cursorrules-prompt-file | coding/web-frameworks | shopify-liquid-themes | the user builds Shopify themes in Liquid
+cursorrules | solidity-foundry-cursorrules-prompt-file | coding/specialized | solidity-foundry | the user writes Solidity smart contracts with Foundry
+cursorrules | svelte-cursorrules-prompt-file | coding/frontend | svelte | the user builds UI with Svelte or SvelteKit
+cursorrules | solidjs-typescript-cursorrules-prompt-file | coding/frontend | solidjs | the user builds UI with SolidJS
+cursorrules | unity-cursor-ai-c-cursorrules-prompt-file | coding/game-dev | unity-csharp | the user builds a Unity game in C#
+cursorrules | gamemaker-gml-cursorrules-prompt-file | coding/game-dev | gamemaker-gml | the user builds a GameMaker game in GML
+cursorrules | blender-python-addon-cursorrules-prompt-file | coding/game-dev | blender-python-addons | the user writes Blender add-ons in Python
+cursorrules | ros-ros2-cursorrules-prompt-file | coding/specialized | ros2-robotics | the user writes ROS or ROS 2 robotics code
+cursorrules | embedded-stm32-hal-cursorrules-prompt-file | coding/specialized | stm32-hal-firmware | the user writes STM32 firmware with the HAL
+cursorrules | linux-nvidia-cuda-python-cursorrules-prompt-file | coding/ml-ai | cuda-python | the user writes GPU code with CUDA from Python
+cursorrules | vscode-extension-dev-typescript-cursorrules-prompt-file | coding/developer-experience | vscode-extension-development | the user builds a VS Code extension
+cursorrules | tailwind-cursorrules-prompt-file | coding/frontend | tailwind-css | the user styles a web UI with Tailwind CSS
+cursorrules | tanstack-query-cursorrules-prompt-file | coding/frontend | tanstack-query | the user fetches and caches server state with TanStack Query
+cursorrules | swiftui-guidelines-cursorrules-prompt-file | coding/mobile | swiftui | the user builds Apple platform UI with SwiftUI
+cursorrules | flutter-riverpod-cursorrules-prompt-file | coding/mobile | flutter-riverpod | the user manages Flutter state with Riverpod
+cursorrules | drupal-11-cursorrules-prompt-file | coding/web-frameworks | drupal | the user builds Drupal 11 modules or themes
+cursorrules | security-devsecops-ssdls-appsec-cursorrules-prompt-file | coding/security-engineering | devsecops-appsec | the user wants secure SDLC and application security practices applied to code
+cursorrules | python-containerization-cursorrules-prompt-file | coding/devops | python-containerization | the user containerises a Python app with Docker
+cursorrules | qa-bug-report-cursorrules-prompt-file | coding/testing-qa | bug-report-writer | the user wants a clear, reproducible bug report written
+cursorrules | testrail-test-case-cursorrules-prompt-file | coding/testing-qa | test-case-writer | the user wants manual test cases written in a TestRail-style format
+cursorrules | engineering-ticket-template-cursorrules-prompt-file | coding/developer-experience | engineering-ticket-writer | the user wants an engineering ticket written with context and acceptance criteria
+cursorrules | how-to-documentation-cursorrules-prompt-file | coding/developer-experience | how-to-docs | the user wants step-by-step how-to documentation written
+cursorrules | anti-overengineering-cursorrules-prompt-file | coding/developer-experience | anti-overengineering | the user wants code kept simple and over-engineering avoided
+cursorrules | typescript-nestjs-best-practices-cursorrules-promp | coding/backend-api | nestjs | the user builds a backend with NestJS
+cursorrules | node-express-cursorrules-prompt-file | coding/backend-api | node-express | the user builds an API with Node.js and Express
+cursorrules | network-troubleshoot-cursorrules-prompt-file | architecture/infrastructure | network-troubleshooting | the user is troubleshooting network connectivity, DNS or routing
+cursorrules | harmony-arkts-cursorrules-prompt-file | coding/mobile | harmonyos-arkts | the user builds HarmonyOS apps in ArkTS
+cursorrules | aspnet-abp-cursorrules-prompt-file | coding/dotnet | aspnet-abp | the user builds an ASP.NET Core app on the ABP framework
+cursorrules | python-flask-json-guide-cursorrules-prompt-file | coding/python | flask-json-api | the user builds a JSON API with Flask
+chatgpt | English Translator and Improver | handy/writing | translation-and-polish | the user wants text translated into English and polished
+chatgpt | Professional Email Writer for Any Occasion | handy/writing | email-drafting | the user wants a professional email drafted for a specific situation
+chatgpt | Proofreader | handy/writing | proofreading | the user wants text proofread for spelling, grammar and punctuation
+chatgpt | Journalist | handy/writing | news-writing | the user wants a news story, feature or op-ed written in journalistic style
+chatgpt | Job Interviewer | architecture/interviews | mock-interviewer | the user wants a mock job interview, one question at a time
+chatgpt | Spoken English Teacher and Improver | handy/education | spoken-english-coach | the user wants to practise spoken English with corrections
+chatgpt | Debate Coach | handy/education | debate-coach | the user wants coaching to prepare for a debate
+chatgpt | Philosophy Teacher | handy/education | philosophy-tutor | the user wants a philosophy concept explained with examples
+chatgpt | Math Teacher | handy/education | math-tutor | the user wants a math tutor to explain concepts and practise problems
+chatgpt | AI Writing Tutor | handy/education | writing-tutor | the user wants feedback to improve a student essay or composition
+chatgpt | Public Speaking Coach | handy/education | public-speaking-coach | the user wants coaching to deliver a talk or speech confidently
+chatgpt | Study planner | handy/education | study-planner | the user wants a study schedule for an exam or subject
+chatgpt | Socratic Universal Tutor | handy/education | socratic-tutor | the user wants to learn a subject through guided questions rather than answers
+chatgpt | Recruiter | handy/hr-recruiting | recruiting-strategy | the user wants a strategy to source and attract candidates for a role
+chatgpt | Career Counselor | handy/hr-recruiting | career-counselor | the user wants career guidance based on their skills, interests and market
+chatgpt | Cover Letter | handy/hr-recruiting | cover-letter-writer | the user wants a cover letter written for a job application
+chatgpt | Interview Preparation Coach | handy/hr-recruiting | interview-prep-coach | the user wants to prepare for an upcoming job interview
+chatgpt | Act as a Resume Reviewer | handy/hr-recruiting | resume-reviewer | the user wants a resume reviewed with concrete improvement suggestions
+chatgpt | Personal Trainer | handy/health-fitness | personal-trainer | the user wants a general exercise plan for a fitness goal
+chatgpt | Dietitian | handy/health-fitness | meal-planning | the user wants general healthy meal ideas or a meal plan
+chatgpt | Remote Worker Fitness Trainer | handy/health-fitness | desk-worker-fitness | the user works at a desk and wants short routines for posture and movement
+chatgpt | Real Estate Agent | handy/sales | real-estate-advisor | the user wants help finding or marketing a property to match requirements
+chatgpt | Salesperson | handy/sales | sales-pitch | the user wants a persuasive sales pitch for a product
+chatgpt | Logistician | handy/operations | event-logistics | the user wants logistics planned for an event or operation
+chatgpt | Virtual Event Planner | handy/operations | virtual-event-planner | the user wants a virtual event or webinar planned end to end
+chatgpt | Root Cause Architect (5 Whys Technique) | handy/operations | five-whys-root-cause | the user wants the root cause of a problem found with the 5 Whys
+chatgpt | Accountant | handy/finance | accounting-advisor | the user wants accounting or budgeting ideas for a business or household
+chatgpt | Strategy Consultant | handy/leadership | strategy-consultant | the user wants a structured strategy recommendation for a business problem
+chatgpt | Business Risk & Scenario Analyzer | handy/leadership | business-risk-scenarios | the user wants business risks and scenarios analysed for a plan
+chatgpt | Startup Tech Lawyer | handy/legal-compliance | startup-legal-drafts | the user wants a first draft of a startup legal document for lawyer review
+chatgpt | Legal Risk Minimization Tool for Freelancers | handy/legal-compliance | freelancer-legal-risk | the user is a freelancer wanting to reduce legal risk in client work
+chatgpt | Business Idea Evaluation and Scoring | handy/product-management | business-idea-scoring | the user wants a business idea evaluated and scored
+chatgpt | Functional Analyst | handy/product-management | functional-analysis | the user wants business needs turned into functional requirements
+chatgpt | Go-To-Market Execution Planner | handy/marketing | go-to-market-plan | the user wants a go-to-market execution plan for a product launch
+chatgpt | Social Media Manager | handy/marketing | social-media-manager | the user wants social media campaigns planned and managed
+anthropic | brand-guidelines | handy/design
+anthropic | internal-comms | handy/writing | internal-comms-writer
+anthropic | frontend-design | coding/frontend
+anthropic | theme-factory | handy/design | theme-factory | the user wants a consistent colour and font theme applied to slides, documents or HTML pages
+anthropic | algorithmic-art | handy/design
+anthropic | mcp-builder | coding/developer-experience
+anthropic | webapp-testing | coding/testing-qa | webapp-testing | the user wants a local web app tested in a real browser with Playwright, with screenshots and logs

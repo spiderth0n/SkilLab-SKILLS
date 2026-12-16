@@ -1,0 +1,276 @@
+---
+name: changelog-generator
+description: Write release notes and CHANGELOG.md from commits and pick the next semver version. Use whenever the user is cutting a release, asks what changed since the last one or what version comes next, or wants commits linted first.
+license: MIT
+metadata:
+  version: 1.0.0
+  tags: coding, developer-experience, alireza
+  tier: coding
+  category: developer-experience
+  origin: imported
+  source_url: https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/changelog-generator
+  source_license: MIT
+  source_author: Alireza Rezvani and contributors
+---
+
+# Changelog Generator
+
+> Developer experience and docs skill, imported from [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/engineering/skills/changelog-generator) (MIT, by Alireza Rezvani and contributors) and normalised for SkilLab.
+
+## When to use
+
+- Use when the user is cutting a release, asks what changed since the last one or what version comes next, or wants commits linted first.
+- Not for: requests outside developer experience and docs. Say so and suggest a better-suited skill.
+
+## Inputs
+
+- **request** (required): What the user wants, in their own words.
+- **context**: Background, pasted material or prior conversation.
+- **constraints**: Limits to respect.
+- **language**: Language, framework and version, if known.
+- **code**: Relevant code, diff, error or stack trace.
+- **repo_context**: Project layout, build tool, conventions.
+
+## How to work
+
+1. Restate the goal in one line. If a required input is missing, ask one targeted question first.
+2. Apply the expert guidance below to the user's material.
+3. Keep facts grounded in what the user gave you, and list assumptions separately.
+4. Return the result in the shape shown under Example output.
+5. Close with two or three next options the user can pick from.
+
+## Expert guidance
+
+### Changelog Generator
+
+**Tier:** POWERFUL  
+**Category:** Engineering  
+**Domain:** Release Management / Documentation
+
+#### Overview
+
+Use this skill to produce consistent, auditable release notes from Conventional Commits. It separates commit parsing, semantic bump logic, and changelog rendering so teams can automate releases without losing editorial control.
+
+#### Core Capabilities
+
+- Parse commit messages using Conventional Commit rules
+- Detect semantic bump (`major`, `minor`, `patch`) from commit stream
+- Render Keep a Changelog sections (`Added`, `Changed`, `Fixed`, etc.)
+- Generate release entries from git ranges or provided commit input
+- Enforce commit format with a dedicated linter script
+- Support CI integration via machine-readable JSON output
+
+#### When to Use
+
+- Before publishing a release tag
+- During CI to generate release notes automatically
+- During PR checks to block invalid commit message formats
+- In monorepos where package changelogs require scoped filtering
+- When converting raw git history into user-facing notes
+
+#### Key Workflows
+
+##### 1. Generate Changelog Entry From Git
+
+```bash
+python3 the upstream file generate_changelog.py \
+  --from-tag v1.3.0 \
+  --to-tag v1.4.0 \
+  --next-version v1.4.0 \
+  --format markdown
+```
+
+##### 2. Generate Entry From stdin/File Input
+
+```bash
+git log v1.3.0..v1.4.0 --pretty=format:'%s' | \
+  python3 the upstream file generate_changelog.py --next-version v1.4.0 --format markdown
+
+python3 the upstream file generate_changelog.py --input commits.txt --next-version v1.4.0 --format json
+```
+
+##### 3. Update `CHANGELOG.md`
+
+```bash
+python3 the upstream file generate_changelog.py \
+  --from-tag v1.3.0 \
+  --to-tag HEAD \
+  --next-version v1.4.0 \
+  --write CHANGELOG.md
+```
+
+##### 4. Compute the Next Version From Commits
+
+When the user has not decided the next version, derive it instead of guessing:
+
+```bash
+git log v1.3.0..HEAD --oneline | \
+  python3 the upstream file version_bumper.py --current-version 1.3.0 --output-format json
+```
+
+Output JSON contains `recommended_version`, `bump_type` (`major`/`minor`/`patch`/`none`), and with `--include-commands` the exact `git tag` commands. Feed `recommended_version` into `generate_changelog.py --next-version`. Pre-releases: add `--prerelease alpha|beta|rc`. Input must be real `git log --oneline` output (hex hashes); a sample lives at `the upstream file sample_git_log.txt`.
+
+##### 5. Lint Commits Before Merge
+
+```bash
+python3 the upstream file commit_linter.py --from-ref origin/main --to-ref HEAD --strict --format text
+```
+
+Or file/stdin:
+
+```bash
+python3 the upstream file commit_linter.py --input commits.txt --strict
+cat commits.txt | python3 the upstream file commit_linter.py --format json
+```
+
+#### Conventional Commit Rules
+
+Supported types:
+
+- `feat`, `fix`, `perf`, `refactor`, `docs`, `test`, `build`, `ci`, `chore`
+- `security`, `deprecated`, `remove`
+
+Breaking changes:
+
+- `type(scope)!: summary`
+- Footer/body includes `BREAKING CHANGE:`
+
+SemVer mapping:
+
+- breaking -> `major`
+- non-breaking `feat` -> `minor`
+- all others -> `patch`
+
+#### Script Interfaces
+
+- `python3 the upstream file generate_changelog.py --help`
+  - Reads commits from git or stdin/`--input`
+  - Renders markdown or JSON
+  - Optional in-place changelog prepend
+- `python3 the upstream file commit_linter.py --help`
+  - Validates commit format
+  - Returns non-zero in `--strict` mode on violations
+
+#### Common Pitfalls
+
+1. Mixing merge commit messages with release commit parsing
+2. Using vague commit summaries that cannot become release notes
+3. Failing to include migration guidance for breaking changes
+4. Treating the upstream file chore changes as user-facing features
+5. Overwriting historical changelog sections instead of prepending
+
+#### Best Practices
+
+1. Keep commits small and intent-driven.
+2. Scope commit messages (`feat(api): ...`) in multi-package repos.
+3. Enforce linter checks in PR pipelines.
+4. Review generated markdown before publishing.
+5. Tag releases only after changelog generation succeeds.
+6. Keep an `[Unreleased]` section for manual curation when needed.
+
+#### Hotfix Severity & SLAs
+
+When a release goes wrong, classify before acting (full procedures in the upstream file hotfix-procedures.md):
+
+| Severity | Definition | SLA | Approval |
+|---|---|---|---|
+| P0 — Critical | Outage, data loss, exploited vulnerability | Fix deployed ≤ 2h; emergency deploy bypasses normal gates | Engineering Lead + On-call Manager |
+| P1 — High | Major feature broken, significant user impact | Fix deployed ≤ 24h; expedited review | Engineering Lead + Product Manager |
+| P2 — Medium | Minor issues, limited impact | Next release cycle | Standard PR review |
+
+Hotfix branch comes from the last stable tag, contains the minimal fix only, and gets its own patch-bump changelog entry via the workflow above.
+
+#### Rollback Triggers
+
+Pre-commit to these thresholds before tagging; roll back when any fires:
+
+| Trigger | Threshold |
+|---|---|
+| Error rate spike | > 2x baseline within 30 min |
+| Performance degradation | > 50% latency increase |
+| Feature failure | Core functionality broken |
+| Security incident | Vulnerability being exploited |
+| Data corruption | Database integrity compromised |
+
+Prefer feature-flag disable over code rollback; database rollbacks only for non-destructive migrations (forward-only migrations preferred). See the upstream file hotfix-procedures.md
+
+#### References
+
+- the upstream file ci-integration.md
+- the upstream file changelog-formatting-guide.md
+- the upstream file monorepo-strategy.md
+- the upstream file hotfix-procedures.md
+- README.md
+
+#### Release Governance
+
+Use this release flow for predictability:
+
+1. Lint commit history for target release range.
+2. Generate changelog draft from commits.
+3. Manually adjust wording for customer clarity.
+4. Validate semver bump recommendation.
+5. Tag release only after changelog is approved.
+
+#### Output Quality Checks
+
+- Each bullet is user-meaningful, not implementation noise.
+- Breaking changes include migration action.
+- Security fixes are isolated in `Security` section.
+- Sections with no entries are omitted.
+- Duplicate bullets across sections are removed.
+
+#### CI Policy
+
+- Run `commit_linter.py --strict` on all PRs.
+- Block merge on invalid conventional commits.
+- Auto-generate draft release notes on tag push.
+- Require human approval before writing into `CHANGELOG.md` on main branch.
+
+#### Monorepo Guidance
+
+- Prefer commit scopes aligned to package names.
+- Filter commit stream by scope for package-specific releases.
+- Keep infra-wide changes in root changelog.
+- Store package changelogs near package roots for ownership clarity.
+
+#### Failure Handling
+
+- If no valid conventional commits found: fail early, do not generate misleading empty notes.
+- If git range invalid: surface explicit range in error output.
+- If write target missing: create safe changelog header scaffolding.
+
+## Failure modes this skill guards against
+
+- **untested-code**: Code is delivered without tests or a way to run it. Include tests or exact commands to verify, and say what was not run.
+- **insecure-pattern**: The change introduces injection, hard-coded secrets, unsafe deserialisation or similar. Use parameterised queries, secret managers and safe defaults; flag any risk.
+- **version-mismatch**: APIs from the wrong language or framework version are used. Confirm versions from the project files or ask before writing code.
+- **off-scope-use**: The skill is applied to a request outside its scope. Say the request is out of scope and suggest a better-suited skill or a plain answer.
+- **missing-context**: Work starts without a key input, so the result rests on guesses. Ask one targeted question, or state the assumption clearly before proceeding.
+- **ungrounded-claims**: Facts, figures, quotes or citations are stated that are not in the input or verifiable. Ground every claim in the input or mark it as an assumption to verify.
+
+## Example output
+
+The response follows this shape:
+
+~~~text
+Summary: <one or two speech-ready sentences that answer the request>
+Code: <the main deliverable, following the workflow above>
+Assumptions: <anything inferred that the user should confirm>
+Next options:
+1. <refine or extend this result>
+2. <a related follow-up task>
+3. <hand off to a neighbouring SkilLab skill>
+~~~
+
+## Next options
+
+End most replies by offering choices like these:
+
+- Refine the result (shorter, more detailed, different tone or format).
+- Apply the same approach to the next item.
+- Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.
+
+## Source and licence
+
+Adapted from alirezarezvani/claude-skills, file engineering/skills/changelog-generator/SKILL.md, at commit 40b19f35dbeb. Licence: MIT. Copyright Alireza Rezvani and contributors. See LICENSE.txt or the repo's licenses/ folder.

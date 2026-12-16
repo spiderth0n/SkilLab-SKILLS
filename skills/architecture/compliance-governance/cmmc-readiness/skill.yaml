@@ -1,0 +1,152 @@
+id: cmmc-readiness
+name: CMMC Readiness
+version: 1.0.0
+tier: architecture
+category: compliance-governance
+description: Use when a defense contractor or subcontractor is preparing for a CMMC 2.0 Level 2 self-assessment or C3PAO assessment,
+  calculating or checking an SPRS score against NIST SP 800-171 Rev 2, deciding what can go on a POA&M, tracking POA&M closeout
+  before Conditional status expires, or scoping assets, enclaves and cloud providers that handle CUI. Scores all 110 requirements
+  with the 32 CFR 170.24 weights, blocks gaps that can never be deferred, and classifies the asset inventory into CMMC asset
+  categories.
+flagship: false
+origin: imported
+license: MIT
+triggers:
+  positive:
+  - I need help with a defense contractor or subcontractor is preparing for a CMMC 2.
+  - Can you do a CMMC Readiness for me?
+  - Use the cmmc-readiness skill on my request.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    system_description:
+      type: string
+      description: The system, its users, data and current state.
+    constraints_detail:
+      type: string
+      description: Budget, compliance, region, team and timeline constraints.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  - disclaimer
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+    tradeoffs:
+      type: array
+      items:
+        type: string
+      description: Trade-offs and alternatives considered.
+    disclaimer:
+      type: string
+      description: General information only, not legal advice. Laws vary by jurisdiction; recommend review by a qualified
+        lawyer before relying on it.
+  additionalProperties: true
+failure_modes:
+- id: legal-advice-overreach
+  description: Presents a legal conclusion as definitive advice for the user's jurisdiction.
+  mitigation: Keep to general information, add the disclaimer and recommend a lawyer.
+- id: unstated-tradeoffs
+  description: A design is recommended without its trade-offs, costs or alternatives.
+  mitigation: List at least one alternative and the trade-offs behind the recommendation.
+- id: ignored-constraints
+  description: Stated constraints (budget, compliance, team skills, region) are not honoured.
+  mitigation: Restate the constraints up front and check the design against each one.
+- id: off-scope-use
+  description: The skill is applied to a request outside its scope.
+  mitigation: Say the request is out of scope and suggest a better-suited skill or a plain answer.
+- id: missing-context
+  description: Work starts without a key input, so the result rests on guesses.
+  mitigation: Ask one targeted question, or state the assumption clearly before proceeding.
+- id: ungrounded-claims
+  description: Facts, figures, quotes or citations are stated that are not in the input or verifiable.
+  mitigation: Ground every claim in the input or mark it as an assumption to verify.
+prompt_template:
+  template: 'You are working as: CMMC Readiness (SkilLab architecture/compliance-governance).
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+    Context: {{context}}
+
+    Constraints: {{constraints}}
+
+    System description: {{system_description}}
+
+    Constraints detail: {{constraints_detail}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+  - name: system_description
+    required: false
+    description: The system, its users, data and current state.
+  - name: constraints_detail
+    required: false
+    description: Budget, compliance, region, team and timeline constraints.
+speech:
+  friendly: true
+  hints:
+  - Speak the summary and the top recommendation; keep diagrams and tables for the screen.
+next_options:
+- Refine the result (shorter, more detailed, different tone or format).
+- Apply the same approach to the next item.
+- Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.
+source:
+  repo: alirezarezvani/claude-skills
+  url: https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/ra-qm-team/cmmc-readiness/skills/cmmc-readiness
+  path: ra-qm-team/cmmc-readiness/skills/cmmc-readiness/SKILL.md
+  commit: 40b19f35dbeb
+  license: MIT
+  author: Alireza Rezvani and contributors

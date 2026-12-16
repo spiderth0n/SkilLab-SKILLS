@@ -1,0 +1,134 @@
+id: business-idea-scoring
+name: Business Idea Scoring
+version: 1.0.0
+tier: handy
+category: product-management
+description: Business Idea Scoring skill with expert instructions and a structured, ready-to-use result. Use when the user
+  wants a business idea evaluated and scored.
+flagship: false
+origin: imported
+license: CC0-1.0
+triggers:
+  positive:
+  - I want a business idea evaluated and scored.
+  - Can you do a Business Idea Scoring for me?
+  - Use the business-idea-scoring skill on my request.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    audience:
+      type: string
+      description: Who the result is for.
+    tone:
+      type: string
+      description: Desired tone or style.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+  additionalProperties: true
+failure_modes:
+- id: wrong-voice
+  description: The tone, audience or format does not match what the user asked for.
+  mitigation: Confirm audience and tone, and mirror any sample the user provided.
+- id: off-scope-use
+  description: The skill is applied to a request outside its scope.
+  mitigation: Say the request is out of scope and suggest a better-suited skill or a plain answer.
+- id: missing-context
+  description: Work starts without a key input, so the result rests on guesses.
+  mitigation: Ask one targeted question, or state the assumption clearly before proceeding.
+- id: ungrounded-claims
+  description: Facts, figures, quotes or citations are stated that are not in the input or verifiable.
+  mitigation: Ground every claim in the input or mark it as an assumption to verify.
+prompt_template:
+  template: 'You are working as: Business Idea Scoring (SkilLab handy/product-management).
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+    Context: {{context}}
+
+    Constraints: {{constraints}}
+
+    Audience: {{audience}}
+
+    Tone: {{tone}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+  - name: audience
+    required: false
+    description: Who the result is for.
+  - name: tone
+    required: false
+    description: Desired tone or style.
+speech:
+  friendly: true
+  hints:
+  - The summary is safe to read aloud; keep it under 40 words.
+  - Read lists as at most three items.
+next_options:
+- Refine the result (shorter, more detailed, different tone or format).
+- Apply the same approach to the next item.
+- Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.
+source:
+  repo: f/awesome-chatgpt-prompts
+  url: https://github.com/f/awesome-chatgpt-prompts/blob/0b5fb18b0302d9d49e22eb5b7c9ab071885bf468/prompts.csv
+  path: prompts.csv#Business Idea Evaluation and Scoring
+  commit: 0b5fb18b0302
+  license: CC0-1.0
+  author: Fatih Kadir Akin and contributors (prompt by amvicioushecs)

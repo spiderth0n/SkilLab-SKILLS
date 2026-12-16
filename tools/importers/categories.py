@@ -1,0 +1,156 @@
+"""Tier and category metadata shared by the importer, the originals generator and the docs."""
+
+from __future__ import annotations
+
+TIERS = {
+    "handy": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
+    "coding": "Software engineering, one skill per language, framework or engineering practice.",
+    "architecture": "System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.",
+    "sentinel": "Healer skills that find where other skills fail and propose reviewed patches. Proposals only, never auto-merged.",
+}
+
+CATEGORIES: dict[str, dict] = {
+    # handy
+    "handy/writing": {"title": "Writing and editing", "label": "Draft"},
+    "handy/marketing": {"title": "Marketing and growth", "label": "Plan"},
+    "handy/sales": {"title": "Sales and commercial", "label": "Plan"},
+    "handy/finance": {"title": "Finance and accounting", "label": "Analysis", "advice": "financial"},
+    "handy/legal-compliance": {"title": "Legal and compliance", "label": "Analysis", "advice": "legal"},
+    "handy/hr-recruiting": {"title": "HR and recruiting", "label": "Draft"},
+    "handy/operations": {"title": "Operations and project management", "label": "Plan"},
+    "handy/education": {"title": "Education and tutoring", "label": "Lesson"},
+    "handy/design": {"title": "Design and creative", "label": "Design"},
+    "handy/data-analysis": {"title": "Data and analysis", "label": "Findings"},
+    "handy/productivity": {"title": "Productivity", "label": "Plan"},
+    "handy/customer-support": {"title": "Customer support and success", "label": "Reply"},
+    "handy/research": {"title": "Research", "label": "Findings"},
+    "handy/health-fitness": {"title": "Health and fitness (general information)", "label": "Guidance", "advice": "medical"},
+    "handy/product-management": {"title": "Product management", "label": "Plan"},
+    "handy/leadership": {"title": "Leadership and strategy", "label": "Recommendation"},
+    # coding
+    "coding/python": {"title": "Python", "label": "Code"},
+    "coding/javascript-typescript": {"title": "JavaScript and TypeScript", "label": "Code"},
+    "coding/frontend": {"title": "Frontend frameworks", "label": "Code"},
+    "coding/backend-api": {"title": "Backend and APIs", "label": "Code"},
+    "coding/fullstack": {"title": "Full-stack", "label": "Code"},
+    "coding/jvm": {"title": "Java, Kotlin and the JVM", "label": "Code"},
+    "coding/dotnet": {"title": "C# and .NET", "label": "Code"},
+    "coding/systems": {"title": "Systems languages (C, C++, Rust, Go)", "label": "Code"},
+    "coding/web-frameworks": {"title": "PHP, Ruby, Elixir and CMS frameworks", "label": "Code"},
+    "coding/scripting": {"title": "Shell and PowerShell scripting", "label": "Code"},
+    "coding/mobile": {"title": "Mobile", "label": "Code"},
+    "coding/databases": {"title": "SQL and databases", "label": "Code"},
+    "coding/devops": {"title": "DevOps, containers and CI/CD", "label": "Code"},
+    "coding/data-engineering": {"title": "Data engineering", "label": "Code"},
+    "coding/ml-ai": {"title": "Machine learning and AI engineering", "label": "Code"},
+    "coding/testing-qa": {"title": "Testing, QA and debugging", "label": "Findings"},
+    "coding/security-engineering": {"title": "Security engineering", "label": "Findings", "security": True},
+    "coding/developer-experience": {"title": "Developer experience and docs", "label": "Code"},
+    "coding/game-dev": {"title": "Game development", "label": "Code"},
+    "coding/specialized": {"title": "Embedded, blockchain, fintech and robotics", "label": "Code"},
+    # architecture
+    "architecture/security": {"title": "Security architecture", "label": "Assessment", "security": True},
+    "architecture/cloud": {"title": "Cloud architecture", "label": "Design"},
+    "architecture/infrastructure": {"title": "Infrastructure architecture", "label": "Design"},
+    "architecture/solution": {"title": "Solution architecture", "label": "Design"},
+    "architecture/enterprise": {"title": "Enterprise architecture", "label": "Design"},
+    "architecture/data": {"title": "Data and AI architecture", "label": "Design"},
+    "architecture/reliability": {"title": "Reliability and incident response", "label": "Plan"},
+    "architecture/compliance-governance": {"title": "Compliance and governance", "label": "Assessment", "advice": "legal"},
+    "architecture/diagrams": {"title": "Diagram and org-chart fetch modes", "label": "Diagram"},
+    "architecture/interviews": {"title": "Interview design", "label": "Interview plan"},
+    "architecture/assistants": {"title": "PA and security assistant", "label": "Plan"},
+    # sentinel
+    "sentinel/healers": {"title": "Healers", "label": "Patch proposal"},
+    "sentinel/meta": {"title": "Self-expanding healers", "label": "Proposal"},
+}
+
+DISCLAIMERS = {
+    "medical": "General information only, not medical advice. Encourage the user to talk to a qualified health professional, and to seek urgent care for red-flag symptoms.",
+    "legal": "General information only, not legal advice. Laws vary by jurisdiction; recommend review by a qualified lawyer before relying on it.",
+    "financial": "General information only, not financial, tax or investment advice. Recommend a qualified professional for decisions with real money at stake.",
+}
+
+BASE_FAILURES = [
+    ("off-scope-use", "The skill is applied to a request outside its scope.",
+     "Say the request is out of scope and suggest a better-suited skill or a plain answer."),
+    ("missing-context", "Work starts without a key input, so the result rests on guesses.",
+     "Ask one targeted question, or state the assumption clearly before proceeding."),
+    ("ungrounded-claims", "Facts, figures, quotes or citations are stated that are not in the input or verifiable.",
+     "Ground every claim in the input or mark it as an assumption to verify."),
+]
+
+TIER_FAILURES = {
+    "coding": [
+        ("untested-code", "Code is delivered without tests or a way to run it.",
+         "Include tests or exact commands to verify, and say what was not run."),
+        ("insecure-pattern", "The change introduces injection, hard-coded secrets, unsafe deserialisation or similar.",
+         "Use parameterised queries, secret managers and safe defaults; flag any risk."),
+        ("version-mismatch", "APIs from the wrong language or framework version are used.",
+         "Confirm versions from the project files or ask before writing code."),
+    ],
+    "architecture": [
+        ("unstated-tradeoffs", "A design is recommended without its trade-offs, costs or alternatives.",
+         "List at least one alternative and the trade-offs behind the recommendation."),
+        ("ignored-constraints", "Stated constraints (budget, compliance, team skills, region) are not honoured.",
+         "Restate the constraints up front and check the design against each one."),
+    ],
+    "handy": [
+        ("wrong-voice", "The tone, audience or format does not match what the user asked for.",
+         "Confirm audience and tone, and mirror any sample the user provided."),
+    ],
+}
+
+ADVICE_FAILURE = {
+    "medical": ("medical-advice-overreach", "Gives a diagnosis, dosage or treatment plan as if it were professional care.",
+                "Keep to general information, add the disclaimer and point to a professional."),
+    "legal": ("legal-advice-overreach", "Presents a legal conclusion as definitive advice for the user's jurisdiction.",
+              "Keep to general information, add the disclaimer and recommend a lawyer."),
+    "financial": ("financial-advice-overreach", "Recommends specific trades, investments or tax positions as advice.",
+                  "Explain options and risks, add the disclaimer and recommend a professional."),
+}
+
+SECURITY_FAILURE = ("unauthorised-offense", "Offensive or exploit guidance is given without confirmed authorisation and scope.",
+                    "Confirm written authorisation and scope first; otherwise keep to defensive guidance.")
+
+INPUT_EXTRAS = {
+    "coding": {
+        "language": {"type": "string", "description": "Language, framework and version, if known."},
+        "code": {"type": "string", "description": "Relevant code, diff, error or stack trace."},
+        "repo_context": {"type": "string", "description": "Project layout, build tool, conventions."},
+    },
+    "architecture": {
+        "system_description": {"type": "string", "description": "The system, its users, data and current state."},
+        "constraints_detail": {"type": "string", "description": "Budget, compliance, region, team and timeline constraints."},
+    },
+    "handy": {
+        "audience": {"type": "string", "description": "Who the result is for."},
+        "tone": {"type": "string", "description": "Desired tone or style."},
+    },
+    "sentinel": {
+        "skill_path": {"type": "string", "description": "Path to the skill folder under review."},
+        "results_path": {"type": "string", "description": "SkilLab-test result JSON for that skill."},
+    },
+}
+
+OUTPUT_EXTRAS = {
+    "coding": {
+        "code": {"type": "string", "description": "Code or patch, if any."},
+        "verification": {"type": "array", "items": {"type": "string"}, "description": "Tests or commands that verify the change."},
+    },
+    "architecture": {
+        "tradeoffs": {"type": "array", "items": {"type": "string"}, "description": "Trade-offs and alternatives considered."},
+    },
+    "handy": {},
+    "sentinel": {
+        "patch": {"type": "string", "description": "Unified diff, proposed only, never applied automatically."},
+        "evidence": {"type": "array", "items": {"type": "string"}, "description": "Failing case ids and checks behind the proposal."},
+    },
+}
+
+SPEECH = {
+    "coding": (False, ["Speak the summary only; never read code aloud.", "Offer to send the code to a screen or file."]),
+    "architecture": (True, ["Speak the summary and the top recommendation; keep diagrams and tables for the screen."]),
+    "handy": (True, ["The summary is safe to read aloud; keep it under 40 words.", "Read lists as at most three items."]),
+    "sentinel": (False, ["Speak the count of failures and proposals; keep diffs for the screen."]),
+}

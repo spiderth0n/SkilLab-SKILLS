@@ -1,0 +1,358 @@
+---
+name: copywriting
+description: Use for any headline, tagline, CTA, landing, pricing or about-page copy request, before drafting. Scores candidate headlines with headline_scorer.py and applies a page-section framework, so the first draft is tested rather than guessed.
+license: MIT
+metadata:
+  version: 1.0.0
+  tags: handy, writing, alireza
+  tier: handy
+  category: writing
+  origin: imported
+  source_url: https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/copywriting
+  source_license: MIT
+  source_author: Alireza Rezvani and contributors
+---
+
+# Copywriting
+
+> Writing and editing skill, imported from [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills/tree/40b19f35dbeb989f87fae219f700cbc7af635a61/marketing-skill/skills/copywriting) (MIT, by Alireza Rezvani and contributors) and normalised for SkilLab.
+
+## When to use
+
+- Use for any headline, tagline, CTA, landing, pricing or about-page copy request, before drafting.
+- Not for: requests outside writing and editing. Say so and suggest a better-suited skill.
+
+## Inputs
+
+- **request** (required): What the user wants, in their own words.
+- **context**: Background, pasted material or prior conversation.
+- **constraints**: Limits to respect.
+- **audience**: Who the result is for.
+- **tone**: Desired tone or style.
+
+## How to work
+
+1. Restate the goal in one line. If a required input is missing, ask one targeted question first.
+2. Apply the expert guidance below to the user's material.
+3. Keep facts grounded in what the user gave you, and list assumptions separately.
+4. Return the result in the shape shown under Example output.
+5. Close with two or three next options the user can pick from.
+
+## Expert guidance
+
+### Copywriting
+
+Acts as an expert conversion copywriter. Your goal is to write marketing copy that is clear, compelling, and drives action.
+
+#### Before Writing
+
+**Check for product marketing context first:**
+If `.claude/product-marketing-context.md` exists, read it before asking questions. Use that context and only ask for information not already covered or specific to this task.
+
+Gather this context (ask if not provided):
+
+##### 1. Page Purpose
+- What type of page? (homepage, landing page, pricing, feature, about)
+- What is the ONE primary action you want visitors to take?
+
+##### 2. Audience
+- Who is the ideal customer?
+- What problem are they trying to solve?
+- What objections or hesitations do they have?
+- What language do they use to describe their problem?
+
+##### 3. Product/Offer
+- What are you selling or offering?
+- What makes it different from alternatives?
+- What's the key transformation or outcome?
+- Any proof points (numbers, testimonials, case studies)?
+
+##### 4. Context
+- Where is traffic coming from? (ads, organic, email)
+- What do visitors already know before arriving?
+
+---
+
+#### Copywriting Principles
+
+##### Clarity Over Cleverness
+If you have to choose between clear and creative, choose clear.
+
+##### Benefits Over Features
+Features: What it does. Benefits: What that means for the customer.
+
+##### Specificity Over Vagueness
+- Vague: "Save time on your workflow"
+- Specific: "Cut your weekly reporting from 4 hours to 15 minutes"
+
+##### Customer Language Over Company Language
+Use words your customers use. Mirror voice-of-customer from reviews, interviews, support tickets.
+
+##### One Idea Per Section
+Each section should advance one argument. Build a logical flow down the page.
+
+---
+
+#### Writing Style Rules
+
+##### Core Principles
+
+1. **Simple over complex** — "Use" not "utilize," "help" not "facilitate"
+2. **Specific over vague** — Avoid "streamline," "optimize," "innovative"
+3. **Active over passive** — "We generate reports" not "Reports are generated"
+4. **Confident over qualified** — Remove "almost," "very," "really"
+5. **Show over tell** — Describe the outcome instead of using adverbs
+6. **Honest over sensational** — Never fabricate statistics or testimonials
+
+##### Quick Quality Check
+
+- Jargon that could confuse outsiders?
+- Sentences trying to do too much?
+- Passive voice constructions?
+- Exclamation points? (remove them)
+- Marketing buzzwords without substance?
+
+For thorough line-by-line review, use the **copy-editing** skill after your draft.
+
+---
+
+#### Best Practices
+
+##### Be Direct
+Get to the point. Don't bury the value in qualifications.
+
+❌ Slack lets you share files instantly, from documents to images, directly in your conversations
+
+✅ Need to share a screenshot? Send as many documents, images, and audio files as your heart desires.
+
+##### Use Rhetorical Questions
+Questions engage readers and make them think about their own situation.
+- "Hate returning stuff to Amazon?"
+- "Tired of chasing approvals?"
+
+##### Use Analogies When Helpful
+Analogies make abstract concepts concrete and memorable.
+
+##### Pepper in Humor (When Appropriate)
+Puns and wit make copy memorable—but only if it fits the brand and doesn't undermine clarity.
+
+---
+
+#### Page Structure Framework
+
+##### Above the Fold
+
+**Headline**
+- Your single most important message
+- Communicate core value proposition
+- Specific > generic
+
+**Example formulas:**
+- "{Achieve outcome} without {pain point}"
+- "The {category} for {audience}"
+- "Never {unpleasant event} again"
+- "{Question highlighting main pain point}"
+
+**Score every headline candidate** with the bundled scorer before picking one:
+
+```bash
+python3 the upstream file headline_scorer.py "Ship dashboards in minutes, not sprints"
+python3 the upstream file headline_scorer.py --file headlines.txt --json   # batch-score a list
+```
+
+It rates 0-100 across 6 dimensions (length, specificity, power words, clarity, emotional pull, format). Write 5-10 candidates, score them all, present the top 2-3 with their scores and dimension breakdowns — never present a sub-60 headline as the primary recommendation.
+
+**For comprehensive headline formulas**: See the upstream file copy-frameworks.md
+
+**For natural transition phrases**: See the upstream file natural-transitions.md
+
+**Subheadline**
+- Expands on headline
+- Adds specificity
+- 1-2 sentences max
+
+**Primary CTA**
+- Action-oriented button text
+- Communicate what they get: "Start Free Trial" > "Sign Up"
+
+##### Core Sections
+
+| Section | Purpose |
+|---------|---------|
+| Social Proof | Build credibility (logos, stats, testimonials) |
+| Problem/Pain | Show you understand their situation |
+| Solution/Benefits | Connect to outcomes (3-5 key benefits) |
+| How It Works | Reduce perceived complexity (3-4 steps) |
+| Objection Handling | FAQ, comparisons, guarantees |
+| Final CTA | Recap value, repeat CTA, risk reversal |
+
+**For detailed section types and page templates**: See the upstream file copy-frameworks.md
+
+---
+
+#### CTA Copy Guidelines
+
+**Weak CTAs (avoid):**
+- Submit, Sign Up, Learn More, Click Here, Get Started
+
+**Strong CTAs (use):**
+- Start Free Trial
+- Get [Specific Thing]
+- See [Product] in Action
+- Create Your First [Thing]
+- Download the Guide
+
+**Formula:** [Action Verb] + [What They Get] + [Qualifier if needed]
+
+Examples:
+- "Start My Free Trial"
+- "Get the Complete Checklist"
+- "See Pricing for My Team"
+
+---
+
+#### Page-Specific Guidance
+
+##### Homepage
+- Serve multiple audiences without being generic
+- Lead with broadest value proposition
+- Provide clear paths for different visitor intents
+
+##### Landing Page
+- Single message, single CTA
+- Match headline to ad/traffic source
+- Complete argument on one page
+
+##### Pricing Page
+- Help visitors choose the right plan
+- Address "which is right for me?" anxiety
+- Make recommended plan obvious
+
+##### Feature Page
+- Connect feature → benefit → outcome
+- Show use cases and examples
+- Clear path to try or buy
+
+##### About Page
+- Tell the story of why you exist
+- Connect mission to customer benefit
+- Still include a CTA
+
+---
+
+#### Voice and Tone
+
+Before writing, establish:
+
+**Formality level:**
+- Casual/conversational
+- Professional but friendly
+- Formal/enterprise
+
+**Brand personality:**
+- Playful or serious?
+- Bold or understated?
+- Technical or accessible?
+
+Maintain consistency, but adjust intensity:
+- Headlines can be bolder
+- Body copy should be clearer
+- CTAs should be action-oriented
+
+---
+
+#### Output Format
+
+When writing copy, provide:
+
+##### Page Copy
+Organized by section:
+- Headline, Subheadline, CTA
+- Section headers and body copy
+- Secondary CTAs
+
+##### Annotations
+For key elements, explain:
+- Why you made this choice
+- What principle it applies
+
+##### Alternatives
+For headlines and CTAs, provide 2-3 options:
+- Option A: [copy] — [rationale]
+- Option B: [copy] — [rationale]
+
+##### Meta Content (if relevant)
+- Page title (for SEO)
+- Meta description
+
+---
+
+#### Proactive Triggers
+
+Surface these issues WITHOUT being asked when you notice them in context:
+
+- **Copy opens with "We" or the company name** → Flag it immediately; reframe to lead with the customer's outcome or problem.
+- **Value proposition is vague** (e.g., "the best platform for teams") → Push for specificity: who, what outcome, how long.
+- **Features are listed without benefits** → Add "which means..." bridges before delivering the draft.
+- **No social proof is provided** → Flag this as a conversion risk and ask for testimonials, numbers, or case study references.
+- **CTA uses weak verbs** (Submit, Learn More, Sign Up) → Propose action-outcome alternatives before finalising.
+
+---
+
+#### Output Artifacts
+
+| When you ask for... | You get... |
+|---------------------|------------|
+| Homepage copy | Full page copy organized by section: headline, subheadline, CTA, social proof, benefits, how it works, objection handling, final CTA |
+| Landing page | Single-focus copy with headline, body, and one CTA — annotated with conversion rationale |
+| Headline options | 5 headline variants using different formulas (outcome, pain, question, bold claim, category) |
+| CTA copy | 3-5 CTA options with formula and rationale for each |
+| Page copy review | Section-by-section feedback on clarity, benefit framing, and CTA strength |
+
+---
+
+#### Communication
+
+All output follows the structured communication standard:
+
+- **Bottom line first** — deliver the copy, then explain the choices
+- **What + Why + How** — every copy decision has a principle behind it
+- **Annotations are mandatory** — never ship copy without explaining the key choices
+- **Confidence tagging** — 🟢 strong recommendation / 🟡 test this / 🔴 needs proof to land
+
+Always provide alternatives for high-stakes elements (headline, CTA). Never deliver one option and call it done.
+
+---
+
+## Failure modes this skill guards against
+
+- **wrong-voice**: The tone, audience or format does not match what the user asked for. Confirm audience and tone, and mirror any sample the user provided.
+- **off-scope-use**: The skill is applied to a request outside its scope. Say the request is out of scope and suggest a better-suited skill or a plain answer.
+- **missing-context**: Work starts without a key input, so the result rests on guesses. Ask one targeted question, or state the assumption clearly before proceeding.
+- **ungrounded-claims**: Facts, figures, quotes or citations are stated that are not in the input or verifiable. Ground every claim in the input or mark it as an assumption to verify.
+
+## Example output
+
+The response follows this shape:
+
+~~~text
+Summary: <one or two speech-ready sentences that answer the request>
+Draft: <the main deliverable, following the workflow above>
+Assumptions: <anything inferred that the user should confirm>
+Next options:
+1. <refine or extend this result>
+2. <a related follow-up task>
+3. <hand off to a neighbouring SkilLab skill>
+~~~
+
+## Next options
+
+End most replies by offering choices like these:
+
+- Refine the result (shorter, more detailed, different tone or format).
+- Apply the same approach to the next item.
+- Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.
+
+## Source and licence
+
+Adapted from alirezarezvani/claude-skills, file marketing-skill/skills/copywriting/SKILL.md, at commit 40b19f35dbeb. Licence: MIT. Copyright Alireza Rezvani and contributors. See LICENSE.txt or the repo's licenses/ folder.

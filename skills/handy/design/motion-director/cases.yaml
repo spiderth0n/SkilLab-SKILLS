@@ -1,0 +1,37 @@
+# SkilLab-test cases for motion-director. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/design/motion-director --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need help with directing, scripting, and rendering launch-quality 2D/3D motion films, UI walkthroughs, kinetic
+    typography posters.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Design:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Act as my Motion Director and take a look at this.
+  expect_skill: true
+- id: positive-2
+  prompt: Use the motion-director skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null
