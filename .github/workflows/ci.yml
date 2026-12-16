@@ -47,7 +47,11 @@ jobs:
           python -m pip install "skillab-hub @ git+https://github.com/spiderth0n/SkilLab-hub" "skillab-test @ git+https://github.com/spiderth0n/SkilLab-test"
       - name: Hub lint (strict) and fake-model run of every skill
         run: python tools/ecosystem_check.py --strict
-      - name: Hub CLI lint
-        run: skillab-hub lint skills/sentinel --strict
+      - name: Hub CLI lint (each Sentinel skill folder)
+        run: |
+          for d in skills/sentinel/*/*/; do
+            case "$d" in skills/sentinel/_*) continue ;; esac
+            skillab-hub lint "$d" --strict
+          done
       - name: Ecosystem tests
         run: python -m pytest -q tests/test_ecosystem.py
