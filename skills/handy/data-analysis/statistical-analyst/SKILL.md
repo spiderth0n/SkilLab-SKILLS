@@ -58,7 +58,7 @@ Use when an experiment has already run and you have result data.
 5. **Decide** — Ship / hold / extend using the decision framework below
 
 ##### Mode 2 — Size an Experiment (Pre-Launch)
-Use before launching a test to ensure it will be conclusive.
+Use it before launching a test to ensure it will be conclusive.
 
 1. **Define** — Baseline rate, minimum detectable effect (MDE), significance level (α), power (1−β)
 2. **Calculate** — Run `sample_size_calculator.py` to get required N per variant

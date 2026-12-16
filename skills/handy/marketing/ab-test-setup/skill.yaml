@@ -3,7 +3,7 @@ name: AB Test Setup
 version: 1.0.0
 tier: handy
 category: marketing
-description: Use before planning or launching any A/B, split or multivariate test, or when asked if a result is significant.
+description: Use it before planning or launching any A/B, split or multivariate test, or when asked if a result is significant.
   Sizes the test with sample_size_calculator.py and writes the hypothesis, metric and stop rule first, so it is not called
   early on noise.
 flagship: false

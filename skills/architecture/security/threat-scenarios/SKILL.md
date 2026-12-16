@@ -164,7 +164,7 @@ Know that your calculation will never be final; it changes based on your own pre
 The primary benefit of Everyday Threat Modeling is having a semi-formal way of thinking about danger.
 Don’t worry about the specifics of your methodology; as long as you capture feature value, scenarios, and impact/probability…you’re on the right path. It’s the exercise that’s valuable.
 Notes
-I know Threat Modeling is a religion with many denominations. The version of threat modeling I am discussing here is a general approach that can be used for anything from whether to move out of the country due to a failing government, or what appsec controls to use on a web application.
+I know Threat Modeling is a religion with many denominations. The version of threat modeling I am discussing here is a general approach that can be used for anything from whether to move out of the country due to a failing government, or what appsec controls to use it on a web application.
 
 END THREAT MODEL ESSAY
 

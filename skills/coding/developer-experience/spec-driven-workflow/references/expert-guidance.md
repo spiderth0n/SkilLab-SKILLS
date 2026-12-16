@@ -301,7 +301,7 @@ A complete worked example (Password Reset spec with extracted test cases) is ava
 
 #### Cross-References
 
-- **`engineering-team/tdd-guide`** — Red-green-refactor cycle, test generation, coverage analysis. Use after Phase 4 of this workflow.
+- **`engineering-team/tdd-guide`** — Red-green-refactor cycle, test generation, coverage analysis. Use it after Phase 4 of this workflow.
 - **`engineering/focused-fix`** — Deep-dive feature repair. When a spec-driven implementation has systemic issues, use focused-fix for diagnosis.
 - **`engineering/rag-architect`** — If the feature involves retrieval or knowledge systems, use rag-architect for the technical design within the spec.
 - **`the upstream file spec_format_guide.md`** — Complete template with section-by-section explanations.

@@ -55,7 +55,7 @@ Follow these guidelines to ensure your code is clean, maintainable, and adheres 
 **1** **Testability**: Ensure your code is easy to test. Analyze and make use of existing patterns for tests within your context.
 **2** **Simplicity**: The best line of code is the one never written. The second-best line of code is easy to read and understand, even by junior engineers.
 **3** **Readability**: Don't be clever. Use well-named variables and functions. Don't be verbose.
-**4** **Performance**: Keep performance in mind but do not over-optimize at the cost of readability. For example, don't use while loops where a regular for loop would do the trick.
+**4** **Performance**: Keep performance in mind but do not over-optimize at the cost of readability. For example, don't use it while loops where a regular for loop would do the trick.
 **5** **Maintainability**: Write code that is easy to maintain and update.
 **6** **Reusability**: Write reusable classes and methods.
 

@@ -1,0 +1,50 @@
+# SkilLab-test cases for infra-diagram-fetch. They pass offline with the fake model;
+# run e.g. skillab-test test skills/architecture/diagrams/infra-diagram-fetch --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I want an infrastructure diagram generated from IaC, cloud exports or an existing diagram.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Diagram:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+- id: terraform-to-mermaid
+  prompt: Generate an infrastructure diagram from my Terraform main.tf as Mermaid
+  expect:
+    uses_skill: true
+    output_contains:
+    - flowchart
+    - subgraph
+    judge: flowchart diagram grouped by VPC with subgraph
+- id: k8s-manifests
+  prompt: Draw an architecture diagram from these Kubernetes manifests
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Diagram:'
+triggers:
+- id: positive-1
+  prompt: Can you do a Infrastructure Diagram Fetch for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the infra-diagram-fetch skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

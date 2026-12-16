@@ -3,10 +3,9 @@ name: Deal Desk
 version: 1.0.0
 tier: handy
 category: sales
-description: Use before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics.
-  Scores it with deal_scorer.py, names approvers with discount_approval_router.py and flags risky terms with terms_redliner.py.
-  Never auto-approves. Use before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear
-  per-deal economics.
+description: Use it before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal
+  economics. Scores it with deal_scorer.py, names approvers with discount_approval_router.py and flags risky terms with terms_redliner.py.
+  Never auto-approves.
 flagship: false
 origin: imported
 license: MIT

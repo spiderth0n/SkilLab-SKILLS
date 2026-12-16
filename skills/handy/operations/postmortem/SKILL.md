@@ -1,6 +1,6 @@
 ---
 name: postmortem
-description: Use after a failed launch, missed quarter or bad hire. Runs a blameless 5-Whys with a change register. Use after a failed launch, missed quarter or bad hire.
+description: Use it after a failed launch, missed quarter or bad hire. Runs a blameless 5-Whys with a change register.
 license: MIT
 metadata:
   version: 1.0.0
@@ -19,7 +19,7 @@ metadata:
 
 ## When to use
 
-- Use after a failed launch, missed quarter or bad hire.
+- Use it after a failed launch, missed quarter or bad hire.
 - Not for: requests outside operations and project management. Say so and suggest a better-suited skill.
 
 ## Inputs

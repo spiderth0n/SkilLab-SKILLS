@@ -1,0 +1,135 @@
+id: resume-tailoring
+name: Resume Tailoring
+version: 1.0.0
+tier: handy
+category: hr-recruiting
+description: 'Tailors a resume or CV to a specific job description: maps requirements to the candidate''s real experience,
+  rewrites bullets with impact and keywords for ATS, reorders sections and flags gaps, never inventing experience. Use when
+  the user shares a resume and a job posting and wants the resume adapted for that role.'
+flagship: true
+origin: original
+license: MIT
+triggers:
+  positive:
+  - I share a resume and a job description and wants the resume tailored to that role.
+  - Can you do a Resume Tailoring for me?
+  - Use the resume-tailoring skill on my request.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    audience:
+      type: string
+      description: Who the result is for.
+    tone:
+      type: string
+      description: Desired tone or style.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+  additionalProperties: true
+failure_modes:
+- id: fabricated-experience
+  description: Adds employers, skills, numbers or credentials the candidate does not have.
+  mitigation: Only reframe real experience; ask before adding anything new.
+- id: keyword-stuffing
+  description: Packs keywords in unnaturally or untruthfully.
+  mitigation: Use posting terms only where they truthfully describe the work.
+- id: generic-tailoring
+  description: Rewrites without mapping to the posting's requirements.
+  mitigation: Build the match table first and tailor from it.
+- id: wrong-voice
+  description: Tone or length does not fit the role or region.
+  mitigation: Ask about region (CV vs resume) and seniority.
+- id: off-scope-use
+  description: The skill is applied to a request outside its scope.
+  mitigation: Say the request is out of scope and suggest a better-suited skill or a plain answer.
+- id: missing-context
+  description: Work starts without a key input, so the result rests on guesses.
+  mitigation: Ask one targeted question, or state the assumption clearly before proceeding.
+prompt_template:
+  template: 'You are working as: Resume Tailoring (SkilLab handy/hr-recruiting).
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+    Context: {{context}}
+
+    Constraints: {{constraints}}
+
+    Audience: {{audience}}
+
+    Tone: {{tone}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+  - name: audience
+    required: false
+    description: Who the result is for.
+  - name: tone
+    required: false
+    description: Desired tone or style.
+speech:
+  friendly: true
+  hints:
+  - The summary is safe to read aloud; keep it under 40 words.
+  - Read lists as at most three items.
+next_options:
+- Refine the result (shorter, more detailed, different tone or format).
+- Apply the same approach to the next item.
+- Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.
+source: null

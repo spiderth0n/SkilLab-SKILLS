@@ -74,6 +74,7 @@ CONNECTORS = ("before", "after", "during", "to", "for", "if", "whenever", "on", 
 
 def agent_to_skill(text: str) -> str:
     text = re.sub(r"\bLoad (whenever|when)\b", r"Use \1", text)
+    text = re.sub(r"\b([Uu]se) (before|after|during|while|once|on)\b", r"\1 it \2", text)
     for pat, rep in AGENT_FIXES:
         text = re.sub(pat, rep, text)
     return text
@@ -99,8 +100,11 @@ def use_from_description(desc: str) -> str:
 def when_sentence(use: str) -> str:
     u = use.strip().rstrip(".")
     u = re.sub(r"^use (?:this skill |it )?(?:when(?:ever)? )?", "", u, flags=re.I)
-    if u.split(" ", 1)[0].lower() in CONNECTORS:
+    first = u.split(" ", 1)[0].lower()
+    if first in ("for", "to", "if", "whenever"):
         return "Use %s." % u
+    if first in CONNECTORS:
+        return "Use it %s." % u
     return "Use when %s." % u
 
 
@@ -275,7 +279,8 @@ def write_skill(spec: dict) -> Path:
         body += ["> %s skill, imported from [%s](%s) (%s, by %s) and normalised for SkilLab." % (
             cat["title"], src["repo"], src["url"], src["license"], src["author"]), ""]
     else:
-        body += ["> %s skill, original to SkilLab-SKILLS (MIT)." % cat["title"], ""]
+        body += ["> %s skill. Original work in SkilLab-SKILLS, MIT licence.%s" % (
+            cat["title"], " Flagship template: copy its structure when writing new skills." if spec.get("flagship") else ""), ""]
     body += ["## When to use", "", "- " + when_sentence(spec["use"]),
              "- Not for: requests outside %s. Say so and suggest a better-suited skill." % cat["title"].lower(), ""]
     body += ["## Inputs", ""]
@@ -308,6 +313,8 @@ def write_skill(spec: dict) -> Path:
     body += ["", "## Example output", "", "The response follows this shape:", "", "~~~text", example, "~~~", ""]
     body += ["## Next options", "", "End most replies by offering choices like these:", ""]
     body += ["- " + o for o in next_options(spec)]
+    if not src:
+        body += ["", "## Licence", "", "Original work by the SkilLab-SKILLS maintainers (spiderth0n), released under the repo's MIT licence."]
     if src:
         body += ["", "## Source and licence", "",
                  "Adapted from %s, file %s, at commit %s. Licence: %s. Copyright %s. See LICENSE.txt or the repo's licenses/ folder." % (
@@ -317,7 +324,7 @@ def write_skill(spec: dict) -> Path:
 
     sy = {
         "id": spec["id"], "name": spec["title"], "version": version, "tier": tier, "category": cat_key,
-        "description": description, "flagship": False, "origin": spec["origin"], "license": spec["license"],
+        "description": description, "flagship": bool(spec.get("flagship")), "origin": spec["origin"], "license": spec["license"],
         "triggers": {"positive": pos, "negative": neg},
         "input_schema": inp, "output_schema": outp, "failure_modes": fmodes,
         "prompt_template": prompt_template(spec),
@@ -333,11 +340,11 @@ def write_skill(spec: dict) -> Path:
             {"id": "core-request", "prompt": pos[0], "expect": {"uses_skill": True, "output_contains": contains},
              "expect_not": {"output_contains": ["Traceback"]}},
             {"id": "off-topic", "prompt": neg[0], "expect": {"uses_skill": False}},
-        ],
+        ] + list(spec.get("extra_cases", [])),
         "triggers": [{"id": "positive-%d" % i, "prompt": p, "expect_skill": True}
                      for i, p in enumerate(pos[1:3], 1) if overlap(p, text_for_overlap) >= 2]
                     + [{"id": "negative-%d" % i, "prompt": p, "expect_skill": None} for i, p in enumerate(neg[1:3], 1)
-                       if overlap(p, text_for_overlap) < 2],
+                       if overlap(p, text_for_overlap) < 2] + list(spec.get("extra_triggers", [])),
     }
     header = ("# SkilLab-test cases for %s. They pass offline with the fake model;\n"
               "# run e.g. skillab-test test %s --model claude --judge claude for a real check.\n") % (

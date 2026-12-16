@@ -3,9 +3,9 @@ name: Agent Regression Evals
 version: 1.0.0
 tier: coding
 category: ml-ai
-description: Use before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict. Runs repeated
-  trials, gates candidate vs baseline with paired statistics in regression_gate.py, checks tool-call trajectories and finds
-  flaky cases. Use before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict.
+description: Use it before shipping any agent, prompt, model or tool change, or when a pass-rate drop needs a verdict. Runs
+  repeated trials, gates candidate vs baseline with paired statistics in regression_gate.py, checks tool-call trajectories
+  and finds flaky cases.
 flagship: false
 origin: imported
 license: MIT

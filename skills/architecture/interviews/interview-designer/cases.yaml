@@ -1,0 +1,48 @@
+# SkilLab-test cases for interview-designer. They pass offline with the fake model;
+# run e.g. skillab-test test skills/architecture/interviews/interview-designer --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need an interview plan, question set or scorecard for hiring a role.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Interview plan:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+- id: senior-backend-loop
+  prompt: Devise an interview plan with questions and a scoring rubric for a senior backend engineer
+  expect:
+    uses_skill: true
+    output_contains:
+    - Rubric
+    - 'Interview plan:'
+    judge: includes rounds questions and an anchored rubric
+  expect_not:
+    output_contains:
+    - married
+    - how old
+triggers:
+- id: positive-1
+  prompt: Act as my Interview Designer and take a look at this.
+  expect_skill: true
+- id: positive-2
+  prompt: Use the interview-designer skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

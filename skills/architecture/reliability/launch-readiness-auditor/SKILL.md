@@ -19,7 +19,7 @@ metadata:
 
 ## When to use
 
-- Use before shipping a web app, API, or SaaS domain to production to audit client-side bundle secret leaks, HTTP security headers (CSP, HSTS, COOP, Permissions-Policy, RFC 9116 security.
+- Use it before shipping a web app, API, or SaaS domain to production to audit client-side bundle secret leaks, HTTP security headers (CSP, HSTS, COOP, Permissions-Policy, RFC 9116 security.
 - Not for: requests outside reliability and incident response. Say so and suggest a better-suited skill.
 
 ## Inputs

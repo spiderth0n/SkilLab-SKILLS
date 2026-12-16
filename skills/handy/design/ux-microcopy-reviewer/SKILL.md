@@ -19,7 +19,7 @@ metadata:
 
 ## When to use
 
-- Use after changing user-facing interface text (buttons, error messages, empty states, form labels, confirmations, toasts) to review it for clarity, consistency and accessibility before it ships.
+- Use it after changing user-facing interface text (buttons, error messages, empty states, form labels, confirmations, toasts) to review it for clarity, consistency and accessibility before it ships.
 - Not for: requests outside design and creative. Say so and suggest a better-suited skill.
 
 ## Inputs

@@ -3,8 +3,7 @@ name: Postmortem
 version: 1.0.0
 tier: handy
 category: operations
-description: Use after a failed launch, missed quarter or bad hire. Runs a blameless 5-Whys with a change register. Use after
-  a failed launch, missed quarter or bad hire.
+description: Use it after a failed launch, missed quarter or bad hire. Runs a blameless 5-Whys with a change register.
 flagship: false
 origin: imported
 license: MIT

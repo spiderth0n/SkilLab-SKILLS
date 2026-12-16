@@ -1,6 +1,6 @@
 ---
 name: data-quality-auditor
-description: Use before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers. Profiles it with data_profiler.py, missing_value_analyzer.py and outlier_detector.py and writes a remediation plan.
+description: Use it before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers. Profiles it with data_profiler.py, missing_value_analyzer.py and outlier_detector.py and writes a remediation plan.
 license: MIT
 metadata:
   version: 1.0.0
@@ -19,7 +19,7 @@ metadata:
 
 ## When to use
 
-- Use before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers.
+- Use it before analysis or model training on any dataset, or when asked to profile data or hunt missing values and outliers.
 - Not for: requests outside data engineering. Say so and suggest a better-suited skill.
 
 ## Inputs

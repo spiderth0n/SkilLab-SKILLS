@@ -3,8 +3,8 @@ name: Data Quality Auditor
 version: 1.0.0
 tier: coding
 category: data-engineering
-description: Use before analysis or model training on any dataset, or when asked to profile data or hunt missing values and
-  outliers. Profiles it with data_profiler.py, missing_value_analyzer.py and outlier_detector.py and writes a remediation
+description: Use it before analysis or model training on any dataset, or when asked to profile data or hunt missing values
+  and outliers. Profiles it with data_profiler.py, missing_value_analyzer.py and outlier_detector.py and writes a remediation
   plan.
 flagship: false
 origin: imported

@@ -92,7 +92,7 @@ Error analysis:
 Memory debugging:
 - Memory leaks
 - Buffer overflows
-- Use after free
+- Use it after free
 - Double free
 - Memory corruption
 - Heap analysis

@@ -1,6 +1,6 @@
 ---
 name: deal-desk
-description: Use before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics. Scores it with deal_scorer.py, names approvers with discount_approval_router.py and flags risky terms with terms_redliner.py. Never auto-approves. Use before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics.
+description: Use it before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics. Scores it with deal_scorer.py, names approvers with discount_approval_router.py and flags risky terms with terms_redliner.py. Never auto-approves.
 license: MIT
 metadata:
   version: 1.0.0
@@ -19,7 +19,7 @@ metadata:
 
 ## When to use
 
-- Use before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics.
+- Use it before closing a deal that needs a discount beyond AE authority, has a redlined MSA or unclear per-deal economics.
 - Not for: requests outside sales and commercial. Say so and suggest a better-suited skill.
 
 ## Inputs

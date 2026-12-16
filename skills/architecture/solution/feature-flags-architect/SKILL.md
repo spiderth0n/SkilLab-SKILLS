@@ -1,6 +1,6 @@
 ---
 name: feature-flags-architect
-description: Use before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up. Plans the rollout with rollout_planner.py, finds stale flags with flag_debt_scanner.py and audits kill switches with kill_switch_audit.py. Use before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up.
+description: Use it before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up. Plans the rollout with rollout_planner.py, finds stale flags with flag_debt_scanner.py and audits kill switches with kill_switch_audit.py.
 license: MIT
 metadata:
   version: 1.0.0
@@ -19,7 +19,7 @@ metadata:
 
 ## When to use
 
-- Use before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up.
+- Use it before adding, rolling out or retiring a feature flag or kill switch, or when flag debt piles up.
 - Not for: requests outside solution architecture. Say so and suggest a better-suited skill.
 
 ## Inputs

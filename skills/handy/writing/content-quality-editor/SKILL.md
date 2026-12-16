@@ -19,7 +19,7 @@ metadata:
 
 ## When to use
 
-- Use before publishing any AI-generated content — blog posts, READMEs, release notes, commit messages, PR descriptions, documentation, or social posts.
+- Use it before publishing any AI-generated content — blog posts, READMEs, release notes, commit messages, PR descriptions, documentation, or social posts.
 - Not for: requests outside writing and editing. Say so and suggest a better-suited skill.
 
 ## Inputs

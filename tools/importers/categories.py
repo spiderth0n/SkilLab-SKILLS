@@ -61,8 +61,11 @@ CATEGORIES: dict[str, dict] = {
     "architecture/interviews": {"title": "Interview design", "label": "Interview plan"},
     "architecture/assistants": {"title": "PA and security assistant", "label": "Plan"},
     # sentinel
-    "sentinel/healers": {"title": "Healers", "label": "Patch proposal"},
-    "sentinel/meta": {"title": "Self-expanding healers", "label": "Proposal"},
+    "sentinel/drift": {"title": "Drift healers", "label": "Patch proposal"},
+    "sentinel/hallucination": {"title": "Hallucination healers", "label": "Patch proposal"},
+    "sentinel/format-loss": {"title": "Format-loss healers", "label": "Patch proposal"},
+    "sentinel/context-overflow": {"title": "Context-overflow healers", "label": "Patch proposal"},
+    "sentinel/meta": {"title": "Self-expanding healer", "label": "Proposal"},
 }
 
 DISCLAIMERS = {
@@ -94,6 +97,12 @@ TIER_FAILURES = {
          "List at least one alternative and the trade-offs behind the recommendation."),
         ("ignored-constraints", "Stated constraints (budget, compliance, team skills, region) are not honoured.",
          "Restate the constraints up front and check the design against each one."),
+    ],
+    "sentinel": [
+        ("auto-applied-patch", "A fix is applied or merged without human review.",
+         "Only write unified diffs and proposals; never edit the target skill or merge."),
+        ("unsupported-diagnosis", "A failure is blamed on a cause the results and traces do not show.",
+         "Quote the failing case ids, checks and trace steps behind every diagnosis."),
     ],
     "handy": [
         ("wrong-voice", "The tone, audience or format does not match what the user asked for.",
