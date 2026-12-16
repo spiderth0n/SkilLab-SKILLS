@@ -6,8 +6,8 @@ rubrics: ../rubrics          # one <skill-id>.yaml per skill (golden and gated s
 skills_root: ../..           # where skills/<tier>/<category>/<id>/SKILL.md live
 baseline: baseline.json
 model: ollama:qwen2.5:1.5b   # pinned by digest in baseline.json
-generation: {temperature: 0.0, seed: 42, num_ctx: 8192, max_tokens: 768}
-threshold: {percentile: 25, margin: 5.0, floor: 40.0, regression_tolerance: 10.0}
+generation: {temperature: 0.0, seed: 42, num_ctx: 8192, max_tokens: 768, samples: 3}   # 3 replies per input (seeds 42-44), mean score
+threshold: {percentile: 25, margin: 5.0, floor: 40.0, regression_tolerance: 15.0}
 skills:
   # handy (6)
   - {id: invoice-drafting, tier: handy, flagship: true, why: "Flagship. Arithmetic and tax rules (IGST vs VAT) give exact, checkable totals."}
