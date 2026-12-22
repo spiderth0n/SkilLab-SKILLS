@@ -21,6 +21,7 @@ def test_hub_lint_flagships(root):
 
 def test_fake_model_run_flagships(root):
     pytest.importorskip("skillab_test")
+    pytest.importorskip("skillab_hub")
     import ecosystem_check
 
     assert ecosystem_check.main(FLAGSHIPS) == 0
