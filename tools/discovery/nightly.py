@@ -175,7 +175,7 @@ class Chain:
                 self.stages["build_failed"].append({**label, "id": sid, "errors": ["%s: %s" % (type(exc).__name__, exc)]})
                 continue
             self.taken.add(sid)
-            self.stages["built"].append({**label, "id": sid, "dest": os.path.relpath(dest, ROOT),
+            self.stages["built"].append({**label, "id": sid, "dest": dest.as_posix(),
                                          "_dest": dest})
 
 
