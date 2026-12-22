@@ -319,3 +319,41 @@ def test_sanity_upstream_rules(tmp_path):
 
 
 _ = pytest
+
+
+# --------------------------------------------------------------------------- tiers and failure attribution
+
+def test_discovered_skills_never_get_the_sentinel_tier(monkeypatch):
+    import types
+    mod = types.ModuleType("skillab_router.classify")
+    for cues in ({"sentinel": 9, "coding": 1}, {"sentinel": 5}, {"sentinel": 3, "architecture": 3},
+                 {"coding": 2}, {}, {"handy": 4}):
+        mod.tier_cues = lambda text, c=cues: c
+        monkeypatch.setitem(sys.modules, "skillab_router", types.ModuleType("skillab_router"))
+        monkeypatch.setitem(sys.modules, "skillab_router.classify", mod)
+        tier = checks.tier_for("anything")
+        assert tier in {"handy", "coding", "architecture"}, (cues, tier)
+
+
+def _chain(items):
+    chain = nightly.Chain.__new__(nightly.Chain)
+    chain.stages = {"built": items}
+    return chain
+
+
+def test_failure_attribution_ties_pytest_failures_to_a_skill():
+    items = [{"id": "alpha-tool", "dest": "skills/handy/a-one/alpha-tool", "repo": "a/one"},
+             {"id": "beta-tool", "dest": "skills/coding/b-two/beta-tool", "repo": "b/two"}]
+    suite = {"steps": {"pytest": {"ok": False, "tail": "FAILED tests/test_x.py::test_y - beta-tool broke"}}}
+    assert list(nightly._failing_items(_chain(items), suite)) == [1]
+    # a sentinel-count failure names no skill: only built skills sitting in the sentinel tier are blamed
+    items[0]["dest"] = "skills/sentinel/a-one/alpha-tool"
+    suite = {"steps": {"pytest": {"ok": False, "tail": "E   assert 22 == 21  # sorts into sentinel"}}}
+    assert list(nightly._failing_items(_chain(items), suite)) == [0]
+
+
+def test_report_counts_opened_and_commented_separately():
+    import inspect
+    src = inspect.getsource(nightly)
+    assert "opened or updated this run" not in src
+    assert "newly opened this run" in src and "got a comment instead" in src

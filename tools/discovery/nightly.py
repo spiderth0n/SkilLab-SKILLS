@@ -14,6 +14,7 @@ from __future__ import annotations
 import datetime as dt
 import json
 import os
+import re
 import subprocess
 import sys
 from pathlib import Path
@@ -225,7 +226,12 @@ def drop(chain: Chain, item: dict, reason: str) -> None:
 
 
 def _failing_items(chain: Chain, suite: dict) -> dict[int, str]:
-    """Built skills named in the failure output of pytest, hub lint / fake model or validate."""
+    """Built skills named in the failure output of pytest, hub lint / fake model or validate.
+
+    A skill is named by its destination path or source repo. When a failure names none of them (for example a
+    library test that pins a fixed count), fall back to the built skill's folder name / id if it appears in the
+    output, and to every built skill in the sentinel tier if the failure is about the sentinel tier.
+    """
     out: dict[int, str] = {}
     for name in ("pytest", "hub-lint-and-fake-model", "validate", "manifest-check"):
         step = suite["steps"].get(name) or {}
@@ -236,6 +242,14 @@ def _failing_items(chain: Chain, suite: dict) -> dict[int, str]:
             if item["dest"] in tail or item["repo"] in tail:
                 lines = [ln.strip() for ln in tail.splitlines() if item["dest"] in ln or item["repo"] in ln]
                 out[i] = "%s failed: %s" % (name, " ".join(lines)[:300] or name)
+        if any(i in out for i in range(len(chain.stages["built"]))):
+            continue
+        for i, item in enumerate(chain.stages["built"]):
+            keys = [k for k in {item.get("id", ""), item["dest"].rstrip("/").rsplit("/", 1)[-1]} if len(k) >= 4]
+            if any(re.search(r"(?<![\w-])%s(?![\w-])" % re.escape(k), tail) for k in keys):
+                out[i] = "%s failed and names this skill: %s" % (name, " ".join(tail.split())[-300:])
+            elif "sentinel" in tail and "/sentinel/" in item["dest"]:
+                out[i] = "%s failed on the sentinel tier, which holds this skill" % name
     return out
 
 
@@ -362,7 +376,10 @@ def report_md(disc: dict, chain: Chain, suite: dict, sw: dict, pr_url: str, dry_
     L += ["  - `%s`" % f["skill"] for f in sw["quarantined"] + st["quarantined"]]
     if disc.get("errors"):
         L += ["", "## Errors", ""] + ["- " + e for e in disc["errors"][:20]]
-    L += ["", "Malicious-flag issues opened or updated this run: %d" % len(tracker.actions)]
+    opened = sum(1 for a in tracker.actions if a.get("action") == "opened")
+    commented = sum(1 for a in tracker.actions if a.get("action") == "commented")
+    L += ["", "Malicious-flag issues: %d newly opened this run; %d existing open issue(s) for an unchanged "
+          "re-flag got a comment instead (no duplicates)." % (opened, commented)]
     return "\n".join(L) + "\n"
 
 

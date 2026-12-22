@@ -137,7 +137,14 @@ def tier_for(text: str) -> str:
     cues = tier_cues(text)
     if not cues:
         return "handy"
-    return max(TIER_ORDER + ["handy"], key=lambda t: (cues.get(t, 0), -([*TIER_ORDER, "handy"].index(t))))
+    # sentinel is the curated healer set: discovered skills never join it (tests pin the sentinel count),
+    # so they map to handy, coding or architecture only.
+    tiers = [x for x in TIER_ORDER if x != "sentinel"] + ["handy"]
+    tier = max(tiers, key=lambda x: (cues.get(x, 0), -tiers.index(x)))
+    if tier == "handy" and cues.get("sentinel", 0) > max(cues.get("coding", 0), cues.get("architecture", 0)) \
+            and cues.get("sentinel", 0) > 0:
+        tier = "coding" if cues.get("coding", 0) >= cues.get("architecture", 0) else "architecture"
+    return tier
 
 
 def category_of(repo: str) -> str:
@@ -207,6 +214,12 @@ def build_skill(clone: Path, tree: list[tuple[str, int]], cand: dict, skill: dic
         target = dest / sub
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(clone / rel, target)  # keeps the executable bit (hub lint W105)
+        try:
+            with open(target, "rb") as fh:
+                if fh.read(2) == b"#!":  # hub lint W105: a shebang script must be executable
+                    target.chmod(target.stat().st_mode | 0o111)
+        except OSError:
+            pass
     lf = license_file(clone)
     lic_dir = ROOT / "licenses"
     lic_dir.mkdir(exist_ok=True)
