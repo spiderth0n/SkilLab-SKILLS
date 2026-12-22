@@ -96,6 +96,10 @@ def handle(msg: dict) -> dict | None:
 
 
 def main(argv: list[str] | None = None) -> int:
+    # MCP over stdio is UTF-8; on Windows the pipes otherwise default to the locale code page (e.g. cp1252).
+    for stream in (sys.stdin, sys.stdout):
+        if hasattr(stream, "reconfigure"):
+            stream.reconfigure(encoding="utf-8")
     argv = sys.argv[1:] if argv is None else argv
     if argv[:1] == ["--once"]:
         req = json.loads(argv[1])
