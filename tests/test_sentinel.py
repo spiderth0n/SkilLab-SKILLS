@@ -7,8 +7,12 @@ TIERS = ["handy", "coding", "architecture"]
 HEALER = "skills/sentinel/meta/self-expanding-healer"
 
 
+NON_HEALERS = {"audit-log"}  # original sentinel skills that are not healers (audit-log: local audit logging)
+
+
 def test_fourteen_healers(manifest):
-    ids = {s["id"]: s for s in manifest["skills"] if s["tier"] == "sentinel" and s["origin"] == "original"}
+    ids = {s["id"]: s for s in manifest["skills"] if s["tier"] == "sentinel" and s["origin"] == "original"
+           and s["id"] not in NON_HEALERS}
     for cls in CLASSES:
         for tier in TIERS:
             s = ids["%s-healer-%s" % (cls, tier)]
@@ -26,7 +30,7 @@ def test_sentinel_flagships(manifest):
 
 def test_healers_are_proposal_only(root, manifest):
     for s in manifest["skills"]:
-        if s["tier"] == "sentinel" and s["origin"] == "original" and s["id"] != "malskill":  # MalSkill: see test_malskill_gate.py
+        if s["tier"] == "sentinel" and s["origin"] == "original" and s["id"] not in ("malskill", "audit-log"):  # MalSkill and audit-log are not healers
             md = (root / s["path"] / "SKILL.md").read_text(encoding="utf-8").lower()
             assert "diff" in md and "proposal" in md, s["id"]
             assert "never" in md, s["id"]

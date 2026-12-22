@@ -3,6 +3,13 @@
 Sentinel has 14 healers. Thirteen watch SkilLab-test results and propose fixes; MalSkill flags skills with malicious
 intent for the operator. None of them changes a skill on its own.
 
+The tier also holds **audit-log** (sentinel/security), a logging Sentinel that is not a healer. It keeps local,
+append-only JSONL logs of skill executions, routing decisions, heal attempts and outcomes, and MalSkill and quarantine
+verdicts. Logs stay on the machine (per-user data folder, or `SKILLAB_AUDIT_LOG_DIR`), secrets are redacted before
+writing, files rotate by size with age and total-size retention, and a hash chain can be checked with
+`python skills/sentinel/security/audit-log/scripts/audit_log.py verify`. Query and export (JSON or CSV) are built in.
+SkilLab-Router writes to the same log and offers `audit-log` commands, `GET /v1/audit-log` and MCP tools.
+
 ## Healers
 
 One healer per failure class per tier, each tuned to that tier's typical symptoms:

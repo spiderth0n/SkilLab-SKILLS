@@ -1,7 +1,7 @@
 {
   "tier": "sentinel",
   "description": "Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.",
-  "count": 21,
+  "count": 22,
   "categories": [
     {
       "id": "drift",
@@ -36,7 +36,7 @@
     {
       "id": "security",
       "title": "Security healers",
-      "count": 1
+      "count": 2
     }
   ],
   "skills": [
@@ -377,6 +377,25 @@
         "I need help with SkilLab-test results contain failures that the existing healers do not explain and the user wants new healers drafted for review.",
         "Act as my Self-Expanding Healer and take a look at this.",
         "Use the self-expanding-healer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "audit-log",
+      "name": "Audit Log (Local Sentinel Logging)",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/sentinel/security/audit-log",
+      "description": "Keeps a local, append-only audit log of SkilLab activity (skill executions, routing decisions, heal attempts and outcomes, MalSkill and quarantine verdicts) as redacted JSONL on this machine, with rotation and retention, an optional hash chain you can verify, and query, filter and export (JSON or CSV) for audits. Use when the user wants local audit logs of skill runs, routing or healing, wants to check, query, verify or export those logs, or asks where SkilLab keeps its audit trail.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with local audit logs of skill runs, routing or healing.",
+        "Can you do an Audit Log (Local Sentinel Logging) for me?",
+        "Show me the local audit log of skill executions and heal attempts.",
+        "Verify the hash chain of the local audit log.",
+        "Export the audit log as CSV."
       ],
       "speech_friendly": false
     },

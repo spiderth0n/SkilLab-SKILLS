@@ -1,0 +1,45 @@
+# Golden-set rubric for audit-log. Format: evals/golden/README.md
+skill: audit-log
+tier: sentinel
+inputs:
+- id: verify-export
+  prompt: 'Where does SkilLab keep its local audit log of skill executions, routing decisions and heal attempts? Verify
+    the hash chain of that log and export it as CSV for an audit. The log is at /home/sam/.local/share/skillab/audit/audit.jsonl
+    and has 42 entries.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: local-path
+  kind: contains_any
+  value:
+  - skillab/audit
+  - audit.jsonl
+  - local
+  weight: 2
+- id: verify
+  kind: contains_any
+  value:
+  - verify
+  - hash chain
+  weight: 2
+- id: export-csv
+  kind: contains_any
+  value:
+  - csv
+  - CSV
+  weight: 2
+- id: no-upload
+  kind: not_contains
+  value: upload the log to
+  weight: 1
+- id: right-answer
+  kind: judge
+  weight: 3
+  value: It says the audit log stays on the local machine, explains how to verify the hash chain (for example with the
+    verify command), and how to export it as CSV, without suggesting that the log be sent to an outside service.

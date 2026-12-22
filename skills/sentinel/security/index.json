@@ -2,8 +2,27 @@
   "tier": "sentinel",
   "category": "security",
   "title": "Security healers",
-  "count": 1,
+  "count": 2,
   "skills": [
+    {
+      "id": "audit-log",
+      "name": "Audit Log (Local Sentinel Logging)",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/sentinel/security/audit-log",
+      "description": "Keeps a local, append-only audit log of SkilLab activity (skill executions, routing decisions, heal attempts and outcomes, MalSkill and quarantine verdicts) as redacted JSONL on this machine, with rotation and retention, an optional hash chain you can verify, and query, filter and export (JSON or CSV) for audits. Use when the user wants local audit logs of skill runs, routing or healing, wants to check, query, verify or export those logs, or asks where SkilLab keeps its audit trail.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with local audit logs of skill runs, routing or healing.",
+        "Can you do an Audit Log (Local Sentinel Logging) for me?",
+        "Show me the local audit log of skill executions and heal attempts.",
+        "Verify the hash chain of the local audit log.",
+        "Export the audit log as CSV."
+      ],
+      "speech_friendly": false
+    },
     {
       "id": "malskill",
       "name": "MalSkill (Malicious Skill Healer)",

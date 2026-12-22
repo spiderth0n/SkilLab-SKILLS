@@ -39,7 +39,7 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1335 skills**: handy 553, coding 533, architecture 228, sentinel 21. 12 flagship templates, 57 original, 1278 imported with attribution.
+**1336 skills**: handy 553, coding 533, architecture 228, sentinel 22. 12 flagship templates, 58 original, 1278 imported with attribution.
 
 ### Handy (553)
 
@@ -155,7 +155,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from smkalami/skills](skills/architecture/smkalami-skills/) | 2 | evo-search, tournament-search |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 
-### Sentinel (21)
+### Sentinel (22)
 
 Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.
 
@@ -167,7 +167,7 @@ Healer skills that find where other skills fail and propose reviewed patches, pl
 | [Context-overflow healers](skills/sentinel/context-overflow/) | 3 | context-overflow-healer-architecture, context-overflow-healer-coding, context-overflow-healer-handy |
 | [Self-expanding healer](skills/sentinel/meta/) | 1 | **self-expanding-healer** |
 | [Imported from MengTo/Skills](skills/sentinel/mengto-skills/) | 7 | 3d-falling-leaves, 3d-underwater-god-rays, atmosphere-background, background-grid-webgl |
-| [Security healers](skills/sentinel/security/) | 1 | malskill |
+| [Security healers](skills/sentinel/security/) | 2 | audit-log, malskill |
 
 **Bold** = flagship template. Full list with descriptions: [docs/CATALOG.md](docs/CATALOG.md).
 <!-- END GENERATED: tiers -->
@@ -211,6 +211,10 @@ Sentinel has 14 healers. Twelve cover one failure class each (drift, hallucinati
 SkilLab-test failures that no healer recognises and drafts new healers for a person to review. **MalSkill**
 ([SkilLab-MalSkill](https://github.com/spiderth0n/SkilLab-MalSkill)) flags skills with malicious intent and leaves the
 **Fix it** action (quarantine the original, keep a clean replacement) to the operator.
+
+The sentinel tier also has **audit-log** (sentinel/security), a logging Sentinel that is not a healer: it keeps a
+local, append-only, redacted JSONL audit log of skill executions, routing decisions, heal attempts and MalSkill or
+quarantine verdicts, with a hash chain you can verify (`skills/sentinel/security/audit-log/scripts/audit_log.py`).
 
 Safety model ([docs/sentinel.md](docs/sentinel.md)):
 
@@ -337,7 +341,7 @@ server. See [docs/exporting.md](docs/exporting.md).
 
 ~~~text
 tools/importers/     curation list, category map, importers and generators (maintainers only)
-skills/              1335 skill folders + generated index.json files
+skills/              1336 skill folders + generated index.json files
 schemas/             skill.schema.json, manifest.schema.json
 tools/validate.py    structural validator        tools/build_manifest.py  manifest/index/catalog generator
 tools/mcp_server.py  MCP server                  tools/ecosystem_check.py SkilLab-hub lint + SkilLab-test run
