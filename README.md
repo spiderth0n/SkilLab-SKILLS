@@ -14,7 +14,7 @@ on every skill. The rest were written here. See [ATTRIBUTIONS.md](ATTRIBUTIONS.m
 
 | Project | Role |
 | --- | --- |
-| [Friday](https://github.com/spiderth0n/Friday) | The assistant that uses the skills. |
+| [Ved](https://github.com/spiderth0n/SkilLab-Ved) | The assistant that uses the skills. |
 | **SkilLab-SKILLS** (this repo) | Where the skills come from: the tiered library and its manifest. |
 | [SkilLab-hub](https://github.com/spiderth0n/SkilLab-hub) | Lints skills and converts them to other agents' formats. CI runs its lint on every skill. |
 | [SkilLab-test](https://github.com/spiderth0n/SkilLab-test) | Runs each skill's `cases.yaml` against models. Sentinel healers read its results. |
