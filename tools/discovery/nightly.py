@@ -175,8 +175,47 @@ class Chain:
                 self.stages["build_failed"].append({**label, "id": sid, "errors": ["%s: %s" % (type(exc).__name__, exc)]})
                 continue
             self.taken.add(sid)
-            self.stages["built"].append({**label, "id": sid, "dest": dest.as_posix(),
+            self.stages["built"].append({**label, "id": sid, "dest": dest.relative_to(ROOT).as_posix() if dest.is_relative_to(ROOT) else dest.as_posix(),
                                          "_dest": dest})
+
+
+ATTRIB_HEAD = "\n## Discovered skills (nightly discovery)\n\n| Source | Commit | Licence | Copyright | Skills |\n| --- | --- | --- | --- | ---: |\n"
+ATTRIB_MARK = "## Discovered skills (nightly discovery)"
+
+
+def update_attributions(passed: list[dict]) -> None:
+    """List every new source repo in ATTRIBUTIONS.md (tests/test_licenses.py requires every source repo there)."""
+    path = ROOT / "ATTRIBUTIONS.md"
+    text = path.read_text(encoding="utf-8")
+    notice = (ROOT / "NOTICE").read_text(encoding="utf-8") if (ROOT / "NOTICE").is_file() else ""
+    rows: dict[str, list] = {}
+    for item in passed:
+        rows.setdefault(item["repo"], []).append(item)
+    add = []
+    for repo, items in sorted(rows.items()):
+        if repo in text + notice:
+            continue
+        url = items[0].get("url", "")
+        commit = url.split("/blob/")[1].split("/")[0][:12] if "/blob/" in url else ""
+        add.append("| [%s](https://github.com/%s) | %s | MIT | %s | %d |\n" % (repo, repo, commit, repo.split("/")[0], len(items)))
+    if not add:
+        return
+    if ATTRIB_MARK not in text:
+        text = text.rstrip("\n") + "\n" + ATTRIB_HEAD
+    path.write_text(text.rstrip("\n") + "\n" + "".join(add), encoding="utf-8", newline="\n")
+
+
+def refresh_attributions(passed: list[dict]) -> None:
+    """Rewrite the discovery rows in ATTRIBUTIONS.md from the skills that finally passed."""
+    path = ROOT / "ATTRIBUTIONS.md"
+    text = path.read_text(encoding="utf-8")
+    if ATTRIB_MARK in text:
+        head, _, rest = text.partition(ATTRIB_MARK)
+        lines = rest.split("\n")
+        keep = [ln for ln in lines[1:] if not ln.startswith("|")]
+        text = head.rstrip("\n") + "\n" + ("\n".join(keep) if any(k.strip() for k in keep) else "")
+        path.write_text(text.rstrip("\n") + "\n", encoding="utf-8", newline="\n")
+    update_attributions(passed)
 
 
 def drop(chain: Chain, item: dict, reason: str) -> None:
@@ -185,37 +224,64 @@ def drop(chain: Chain, item: dict, reason: str) -> None:
     chain.stages["built"].remove(item)
 
 
+def _failing_items(chain: Chain, suite: dict) -> dict[int, str]:
+    """Built skills named in the failure output of pytest, hub lint / fake model or validate."""
+    out: dict[int, str] = {}
+    for name in ("pytest", "hub-lint-and-fake-model", "validate", "manifest-check"):
+        step = suite["steps"].get(name) or {}
+        if step.get("ok", True):
+            continue
+        tail = step.get("tail", "")
+        for i, item in enumerate(chain.stages["built"]):
+            if item["dest"] in tail or item["repo"] in tail:
+                lines = [ln.strip() for ln in tail.splitlines() if item["dest"] in ln or item["repo"] in ln]
+                out[i] = "%s failed: %s" % (name, " ".join(lines)[:300] or name)
+    return out
+
+
 def test_built(chain: Chain, golden: bool) -> dict:
-    """Run the full suite; drop skills that fail validation or the golden gate, then rerun. Returns the last suite."""
+    """Run the full suite; drop skills that fail validation, lint, tests or the golden gate, then rerun."""
     import validate
 
     suite: dict = {"ok": True, "steps": {}, "golden_failed": {}}
-    for _round in range(3):
+    for _round in range(6):
         if not chain.stages["built"]:
             run_cmd([sys.executable, "tools/build_manifest.py"])
             return suite
-        # per-skill validation first, so one bad skill does not sink the batch
         for item in list(chain.stages["built"]):
             errs = validate.validate_skill(item["_dest"])
             if errs:
                 drop(chain, item, "validate: " + "; ".join(errs[:4]))
+        if not chain.stages["built"]:
+            continue
+        update_attributions(chain.stages["built"])
+        run_cmd([sys.executable, "tools/build_manifest.py"])
         ids = [i["id"] for i in chain.stages["built"]]
         suite = run_suite(ids, golden=golden)
-        failed = suite["golden_failed"]
-        if failed and "*" not in failed:
-            for item in list(chain.stages["built"]):
-                if item["id"] in failed:
-                    drop(chain, item, "golden gate: " + failed[item["id"]])
-            continue
         if suite["ok"]:
             break
-        # the suite failed for a reason not tied to one skill: nothing from this run goes into a PR
+        dropped = False
+        failed = suite["golden_failed"]
         for item in list(chain.stages["built"]):
-            bad = [n for n, s in suite["steps"].items() if not s["ok"]]
-            drop(chain, item, "full suite failed (%s); see the run log" % ", ".join(bad))
-        run_cmd([sys.executable, "tools/build_manifest.py"])
-        break
+            if item["id"] in failed:
+                drop(chain, item, "golden gate: " + failed[item["id"]])
+                dropped = True
+        for i, why in sorted(_failing_items(chain, suite).items(), reverse=True):
+            if i < len(chain.stages["built"]):
+                drop(chain, chain.stages["built"][i], why)
+                dropped = True
+        if not dropped:
+            for item in list(chain.stages["built"]):
+                bad = [n for n, s in suite["steps"].items() if not s["ok"]]
+                detail = " | ".join(suite["steps"][n]["tail"][-300:] for n in bad)
+                drop(chain, item, "full suite failed (%s): %s" % (", ".join(bad), " ".join(detail.split())[:400]))
+            break
+    else:
+        for item in list(chain.stages["built"]):
+            drop(chain, item, "suite still failing after retries")
     chain.stages["passed"] = [{k: v for k, v in i.items() if k != "_dest"} for i in chain.stages["built"]]
+    refresh_attributions(chain.stages["passed"])
+    run_cmd([sys.executable, "tools/build_manifest.py"])
     return suite
 
 
@@ -235,7 +301,7 @@ def open_pr(gh: GitHub, passed: list[dict], dry_run: bool) -> str:
         if git("ls-remote", "--heads", "origin", branch, check=False):
             return "branch %s already exists on origin; no pull request opened" % branch
     git("checkout", "-q", "-B", branch)
-    git("add", "-A", "skills", "licenses", "evals/rubrics", "tools/importers/categories.py", "skills.manifest.json",
+    git("add", "-A", "skills", "licenses", "evals/rubrics", "tools/importers/categories.py", "ATTRIBUTIONS.md", "skills.manifest.json",
         "docs", "README.md")
     if not git("status", "--porcelain"):
         return ""

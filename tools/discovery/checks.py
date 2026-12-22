@@ -206,7 +206,7 @@ def build_skill(clone: Path, tree: list[tuple[str, int]], cand: dict, skill: dic
             continue
         target = dest / sub
         target.parent.mkdir(parents=True, exist_ok=True)
-        shutil.copyfile(clone / rel, target)
+        shutil.copy2(clone / rel, target)  # keeps the executable bit (hub lint W105)
     lf = license_file(clone)
     lic_dir = ROOT / "licenses"
     lic_dir.mkdir(exist_ok=True)
@@ -242,6 +242,7 @@ def run_cmd(args: list[str], cwd: Path = ROOT, timeout: int = 3600, env: dict | 
 
 def run_suite(new_ids: list[str], golden: bool = True, python: str = sys.executable) -> dict:
     """Full suite on the working tree: manifest rebuild, validate, ruff, pytest, hub lint + fake model, golden gate."""
+    bindir = str(Path(python).parent)
     steps: dict[str, dict] = {}
 
     def step(name: str, args: list[str], timeout: int = 3600) -> bool:
@@ -262,18 +263,18 @@ def run_suite(new_ids: list[str], golden: bool = True, python: str = sys.executa
         steps["hub-lint-and-fake-model"] = {"ok": True, "tail": "skipped: SkilLab-hub not installed"}
     golden_failed: dict[str, str] = {}
     if golden and new_ids:
-        args = ["skillab-test", "golden", "validate"]
+        args = [str(Path(bindir) / "skillab-test") if (Path(bindir) / "skillab-test").exists() else "skillab-test", "golden", "validate"]
         for sid in new_ids:
             args += ["--skill", sid]
         if step("golden-validate", args):
-            args = ["skillab-test", "golden", "gate"]
+            args = [str(Path(bindir) / "skillab-test") if (Path(bindir) / "skillab-test").exists() else "skillab-test", "golden", "gate"]
             for sid in new_ids:
                 args += ["--skill", sid]
             out_file = ROOT / "golden-gate-discovery.json"
             ok = step("golden-gate", args + ["--model", "ollama:qwen2.5:1.5b", "--out", str(out_file)], timeout=7200)
             if out_file.is_file():
                 data = json.loads(out_file.read_text(encoding="utf-8"))
-                for v in data.get("skills", []):
+                for v in (data.get("gate") or {}).get("skills", []):
                     if not v.get("passed", True):
                         golden_failed[v["skill"]] = "; ".join(v.get("reasons") or []) or "below the threshold"
                 out_file.unlink()
