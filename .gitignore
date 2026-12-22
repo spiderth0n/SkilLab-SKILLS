@@ -4,3 +4,7 @@ __pycache__/
 .ruff_cache/
 *.pyc
 _site/
+.discovery-tmp/
+golden-gate-discovery.json
+nightly-report.md
+nightly-result.json

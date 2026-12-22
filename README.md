@@ -243,6 +243,58 @@ imported with a warning (`MALSKILL_IMPORT_FAIL_ON=suspicious` blocks those too).
 To test one skill against real models, use SkilLab-test:
 `skillab-test run skills/handy/finance/invoice-drafting --models grok,claude`.
 
+## Nightly skill discovery and full-library sweep
+
+`tools/discovery/` finds new MIT-licensed skill repos on GitHub and checks the whole library every night.
+
+**On demand (candidate list only, no writes to GitHub):**
+
+```bash
+python -m tools.discovery discover            # table: repo URL, new skill count, licence confirmation, one-line summary
+python -m tools.discovery discover --json     # the same as JSON
+python -m tools.discovery sweep               # sanity + MalSkill on every skill in the library
+```
+
+Discovery searches GitHub for MIT repos with skill files (`SKILL.md`, `skill.json`, `SKILL.yaml`), confirms each repo's
+licence through the GitHub API, and dedupes against the real current catalog by content hash (including the upstream
+hashes recorded in `licenses/PROVENANCE-batch2.json` and near-identical content) and by source repo. Summaries come from
+the repo description or the skill frontmatter. No LLM is used. Clones are shallow, sparse and blobless (only the skill
+files, then a candidate skill's own folder), each clone is deleted as soon as it is inspected, and a run clones at most
+40 repos and fetches at most 1 GB.
+
+**Schedule:** [`.github/workflows/nightly-discovery.yml`](.github/workflows/nightly-discovery.yml) runs every day at
+**2 AM IST** (`cron: "30 20 * * *"`, UTC) and can be started by hand with `workflow_dispatch` (input `dry_run`).
+
+**The chain, for every discovered candidate skill, in this strict order:**
+
+1. **MalSkill** (static + dynamic). A malicious skill stops here and gets its own GitHub issue straight away.
+2. **Sanity check:** structure, valid metadata, a coherent purpose and no broken references. Failures are reported and not built.
+3. **Build and test:** the skill is built into the SKILLS format with `write_skill()` (which runs the MalSkill import gate
+   again), then the full suite runs inside the discovery job: `validate.py`, the manifest drift check, ruff, pytest,
+   SkilLab-hub lint with the SkilLab-test fake model, and the golden gate on the new skills (Ollama `qwen2.5:1.5b`,
+   temperature 0, 3 samples, new-skill threshold 61.7, installed in the runner, no keys). The suite runs inside the job
+   because pull requests opened with `GITHUB_TOKEN` do not trigger other workflows.
+
+Skills that pass all three go into **one pull request** (branch `discovery/nightly`) for the owner to review and merge.
+Nothing is auto-merged, and nothing is imported directly into `main`. At most 50 new skills are built per run; the rest
+carry over to later nights.
+
+**Full-library sweep,** in the same 2 AM run: the sanity check plus MalSkill on **all** skills in the library.
+
+**Malicious flags,** from discovery or the sweep: each gets its **own** issue, separate from the nightly report, assigned
+to and @mentioning `spiderth0n` so GitHub mobile notifies him. It names the skill, gives a plain-language reason and the
+source repo, and links GitHub's abuse report (https://github.com/contact/report-abuse). Issues are deduplicated by skill
+plus content hash: if an open issue for the same skill and hash exists, a comment is added instead. Skills already in
+quarantine are listed in the report, not re-issued.
+
+**Nightly report:** one issue per run covers every stage: candidates found, flagged by MalSkill, failed sanity, failed
+build or tests, passed into the pull request, carried over, and the sweep results.
+
+**Token policy:** the workflow uses only the built-in per-run `GITHUB_TOKEN`. No PATs, no stored keys, no other-service
+API keys and no environment secrets. Upstream repos are cloned over public HTTPS without credentials. Permissions are
+least privilege: `contents: write` (only to push the discovery branch), `pull-requests: write` (only to open the review
+pull request) and `issues: write` (flag issues, comments and the report).
+
 ## Desktop and mobile
 
 - **PWA**: `web/` is an installable, offline-capable catalog with search and tier and category filters. It works from 360px

@@ -1,0 +1,105 @@
+name: nightly-discovery
+
+# Nightly skill discovery and full-library sweep. Runs every day at 2 AM IST (20:30 UTC), or by hand.
+#
+# Discovery chain, for every new candidate skill found on GitHub (MIT repos with skill files), in this strict order:
+#   1. MalSkill    static + dynamic scan (skillab_malskill). Malicious: stops here and gets its OWN GitHub issue,
+#                  assigned to and @mentioning spiderth0n, with the skill name, a plain-language reason, the source
+#                  repo and GitHub's abuse-report link. An open issue for the same skill + content hash gets a comment
+#                  instead of a duplicate. Skills already in quarantine are listed in the report, not re-issued.
+#   2. Sanity      structure, valid metadata, a coherent purpose, no broken references. Failures are reported, not built.
+#   3. Build/test  build into the SKILLS format (tools/importers/common.write_skill, which runs the MalSkill import
+#                  gate again), then the full suite INSIDE this job: validate, manifest drift, ruff, pytest,
+#                  SkilLab-hub lint + SkilLab-test fake model, and the golden gate on the new skills (Ollama
+#                  qwen2.5:1.5b, temperature 0, 3 samples, new-skill threshold 61.7). The suite runs here because
+#                  pull requests opened with GITHUB_TOKEN do not trigger other workflows.
+# Skills that pass go to ONE pull request (branch discovery/nightly) for spiderth0n to review and merge.
+# Nothing is auto-merged and nothing is imported directly into main.
+# Per-run caps: 40 repos cloned, 1 GB of clone data, 50 new skills built (the rest carry over to later nights).
+# Clones are shallow, sparse and blobless, and each is deleted as soon as it has been inspected.
+#
+# Full-library sweep, in the same run: sanity check + MalSkill on ALL skills in the library.
+# One nightly report issue per run covers every stage.
+#
+# Token policy: ONLY the built-in per-run GITHUB_TOKEN. No PATs, no stored keys, no other-service API keys, no
+# environment secrets. Upstream repos are cloned over public HTTPS without credentials.
+# Permissions (least privilege): contents: write is used only to push the discovery branch; pull-requests: write
+# opens the one review PR; issues: write opens flag issues, comments and the report.
+
+on:
+  schedule:
+    - cron: "30 20 * * *"   # 20:30 UTC = 02:00 IST
+  workflow_dispatch:
+    inputs:
+      dry_run:
+        description: "Dry run: do everything, but push no branch and open no pull request or issue"
+        type: boolean
+        default: false
+      max_repos:
+        description: "Maximum repos cloned this run"
+        type: string
+        default: "40"
+      max_skills:
+        description: "Maximum new skills built and tested this run (cap 50)"
+        type: string
+        default: "50"
+
+permissions:
+  contents: write        # only to push the discovery/nightly branch
+  pull-requests: write   # only to open the one review pull request
+  issues: write          # malicious-flag issues, comments, and the nightly report
+
+concurrency:
+  group: nightly-discovery
+  cancel-in-progress: false
+
+env:
+  OLLAMA_VERSION: "0.40.22"
+  GOLDEN_MODEL: "qwen2.5:1.5b"
+
+jobs:
+  nightly-discovery:
+    name: discovery, filter chain, sweep, report
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install SkilLab tools (MalSkill, SkilLab-test, SkilLab-hub, SkilLab-Router tier cues)
+        run: |
+          python -m pip install pyyaml jsonschema pytest ruff \
+            "skillab-malskill @ https://github.com/spiderth0n/SkilLab-MalSkill/archive/refs/heads/main.zip" \
+            "skillab-test @ git+https://github.com/spiderth0n/SkilLab-test" \
+            "skillab-hub @ git+https://github.com/spiderth0n/SkilLab-hub" \
+            "skillab-router @ git+https://github.com/spiderth0n/SkilLab-Router"
+      - name: Cache Ollama binary and model
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama-ci
+          key: ollama-${{ env.OLLAMA_VERSION }}-${{ env.GOLDEN_MODEL }}
+      - name: Install Ollama and pull the golden model (no keys)
+        run: bash tools/ci/setup_ollama.sh "$GOLDEN_MODEL"
+      - name: Discovery, three-filter chain, full-library sweep, issues and report
+        env:
+          GITHUB_TOKEN: ${{ github.token }}   # the built-in per-run token; nothing else
+          DRY_RUN: ${{ inputs.dry_run || false }}
+          MAX_REPOS: ${{ inputs.max_repos || '40' }}
+          MAX_SKILLS: ${{ inputs.max_skills || '50' }}
+        run: |
+          args=()
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          export PATH="$HOME/.ollama-ci/bin:$PATH"
+          python -m tools.discovery nightly "${args[@]}" --max-repos "$MAX_REPOS" --max-skills "$MAX_SKILLS" \
+            --report-out nightly-report.md --result-out nightly-result.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: nightly-discovery
+          path: |
+            nightly-report.md
+            nightly-result.json
+          if-no-files-found: ignore
