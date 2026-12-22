@@ -1,0 +1,25 @@
+{
+  "tier": "architecture",
+  "category": "atlas-agents-hub-muse-hub",
+  "title": "Discovered in Atlas-Agents-Hub/muse-hub",
+  "count": 1,
+  "skills": [
+    {
+      "id": "a2a-protocol",
+      "name": "A2a Protocol",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/architecture/atlas-agents-hub-muse-hub/a2a-protocol",
+      "description": "Builds Agent2Agent (A2A) servers and clients, the open protocol (originally from Google, now under the Linux Foundation) that lets AI agents from different frameworks call each other. Use when the user wants to create an A2A-compliant agent, build an Agent Card, implement task management, connect agents across frameworks, set up agent discovery, handle streaming responses, implement push notifications, or orchestrate multi-agent workflows. Trigger words: a2a, agent to agent, agent2agent, a2a protocol, a2a server, a2a client, agent card, agent interoperability, agent collaboration, multi-agent, agent discovery, a2a sdk, a2a task.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to create an A2A-compliant agent, build an Agent Card, implement task management, connect agents across frameworks, set up agent discovery.",
+        "Can you do a A2a Protocol for me?",
+        "Use the a2a-protocol skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

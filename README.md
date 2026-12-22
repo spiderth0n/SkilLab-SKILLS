@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1336 skills**: handy 553, coding 533, architecture 228, sentinel 22. 12 flagship templates, 58 original, 1278 imported with attribution.
+**1371 skills**: handy 573, coding 547, architecture 229, sentinel 22. 12 flagship templates, 58 original, 1313 imported with attribution.
 
-### Handy (553)
+### Handy (573)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -81,8 +81,9 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Imported from obra/superpowers](skills/handy/obra-superpowers/) | 5 | brainstorming, dispatching-parallel-agents, executing-plans, using-superpowers |
 | [Imported from smkalami/skills](skills/handy/smkalami-skills/) | 1 | prompt-decorators |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/handy/talentos-ai-ai-agent-skills/) | 14 | acl-paper-figures, annotation-project, citation-audit, citation-verification |
+| [Discovered in Atlas-Agents-Hub/muse-hub](skills/handy/atlas-agents-hub-muse-hub/) | 20 | 00-andruia-consultant, 10-andruia-skill-smith, 20-andruia-niche-intelligence, 3-statement-model |
 
-### Coding (533)
+### Coding (547)
 
 Software engineering, one skill per language, framework or engineering practice.
 
@@ -123,8 +124,9 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Imported from Nightflight6/open-agent-skills](skills/coding/nightflight6-open-agent-skills/) | 1 | search-intent-research |
 | [Imported from obra/superpowers](skills/coding/obra-superpowers/) | 9 | diagnosing-superpowers, finishing-a-development-branch, receiving-code-review, requesting-code-review |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
+| [Discovered in Atlas-Agents-Hub/muse-hub](skills/coding/atlas-agents-hub-muse-hub/) | 14 | 1password, 3d-web-experience, 3dsmax-rendering, 3dsmax-scripting |
 
-### Architecture (228)
+### Architecture (229)
 
 System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.
 
@@ -154,6 +156,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from obra/superpowers](skills/architecture/obra-superpowers/) | 1 | subagent-driven-development |
 | [Imported from smkalami/skills](skills/architecture/smkalami-skills/) | 2 | evo-search, tournament-search |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
+| [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
 
 ### Sentinel (22)
 

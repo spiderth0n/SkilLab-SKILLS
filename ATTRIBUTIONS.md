@@ -95,3 +95,9 @@ upstream LICENSE files are copied into the skill folder as `UPSTREAM-LICENSE*`.
 - awesome-cursorrules: react-native-expo, git-conventional-commit-messages, laravel-tall; r-best-practices (file not found at the pinned commit).
 
 If you are an upstream author and want something changed or removed, open an issue.
+
+## Discovered skills (nightly discovery)
+
+| Source | Commit | Licence | Copyright | Skills |
+| --- | --- | --- | --- | ---: |
+| [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 42df6aa0b2b4 | MIT | Atlas-Agents-Hub | 35 |

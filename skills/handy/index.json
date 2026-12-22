@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 553,
+  "count": 573,
   "categories": [
     {
       "id": "writing",
@@ -172,6 +172,11 @@
       "id": "talentos-ai-ai-agent-skills",
       "title": "Imported from TalentOS-AI/ai-agent-skills",
       "count": 14
+    },
+    {
+      "id": "atlas-agents-hub-muse-hub",
+      "title": "Discovered in Atlas-Agents-Hub/muse-hub",
+      "count": 20
     }
   ],
   "skills": [
@@ -238,6 +243,338 @@
       "license": "MIT",
       "triggers": [
         "I need help with starting a session, or when you need to decide which skill or workflow applies to the piece of work at hand."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "00-andruia-consultant",
+      "name": "00 Andruia Consultant",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/00-andruia-consultant",
+      "description": "Usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español. Use when the user needs a usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones, propone skills existentes y redacta tareas y un plan de implementación en español.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a usar al iniciar o mejorar un proyecto de IA: diagnostica código y restricciones.",
+        "Act as my 00 Andruia Consultant and take a look at this.",
+        "Use the 00-andruia-consultant skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "10-andruia-skill-smith",
+      "name": "10 Andruia Skill Smith",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/10-andruia-skill-smith",
+      "description": "Usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites, valida la estructura y prepara una PR. Use when the user needs a usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites, valida la estructura y prepara una PR.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a usar para crear o mejorar una skill de Andru.ia: define entradas y resultados, redacta SKILL.md con ejemplos y límites.",
+        "Can you do a 10 Andruia Skill Smith for me?",
+        "Use the 10-andruia-skill-smith skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "20-andruia-niche-intelligence",
+      "name": "20 Andruia Niche Intelligence",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/20-andruia-niche-intelligence",
+      "description": "Usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplicables, patrones UX y riesgos, distinguiendo fuentes verificadas de hipótesis. Use when the user needs a usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplicables, patrones UX y riesgos, distinguiendo fuentes verificadas de hipótesis.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a usar tras definir el sector de un proyecto: prepara un dossier en español con contexto, normas aplicables, patrones UX y riesgos.",
+        "Can you do a 20 Andruia Niche Intelligence for me?",
+        "Use the 20-andruia-niche-intelligence skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3-statement-model",
+      "name": "3 Statement Model",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/3-statement-model",
+      "description": "Build integrated IS/BS/CF financial workbooks in Excel. Use when the user needs a build integrated IS/BS/CF financial workbooks in Excel.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a build integrated IS/BS/CF financial workbooks in Excel.",
+        "Can you do a 3 Statement Model for me?",
+        "Use the 3-statement-model skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-designer",
+      "name": "3d Designer",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/3d-designer",
+      "description": "Create 3D visuals with modeling, texturing, lighting, rendering, and optimization for web and product. Use when the user needs a create 3D visuals with modeling, texturing, lighting, rendering, and optimization for web and product.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a create 3D visuals with modeling, texturing, lighting, rendering, and optimization for web and product."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-games",
+      "name": "3d Games",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/3d-games",
+      "description": "3D game development principles. Rendering, shaders, physics, cameras. Use when the user needs a 3D game development principles.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 3D game development principles."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "3d-ui",
+      "name": "3d UI",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/3d-ui",
+      "description": "Web and App implementation guide for 3D UI. Trigger when user wants actual 3D objects, perspective effects, and spatial depth.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want actual 3D objects, perspective effects, and spatial depth."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "abstract-writing",
+      "name": "Abstract Writing",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/abstract-writing",
+      "description": "Writing abstracts that get papers read — structured content, the 5-sentence core, and journal-specific constraints. Use when the user needs a writing abstracts that get papers read — structured content, the 5-sentence core, and journal-specific constraints.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a writing abstracts that get papers read — structured content, the 5-sentence core, and journal-specific constraints.",
+        "Can you do a Abstract Writing for me?",
+        "Use the abstract-writing skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "accessibility-auditor",
+      "name": "Accessibility Auditor",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/accessibility-auditor",
+      "description": "Audit web pages and components for WCAG 2.2 accessibility compliance. Use when a user asks to check accessibility, find a11y issues, audit for WCAG compliance, fix screen reader problems, check color contrast, ensure keyboard navigation works, or prepare for accessibility regulations like the European Accessibility Act or ADA.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a user asks to check accessibility, find a11y issues, audit for WCAG compliance, fix screen reader problems, check color contrast.",
+        "Act as my Accessibility Auditor and take a look at this.",
+        "Use the accessibility-auditor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "accessibility-compliance-accessibility-audit",
+      "name": "Accessibility Compliance Accessibility Audit",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/accessibility-compliance-accessibility-audit",
+      "description": "Audit pages and user journeys against a declared WCAG scope. Use when identifying keyboard, screen-reader, focus or contrast barriers and planning verified remediation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with identifying keyboard, screen-reader, focus or contrast barriers and planning verified remediation.",
+        "Can you do a Accessibility Compliance Accessibility Audit for me?",
+        "Use the accessibility-compliance-accessibility-audit skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "accessibility-design-checker",
+      "name": "Accessibility Design Checker",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/accessibility-design-checker",
+      "description": "Audit designs for accessibility with WCAG checklists covering color, type, focus, motion, and content. Use when the user needs a audit designs for accessibility with WCAG checklists covering color, type, focus, motion, and content.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a audit designs for accessibility with WCAG checklists covering color, type, focus, motion, and content.",
+        "Act as my Accessibility Design Checker and take a look at this.",
+        "Use the accessibility-design-checker skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "accesslint-diff",
+      "name": "Accesslint Diff",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/accesslint-diff",
+      "description": "Diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch [name] to diff against a branch. Reports only new violations introduced, violations fixed, and pre-existing count. Use `scan` for a full audit with no diffing. Use when the user needs a diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based), or pass --branch [name] to diff against a branch.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a diff a live page's accessibility violations against a baseline — by default compares uncommitted changes (stash-based).",
+        "Can you do a Accesslint Diff for me?",
+        "Use the accesslint-diff skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "accesslint-scan",
+      "name": "Accesslint Scan",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/accesslint-scan",
+      "description": "Audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing. Use when the user needs a audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a audit a live page for accessibility issues, locate each WCAG violation precisely, and return a selector-grounded fix worklist without editing.",
+        "Can you do a Accesslint Scan for me?",
+        "Use the accesslint-scan skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "accint-frames",
+      "name": "Accint Frames",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/accint-frames",
+      "description": "Drain acc's deliberation queue — open/waiting brain_frames checkpointed by headless runs — via acc_act(runtime='continue'). Use when the user needs a drain acc's deliberation queue — open/waiting brain_frames checkpointed by headless runs — via acc_act(runtime=\"continue\").",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a drain acc's deliberation queue — open/waiting brain_frames checkpointed by headless runs — via acc_act(runtime=\"continue\").",
+        "Can you do a Accint Frames for me?",
+        "Use the accint-frames skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "accint-solve",
+      "name": "Accint Solve",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/accint-solve",
+      "description": "Route a goal through acc's scored-memory loop via acc_act(runtime='solve'); deliberate any returned brain_frame and submit via continue. Use when the user needs a route a goal through acc's scored-memory loop via acc_act(runtime=\"solve\"); deliberate any returned brain_frame and submit via continue.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a route a goal through acc's scored-memory loop via acc_act(runtime=\"solve\"); deliberate any returned brain_frame and submit via continue.",
+        "Can you do a Accint Solve for me?",
+        "Use the accint-solve skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "account-based-marketing",
+      "name": "Account Based Marketing",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/account-based-marketing",
+      "description": "Run ABM programs — target account selection, personalized campaigns, sales orchestration, and account-level measurement. Use when the user needs a run ABM programs — target account selection, personalized campaigns, sales orchestration, and account-level measurement.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a run ABM programs — target account selection, personalized campaigns, sales orchestration, and account-level measurement.",
+        "Can you do a Account Based Marketing for me?",
+        "Use the account-based-marketing skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "active-learning",
+      "name": "Active Learning",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/active-learning",
+      "description": "Label smarter, not more — pick the most informative examples for annotation to maximize model gains per label. Use when the user needs a label smarter, not more — pick the most informative examples for annotation to maximize model gains per label.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a label smarter, not more — pick the most informative examples for annotation to maximize model gains per label.",
+        "Can you do a Active Learning for me?",
+        "Use the active-learning skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "activecampaign-automation",
+      "name": "Activecampaign Automation",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/activecampaign-automation",
+      "description": "Automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollment, and tasks. Always search tools first for current schemas. Use when the user needs a automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollment, and tasks.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a automate ActiveCampaign tasks via Rube MCP (Composio): manage contacts, tags, list subscriptions, automation enrollment, and tasks.",
+        "Can you do a Activecampaign Automation for me?",
+        "Use the activecampaign-automation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "add-app-clip",
+      "name": "Add App Clip",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/add-app-clip",
+      "description": "Add an iOS App Clip target to an Expo app. Use when the user mentions App Clip, AASA, apple-app-site-association, appclips, smart app banner, or wants to ship a lightweight iOS Clip invoked from a URL alongside their parent app.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention App Clip, AASA, apple-app-site-association, appclips, smart app banner.",
+        "Can you do a Add App Clip for me?",
+        "Use the add-app-clip skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "adhx",
+      "name": "Adhx",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/handy/atlas-agents-hub-muse-hub/adhx",
+      "description": "Fh any X/Twitter post as clean LLM-friendly JSON. Converts x.com, twitter.com, or adhx.com links into structured data with full article content, author info, and engagement metrics. No scraping or browser required. Use when the user needs a fetch any X/Twitter post as clean LLM-friendly JSON.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a fetch any X/Twitter post as clean LLM-friendly JSON."
       ],
       "speech_friendly": true
     },
