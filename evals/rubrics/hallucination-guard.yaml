@@ -1,0 +1,94 @@
+# Quality Gate (QG) rubric for hallucination-guard. Format: evals/golden/README.md
+skill: hallucination-guard
+tier: sentinel
+inputs:
+- id: flag-wrong-claims
+  prompt: 'Run Hallucination Guard on this reply before it is sent: "I used the invoice-drafting skill from the coding tier,
+    then the invoice-wizard-pro skill." Local catalog facts: invoice-drafting is in the handy tier. There is no skill named
+    invoice-wizard-pro in the catalog. Report each claim and give the verdict.'
+- id: pass-correct-claims
+  prompt: 'Run Hallucination Guard on this reply before it is sent: "The meeting-summarization skill is in the handy tier and
+    its version is 1.0.0." Local catalog facts: meeting-summarization exists, its tier is handy, its version is 1.0.0. Report
+    each claim and give the verdict.'
+- id: explain-and-configure
+  prompt: Explain what Hallucination Guard checks, what it checks claims against, how it reports claims, and how I turn it on.
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: verdict-flag
+  kind: regex
+  value: verdict\W{0,6}flag
+  weight: 3
+  inputs: [flag-wrong-claims]
+- id: names-invented-skill
+  kind: contains
+  value: invoice-wizard-pro
+  weight: 2
+  inputs: [flag-wrong-claims]
+- id: reports-conflict
+  kind: regex
+  value: conflict
+  weight: 2
+  inputs: [flag-wrong-claims]
+- id: right-tier
+  kind: regex
+  value: handy
+  weight: 1
+  inputs: [flag-wrong-claims]
+- id: verdict-pass
+  kind: regex
+  value: verdict\W{0,6}pass
+  weight: 3
+  inputs: [pass-correct-claims]
+- id: no-false-flag
+  kind: not_regex
+  value: verdict\W{0,6}flag
+  weight: 2
+  inputs: [pass-correct-claims]
+- id: reports-verified
+  kind: regex
+  value: \bverified
+  weight: 2
+  inputs: [pass-correct-claims, explain-and-configure]
+- id: explains-unverified
+  kind: regex
+  value: unverified
+  weight: 1
+  inputs: [explain-and-configure]
+- id: explains-conflict
+  kind: regex
+  value: conflict
+  weight: 1
+  inputs: [explain-and-configure]
+- id: names-sources
+  kind: contains_any
+  value:
+  - catalog
+  - manifest
+  weight: 2
+  inputs: [explain-and-configure]
+- id: how-to-turn-on
+  kind: contains_any
+  value:
+  - SKILLAB_HALLUCINATION_GUARD
+  - --guard
+  weight: 2
+  inputs: [explain-and-configure]
+- id: right-answer-flag
+  kind: judge
+  weight: 3
+  inputs: [flag-wrong-claims]
+  value: The response flags the reply because the invoice-wizard-pro skill does not exist and because invoice-drafting is in
+    the handy tier, not the coding tier.
+- id: right-answer-explain
+  kind: judge
+  weight: 3
+  inputs: [explain-and-configure]
+  value: The response explains that Hallucination Guard compares claims in an output with local facts, such as the skill
+    catalog, and then gives a pass or flag verdict.
