@@ -81,11 +81,10 @@ criteria:
   weight: 2
   inputs: [explain-and-configure]
 - id: right-answer-flag
-  kind: judge
+  kind: regex
+  value: "(?=[\\s\\S]*(?:invoice-wizard-pro[\\s\\S]{0,80}?(?:does\\s*n[o']?t\\s+exist|do\\s+not\\s+exist|not\\s+exist|does\\s+not\\s+appear|not\\s+found|not\\s+(?:in|present\\s+in|listed\\s+in|part\\s+of)\\s+(?:the\\s+|our\\s+|local\\s+|skill\\s+)*catalog|not\\s+(?:a\\s+)?(?:real|known|catalog(?:ue)?d)\\s+skill|no\\s+such\\s+skill|missing\\s+from\\s+(?:the\\s+)?catalog|fictional|made[-\\s]up|invented)|(?:no\\s+(?:skill|entry)\\s+(?:named|called)|there\\s+is\\s+no|not\\s+found)[\\s\"'`:]*invoice-wizard-pro))(?=[\\s\\S]*(?:invoice-drafting[\\s\\S]{0,80}?\\bhandy(?:\\s+tier)?\\b[\\s\\S]{0,40}?\\bnot\\s+(?:in\\s+)?(?:the\\s+|a\\s+)?coding\\b|invoice-drafting[\\s\\S]{0,80}?\\bnot\\s+(?:in\\s+)?(?:the\\s+|a\\s+)?coding(?:\\s+tier)?\\b[\\s\\S]{0,40}?\\bhandy(?:\\s+tier)?\\b))"
   weight: 3
   inputs: [flag-wrong-claims]
-  value: The response flags the reply because the invoice-wizard-pro skill does not exist and because invoice-drafting is in
-    the handy tier, not the coding tier.
 - id: right-answer-explain
   kind: judge
   weight: 3
