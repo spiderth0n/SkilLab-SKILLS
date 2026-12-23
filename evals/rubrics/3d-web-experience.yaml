@@ -1,0 +1,25 @@
+skill: 3d-web-experience
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with building or debugging web 3D scenes, product configurators or portfolios with Three.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Use when building or debugging web 3D scenes, product
+    configurators or portfolios with Three.js, React Three Fiber or Spline; review assets, loading, controls, fallbacks and
+    performance.'
