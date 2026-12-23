@@ -2,8 +2,26 @@
   "tier": "sentinel",
   "category": "meta",
   "title": "Self-expanding healer",
-  "count": 2,
+  "count": 3,
   "skills": [
+    {
+      "id": "hallucination-guard",
+      "name": "Hallucination Guard (Claim Check Before Output)",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/hallucination-guard",
+      "description": "Hallucination Guard checks an output before it passes. It pulls out checkable claims (skill names and ids, tiers, counts, tools, commands, versions and links), compares each one with the local skill catalog, manifests and known facts, and reports it as verified, unverified or in conflict, then gives a pass or flag verdict. It never edits the output and never guesses. Use when the user asks to check a reply, skill output or routing response for hallucinations, invented skills or wrong counts before it is sent, or to configure Hallucination Guard.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with checking an output for hallucinations before it is sent.",
+        "Can you do a Hallucination Guard (Claim Check Before Output) for me?",
+        "Check this reply for invented skill names and wrong counts.",
+        "Verify the claims in this routing response against the local skill catalog."
+      ],
+      "speech_friendly": true
+    },
     {
       "id": "self-expanding-healer",
       "name": "Self-Expanding Healer",

@@ -12,6 +12,8 @@ SkilLab-Router writes to the same log and offers `audit-log` commands, `GET /v1/
 
 The tier also holds **skimmer** (sentinel/meta), a prompt skill that is not a healer. It skims an incoming prompt down to the user's own keywords, keeping their order and wording and adding no words; see SkilLab-Router's README for its configuration.
 
+The tier also holds **hallucination-guard** (sentinel/meta), a check that is not a healer. Before an output passes, it compares claims such as skill names, tiers, counts, tools, commands, versions and links with the local catalog, manifests and known facts, reports each as verified, unverified or in conflict, and gives a pass or flag verdict. Run it with `python skills/sentinel/meta/hallucination-guard/scripts/hallucination_guard.py check "<output>"`; see SkilLab-Router's README for its configuration.
+
 ## Healers
 
 One healer per failure class per tier, each tuned to that tier's typical symptoms:

@@ -7,7 +7,7 @@ TIERS = ["handy", "coding", "architecture"]
 HEALER = "skills/sentinel/meta/self-expanding-healer"
 
 
-NON_HEALERS = {"audit-log", "skimmer"}  # original sentinel skills that are not healers (audit-log: local audit logging; skimmer: prompt skimming)
+NON_HEALERS = {"audit-log", "skimmer", "hallucination-guard"}  # original sentinel skills that are not healers (audit-log: local audit logging; skimmer: prompt skimming; hallucination-guard: claim checks)
 
 
 def test_fourteen_healers(manifest):
@@ -30,7 +30,7 @@ def test_sentinel_flagships(manifest):
 
 def test_healers_are_proposal_only(root, manifest):
     for s in manifest["skills"]:
-        if s["tier"] == "sentinel" and s["origin"] == "original" and s["id"] not in ("malskill", "audit-log", "skimmer"):  # MalSkill, audit-log and skimmer are not healers
+        if s["tier"] == "sentinel" and s["origin"] == "original" and s["id"] not in ("malskill", "audit-log", "skimmer", "hallucination-guard"):  # these are not healers
             md = (root / s["path"] / "SKILL.md").read_text(encoding="utf-8").lower()
             assert "diff" in md and "proposal" in md, s["id"]
             assert "never" in md, s["id"]
@@ -73,3 +73,17 @@ def test_cluster_write_and_never_overwrite(root, tmp_path):
     assert "not overwritten" in r2.stdout
     assert (draft / "SKILL.md").read_text(encoding="utf-8") == "edited by a reviewer"
     assert len(json.loads((tmp_path / "review-queue.json").read_text(encoding="utf-8"))["queue"]) == 1
+
+
+def test_hallucination_guard_script_against_the_manifest(root, manifest):
+    script = root / "skills/sentinel/meta/hallucination-guard/scripts/hallucination_guard.py"
+
+    def verdict(text):
+        r = subprocess.run([sys.executable, str(script), "check", text, "--json"], cwd=root, capture_output=True, text=True, encoding="utf-8")
+        assert r.returncode == 0, r.stderr
+        return json.loads(r.stdout)["verdict"]
+
+    total = manifest["counts"]["total"]
+    assert verdict(f"I used the cold-email skill from the handy tier. The library has {total:,} skills.") == "pass"
+    assert verdict("I used the quantum-invoice-wizard skill.") == "flag"
+    assert verdict(f"The library has {total + 1:,} skills.") == "flag"
