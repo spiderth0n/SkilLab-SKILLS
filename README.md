@@ -39,7 +39,7 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1375 skills**: handy 575, coding 547, architecture 229, sentinel 24. 12 flagship templates, 62 original, 1313 imported with attribution.
+**1376 skills**: handy 575, coding 547, architecture 230, sentinel 24. 12 flagship templates, 63 original, 1313 imported with attribution.
 
 ### Handy (575)
 
@@ -126,7 +126,7 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/coding/atlas-agents-hub-muse-hub/) | 14 | 1password, 3d-web-experience, 3dsmax-rendering, 3dsmax-scripting |
 
-### Architecture (229)
+### Architecture (230)
 
 System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.
 
@@ -135,7 +135,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Security architecture](skills/architecture/security/) | 21 | **security-architecture**, access-lifecycle, ad-security-reviewer, ai-security |
 | [Cloud architecture](skills/architecture/cloud/) | 6 | aws-solution-architect, azure-cloud-architect, azure-infra-engineer, cloud-architect |
 | [Infrastructure architecture](skills/architecture/infrastructure/) | 9 | infrastructure-architecture, m365-admin, network-engineer, network-troubleshooting |
-| [Solution architecture](skills/architecture/solution/) | 11 | architect-reviewer, architecture-decision-record, design-document, design-review |
+| [Solution architecture](skills/architecture/solution/) | 12 | architect-reviewer, architecture-decision-record, balance, design-document |
 | [Enterprise architecture](skills/architecture/enterprise/) | 2 | capability-mapping, enterprise-architecture |
 | [Data and AI architecture](skills/architecture/data/) | 4 | data-architecture, llm-architect, migration-architect, rag-architect |
 | [Reliability and incident response](skills/architecture/reliability/) | 8 | chaos-engineer, incident-commander, incident-responder, launch-readiness-auditor |

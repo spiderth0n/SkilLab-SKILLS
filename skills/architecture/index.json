@@ -1,7 +1,7 @@
 {
   "tier": "architecture",
   "description": "System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.",
-  "count": 229,
+  "count": 230,
   "categories": [
     {
       "id": "security",
@@ -21,7 +21,7 @@
     {
       "id": "solution",
       "title": "Solution architecture",
-      "count": 11
+      "count": 12
     },
     {
       "id": "enterprise",
@@ -3821,6 +3821,25 @@
         "I want an ADR written or a technical decision documented.",
         "Can you do a Architecture Decision Record for me?",
         "Use the architecture-decision-record skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "balance",
+      "name": "Balance (Skill Mix Check)",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/balance",
+      "description": "Balance checks a proposed combination of skills before the Router commits to it. It counts the skills per tier (handy, coding, architecture, sentinel), compares the mix with target shares from the user's style-twin proficiency vector, gives a verdict (balanced, flag or refuse) and suggests a corrective mix, such as swapping two coding skills for one architecture and one sentinel skill. It is also the check every style-twin package has to pass. Use when the user asks whether a set of skills is balanced, too heavy on coding or missing a tier, wants a better mix, or wants to configure Balance.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with checking whether my skill combination is balanced.",
+        "Can you do a Balance (Skill Mix Check) for me?",
+        "Is this mix of skills too heavy on coding, and what would balance it?",
+        "Suggest a corrective mix for this skill combination.",
+        "How do I turn on the Balance skill mix check for a combination of skills?"
       ],
       "speech_friendly": true
     },

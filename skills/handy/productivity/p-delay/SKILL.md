@@ -34,6 +34,7 @@ metadata:
 3. Overrides: per skill in the config file (`skills` section); per request with CLI `--delay-ms`, HTTP field `delay_ms` or MCP argument `delay_ms`; the style-twin delay preference comes from a profile derived from the user's captured corpus. The bundled script `scripts/p_delay.py` computes a delay without waiting.
 4. Say plainly which delay applies and where it came from. Never pretend the pause does extra reasoning or restores tokens.
 5. Combine with Skimmer: `SKILLAB_CHAIN_SKIMMER_PDELAY=1` runs Skimmer first, then P-Delay, before the skill executes.
+6. A style-twin package must carry a delay above 0 ms, because the pause is what turns installable software into something you work with. Set it with `--delay-ms`, `package_delay_ms` in the config file or `SKILLAB_PDELAY_PACKAGE_MS`; without one, packaging stops with an error.
 
 ## Example output
 
