@@ -2,7 +2,7 @@
 
 MalSkill flagged (verdict malicious) stops the skill at (a). Sanity failures are reported and never built.
 Build writes the skill in the SKILLS format through tools/importers/common.write_skill(), which itself runs the
-mandatory MalSkill pre-import gate. The suite (validate, manifest, ruff, pytest, hub lint + fake model, golden gate)
+mandatory MalSkill pre-import gate. The suite (validate, manifest, ruff, pytest, hub lint + fake model, QG)
 then runs on the built skills.
 """
 
@@ -254,7 +254,7 @@ def run_cmd(args: list[str], cwd: Path = ROOT, timeout: int = 3600, env: dict | 
 
 
 def run_suite(new_ids: list[str], golden: bool = True, python: str = sys.executable) -> dict:
-    """Full suite on the working tree: manifest rebuild, validate, ruff, pytest, hub lint + fake model, golden gate."""
+    """Full suite on the working tree: manifest rebuild, validate, ruff, pytest, hub lint + fake model, QG."""
     bindir = str(Path(python).parent)
     steps: dict[str, dict] = {}
 
@@ -280,11 +280,11 @@ def run_suite(new_ids: list[str], golden: bool = True, python: str = sys.executa
         for sid in new_ids:
             args += ["--skill", sid]
         if step("golden-validate", args):
-            args = [str(Path(bindir) / "skillab-test") if (Path(bindir) / "skillab-test").exists() else "skillab-test", "golden", "gate"]
+            args = [str(Path(bindir) / "skillab-test") if (Path(bindir) / "skillab-test").exists() else "skillab-test", "qg"]
             for sid in new_ids:
                 args += ["--skill", sid]
-            out_file = ROOT / "golden-gate-discovery.json"
-            ok = step("golden-gate", args + ["--model", "ollama:qwen2.5:1.5b", "--out", str(out_file)], timeout=7200)
+            out_file = ROOT / "qg-discovery.json"
+            ok = step("qg", args + ["--model", "ollama:qwen2.5:1.5b", "--out", str(out_file)], timeout=7200)
             if out_file.is_file():
                 data = json.loads(out_file.read_text(encoding="utf-8"))
                 for v in (data.get("gate") or {}).get("skills", []):
@@ -292,7 +292,7 @@ def run_suite(new_ids: list[str], golden: bool = True, python: str = sys.executa
                         golden_failed[v["skill"]] = "; ".join(v.get("reasons") or []) or "below the threshold"
                 out_file.unlink()
             if not ok and not golden_failed:
-                golden_failed["*"] = steps["golden-gate"]["tail"][-400:]
+                golden_failed["*"] = steps["qg"]["tail"][-400:]
         else:
             golden_failed["*"] = "rubric validation failed"
     ok = all(s["ok"] for s in steps.values())

@@ -5,6 +5,6 @@ __pycache__/
 *.pyc
 _site/
 .discovery-tmp/
-golden-gate-discovery.json
+qg-discovery.json
 nightly-report.md
 nightly-result.json

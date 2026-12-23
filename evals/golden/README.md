@@ -104,11 +104,11 @@ criteria:                     # >= 3, at least one deterministic
 
 ## The gate
 
-[`.github/workflows/golden-gate.yml`](../../.github/workflows/golden-gate.yml) runs on every PR and on every push to main.
-Its `golden-gate` check is required on main.
+[`.github/workflows/qg.yml`](../../.github/workflows/qg.yml) runs on every PR and on every push to main.
+Its `qg` check (QG, the Quality Gate) is required on main.
 1. `tools/changed_skills.py` lists the skills whose folder or rubric changed.
 2. Each changed skill must have a valid `evals/rubrics/<id>.yaml`, or the check fails.
-3. Each skill is scored with the golden model and settings above (`skillab-test golden gate`), and must pass its bar:
+3. Each skill is scored with the golden model and settings above (`skillab-test qg`), and must pass its bar:
    - **New skill:** score ≥ **61.7**, the ship threshold.
    - **Changed golden skill:** no more than max(**15 points**, its baseline spread) below its own baseline score.
 
@@ -126,7 +126,7 @@ this tiny model: code-reviewer (30.0), sql-pro (39.4), commit-craft (53.6) and f
 **Adding a skill:**
 1. Run `skillab-test golden init skills/<tier>/<category>/<id> --out evals/rubrics/<id>.yaml`.
 2. Replace the scaffold's input with a realistic request, and sharpen the criteria.
-3. Run `skillab-test golden gate --skill <id> -m ollama:qwen2.5:1.5b` locally, with Ollama running.
+3. Run `skillab-test qg --skill <id> -m ollama:qwen2.5:1.5b` locally, with Ollama running.
 4. Open the PR.
 
 **Changing the baseline:** run the manual [`golden-baseline`](../../.github/workflows/golden-baseline.yml) workflow,

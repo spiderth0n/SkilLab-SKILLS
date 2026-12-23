@@ -278,7 +278,7 @@ files, then a candidate skill's own folder), each clone is deleted as soon as it
 2. **Sanity check:** structure, valid metadata, a coherent purpose and no broken references. Failures are reported and not built.
 3. **Build and test:** the skill is built into the SKILLS format with `write_skill()` (which runs the MalSkill import gate
    again), then the full suite runs inside the discovery job: `validate.py`, the manifest drift check, ruff, pytest,
-   SkilLab-hub lint with the SkilLab-test fake model, and the golden gate on the new skills (Ollama `qwen2.5:1.5b`,
+   SkilLab-hub lint with the SkilLab-test fake model, and QG (Quality Gate) on the new skills (Ollama `qwen2.5:1.5b`,
    temperature 0, 3 samples, new-skill threshold 61.7, installed in the runner, no keys). The suite runs inside the job
    because pull requests opened with `GITHUB_TOKEN` do not trigger other workflows.
 
@@ -364,7 +364,7 @@ web/                 PWA catalog                 tests/                   pytest
 weighted rubrics against Ollama `qwen2.5:1.5b` (digest `65ec0654…`, temperature 0, 3 samples per input, seeds 42-44) on a
 GitHub ubuntu-latest runner on 16 Dec 2026. By tier: architecture 85.4, handy 77.6, sentinel 74.2, coding 55.9.
 
-Every PR that adds or changes a skill must include `evals/rubrics/<id>.yaml`. The required `golden-gate` check scores
+Every PR that adds or changes a skill must include `evals/rubrics/<id>.yaml`. The required `qg` check scores
 the skill on the same model. A new skill needs at least **61.7**; a changed golden skill may not drop more than
 max(15 points, its baseline sample spread) below its baseline. Details, the list of skills, the threshold rule and the limits are in
 [evals/golden/README.md](evals/golden/README.md).
