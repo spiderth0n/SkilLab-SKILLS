@@ -10,6 +10,8 @@ writing, files rotate by size with age and total-size retention, and a hash chai
 `python skills/sentinel/security/audit-log/scripts/audit_log.py verify`. Query and export (JSON or CSV) are built in.
 SkilLab-Router writes to the same log and offers `audit-log` commands, `GET /v1/audit-log` and MCP tools.
 
+The tier also holds **skimmer** (sentinel/meta), a prompt skill that is not a healer. It skims an incoming prompt down to the user's own keywords, keeping their order and wording and adding no words; see SkilLab-Router's README for its configuration.
+
 ## Healers
 
 One healer per failure class per tier, each tuned to that tier's typical symptoms:

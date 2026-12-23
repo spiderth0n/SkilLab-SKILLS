@@ -2,7 +2,7 @@
   "tier": "sentinel",
   "category": "meta",
   "title": "Self-expanding healer",
-  "count": 1,
+  "count": 2,
   "skills": [
     {
       "id": "self-expanding-healer",
@@ -20,6 +20,24 @@
         "Use the self-expanding-healer skill on my request."
       ],
       "speech_friendly": false
+    },
+    {
+      "id": "skimmer",
+      "name": "Skimmer (Personal Keyword Skimming)",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/skimmer",
+      "description": "Skimmer skims a user's prompt down to the keywords that user actually used, dropping filler, pleasantries and repeated phrases while keeping every content keyword in the user's own order and wording, adding no new words. Where a style-twin profile exists it uses the user's personal keyword patterns from the captured corpus to decide what is theirs and keep it. It returns the skimmed prompt and the list of kept keywords, and is deterministic. Use when the user asks to skim, condense, shorten or clean up a prompt to its essential keywords without losing their own words or intent, or to configure Skimmer.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with skimming a prompt down to its essential keywords.",
+        "Can you do a Skimmer (Personal Keyword Skimming) for me?",
+        "Skim my prompt down to my own keywords without losing my wording.",
+        "Condense this prompt to its essential keywords and keep my personal keyword patterns."
+      ],
+      "speech_friendly": true
     }
   ]
 }
