@@ -4,7 +4,7 @@ description: Capture or repair reliable full-page screenshots for lazy-loaded, s
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mengto-skills, mengto-skills
+  tags: handy, mengto-skills
   tier: handy
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Stitched Full Page Capture
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/codex/stitched-full-page-capture) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/codex/stitched-full-page-capture) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

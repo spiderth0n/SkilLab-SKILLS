@@ -4,7 +4,7 @@ description: Survey a project read-only (working tree, issues and their priority
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mimukit-skills, mimukit-skills
+  tags: handy, mimukit-skills
   tier: handy
   category: mimukit-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Statuskit
 
-> Imported from mimukit/skills skill, imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/statuskit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
+> Imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/statuskit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
 
 ## When to use
 

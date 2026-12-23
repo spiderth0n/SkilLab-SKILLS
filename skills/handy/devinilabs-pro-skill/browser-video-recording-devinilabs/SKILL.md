@@ -4,7 +4,7 @@ description: Create polished 60 fps 4:3 4K browser screen-recording style videos
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, devinilabs-pro-skill, devinilabs-pro-skill
+  tags: handy, devinilabs-pro-skill
   tier: handy
   category: devinilabs-pro-skill
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Browser Video Recording Devinilabs
 
-> Imported from devinilabs/pro-skill skill, imported from [devinilabs/pro-skill](https://github.com/devinilabs/pro-skill/tree/134f0527a5400b4b51e017d6e17347289d60cec2/agent-skills/codex/browser-video-recording) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [devinilabs/pro-skill](https://github.com/devinilabs/pro-skill/tree/134f0527a5400b4b51e017d6e17347289d60cec2/agent-skills/codex/browser-video-recording) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

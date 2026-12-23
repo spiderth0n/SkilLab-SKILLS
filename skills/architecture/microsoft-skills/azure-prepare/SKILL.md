@@ -4,7 +4,7 @@ description: 'Prepare azd-based Azure projects for deployment: generates azure.y
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, microsoft-skills, microsoft-skills
+  tags: architecture, microsoft-skills
   tier: architecture
   category: microsoft-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Azure Prepare
 
-> Imported from microsoft/skills skill, imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-prepare) (MIT, by Microsoft Corporation) and normalised for SkilLab.
+> Imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-prepare) (MIT, by Microsoft Corporation) and normalised for SkilLab.
 
 ## When to use
 

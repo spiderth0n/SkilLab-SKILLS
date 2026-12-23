@@ -4,7 +4,7 @@ description: 'Solves complex, open-ended problems using a knockout tournament me
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, smkalami-skills, smkalami-skills
+  tags: architecture, smkalami-skills
   tier: architecture
   category: smkalami-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Tournament Search
 
-> Imported from smkalami/skills skill, imported from [smkalami/skills](https://github.com/smkalami/skills/tree/1f180f3d0f2f8a726fcd01eac447b5deafe9449d/skills/tournament-search) (MIT, by 2026 Mostapha Kalami Heris) and normalised for SkilLab.
+> Imported from [smkalami/skills](https://github.com/smkalami/skills/tree/1f180f3d0f2f8a726fcd01eac447b5deafe9449d/skills/tournament-search) (MIT, by 2026 Mostapha Kalami Heris) and normalised for SkilLab.
 
 ## When to use
 

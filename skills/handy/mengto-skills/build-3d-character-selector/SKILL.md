@@ -4,7 +4,7 @@ description: Make an original 3D cast from identity and full-body references, pr
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mengto-skills, mengto-skills
+  tags: handy, mengto-skills
   tier: handy
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Build 3d Character Selector
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/build-3d-character-selector) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/build-3d-character-selector) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

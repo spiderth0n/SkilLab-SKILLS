@@ -4,7 +4,7 @@ description: Run the whole chain for a long YouTube tutorial (15 to 25 minutes) 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Landing Page To Tutorial
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/video-editing/landing-page-to-tutorial) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/video-editing/landing-page-to-tutorial) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

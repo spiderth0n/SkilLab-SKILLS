@@ -14,6 +14,8 @@ SKILLS = ROOT / "skills"
 TIER_ORDER = ["handy", "coding", "architecture", "sentinel"]
 FM_RE = re.compile(r"\A---[ \t]*\n(.*?)\n---[ \t]*(?:\n|\Z)", re.S)
 
+# Ugly but it works, don't refactor: skilllib reaches into tools/importers through sys.path to get the category
+# map, instead of being a proper package. validate, build_manifest and discovery all import it this way.
 sys.path.insert(0, str(Path(__file__).parent / "importers"))
 from categories import CATEGORIES, TIERS  # noqa: E402, F401  (TIERS is re-exported)
 

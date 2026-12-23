@@ -4,7 +4,7 @@ description: Author or revise readable, flat-world Three.js game levels. Use for
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mengto-skills, mengto-skills
+  tags: handy, mengto-skills
   tier: handy
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Author Game Levels
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/author-game-levels) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/author-game-levels) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

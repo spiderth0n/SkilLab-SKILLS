@@ -4,7 +4,7 @@ description: Bring a Three.js film set toward photographic realism through scale
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mengto-skills, mengto-skills
+  tags: handy, mengto-skills
   tier: handy
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Light Photorealistic Threejs Sets
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/procedural-film/light-photorealistic-threejs-sets) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/procedural-film/light-photorealistic-threejs-sets) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

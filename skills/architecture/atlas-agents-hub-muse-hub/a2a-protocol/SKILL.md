@@ -4,7 +4,7 @@ description: 'Builds Agent2Agent (A2A) servers and clients, the open protocol (o
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, atlas-agents-hub-muse-hub, atlas-agents-hub-muse-hub
+  tags: architecture, atlas-agents-hub-muse-hub
   tier: architecture
   category: atlas-agents-hub-muse-hub
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # A2a Protocol
 
-> Discovered in Atlas-Agents-Hub/muse-hub skill, imported from [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/a2a-protocol) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
+> Discovered in [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/a2a-protocol) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
 
 ## When to use
 

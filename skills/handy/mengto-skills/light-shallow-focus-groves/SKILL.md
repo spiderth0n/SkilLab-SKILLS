@@ -4,7 +4,7 @@ description: Compose a three-dimensional woodland behind a portrait or product h
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mengto-skills, mengto-skills
+  tags: handy, mengto-skills
   tier: handy
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Light Shallow Focus Groves
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/light-shallow-focus-groves) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/light-shallow-focus-groves) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

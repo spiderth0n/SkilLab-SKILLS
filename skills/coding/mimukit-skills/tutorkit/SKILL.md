@@ -4,7 +4,7 @@ description: Teach a topic across many sessions, with one learning repo holding 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mimukit-skills, mimukit-skills
+  tags: coding, mimukit-skills
   tier: coding
   category: mimukit-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Tutorkit
 
-> Imported from mimukit/skills skill, imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/tutorkit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
+> Imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/tutorkit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
 
 ## When to use
 

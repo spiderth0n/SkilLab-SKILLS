@@ -4,7 +4,7 @@ description: A 3-stage practice for clarifying a hard product decision — trans
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mindtheproduct-skills, mindtheproduct-skills
+  tags: coding, mindtheproduct-skills
   tier: coding
   category: mindtheproduct-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Make The Call
 
-> Imported from mindtheproduct/skills skill, imported from [mindtheproduct/skills](https://github.com/mindtheproduct/skills/tree/3fb3d46092c4149d1653fc317aed77d63f2a98ca/make-the-call) (MIT, by 2026 Mind the Product) and normalised for SkilLab.
+> Imported from [mindtheproduct/skills](https://github.com/mindtheproduct/skills/tree/3fb3d46092c4149d1653fc317aed77d63f2a98ca/make-the-call) (MIT, by 2026 Mind the Product) and normalised for SkilLab.
 
 ## When to use
 

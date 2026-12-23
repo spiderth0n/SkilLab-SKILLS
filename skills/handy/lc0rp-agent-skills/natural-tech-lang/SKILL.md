@@ -4,7 +4,7 @@ description: Rewrite a separate copy of supplied or selected English technical c
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, lc0rp-agent-skills, lc0rp-agent-skills
+  tags: handy, lc0rp-agent-skills
   tier: handy
   category: lc0rp-agent-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Natural Tech Lang
 
-> Imported from lc0rp/agent-skills skill, imported from [lc0rp/agent-skills](https://github.com/lc0rp/agent-skills/tree/ea65d6de52ef2122c4090295f86d13d1c0374fd6/natural-tech-lang) (MIT, by 2026 Luke (lc0rp)) and normalised for SkilLab.
+> Imported from [lc0rp/agent-skills](https://github.com/lc0rp/agent-skills/tree/ea65d6de52ef2122c4090295f86d13d1c0374fd6/natural-tech-lang) (MIT, by 2026 Luke (lc0rp)) and normalised for SkilLab.
 
 ## When to use
 

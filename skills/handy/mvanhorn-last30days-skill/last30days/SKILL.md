@@ -4,7 +4,7 @@ description: Research the last 30 days; doctor diagnoses broken sources. Use whe
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mvanhorn-last30days-skill, mvanhorn-last30days-skill
+  tags: handy, mvanhorn-last30days-skill
   tier: handy
   category: mvanhorn-last30days-skill
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Last30days
 
-> Imported from mvanhorn/last30days-skill skill, imported from [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill/tree/736e2ea715d52645f14542f448980166d49d5a05/skills/last30days) (MIT, by 2026 Matt Van Horn) and normalised for SkilLab.
+> Imported from [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill/tree/736e2ea715d52645f14542f448980166d49d5a05/skills/last30days) (MIT, by 2026 Matt Van Horn) and normalised for SkilLab.
 
 ## When to use
 

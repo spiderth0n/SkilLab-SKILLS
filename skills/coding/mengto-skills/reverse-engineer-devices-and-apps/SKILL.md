@@ -4,7 +4,7 @@ description: Find out how a real device or app talks before writing an integrati
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Reverse Engineer Devices And Apps
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/mac-development/reverse-engineer-devices-and-apps) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/mac-development/reverse-engineer-devices-and-apps) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

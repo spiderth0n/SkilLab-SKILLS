@@ -4,7 +4,7 @@ description: Generates four audience-tailored onboarding guides in an onboarding
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, microsoft-skills, microsoft-skills
+  tags: handy, microsoft-skills
   tier: handy
   category: microsoft-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Wiki Onboarding
 
-> Imported from microsoft/skills skill, imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/deep-wiki/skills/wiki-onboarding) (MIT, by Microsoft Corporation) and normalised for SkilLab.
+> Imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/deep-wiki/skills/wiki-onboarding) (MIT, by Microsoft Corporation) and normalised for SkilLab.
 
 ## When to use
 

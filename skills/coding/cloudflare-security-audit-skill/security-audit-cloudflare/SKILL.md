@@ -4,7 +4,7 @@ description: Security guidance and vulnerability review for codebases, APIs, ser
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, cloudflare-security-audit-skill, cloudflare-security-audit-skill
+  tags: coding, cloudflare-security-audit-skill
   tier: coding
   category: cloudflare-security-audit-skill
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Security Audit Cloudflare
 
-> Imported from cloudflare/security-audit-skill skill, imported from [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/tree/0f8d276b99c3d6ad50bd37c919d8ee76f92c5ba9/skills/security-audit) (MIT, by 2025-2026 Cloudflare, Inc.) and normalised for SkilLab.
+> Imported from [cloudflare/security-audit-skill](https://github.com/cloudflare/security-audit-skill/tree/0f8d276b99c3d6ad50bd37c919d8ee76f92c5ba9/skills/security-audit) (MIT, by 2025-2026 Cloudflare, Inc.) and normalised for SkilLab.
 
 ## When to use
 

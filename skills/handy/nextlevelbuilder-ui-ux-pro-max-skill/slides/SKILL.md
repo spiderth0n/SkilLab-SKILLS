@@ -4,7 +4,7 @@ description: Create strategic HTML presentations with Chart.js, design tokens, r
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, nextlevelbuilder-ui-ux-pro-max-skill, nextlevelbuilder-ui-ux-pro-max-skill
+  tags: handy, nextlevelbuilder-ui-ux-pro-max-skill
   tier: handy
   category: nextlevelbuilder-ui-ux-pro-max-skill
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Slides
 
-> Imported from nextlevelbuilder/ui-ux-pro-max-skill skill, imported from [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/4c3e245ba35b05be63768977a7e185acb95d77d4/.claude/skills/slides) (MIT, by 2024 Next Level Builder) and normalised for SkilLab.
+> Imported from [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/4c3e245ba35b05be63768977a7e185acb95d77d4/.claude/skills/slides) (MIT, by 2024 Next Level Builder) and normalised for SkilLab.
 
 ## When to use
 

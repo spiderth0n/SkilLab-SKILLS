@@ -4,7 +4,7 @@ description: Use when creating new skills, editing existing skills, or verifying
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, obra-superpowers, obra-superpowers
+  tags: coding, obra-superpowers
   tier: coding
   category: obra-superpowers
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Writing Skills
 
-> Imported from obra/superpowers skill, imported from [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills) (MIT, by 2025 Jesse Vincent) and normalised for SkilLab.
+> Imported from [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/writing-skills) (MIT, by 2025 Jesse Vincent) and normalised for SkilLab.
 
 ## When to use
 

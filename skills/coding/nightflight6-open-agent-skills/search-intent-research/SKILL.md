@@ -4,7 +4,7 @@ description: Build an evidence-backed, traceable library of real user questions 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, nightflight6-open-agent-skills, nightflight6-open-agent-skills
+  tags: coding, nightflight6-open-agent-skills
   tier: coding
   category: nightflight6-open-agent-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Search Intent Research
 
-> Imported from Nightflight6/open-agent-skills skill, imported from [Nightflight6/open-agent-skills](https://github.com/Nightflight6/open-agent-skills/tree/0f46355067d30f4ebaa0326bb1d2c3ab06fc1c03/skills/en/search-intent-research) (MIT, by 2026 Nightflight6) and normalised for SkilLab.
+> Imported from [Nightflight6/open-agent-skills](https://github.com/Nightflight6/open-agent-skills/tree/0f46355067d30f4ebaa0326bb1d2c3ab06fc1c03/skills/en/search-intent-research) (MIT, by 2026 Nightflight6) and normalised for SkilLab.
 
 ## When to use
 

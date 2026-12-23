@@ -3,12 +3,12 @@
 [![CI](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml/badge.svg)](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-**The skills library for SkilLab.** 1,300+ professional agent skills in four tiers (handy, coding, architecture and
+I built SkilLab-SKILLS as the skills library for SkilLab. It holds 1,376 professional agent skills in four tiers (handy, coding, architecture and
 sentinel), each one a SKILL.md with JSON Schema inputs and outputs, trigger phrases, failure modes, a prompt template
 and SkilLab-test cases. SPEEK routes requests with one generated file, `skills.manifest.json`.
 
 Most skills were adapted from openly licensed projects (MIT, Apache-2.0, CC0), with the source, licence and author kept
-on every skill. The rest were written here. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md).
+on every skill. The rest were written here. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md). I used the source repo as the category for the 2026-12 batch of 800 skills from 20 MIT repos, so each imported skill still shows where it came from.
 
 ## Where it fits
 
@@ -18,7 +18,7 @@ on every skill. The rest were written here. See [ATTRIBUTIONS.md](ATTRIBUTIONS.m
 | **SkilLab-SKILLS** (this repo) | Where the skills come from: the tiered library and its manifest. |
 | [SkilLab-hub](https://github.com/spiderth0n/SkilLab-hub) | Lints skills and converts them to other agents' formats. CI runs its lint on every skill. |
 | [SkilLab-test](https://github.com/spiderth0n/SkilLab-test) | Runs each skill's `cases.yaml` against models. Sentinel healers read its results. |
-| SPEEK | The router. It reads `skills.manifest.json` to pick a skill and confirms by voice or chat ([spec](docs/manifest-spec.md)). |
+| SPEEK (SkilLab-Router) | The router. It reads `skills.manifest.json` to pick a skill and confirms by voice or chat ([spec](docs/manifest-spec.md)). |
 
 ## Quick start
 
@@ -344,7 +344,7 @@ server. See [docs/exporting.md](docs/exporting.md).
 
 ~~~text
 tools/importers/     curation list, category map, importers and generators (maintainers only)
-skills/              1375 skill folders + generated index.json files
+skills/              1376 skill folders + generated index.json files
 schemas/             skill.schema.json, manifest.schema.json
 tools/validate.py    structural validator        tools/build_manifest.py  manifest/index/catalog generator
 tools/mcp_server.py  MCP server                  tools/ecosystem_check.py SkilLab-hub lint + SkilLab-test run

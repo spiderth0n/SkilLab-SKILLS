@@ -4,7 +4,7 @@ description: Design, implement, tune, or test Three.js action-game encounters. U
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Design Game Encounters
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/design-game-encounters) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/design-game-encounters) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

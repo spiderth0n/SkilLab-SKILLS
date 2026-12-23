@@ -4,7 +4,7 @@ description: Retarget, bake and audit the 25-action Ashwyrm or Ivory Knight moti
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Animate Ashwyrm Moves
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/animate-ashwyrm-moves) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/animate-ashwyrm-moves) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

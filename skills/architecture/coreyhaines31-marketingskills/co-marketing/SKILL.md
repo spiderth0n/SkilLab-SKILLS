@@ -4,7 +4,7 @@ description: 'When the user wants co-marketing partners or joint campaigns, or a
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, coreyhaines31-marketingskills, coreyhaines31-marketingskills
+  tags: architecture, coreyhaines31-marketingskills
   tier: architecture
   category: coreyhaines31-marketingskills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Co Marketing
 
-> Imported from coreyhaines31/marketingskills skill, imported from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c/skills/co-marketing) (MIT, by 2025 Corey Haines) and normalised for SkilLab.
+> Imported from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c/skills/co-marketing) (MIT, by 2025 Corey Haines) and normalised for SkilLab.
 
 ## When to use
 

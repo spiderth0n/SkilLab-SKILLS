@@ -4,7 +4,7 @@ description: Grill the user relentlessly about a plan, decision, or idea. Use wh
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mattpocock-skills, mattpocock-skills
+  tags: coding, mattpocock-skills
   tier: coding
   category: mattpocock-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Grilling
 
-> Imported from mattpocock/skills skill, imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/productivity/grilling) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
+> Imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/productivity/grilling) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
 
 ## When to use
 

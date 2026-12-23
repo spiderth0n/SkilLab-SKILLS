@@ -4,7 +4,7 @@ description: 'Unified Azure OpenAI model deployment skill with intelligent inten
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, microsoft-skills, microsoft-skills
+  tags: architecture, microsoft-skills
   tier: architecture
   category: microsoft-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Deploy Model
 
-> Imported from microsoft/skills skill, imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model) (MIT, by Microsoft Corporation) and normalised for SkilLab.
+> Imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/microsoft-foundry/models/deploy-model) (MIT, by Microsoft Corporation) and normalised for SkilLab.
 
 ## When to use
 

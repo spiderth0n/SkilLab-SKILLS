@@ -4,7 +4,7 @@ description: Drafts a Privacy Policy, Terms of Service and Refund Policy for a S
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, getpaidskills-skills, getpaidskills-skills
+  tags: handy, getpaidskills-skills
   tier: handy
   category: getpaidskills-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Legal Pages
 
-> Imported from getpaidskills/skills skill, imported from [getpaidskills/skills](https://github.com/getpaidskills/skills/tree/55b8840c90535f90405923bb2cce5d648158ddb0/skills/legal-pages) (MIT, by 2026 GetPaid Skills) and normalised for SkilLab.
+> Imported from [getpaidskills/skills](https://github.com/getpaidskills/skills/tree/55b8840c90535f90405923bb2cce5d648158ddb0/skills/legal-pages) (MIT, by 2026 GetPaid Skills) and normalised for SkilLab.
 
 ## When to use
 

@@ -4,7 +4,7 @@ description: Generate or edit artwork with built-in Codex image gen, especially 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mengto-skills, mengto-skills
+  tags: handy, mengto-skills
   tier: handy
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Codex Gpt Image 2 5 Flare
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/codex/codex-gpt-image-2-5-flare) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/codex/codex-gpt-image-2-5-flare) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

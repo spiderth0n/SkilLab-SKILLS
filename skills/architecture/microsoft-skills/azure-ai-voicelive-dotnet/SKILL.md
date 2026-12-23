@@ -4,7 +4,7 @@ description: 'Azure AI Voice Live SDK for .NET. Build real-time voice AI applica
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, microsoft-skills, microsoft-skills
+  tags: architecture, microsoft-skills
   tier: architecture
   category: microsoft-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Azure AI Voicelive Dotnet
 
-> Imported from microsoft/skills skill, imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-sdk-dotnet/skills/azure-ai-voicelive-dotnet) (MIT, by Microsoft Corporation) and normalised for SkilLab.
+> Imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-sdk-dotnet/skills/azure-ai-voicelive-dotnet) (MIT, by Microsoft Corporation) and normalised for SkilLab.
 
 ## When to use
 

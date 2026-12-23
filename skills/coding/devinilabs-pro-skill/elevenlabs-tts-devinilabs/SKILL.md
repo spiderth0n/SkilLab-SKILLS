@@ -4,7 +4,7 @@ description: Generate ElevenLabs text-to-speech audio from scripts or inline tex
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, devinilabs-pro-skill, devinilabs-pro-skill
+  tags: coding, devinilabs-pro-skill
   tier: coding
   category: devinilabs-pro-skill
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Elevenlabs Tts Devinilabs
 
-> Imported from devinilabs/pro-skill skill, imported from [devinilabs/pro-skill](https://github.com/devinilabs/pro-skill/tree/134f0527a5400b4b51e017d6e17347289d60cec2/agent-skills/codex/elevenlabs-tts) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [devinilabs/pro-skill](https://github.com/devinilabs/pro-skill/tree/134f0527a5400b4b51e017d6e17347289d60cec2/agent-skills/codex/elevenlabs-tts) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

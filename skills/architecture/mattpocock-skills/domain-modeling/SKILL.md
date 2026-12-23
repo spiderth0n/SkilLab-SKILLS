@@ -4,7 +4,7 @@ description: Build and sharpen a project's domain model. Use when discussing cod
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, mattpocock-skills, mattpocock-skills
+  tags: architecture, mattpocock-skills
   tier: architecture
   category: mattpocock-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Domain Modeling
 
-> Imported from mattpocock/skills skill, imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/domain-modeling) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
+> Imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/domain-modeling) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
 
 ## When to use
 

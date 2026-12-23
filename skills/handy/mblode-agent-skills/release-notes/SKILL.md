@@ -4,7 +4,7 @@ description: Writes Heron Press release notes for the product changelog from the
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mblode-agent-skills, mblode-agent-skills
+  tags: handy, mblode-agent-skills
   tier: handy
   category: mblode-agent-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Release Notes
 
-> Imported from mblode/agent-skills skill, imported from [mblode/agent-skills](https://github.com/mblode/agent-skills/tree/63e973e12d9bac2f69f10a7cda2bec2fbd399c5a/skills/agent-skills-creator/evals/fixtures/duplicated-tells-list/base/skills/release-notes) (MIT, by 2026 Matthew Blode) and normalised for SkilLab.
+> Imported from [mblode/agent-skills](https://github.com/mblode/agent-skills/tree/63e973e12d9bac2f69f10a7cda2bec2fbd399c5a/skills/agent-skills-creator/evals/fixtures/duplicated-tells-list/base/skills/release-notes) (MIT, by 2026 Matthew Blode) and normalised for SkilLab.
 
 ## When to use
 

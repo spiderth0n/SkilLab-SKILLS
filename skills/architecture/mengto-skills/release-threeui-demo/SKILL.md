@@ -4,7 +4,7 @@ description: Release an interactive web project on ThreeUI with a direct HTML pr
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, mengto-skills, mengto-skills
+  tags: architecture, mengto-skills
   tier: architecture
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Release Threeui Demo
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/workflow/release-threeui-demo) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/workflow/release-threeui-demo) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

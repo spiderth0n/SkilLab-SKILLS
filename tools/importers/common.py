@@ -280,7 +280,10 @@ def _write_skill_unchecked(spec: dict) -> Path:
     src = spec.get("source")
     version = spec.get("version", "1.0.0")
 
-    meta = {"version": version, "tags": ", ".join([tier, cat_key] + spec.get("tags", [])), "tier": tier,
+    # Keep each tag once, in order. The batch importers pass the source-repo category as a tag too,
+    # which used to write it twice ("coding, mblode-agent-skills, mblode-agent-skills").
+    tags = list(dict.fromkeys([tier, cat_key] + list(spec.get("tags", []))))
+    meta = {"version": version, "tags": ", ".join(tags), "tier": tier,
             "category": cat_key, "origin": spec["origin"]}
     if src:
         meta.update({"source_url": src["url"], "source_license": src["license"], "source_author": src["author"]})
@@ -288,8 +291,12 @@ def _write_skill_unchecked(spec: dict) -> Path:
 
     body = ["# %s" % spec["title"], ""]
     if src:
-        body += ["> %s skill, imported from [%s](%s) (%s, by %s) and normalised for SkilLab." % (
-            cat["title"], src["repo"], src["url"], src["license"], src["author"]), ""]
+        # Categories named after a source repo have the title "Imported from <repo>" (or "Discovered in <repo>"
+        # for nightly discovery), which used to give "> Imported from <repo> skill, imported from [<repo>]".
+        attribution = ("> %s [%s](%s)" % (cat["title"][:cat["title"].rfind(" ")], src["repo"], src["url"])
+                       if cat["title"].lower() in ("imported from " + src["repo"].lower(), "discovered in " + src["repo"].lower())
+                       else "> %s skill, imported from [%s](%s)" % (cat["title"], src["repo"], src["url"]))
+        body += [attribution + " (%s, by %s) and normalised for SkilLab." % (src["license"], src["author"]), ""]
     else:
         body += ["> %s skill. Original work in SkilLab-SKILLS, MIT licence.%s" % (
             cat["title"], " Flagship template: copy its structure when writing new skills." if spec.get("flagship") else ""), ""]

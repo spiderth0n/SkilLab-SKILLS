@@ -4,7 +4,7 @@ description: 'When the user wants a recurring marketing job an AI agent runs on 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, coreyhaines31-marketingskills, coreyhaines31-marketingskills
+  tags: coding, coreyhaines31-marketingskills
   tier: coding
   category: coreyhaines31-marketingskills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Marketing Loops
 
-> Imported from coreyhaines31/marketingskills skill, imported from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c/skills/marketing-loops) (MIT, by 2025 Corey Haines) and normalised for SkilLab.
+> Imported from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c/skills/marketing-loops) (MIT, by 2025 Corey Haines) and normalised for SkilLab.
 
 ## When to use
 

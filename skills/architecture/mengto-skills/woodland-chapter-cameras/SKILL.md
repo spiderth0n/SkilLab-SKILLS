@@ -4,7 +4,7 @@ description: Stage a live Three.js valley with a creek, instanced trees and laye
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, mengto-skills, mengto-skills
+  tags: architecture, mengto-skills
   tier: architecture
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Woodland Chapter Cameras
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/woodland-chapter-cameras) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/woodland-chapter-cameras) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

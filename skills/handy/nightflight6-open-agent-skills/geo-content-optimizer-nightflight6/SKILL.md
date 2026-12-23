@@ -4,7 +4,7 @@ description: 面向生成式答案与搜索场景，创建、优化或审查证�
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, nightflight6-open-agent-skills, nightflight6-open-agent-skills
+  tags: handy, nightflight6-open-agent-skills
   tier: handy
   category: nightflight6-open-agent-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Geo Content Optimizer Nightflight6
 
-> Imported from Nightflight6/open-agent-skills skill, imported from [Nightflight6/open-agent-skills](https://github.com/Nightflight6/open-agent-skills/tree/0f46355067d30f4ebaa0326bb1d2c3ab06fc1c03/skills/zh-CN/geo-content-optimizer) (MIT, by 2026 Nightflight6) and normalised for SkilLab.
+> Imported from [Nightflight6/open-agent-skills](https://github.com/Nightflight6/open-agent-skills/tree/0f46355067d30f4ebaa0326bb1d2c3ab06fc1c03/skills/zh-CN/geo-content-optimizer) (MIT, by 2026 Nightflight6) and normalised for SkilLab.
 
 ## When to use
 

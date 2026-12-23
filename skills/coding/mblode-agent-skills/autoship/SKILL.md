@@ -4,7 +4,7 @@ description: Runs a changesets npm release through the version PR, CI publish, a
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mblode-agent-skills, mblode-agent-skills
+  tags: coding, mblode-agent-skills
   tier: coding
   category: mblode-agent-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Autoship
 
-> Imported from mblode/agent-skills skill, imported from [mblode/agent-skills](https://github.com/mblode/agent-skills/tree/63e973e12d9bac2f69f10a7cda2bec2fbd399c5a/skills/autoship) (MIT, by 2026 Matthew Blode) and normalised for SkilLab.
+> Imported from [mblode/agent-skills](https://github.com/mblode/agent-skills/tree/63e973e12d9bac2f69f10a7cda2bec2fbd399c5a/skills/autoship) (MIT, by 2026 Matthew Blode) and normalised for SkilLab.
 
 ## When to use
 

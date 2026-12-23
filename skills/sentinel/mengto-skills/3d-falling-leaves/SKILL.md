@@ -4,7 +4,7 @@ description: Build recognizable falling leaves in world space using instanced ge
 license: MIT
 metadata:
   version: 1.0.0
-  tags: sentinel, mengto-skills, mengto-skills
+  tags: sentinel, mengto-skills
   tier: sentinel
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # 3d Falling Leaves
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/3d-falling-leaves) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/3d-falling-leaves) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

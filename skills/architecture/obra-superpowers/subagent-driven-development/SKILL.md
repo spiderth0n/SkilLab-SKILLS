@@ -4,7 +4,7 @@ description: Use when executing implementation plans with independent tasks in t
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, obra-superpowers, obra-superpowers
+  tags: architecture, obra-superpowers
   tier: architecture
   category: obra-superpowers
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Subagent Driven Development
 
-> Imported from obra/superpowers skill, imported from [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development) (MIT, by 2025 Jesse Vincent) and normalised for SkilLab.
+> Imported from [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/subagent-driven-development) (MIT, by 2025 Jesse Vincent) and normalised for SkilLab.
 
 ## When to use
 

@@ -4,7 +4,7 @@ description: Refines raw ideas into sharp, actionable concepts through structure
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, addyosmani-agent-skills, addyosmani-agent-skills
+  tags: coding, addyosmani-agent-skills
   tier: coding
   category: addyosmani-agent-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Idea Refine
 
-> Imported from addyosmani/agent-skills skill, imported from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/idea-refine) (MIT, by 2025 Addy Osmani) and normalised for SkilLab.
+> Imported from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/idea-refine) (MIT, by 2025 Addy Osmani) and normalised for SkilLab.
 
 ## When to use
 

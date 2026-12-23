@@ -4,7 +4,7 @@ description: 'Maintain a project''s domain model as a consented record of settle
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, mimukit-skills, mimukit-skills
+  tags: architecture, mimukit-skills
   tier: architecture
   category: mimukit-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Domainkit
 
-> Imported from mimukit/skills skill, imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/domainkit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
+> Imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/domainkit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
 
 ## When to use
 

@@ -4,7 +4,7 @@ description: 'Rewrite AI-sounding text so it reads like the writer without chang
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, blader-humanizer, blader-humanizer
+  tags: handy, blader-humanizer
   tier: handy
   category: blader-humanizer
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Humanizer
 
-> Imported from blader/humanizer skill, imported from [blader/humanizer](https://github.com/blader/humanizer/tree/a7d8ee075f06e624024beac0d4485b179a5e16ab/.) (MIT, by 2025 Siqi Chen) and normalised for SkilLab.
+> Imported from [blader/humanizer](https://github.com/blader/humanizer/tree/a7d8ee075f06e624024beac0d4485b179a5e16ab/.) (MIT, by 2025 Siqi Chen) and normalised for SkilLab.
 
 ## When to use
 

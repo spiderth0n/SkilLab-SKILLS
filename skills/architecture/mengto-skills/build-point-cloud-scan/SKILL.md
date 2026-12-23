@@ -4,7 +4,7 @@ description: Build animated 3D scans from actual mesh topology in Three.js or We
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, mengto-skills, mengto-skills
+  tags: architecture, mengto-skills
   tier: architecture
   category: mengto-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Build Point Cloud Scan
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/build-point-cloud-scan) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/build-point-cloud-scan) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 

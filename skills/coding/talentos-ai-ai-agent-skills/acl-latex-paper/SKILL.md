@@ -4,7 +4,7 @@ description: Use when writing or compiling a paper for an ACL-style venue (ACL/E
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, talentos-ai-ai-agent-skills, talentos-ai-ai-agent-skills
+  tags: coding, talentos-ai-ai-agent-skills
   tier: coding
   category: talentos-ai-ai-agent-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Acl LATEX Paper
 
-> Imported from TalentOS-AI/ai-agent-skills skill, imported from [TalentOS-AI/ai-agent-skills](https://github.com/TalentOS-AI/ai-agent-skills/tree/3b167bc71d1247dabca8f4a6ef4aa8175fa7853b/skills/acl-latex-paper) (MIT, by 2026 Jimmy Wang) and normalised for SkilLab.
+> Imported from [TalentOS-AI/ai-agent-skills](https://github.com/TalentOS-AI/ai-agent-skills/tree/3b167bc71d1247dabca8f4a6ef4aa8175fa7853b/skills/acl-latex-paper) (MIT, by 2026 Jimmy Wang) and normalised for SkilLab.
 
 ## When to use
 

@@ -4,7 +4,7 @@ description: 'Shared language for designing a software factory: the tasks it run
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mattpocock-skills, mattpocock-skills
+  tags: handy, mattpocock-skills
   tier: handy
   category: mattpocock-skills
   origin: imported
@@ -15,7 +15,7 @@ metadata:
 
 # Software Factory
 
-> Imported from mattpocock/skills skill, imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/in-progress/software-factory) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
+> Imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/in-progress/software-factory) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
 
 ## When to use
 
