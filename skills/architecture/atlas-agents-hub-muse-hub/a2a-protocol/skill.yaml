@@ -1,0 +1,146 @@
+id: a2a-protocol
+name: A2a Protocol
+version: 1.0.0
+tier: architecture
+category: atlas-agents-hub-muse-hub
+description: 'Builds Agent2Agent (A2A) servers and clients, the open protocol (originally from Google, now under the Linux
+  Foundation) that lets AI agents from different frameworks call each other. Use when the user wants to create an A2A-compliant
+  agent, build an Agent Card, implement task management, connect agents across frameworks, set up agent discovery, handle
+  streaming responses, implement push notifications, or orchestrate multi-agent workflows. Trigger words: a2a, agent to agent,
+  agent2agent, a2a protocol, a2a server, a2a client, agent card, agent interoperability, agent collaboration, multi-agent,
+  agent discovery, a2a sdk, a2a task.'
+flagship: false
+origin: imported
+license: MIT
+triggers:
+  positive:
+  - I want to create an A2A-compliant agent, build an Agent Card, implement task management, connect agents across frameworks,
+    set up agent discovery.
+  - Can you do a A2a Protocol for me?
+  - Use the a2a-protocol skill on my request.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    system_description:
+      type: string
+      description: The system, its users, data and current state.
+    constraints_detail:
+      type: string
+      description: Budget, compliance, region, team and timeline constraints.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+    tradeoffs:
+      type: array
+      items:
+        type: string
+      description: Trade-offs and alternatives considered.
+  additionalProperties: true
+failure_modes:
+- id: unstated-tradeoffs
+  description: A design is recommended without its trade-offs, costs or alternatives.
+  mitigation: List at least one alternative and the trade-offs behind the recommendation.
+- id: ignored-constraints
+  description: Stated constraints (budget, compliance, team skills, region) are not honoured.
+  mitigation: Restate the constraints up front and check the design against each one.
+- id: off-scope-use
+  description: The skill is applied to a request outside its scope.
+  mitigation: Say the request is out of scope and suggest a better-suited skill or a plain answer.
+- id: missing-context
+  description: Work starts without a key input, so the result rests on guesses.
+  mitigation: Ask one targeted question, or state the assumption clearly before proceeding.
+- id: ungrounded-claims
+  description: Facts, figures, quotes or citations are stated that are not in the input or verifiable.
+  mitigation: Ground every claim in the input or mark it as an assumption to verify.
+prompt_template:
+  template: 'You are working as: A2a Protocol (SkilLab architecture/atlas-agents-hub-muse-hub).
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+    Context: {{context}}
+
+    Constraints: {{constraints}}
+
+    System description: {{system_description}}
+
+    Constraints detail: {{constraints_detail}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+  - name: system_description
+    required: false
+    description: The system, its users, data and current state.
+  - name: constraints_detail
+    required: false
+    description: Budget, compliance, region, team and timeline constraints.
+speech:
+  friendly: true
+  hints:
+  - Speak the summary and the top recommendation; keep diagrams and tables for the screen.
+next_options:
+- Refine the result (shorter, more detailed, different tone or format).
+- Apply the same approach to the next item.
+- Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.
+source:
+  repo: Atlas-Agents-Hub/muse-hub
+  url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/a2a-protocol
+  path: collections/library/skills/a2a-protocol/SKILL.md
+  commit: 42df6aa0b2b4
+  license: MIT
+  author: Muse AI Agent Presets contributors

@@ -1,0 +1,25 @@
+skill: activepieces
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with a user asks to self-host a Zapier or n8n alternative, automate workflows with a no-code builder,
+    build a custom integration piece.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Activepieces is an open-source workflow automation platform
+    with a visual builder, 400+ integrations (''pieces''), code steps, branching, loops, and webhooks.'

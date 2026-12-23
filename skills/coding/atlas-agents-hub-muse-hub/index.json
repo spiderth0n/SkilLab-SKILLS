@@ -1,0 +1,234 @@
+{
+  "tier": "coding",
+  "category": "atlas-agents-hub-muse-hub",
+  "title": "Discovered in Atlas-Agents-Hub/muse-hub",
+  "count": 14,
+  "skills": [
+    {
+      "id": "1password",
+      "name": "1password",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/1password",
+      "description": "Set up op CLI, sign in, and read or inject secrets. Use when the user needs a set up op CLI, sign in, and read or inject secrets.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a set up op CLI, sign in, and read or inject secrets."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "3d-web-experience",
+      "name": "3d Web Experience",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/3d-web-experience",
+      "description": "Use when building or debugging web 3D scenes, product configurators or portfolios with Three.js, React Three Fiber or Spline; review assets, loading, controls, fallbacks and performance.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building or debugging web 3D scenes, product configurators or portfolios with Three.",
+        "Can you do a 3d Web Experience for me?",
+        "Use the 3d-web-experience skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "3dsmax-rendering",
+      "name": "3dsmax Rendering",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/3dsmax-rendering",
+      "description": "Scripts and configures production rendering in Autodesk 3ds Max with the V-Ray and Corona renderers: output size and files, render elements, denoising, light mix, batch and command-line rendering, and network rendering. Use when a user asks to set up a production render, render several cameras in one batch, render from the command line or on a render farm, add render passes for compositing, or cut render time for archviz and product shots.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a user asks to set up a production render, render several cameras in one batch, render from the command line or on a render farm.",
+        "Can you do a 3dsmax Rendering for me?",
+        "Use the 3dsmax-rendering skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "3dsmax-scripting",
+      "name": "3dsmax Scripting",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/3dsmax-scripting",
+      "description": "Covers scripting Autodesk 3ds Max, the 3D modeling and rendering application, with MAXScript and Python (pymxs): scene manipulation, object creation, material assignment, camera and light setup, batch operations, and file the assistant/O. Use when tasks involve automating repetitive 3ds Max workflows, batch processing scenes, running scripts headless with 3dsmaxbatch, creating custom tools, or scripting scene setup for archviz, product visualization, or VFX.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with tasks involve automating repetitive 3ds Max workflows, batch processing scenes, running scripts headless with 3dsmaxbatch.",
+        "Can you do a 3dsmax Scripting for me?",
+        "Use the 3dsmax-scripting skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "a2ui",
+      "name": "A2ui",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/a2ui",
+      "description": "Lets an AI agent describe a user interface as declarative JSON that a client renders with its own trusted components. Use when a user asks to generate forms, cards or dashboards from an agent, wants A skill to return UI instead of text, asks about the A2UI protocol, createSurface or updateComponents messages, catalogs, data binding, or the Lit, Angular, React and Flutter renderers. Covers the v0.9 message format, validating payloads and the official packages.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a user asks to generate forms, cards or dashboards from an agent, wants A skill to return UI instead of text."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ably",
+      "name": "Ably",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/ably",
+      "description": "Ably is a hosted realtime messaging service: clients publish and subscribe to named channels over WebSockets, see who is present, replay message history, and resume after a dropped connection. Use when a user asks to 'add realtime updates', 'push live notifications to the browser', 'show who is online', 'add a chat room with typing indicators', 'publish from a serverless function', or 'authenticate Ably clients without exposing the API key'. Covers the ably 2.x JavaScript SDK (Realtime and REST), JWT token authentication, presence, history and rewind, batch publishing, and the @ably/chat 1.x SDK.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a user asks to \"add realtime updates\", \"push live notifications to the browser\", \"show who is online\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "acceptance-orchestrator",
+      "name": "Acceptance Orchestrator",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/acceptance-orchestrator",
+      "description": "Use when a coding task should be driven end-to-end from issue intake through implementation, review, deployment, and acceptance verification with minimal human re-intervention.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a coding task should be driven end-to-end from issue intake through implementation, review, deployment.",
+        "Act as my Acceptance Orchestrator and take a look at this.",
+        "Use the acceptance-orchestrator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "accint-commitments",
+      "name": "Accint Commitments",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/accint-commitments",
+      "description": "Triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime='outcome'). Use when the user needs a triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime=\"outcome\").",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime=\"outcome\").",
+        "Can you do a Accint Commitments for me?",
+        "Use the accint-commitments skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "aceternity-ui",
+      "name": "Aceternity UI",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/aceternity-ui",
+      "description": "Aceternity UI is a collection of animated React components (3D cards, spotlight, background beams, moving borders, wavy backgrounds) built with Tailwind CSS and the motion library, installed into your project as source through the shadcn CLI. Use when someone asks for 'animated hero section', '3D tilt card', 'spotlight effect', 'moving border button', 'Aceternity component', or 'glowing background' in a React or Next.js app.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone asks for \"animated hero section\", \"3D tilt card\", \"spotlight effect\", \"moving border button\", \"Aceternity component\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "activepieces",
+      "name": "Activepieces",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/activepieces",
+      "description": "Activepieces is an open-source workflow automation platform with a visual builder, 400+ integrations ('pieces'), code steps, branching, loops, and webhooks. Use when a user asks to self-host a Zapier or n8n alternative, automate workflows with a no-code builder, build a custom integration piece, or set up open-source business automation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a user asks to self-host a Zapier or n8n alternative, automate workflows with a no-code builder, build a custom integration piece."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "actix-web",
+      "name": "Actix Web",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/actix-web",
+      "description": "Actix Web is a high-performance async web framework for Rust. It provides type-safe extractors, routing, middleware and a built-in test harness for building fast, memory-safe HTTP APIs. Use when a user asks to build a Rust REST API, add an Actix handler or middleware, handle errors with ResponseError, share a database pool, or test an Actix service.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a user asks to build a Rust REST API, add an Actix handler or middleware, handle errors with ResponseError, share a database pool.",
+        "Can you do a Actix Web for me?",
+        "Use the actix-web skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ad-campaign-analyzer",
+      "name": "AD Campaign Analyzer",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/ad-campaign-analyzer",
+      "description": "Analyze cross-channel campaign data, quantify uncertainty, and propose evidence-labeled budget tests without overstating causality. Use when the user needs a analyze cross-channel campaign data, quantify uncertainty, and propose evidence-labeled budget tests without overstating causality.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a analyze cross-channel campaign data, quantify uncertainty, and propose evidence-labeled budget tests without overstating causality.",
+        "Act as my AD Campaign Analyzer and take a look at this.",
+        "Use the ad-campaign-analyzer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "address-github-comments",
+      "name": "Address Github Comments",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/address-github-comments",
+      "description": "Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with you need to address review or issue comments on an open GitHub Pull Request using the gh CLI.",
+        "Can you do a Address Github Comments for me?",
+        "Use the address-github-comments skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "adonisjs",
+      "name": "Adonisjs",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/coding/atlas-agents-hub-muse-hub/adonisjs",
+      "description": "Builds full-stack web applications with AdonisJS — a batteries-included Node.js framework with ORM, auth, validation, and mailer built-in. Use when someone asks to 'build a web app with Node.js', 'Laravel for Node.js', 'full-stack Node framework', 'AdonisJS', 'batteries-included backend', or 'Node.js with built-in ORM and auth'. Covers Lucid ORM, auth (sessions, tokens, social), VineJS validation, Edge templates, and deployment.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone asks to \"build a web app with Node."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}
