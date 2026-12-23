@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "productivity",
   "title": "Productivity",
-  "count": 11,
+  "count": 12,
   "skills": [
     {
       "id": "convert-to-markdown",
@@ -139,6 +139,25 @@
         "Add a professional delay before my skills run and tell me the default delays per tier.",
         "How do I configure P-Delay tier defaults and overrides?",
         "Throttle burst requests with a pacing delay to avoid rate limits."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "polyglot",
+      "name": "Polyglot (Multilingual Prompts)",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/polyglot",
+      "description": "Polyglot lets the user write in their own language while the work runs on one standardized English prompt. It detects the language of a request (31 languages, such as Hindi, Spanish, French, German, Portuguese, Chinese, Japanese, Arabic, Russian, Bengali, Tamil and Telugu), turns the request into a short English prompt that keeps the user's keywords, shows a one-line confirmation of that prompt in the user's language, sends the prompt through the SkilLab Router, and translates the answer back. Use when the user writes in a language other than English, asks for multilingual prompts or a translated reply, or wants to configure Polyglot or chain it with Skimmer and P-Delay.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with writing requests in my own language and getting the reply translated back.",
+        "Can you do a Polyglot (Multilingual Prompts) for me?",
+        "Detect the language of my message and turn it into a standardized English prompt.",
+        "How do I turn on Polyglot and chain it with Skimmer and P-Delay?",
+        "Use Polyglot so I can write my prompts in Hindi or Spanish."
       ],
       "speech_friendly": true
     },

@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1374 skills**: handy 574, coding 547, architecture 229, sentinel 24. 12 flagship templates, 61 original, 1313 imported with attribution.
+**1375 skills**: handy 575, coding 547, architecture 229, sentinel 24. 12 flagship templates, 62 original, 1313 imported with attribution.
 
-### Handy (574)
+### Handy (575)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -57,7 +57,7 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Education and tutoring](skills/handy/education/) | 18 | concept-map, debate-coach, explain-terms, flashcards |
 | [Design and creative](skills/handy/design/) | 13 | algorithmic-art, apple-hig-expert, brand-guidelines, cinematic-shot-prompting |
 | [Data and analysis](skills/handy/data-analysis/) | 8 | ab-test-analysis, chart-recommender, cohort-analysis, data-analyst |
-| [Productivity](skills/handy/productivity/) | 11 | **meeting-summarization**, convert-to-markdown, decision-logger, deep-work |
+| [Productivity](skills/handy/productivity/) | 12 | **meeting-summarization**, convert-to-markdown, decision-logger, deep-work |
 | [Customer support and success](skills/handy/customer-support/) | 6 | churn-prevention, complaint-deescalation, customer-success-manager, knowledge-base-article |
 | [Research](skills/handy/research/) | 27 | academic-paper, claim-analysis, clinical-research, compare-and-contrast |
 | [Health and fitness (general information)](skills/handy/health-fitness/) | 7 | desk-worker-fitness, health-info-explainer, healthcare-admin, meal-planning |
@@ -344,7 +344,7 @@ server. See [docs/exporting.md](docs/exporting.md).
 
 ~~~text
 tools/importers/     curation list, category map, importers and generators (maintainers only)
-skills/              1374 skill folders + generated index.json files
+skills/              1375 skill folders + generated index.json files
 schemas/             skill.schema.json, manifest.schema.json
 tools/validate.py    structural validator        tools/build_manifest.py  manifest/index/catalog generator
 tools/mcp_server.py  MCP server                  tools/ecosystem_check.py SkilLab-hub lint + SkilLab-test run
