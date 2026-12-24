@@ -2,8 +2,26 @@
   "tier": "sentinel",
   "category": "meta",
   "title": "Self-expanding healer",
-  "count": 1,
+  "count": 2,
   "skills": [
+    {
+      "id": "hallucination-fix",
+      "name": "Hallucination Fix (Correct Or Quarantine Invented Content)",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/hallucination-fix",
+      "description": "Hallucination Fix finds invented content in generated interview questions or a seed profile, such as tools, habits or preferences the person never mentioned. It compares each item with the person's own answers, corrects what those answers can repair and quarantines the rest. It never guesses a replacement. Use when the user asks to fix or quarantine hallucinated content in SkilLab-RAID questions, a seed profile or a style profile, or to remove made-up facts about a person.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with fixing invented facts in an interview question.",
+        "Can you do a Hallucination Fix (Correct Or Quarantine Invented Content) for me?",
+        "Quarantine made-up keywords in this seed profile.",
+        "This RAID question mentions a tool the person never said they use. Correct it."
+      ],
+      "speech_friendly": true
+    },
     {
       "id": "self-expanding-healer",
       "name": "Self-Expanding Healer",

@@ -39,7 +39,7 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1371 skills**: handy 573, coding 547, architecture 229, sentinel 22. 12 flagship templates, 58 original, 1313 imported with attribution.
+**1372 skills**: handy 573, coding 547, architecture 229, sentinel 23. 12 flagship templates, 59 original, 1313 imported with attribution.
 
 ### Handy (573)
 
@@ -158,7 +158,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
 
-### Sentinel (22)
+### Sentinel (23)
 
 Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.
 
@@ -168,7 +168,7 @@ Healer skills that find where other skills fail and propose reviewed patches, pl
 | [Hallucination healers](skills/sentinel/hallucination/) | 3 | **hallucination-healer-architecture**, hallucination-healer-coding, hallucination-healer-handy |
 | [Format-loss healers](skills/sentinel/format-loss/) | 3 | **format-loss-healer-coding**, format-loss-healer-architecture, format-loss-healer-handy |
 | [Context-overflow healers](skills/sentinel/context-overflow/) | 3 | context-overflow-healer-architecture, context-overflow-healer-coding, context-overflow-healer-handy |
-| [Self-expanding healer](skills/sentinel/meta/) | 1 | **self-expanding-healer** |
+| [Self-expanding healer](skills/sentinel/meta/) | 2 | **self-expanding-healer**, hallucination-fix |
 | [Imported from MengTo/Skills](skills/sentinel/mengto-skills/) | 7 | 3d-falling-leaves, 3d-underwater-god-rays, atmosphere-background, background-grid-webgl |
 | [Security healers](skills/sentinel/security/) | 2 | audit-log, malskill |
 
@@ -344,7 +344,7 @@ server. See [docs/exporting.md](docs/exporting.md).
 
 ~~~text
 tools/importers/     curation list, category map, importers and generators (maintainers only)
-skills/              1371 skill folders + generated index.json files
+skills/              1372 skill folders + generated index.json files
 schemas/             skill.schema.json, manifest.schema.json
 tools/validate.py    structural validator        tools/build_manifest.py  manifest/index/catalog generator
 tools/mcp_server.py  MCP server                  tools/ecosystem_check.py SkilLab-hub lint + SkilLab-test run

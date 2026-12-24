@@ -10,6 +10,8 @@ writing, files rotate by size with age and total-size retention, and a hash chai
 `python skills/sentinel/security/audit-log/scripts/audit_log.py verify`. Query and export (JSON or CSV) are built in.
 SkilLab-Router writes to the same log and offers `audit-log` commands, `GET /v1/audit-log` and MCP tools.
 
+The tier also holds **hallucination-fix** (sentinel/meta), which is not a healer either. It works on content about a person, such as the questions SkilLab-RAID writes and the seed profile it builds. It compares each item with the person's own answers, corrects what those answers can repair and quarantines the rest. Run it with `python skills/sentinel/meta/hallucination-fix/scripts/hallucination_fix.py check record.json`. RAID and the Router carry an identical copy of the script.
+
 ## Healers
 
 One healer per failure class per tier, each tuned to that tier's typical symptoms:
