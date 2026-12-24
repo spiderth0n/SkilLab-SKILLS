@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for real-question research, cross-platform question collection, public and first-party aggregation, normalization, deduplication, clustering, and intent analysis.
-- Not for: requests outside imported from nightflight6/open-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside nightflight6/open-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

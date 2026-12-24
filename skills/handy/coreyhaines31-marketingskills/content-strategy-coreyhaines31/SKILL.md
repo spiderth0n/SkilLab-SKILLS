@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user wants to plan content, or asks which topic or piece to prioritize, what to write about, or why posts bring no customers: topic clusters, editorial calendars, roadmaps tied to customers and search.
-- Not for: requests outside imported from coreyhaines31/marketingskills. Say so and suggest a better-suited skill.
+- Not for: requests outside coreyhaines31/marketingskills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

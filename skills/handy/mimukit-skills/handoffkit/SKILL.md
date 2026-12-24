@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when you deliberately run "/handoffkit" (optionally with a focus argument) to hand off work, write a handoff doc, or summarize the session for the next agent.
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

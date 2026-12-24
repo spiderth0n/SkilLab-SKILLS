@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user mentions auth, login, a session, a token, an API key, a role, a permission, access, security, an organisation, a team, or asks who is allowed to do something.
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a plan, create, and configure production-ready Azure Kubernetes Service (AKS) clusters.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

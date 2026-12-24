@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for frame-time drops, CPU/GPU pressure, draw calls, texture and geometry budgets, animation loops, adaptive quality, mobile performance, and browser performance verification.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

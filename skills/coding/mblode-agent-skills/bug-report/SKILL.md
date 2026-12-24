@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked to "file a bug", "write this up as a ticket", or "can you reproduce this".
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a writing, exploit: shape raw material into an article, paragraph by paragraph.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

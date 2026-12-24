@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a create a high-contrast clean skeuomorphic design system with molded dark surfaces, crisp light separation, tactile inset depth, and restrained signal accents.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

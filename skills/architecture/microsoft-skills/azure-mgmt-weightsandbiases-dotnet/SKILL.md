@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for creating W&B instances, managing SSO, marketplace integration, and ML observability.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a add decorative 01, 02, 03 numeric detail markers.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

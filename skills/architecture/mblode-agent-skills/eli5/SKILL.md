@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked for "ELI5", "plain English", "re-pitch that", "stop using jargon", "explain it in STE100", "draw me a diagram of how this works", "make an interactive explainer", or "make a 3b1b style video on X".
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when a domain term needs pinning down, when a hard-to-reverse trade-off decision gets settled, when the user says "update the glossary" or "write an ADR", or when another skill needs the domain model kept current; when the us.
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

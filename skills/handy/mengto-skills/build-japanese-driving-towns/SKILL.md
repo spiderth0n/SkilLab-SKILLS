@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when laying out port streets, a shopping district, tram frontage or a hillside temple, or when a detailed street looks empty or unreadable from the car.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

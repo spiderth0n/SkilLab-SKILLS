@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows.
-- Not for: requests outside imported from coreyhaines31/marketingskills. Say so and suggest a better-suited skill.
+- Not for: requests outside coreyhaines31/marketingskills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a plan, deploy, operate, and troubleshoot Azure Local (formerly Azure Stack HCI): sizing and prerequisites, Arc registration, lifecycle updates, workloads (Azure Local VMs, AKS on Azure Local, images, disks, logical networks), SDN and network security, and failure triage — starting read-only and confirming before risky changes.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use it before sharing any reference list, related-work section, or proposal bibliography to verify every entry is real, correctly attributed, and supports the claim; complements citation-verification.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

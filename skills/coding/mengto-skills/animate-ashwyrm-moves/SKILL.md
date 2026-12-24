@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for reversed knees, sliding feet, stiff gait, drifting hand contacts, broken seated hips, sleep transitions, root motion, gesture timing and animation errors in a GLB or Three.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

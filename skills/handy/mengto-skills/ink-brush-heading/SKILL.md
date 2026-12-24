@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user asks for a painting-style heading, hand-brushed calligraphy title, custom ink typography, or sumi-e / watercolor display lettering over photography or 3D scenes.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a guidance for instrumenting webapps with Azure Application Insights.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

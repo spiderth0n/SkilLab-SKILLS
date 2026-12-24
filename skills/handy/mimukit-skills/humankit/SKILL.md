@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked to humanize text, remove AI-isms, make writing sound less like ChatGPT, edit out "AI slop," or review a draft for robotic phrasing without rewriting it.
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

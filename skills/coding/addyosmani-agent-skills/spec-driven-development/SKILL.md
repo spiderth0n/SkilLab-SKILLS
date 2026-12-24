@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when starting a new project, feature, or significant change and no specification exists yet.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "design the schema for …", "write a migration to …", "is this migration safe", "check this migration", "why is this query slow", "explain this query plan", "add an index for this query", or "audit our datab.
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

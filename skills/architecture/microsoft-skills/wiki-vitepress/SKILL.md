@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user wants to create a browsable website from generated wiki pages.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for voice assistants, conversational AI, real-time speech-to-speech, and voice-enabled chatbots in Node.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

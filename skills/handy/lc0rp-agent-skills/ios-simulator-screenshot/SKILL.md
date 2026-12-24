@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user asks to show the current simulator screen, capture a specific iPhone UI, export a scrollable screen, or produce a stitched screenshot from multiple simulator viewports.
-- Not for: requests outside imported from lc0rp/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside lc0rp/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

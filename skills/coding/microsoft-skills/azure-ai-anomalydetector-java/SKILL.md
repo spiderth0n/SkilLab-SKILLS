@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when implementing univariate/multivariate anomaly detection, time-series analysis, or AI-powered monitoring.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

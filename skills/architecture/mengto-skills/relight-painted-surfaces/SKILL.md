@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for moving highlights on illustrated metal, skin, cloth, or paper while the painted silhouette stays registered.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

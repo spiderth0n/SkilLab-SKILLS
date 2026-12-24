@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user wants organic social content for LinkedIn, X, Instagram, TikTok, or Facebook, or asks what to post, which format to favor, or from which account: posts, threads, carousels, short-form video scripts, calendars, b.
-- Not for: requests outside imported from coreyhaines31/marketingskills. Say so and suggest a better-suited skill.
+- Not for: requests outside coreyhaines31/marketingskills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "explain how X works", "teach me X", "quiz me on what's due", "am I ready on X", "where am I with my learning", or runs "/tutorkit".
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

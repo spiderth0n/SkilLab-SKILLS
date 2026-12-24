@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user mentions an endpoint, a route, the API, a handler, a request, a response, a status code, a webhook, REST, JSON, or OpenAPI, or asks how the client talks to the server.
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

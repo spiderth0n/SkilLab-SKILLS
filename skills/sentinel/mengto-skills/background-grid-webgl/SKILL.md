@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a create a perspective WebGL background grid with fading lines, subtle particle haze, slow forward drift, and gentle camera parallax.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

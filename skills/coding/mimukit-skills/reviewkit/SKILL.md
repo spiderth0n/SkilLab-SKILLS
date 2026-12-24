@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "review this code", "review my changes", or "check the agent's work" before commit or PR.
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

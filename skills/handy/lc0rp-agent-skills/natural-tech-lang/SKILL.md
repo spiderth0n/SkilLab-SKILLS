@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user invokes or tags $natural-tech-lang, requests controlled technical English or Simplified Technical English, or marks, highlights, comments on, selects, or attaches a technical phrase, procedure, warning, maintena.
-- Not for: requests outside imported from lc0rp/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside lc0rp/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when a page needs a faceted 3D hero object or product-like visual with real lighting instead of CSS transform tricks.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, when docs may be stale or out of sync with the code they describe, when working o.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

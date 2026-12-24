@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user wants to run or synthesize customer research, or asks what customer quotes, reviews, or feedback really mean, what is safe to conclude, and what to ask next: interviews, surveys, voice of customer, personas, JTB.
-- Not for: requests outside imported from coreyhaines31/marketingskills. Say so and suggest a better-suited skill.
+- Not for: requests outside coreyhaines31/marketingskills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

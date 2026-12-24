@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for chat completions, embeddings, image generation, audio transcription, and assistants.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

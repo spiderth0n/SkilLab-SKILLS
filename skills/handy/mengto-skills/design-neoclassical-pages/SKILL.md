@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a translate painted and engraved references into responsive neoclassical landing pages with paper surfaces, editorial type and working HTML controls.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

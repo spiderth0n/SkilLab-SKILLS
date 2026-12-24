@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use it before sharing any reference list, related-work section or BibTeX file, to resolve every citation against an authoritative source and flag the ones that cannot be verified.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

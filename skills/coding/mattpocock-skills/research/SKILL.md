@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

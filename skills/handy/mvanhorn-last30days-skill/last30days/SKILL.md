@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a research the last 30 days; doctor diagnoses broken sources.
-- Not for: requests outside imported from mvanhorn/last30days-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside mvanhorn/last30days-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

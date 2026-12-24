@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user wants to explore a solution space deeply, asks for the "best" answer to a subjective or multi-dimensional problem, wants to evaluate competing approaches and distill the strongest, or uses any of these triggers:.
-- Not for: requests outside imported from smkalami/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside smkalami/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

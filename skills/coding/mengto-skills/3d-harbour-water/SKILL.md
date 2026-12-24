@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for night harbours, canals, urban quays, or a game boat whose reflection slides away from the hull.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

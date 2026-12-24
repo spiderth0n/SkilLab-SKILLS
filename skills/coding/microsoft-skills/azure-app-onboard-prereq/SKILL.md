@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a assess whether source code is ready to deploy to Azure — the check BEFORE infrastructure work.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

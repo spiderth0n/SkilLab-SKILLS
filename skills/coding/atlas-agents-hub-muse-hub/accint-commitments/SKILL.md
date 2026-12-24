@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a triage acc's open promises and close them with honest real-world verdicts via acc_act(runtime="outcome").
-- Not for: requests outside discovered in atlas-agents-hub/muse-hub. Say so and suggest a better-suited skill.
+- Not for: requests outside atlas-agents-hub/muse-hub's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

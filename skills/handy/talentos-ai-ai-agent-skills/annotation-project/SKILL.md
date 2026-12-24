@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when building a labeled dataset (annotation scheme, guidelines, LLM pre-annotation, human adjudication, inter-annotator agreement, data statement and licensing).
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

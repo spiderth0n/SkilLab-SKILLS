@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when someone wants a canvas or pixel game to feel juicy, premium or alive: 'add post processing to my canvas game', 'ripple shader when I select a character', 'screen distortion on hit', 'chromatic aberration', 'bloom for pix.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

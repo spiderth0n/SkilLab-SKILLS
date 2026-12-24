@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for forward motion through pollen, seeds or rain below moving 3D cloud layers.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when a user asks to set up a production render, render several cameras in one batch, render from the command line or on a render farm, add render passes for compositing, or cut render time for archviz and product shots.
-- Not for: requests outside discovered in atlas-agents-hub/muse-hub. Say so and suggest a better-suited skill.
+- Not for: requests outside atlas-agents-hub/muse-hub's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

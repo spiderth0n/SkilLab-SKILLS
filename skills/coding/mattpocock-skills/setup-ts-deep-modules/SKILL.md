@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

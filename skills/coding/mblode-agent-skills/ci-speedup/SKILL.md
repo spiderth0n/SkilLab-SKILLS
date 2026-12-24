@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when "CI is slow", "speed up CI", "do we need a merge queue", "main keeps going red", "flaky tests block merges", agents open PRs faster than they merge, or building a self-healing merge loop.
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

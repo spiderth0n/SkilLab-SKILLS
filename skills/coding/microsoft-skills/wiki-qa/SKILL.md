@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user asks a question about how something works, wants to understand a component, or needs help navigating the codebase.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

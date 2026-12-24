@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked for clean, neutral, precise, structured, editorial, technical, or guide-border web layouts.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a a 3-stage practice for clarifying a hard product decision — translate stakeholder asks into the actual problems underneath, stress-test those problems, then pick what matters.
-- Not for: requests outside imported from mindtheproduct/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mindtheproduct/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

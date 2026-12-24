@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user wants to competitively select the best answer from a field of alternatives, asks for a "tournament" or "bracket" style search, wants a faster alternative to full evolutionary search, or uses phrases like: "run a.
-- Not for: requests outside imported from smkalami/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside smkalami/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

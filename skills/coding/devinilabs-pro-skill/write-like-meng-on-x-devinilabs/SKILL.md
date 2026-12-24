@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked to improve a tweet in Meng's tone, draft an original post, reply, thread, resource share, or quote post as Meng, check whether an angle repeats an earlier post, study Meng's writing style, ingest another 20-50 auth.
-- Not for: requests outside imported from devinilabs/pro-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside devinilabs/pro-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

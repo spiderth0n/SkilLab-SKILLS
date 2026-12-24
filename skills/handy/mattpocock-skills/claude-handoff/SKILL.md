@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a hand the current conversation off to a fresh background agent that picks up the work immediately.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

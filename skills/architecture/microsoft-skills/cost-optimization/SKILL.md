@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a optimize existing Azure resources and analyze Reservations or Savings Plans.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

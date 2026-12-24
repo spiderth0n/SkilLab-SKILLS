@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when no currently loaded skill or tool already covers it.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

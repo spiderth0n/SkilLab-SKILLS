@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when auditing an input handler for vulnerabilities, when handling user input, authentication, data storage, or external integrations, or when checking a login flow is safe against the OWASP Top Ten.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for construction studies, architectural title sequences, procedural landmarks, or any hero object that should build itself rather than fade in.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

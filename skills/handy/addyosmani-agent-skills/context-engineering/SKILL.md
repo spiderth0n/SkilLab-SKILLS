@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when starting a new session, when agent output quality degrades, when switching between tasks, or when you need to configure rules files and context for a project.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

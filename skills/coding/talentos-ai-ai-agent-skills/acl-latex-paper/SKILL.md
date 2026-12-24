@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when writing or compiling a paper for an ACL-style venue (ACL/EMNLP/NAACL/EACL/ARR/workshops) in LaTeX, including anonymization, required sections and a compile check.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

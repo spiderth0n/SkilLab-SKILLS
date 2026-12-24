@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when a user asks to generate forms, cards or dashboards from an agent, wants A skill to return UI instead of text, asks about the A2UI protocol, createSurface or updateComponents messages, catalogs, data binding, or the Lit,.
-- Not for: requests outside discovered in atlas-agents-hub/muse-hub. Say so and suggest a better-suited skill.
+- Not for: requests outside atlas-agents-hub/muse-hub's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

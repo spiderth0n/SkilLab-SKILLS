@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when someone asks for a short, reel, Short or TikTok "in my room", "with my desk and devices", "demo on my Studio Display", "like that room reel", a "dark study" or "product film" look for a vertical video, Blender or RunPod.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

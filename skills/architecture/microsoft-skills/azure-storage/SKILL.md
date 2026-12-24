@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use to use each tier, and tier comparison.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a create strategic HTML presentations with Chart.js, design tokens, responsive layouts, copywriting formulas, and contextual slide strategies.
-- Not for: requests outside imported from nextlevelbuilder/ui-ux-pro-max-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside nextlevelbuilder/ui-ux-pro-max-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use it before other marketing skills on a new project, when the audience or positioning changes, and to log learnings.
-- Not for: requests outside imported from coreyhaines31/marketingskills. Say so and suggest a better-suited skill.
+- Not for: requests outside coreyhaines31/marketingskills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when a title screen, menu backdrop, level background, parallax scene or pixel-art plate should feel alive, atmospheric or like a living painting, or someone asks for rain, storms, water reflections, wet streets, swaying folia.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

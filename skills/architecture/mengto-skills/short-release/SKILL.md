@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when someone says "post the short", "schedule the short everywhere", "release the reel", "post it now", "did it post?", "check the posts", "is the automation on?", "close out the release", "what's left on this video?", or han.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

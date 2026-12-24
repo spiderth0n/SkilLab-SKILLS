@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user pastes bug info, error messages, or informal descriptions and wants a structured GitHub issue.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

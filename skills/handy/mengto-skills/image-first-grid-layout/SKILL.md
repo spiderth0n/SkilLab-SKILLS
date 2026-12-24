@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a create an image-led grid design system with full-bleed photography, structural guide lines, anchored content blocks, and restrained technical overlays.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

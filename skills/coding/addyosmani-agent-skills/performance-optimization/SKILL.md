@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when performance requirements exist, when you suspect performance regressions, when Core Web Vitals or load times need improvement, when N+1 query patterns need fixing, or when profiling reveals bottlenecks.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

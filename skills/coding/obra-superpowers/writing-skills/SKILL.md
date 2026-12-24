@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when creating new skills, editing existing skills, or verifying skills work before deployment.
-- Not for: requests outside imported from obra/superpowers. Say so and suggest a better-suited skill.
+- Not for: requests outside obra/superpowers's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

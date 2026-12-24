@@ -256,6 +256,16 @@ def prompt_template(spec: dict) -> dict:
     return {"template": "\n".join(lines) + "\n", "variables": variables}
 
 
+def _scope(title: str) -> str:
+    """Category title as it reads after "requests outside". Titles like "Imported from owner/repo" (or
+    "Discovered in owner/repo") used to give "requests outside imported from owner/repo"."""
+    low = title.lower()
+    for prefix in ("imported from ", "discovered in "):
+        if low.startswith(prefix):
+            return low[len(prefix):] + "'s skills"
+    return low
+
+
 def _write_skill_unchecked(spec: dict) -> Path:
     tier, cat_key = spec["tier"], spec["category"]
     cat = CATEGORIES[tier + "/" + cat_key]
@@ -301,7 +311,7 @@ def _write_skill_unchecked(spec: dict) -> Path:
         body += ["> %s skill. Original work in SkilLab-SKILLS, MIT licence.%s" % (
             cat["title"], " Flagship template: copy its structure when writing new skills." if spec.get("flagship") else ""), ""]
     body += ["## When to use", "", "- " + when_sentence(spec["use"]),
-             "- Not for: " + (spec.get("not_for") or "requests outside %s. Say so and suggest a better-suited skill." % cat["title"].lower()), ""]
+             "- Not for: " + (spec.get("not_for") or "requests outside %s. Say so and suggest a better-suited skill." % _scope(cat["title"])), ""]
     body += ["## Inputs", ""]
     for k, v in inp["properties"].items():
         body.append("- **%s**%s: %s" % (k, " (required)" if k in inp["required"] else "", v["description"]))

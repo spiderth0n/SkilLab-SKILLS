@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for lens selectors, dolly and zoom shots, eye focus, and sharp deterministic film exports.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

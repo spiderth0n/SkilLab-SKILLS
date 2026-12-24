@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user asks about recent changes, wants a changelog, or needs to understand what changed in the repository.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a run a structured Azure support session: check Service Health and Resource Health for outages, hand off diagnosis to azure-diagnostics and azure-quotas, score whether only Microsoft can resolve it, keep a session record, and prepare an approved support request.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

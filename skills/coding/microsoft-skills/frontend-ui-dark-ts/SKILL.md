@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when creating dashboards, admin panels, or data-rich interfaces with a refined dark aesthetic.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

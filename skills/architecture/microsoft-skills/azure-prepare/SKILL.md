@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user explicitly wants to use azd as the deployment tool, or the project already has an azure.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

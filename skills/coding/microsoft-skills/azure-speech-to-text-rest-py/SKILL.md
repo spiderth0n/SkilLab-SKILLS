@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for simple speech recognition of audio files up to 60 seconds without the Speech SDK.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

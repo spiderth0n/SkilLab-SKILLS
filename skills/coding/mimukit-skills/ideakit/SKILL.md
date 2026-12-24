@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "jot this down", "promote that jot", "capture this idea", "let's think about the <X> idea", "where do my ideas stand", "research <X> for this idea", "is the <X> idea worth building", "I'm dropping the <X> i.
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

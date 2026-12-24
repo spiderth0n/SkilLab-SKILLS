@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a use at the start of any academic research task (literature search, citation check, stats, figures, paper writing, venue templates, mock review, rebuttal) to pick the right existing skill and install an external one on demand.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

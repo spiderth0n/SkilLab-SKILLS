@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when adding a lightweight interactive globe with cobe (canvas setup, markers, interaction, performance, integration with React/Next.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

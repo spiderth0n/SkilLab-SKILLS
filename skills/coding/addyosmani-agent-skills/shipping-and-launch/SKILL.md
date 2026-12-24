@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when preparing to deploy to production, or when asking what needs to be in place before shipping.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

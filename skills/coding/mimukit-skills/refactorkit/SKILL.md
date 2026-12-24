@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "where should I refactor", "this code is hard to change", or "audit the module boundaries".
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

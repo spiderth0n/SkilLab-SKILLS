@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform).
-- Not for: requests outside imported from nextlevelbuilder/ui-ux-pro-max-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside nextlevelbuilder/ui-ux-pro-max-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

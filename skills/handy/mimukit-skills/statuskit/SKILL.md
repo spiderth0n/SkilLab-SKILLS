@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when you sit down at a project and ask "what should I do next" or "check project status"; add "no file" to skip the snapshot.
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when someone wants a long tutorial, a walkthrough, a "how I made this" film, a 30-minute video or a build breakdown of a project, says "make a video like Saltmere", asks for any one stage of it, or only points at a folder and.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user asks to record or re-record browser actions, show cursor clicks and zooms, make Dribbble/UI inspiration or product demo recordings, or asks whether Codex, Playwright, or an MCP can produce a natural browser demo.
-- Not for: requests outside imported from devinilabs/pro-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside devinilabs/pro-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

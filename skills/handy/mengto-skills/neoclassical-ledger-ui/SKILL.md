@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for art-directed portfolios, finance showcases, or studio case studies.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

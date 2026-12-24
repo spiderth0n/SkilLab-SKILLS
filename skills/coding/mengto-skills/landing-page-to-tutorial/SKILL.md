@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when someone asks for a tutorial video from a landing page or a site build, "a tutorial like the last one", a long-form "how I built this page with AI" video, a sponsored build tutorial, or wants to know what to do next anywh.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

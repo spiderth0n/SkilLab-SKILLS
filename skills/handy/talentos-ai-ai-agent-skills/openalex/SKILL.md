@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when searching academic literature via OpenAlex for citation data, DOI metadata, affiliations, or funding—especially while building or verifying a review matrix.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

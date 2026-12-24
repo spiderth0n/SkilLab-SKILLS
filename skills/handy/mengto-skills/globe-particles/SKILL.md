@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when a design needs a premium planetary, orbital, synthesized data-globe effect rendered with real WebGL/Three.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for creating shares, managing directories, uploading/downloading files, and handling file metadata.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

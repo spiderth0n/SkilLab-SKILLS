@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use to evaluate content quality, diagnose technical SEO blockers, rewrite commodity content into non-commodity people-first content, review structured data and image/video SEO, check local and ecommerce signals, and refuse AEO/.
-- Not for: requests outside imported from evanwhl508/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside evanwhl508/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

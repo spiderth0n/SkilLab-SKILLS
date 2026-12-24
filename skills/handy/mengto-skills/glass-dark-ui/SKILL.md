@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked for glass cards, frosted dark hero sections, blur panels, or dark UI systems with gradient/glow borders.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

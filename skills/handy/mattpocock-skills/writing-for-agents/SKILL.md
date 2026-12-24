@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when creating or editing skills, or modifying AGENTS.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when someone asks for a pixel art game, a 2D action platformer, a souls-like or soulslike, a metroidvania, side-scroller combat, a parry or dodge-roll system, hitstop or game feel, enemy telegraphs or attack patterns, sprite.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user asks for OG images, social share cards, link previews, "my link looks bad on X/Slack/LinkedIn/WeChat", twitter:card, or before launching a site.
-- Not for: requests outside imported from getpaidskills/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside getpaidskills/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

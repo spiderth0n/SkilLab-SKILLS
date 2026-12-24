@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for SEO content briefs, SERP-informed article creation, search-intent refreshes, on-page content SEO reviews, and metadata within a broader content workflow.
-- Not for: requests outside imported from nightflight6/open-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside nightflight6/open-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

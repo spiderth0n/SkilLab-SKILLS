@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when writing documentation, generating wiki pages, creating technical deep-dives, or documenting specific components or systems.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

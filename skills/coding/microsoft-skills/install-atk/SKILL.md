@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a install or update the M365 Agents Toolkit (ATK) CLI and VS Code extension.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

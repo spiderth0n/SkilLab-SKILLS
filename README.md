@@ -4,10 +4,10 @@
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 I built SkilLab-SKILLS as the skills library for SkilLab. It holds 1,376 professional agent skills in four tiers (handy, coding, architecture and
-sentinel), each one a SKILL.md with JSON Schema inputs and outputs, trigger phrases, failure modes, a prompt template
-and SkilLab-test cases. SPEEK routes requests with one generated file, `skills.manifest.json`.
+sentinel). I gave each one a SKILL.md with JSON Schema inputs and outputs, trigger phrases, failure modes, a prompt template
+and SkilLab-test cases. I generated one file, `skills.manifest.json`, so SPEEK can route requests with it.
 
-Most skills were adapted from openly licensed projects (MIT, Apache-2.0, CC0), with the source, licence and author kept
+I adapted most skills from openly licensed projects (MIT, Apache-2.0, CC0), and I kept the source, licence and author
 on every skill. The rest were written here. See [ATTRIBUTIONS.md](ATTRIBUTIONS.md). I used the source repo as the category for the 2026-12 batch of 800 skills from 20 MIT repos, so each imported skill still shows where it came from.
 
 ## Where it fits
@@ -195,15 +195,15 @@ skills/<tier>/<category>/<skill-id>/
   scripts/ data/  helper scripts and sample data (optional)
 ~~~
 
-Every description says what the skill does and ends with "Use when...". Each skill ends by offering next options,
+I made every description say what the skill does and end with "Use when...". I made each skill end by offering next options,
 so the conversation can carry on. `schemas/skill.schema.json` defines skill.yaml, and `tools/validate.py` enforces
 the whole layout.
 
 ## The manifest
 
-`skills.manifest.json` holds every skill: id, tier, category, path, description, triggers, input and output schemas,
+I generated `skills.manifest.json`, which holds every skill: id, tier, category, path, description, triggers, input and output schemas,
 failure modes, entry prompt, speech lines, next options and source. There are also indexes per tier
-(`skills/<tier>/index.json`) and per category (`skills/<tier>/<category>/index.json`). It is generated, and CI fails
+(`skills/<tier>/index.json`) and per category (`skills/<tier>/<category>/index.json`). CI fails
 if it drifts from the skill folders. The spec is [docs/manifest-spec.md](docs/manifest-spec.md) and the schema is
 [schemas/manifest.schema.json](schemas/manifest.schema.json).
 
@@ -221,7 +221,7 @@ quarantine verdicts, with a hash chain you can verify (`skills/sentinel/security
 
 Safety model ([docs/sentinel.md](docs/sentinel.md)):
 
-1. Healers output **proposals as unified diffs**, with the evidence and a new or tightened test case. They never edit a skill themselves.
+1. I made healers output **proposals as unified diffs**, with the evidence and a new or tightened test case. I never let them edit a skill themselves.
 2. A person applies the diff, reruns SkilLab-test and the lint, and merges through a pull request.
 3. The self-expanding healer writes drafts only to `skills/sentinel/_proposals/`, with `status: proposed`, and lists them in
    `REVIEW_QUEUE.md` and `review-queue.json`. Folders that start with `_` are ignored by the validator, the manifest and the

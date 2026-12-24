@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a 面向生成式答案与搜索场景，创建、优化或审查证据可靠的内容，提升可回答性、论断可追溯性、实体清晰度与原创价值。适用于 GEO 内容简报、答案地图、可引用论断审查、基于答案界面观察的优化及 GEO 内容审查。不应作为深度用户问题研究、常规 SEO 策划、技术 SEO 实施、排名或可见性监测、通用文章编辑、单纯事实核查、关键词研究或单个问题回答的主要 Skill。.
-- Not for: requests outside imported from nightflight6/open-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside nightflight6/open-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "build this page", "audit our UI", "make the frontend look good", "mock up this screen", "show me a few options for this screen", "publish this mockup round", or "/uikit".
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

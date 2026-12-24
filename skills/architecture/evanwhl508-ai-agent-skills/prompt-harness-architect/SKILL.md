@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for context structure, response prefill, conversation history, uncertainty rules, and evals.
-- Not for: requests outside imported from evanwhl508/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside evanwhl508/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

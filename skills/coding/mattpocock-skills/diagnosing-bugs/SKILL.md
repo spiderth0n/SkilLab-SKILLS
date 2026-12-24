@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "diagnose"/"debug this", or reports something broken/throwing/failing/slow.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

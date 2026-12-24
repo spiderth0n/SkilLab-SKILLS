@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for extracting text, tables, key-value pairs from documents, receipts, invoices, IDs, or building custom document models.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

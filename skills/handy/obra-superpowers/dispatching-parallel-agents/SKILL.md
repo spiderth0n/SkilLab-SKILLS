@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies.
-- Not for: requests outside imported from obra/superpowers. Say so and suggest a better-suited skill.
+- Not for: requests outside obra/superpowers's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

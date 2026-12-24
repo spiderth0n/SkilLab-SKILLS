@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when Meng asks for "the next sponsored video", "a sponsored tutorial", or any stage of one (script, voice, scenes, highlights, the sponsor's product demo, camera, Claude Code segments, sound, render, judges, a fix round or a.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

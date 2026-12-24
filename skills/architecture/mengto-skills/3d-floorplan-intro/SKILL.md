@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user asks to start a 3D site as a floorplan/blueprint/parchment drawing, animate a 3D room folding up from a plan, or build a cinematic architectural 3D loader.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when you need to address review or issue comments on an open GitHub Pull Request using the gh CLI.
-- Not for: requests outside discovered in atlas-agents-hub/muse-hub. Say so and suggest a better-suited skill.
+- Not for: requests outside atlas-agents-hub/muse-hub's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

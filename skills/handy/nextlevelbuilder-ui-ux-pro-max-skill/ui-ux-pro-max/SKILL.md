@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when designing, building, reviewing, or fixing interfaces, including pages, components, design systems, accessibility, interaction, responsive layout, typography, color, charts, and stack-specific UI implementation.
-- Not for: requests outside imported from nextlevelbuilder/ui-ux-pro-max-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside nextlevelbuilder/ui-ux-pro-max-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

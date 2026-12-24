@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when Meng wants a tutorial, making-of, build log or "how I made this" video of his project, "a video like the Greymourn tutorial", or any stage of one (script, scenes, camera, twin, render, judging), even if he only says "mak.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

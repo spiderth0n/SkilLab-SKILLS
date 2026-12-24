@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a 基于真实搜索意图、当前可获得的搜索结果证据和可靠信息，研究、规划、创作、更新并审核搜索导向内容，交付 SEO 内容 Brief、文章、元数据和发布前质量检查。适用于 SEO 内容简报、参考搜索结果的文章创作、面向搜索意图的旧文更新、页面内容 SEO 审核，以及完整内容流程中的元数据工作。不应作为深度用户问题研究、排名跟踪、关键词排名监控、技术 SEO 审计、robots.txt、sitemap、canonical 或索引实施、纯关键词脑暴、只改标题、非 SEO 文章编辑或回答单个问题的主要 Skill。.
-- Not for: requests outside imported from nightflight6/open-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside nightflight6/open-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

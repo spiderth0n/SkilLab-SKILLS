@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for a replayable 3D build, fabrication sequence or staged reconstruction with rigid parts and synchronized shadows.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

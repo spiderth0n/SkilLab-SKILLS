@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for rays of light from the sky, sunlight through trees or roofs, and golden-hour architectural scenes.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

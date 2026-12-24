@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when you need a systematic literature search or review on a research topic (finding papers, snowballing, building a review matrix) before choosing a topic or writing related work.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

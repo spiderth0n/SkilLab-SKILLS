@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for sunlit leaves, canopy-cut god rays in morning mist, layered parallax and shallow focus that follows the subject.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

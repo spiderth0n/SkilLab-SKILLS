@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when you want to verify an approach against the official docs before implementing it, or when you want authoritative, source-cited code free from outdated patterns.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when someone wants to rig or animate a generated character, turn a character sheet or concept into a game-ready model, compare "generated model vs Smart Mesh", get a walking or running character into three.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

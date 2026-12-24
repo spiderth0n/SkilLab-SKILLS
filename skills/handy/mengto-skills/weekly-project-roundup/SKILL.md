@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a turn four projects from the past week into a single social post and a 2×2 demo video.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

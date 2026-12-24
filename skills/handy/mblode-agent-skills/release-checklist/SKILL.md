@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked to "prepare the release", "is main ready to ship", or "what is going out".
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

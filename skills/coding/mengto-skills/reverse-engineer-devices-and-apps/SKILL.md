@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when someone wants to control a smart-home device, speaker, light or appliance from their own app, asks "how does this device's app talk to it", wants to reverse engineer a protocol or integrate a device with no public API, o.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

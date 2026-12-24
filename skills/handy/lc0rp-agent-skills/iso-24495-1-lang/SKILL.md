@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user invokes $iso-24495-1-lang, requests ISO 24495-1 language, or asks for an ISO 24495-1-aligned plain-language rewrite.
-- Not for: requests outside imported from lc0rp/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside lc0rp/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

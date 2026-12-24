@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for construction sequences, scaffolding, staged mesh reveals and time-lapses that must finish in the exact playable model state.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

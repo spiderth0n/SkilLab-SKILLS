@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when building custom nodes for React Flow canvas, creating visual workflow editors, or implementing node-based UI components.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "help me make a skill for X", runs "/skillkit", or says "I changed this skill, check it".
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

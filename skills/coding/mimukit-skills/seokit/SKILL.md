@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "audit the SEO of <url>" (including a localhost URL), "check SEO before I deploy", "crawl my site for SEO issues", "why isn't this page ranking", "is my site ready for AI search or ChatGPT", "check my robot.
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

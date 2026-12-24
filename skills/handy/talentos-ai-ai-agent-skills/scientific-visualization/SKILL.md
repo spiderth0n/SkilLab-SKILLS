@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use it after drafting ACL/EACL/ARR paper figures (with acl-paper-figures) for post-figure QA: WCAG contrast and grayscale palette audit, file metadata (PDF fonts/DPI), journal export planning, and honesty checklists.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

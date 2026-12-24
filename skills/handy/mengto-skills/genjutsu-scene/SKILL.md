@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when he asks for "me inside the game", "put me in this Blender/3D scene", "me in knight armour", a Genjutsu shot of himself, the next scene of a film, or a fix to one (lip sync, eyes, head size, light, the ending), even witho.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

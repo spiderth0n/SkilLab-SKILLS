@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when a hero emblem needs to hold up under orbit and changing light.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked to "write this in my voice", "draft a Slack reply", "make this sound less like AI", "write the README", "critique my draft", or "write my Slack profile".
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

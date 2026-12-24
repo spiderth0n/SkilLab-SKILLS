@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user wants to create asset manifests, visual style guides, reference-image structures, prompt templates, image QA rules, output folders, retry logs, or batch-generation workflows — including requests like "prepare im.
-- Not for: requests outside imported from evanwhl508/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside evanwhl508/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

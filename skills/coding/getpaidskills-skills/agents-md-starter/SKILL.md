@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user asks to set up AGENTS.
-- Not for: requests outside imported from getpaidskills/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside getpaidskills/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

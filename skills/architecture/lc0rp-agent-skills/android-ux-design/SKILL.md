@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when building or redesigning Android screens, Jetpack Compose interfaces, Material 3 themes, adaptive layouts, large-screen flows, settings surfaces, onboarding, dashboards, forms, or any Android-native experience where gener.
-- Not for: requests outside imported from lc0rp/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside lc0rp/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a audit designs for accessibility with WCAG checklists covering color, type, focus, motion, and content.
-- Not for: requests outside discovered in atlas-agents-hub/muse-hub. Say so and suggest a better-suited skill.
+- Not for: requests outside atlas-agents-hub/muse-hub's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

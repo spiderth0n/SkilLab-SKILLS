@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when starting a session, or when you need to decide which skill or workflow applies to the piece of work at hand.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for white-label glass controls with locally lit borders and viscous ink that collects, merges and drips from their rims.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

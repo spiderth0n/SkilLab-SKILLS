@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for token enrichment, custom claims, attribute collection, and OTP customization in Entra ID.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

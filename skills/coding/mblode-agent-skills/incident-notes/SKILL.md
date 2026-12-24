@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked to "write the incident note", "write up the rollback", or "do the post-incident summary".
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

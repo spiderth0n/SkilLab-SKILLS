@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a create 3D visuals with modeling, texturing, lighting, rendering, and optimization for web and product.
-- Not for: requests outside discovered in atlas-agents-hub/muse-hub. Say so and suggest a better-suited skill.
+- Not for: requests outside atlas-agents-hub/muse-hub's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

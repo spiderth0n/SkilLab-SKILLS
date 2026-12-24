@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when publishing events, implementing pub/sub patterns, or integrating with Azure services via events.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

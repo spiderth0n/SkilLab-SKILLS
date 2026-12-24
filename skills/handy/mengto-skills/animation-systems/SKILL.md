@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when designing or implementing product-grade web motion like Stripe, Linear, Apple, and Vercel.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

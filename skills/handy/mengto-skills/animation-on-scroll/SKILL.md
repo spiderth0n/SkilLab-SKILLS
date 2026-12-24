@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked for scroll-reveal, animate-on-scroll, or sequencing element animations when they enter the viewport.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

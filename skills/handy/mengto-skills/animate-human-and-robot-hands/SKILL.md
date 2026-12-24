@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for grip contact, thumb opposition, excess finger length and wrist-to-cuff continuity.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

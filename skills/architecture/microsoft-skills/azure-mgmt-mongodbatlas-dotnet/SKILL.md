@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when creating, updating, listing, or deleting MongoDB Atlas organizations through Azure Marketplace integration.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

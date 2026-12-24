@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for building search applications with full-text, vector, semantic, and hybrid search.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

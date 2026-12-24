@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for factual review of articles or reports, claim extraction, fact and evidence checking, technical or numerical verification, market or competitor claim review, unsupported-certainty detection, claim-inflation detection, and.
-- Not for: requests outside imported from nightflight6/open-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside nightflight6/open-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when designing, reviewing, or hardening a tool-using / MCP / browser / email agent so untrusted tool Observations cannot silently become execution authority — based on SARA (arXiv:2608.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

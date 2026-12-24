@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when a playable spell needs targeting, travel, contact, elemental effects and synchronized damage in a real-time 3D game.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

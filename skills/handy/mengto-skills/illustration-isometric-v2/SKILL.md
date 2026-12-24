@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a draw original isometric technical cutaways of real mechanisms for articles, documentation and product explainers.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

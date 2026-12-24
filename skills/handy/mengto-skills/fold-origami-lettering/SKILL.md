@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for a custom origami wordmark, a single accent fold, or a paper title that travels with a 3D emblem.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

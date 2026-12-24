@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when someone says "post it to TikTok", "upload the TikTok", "schedule the TikTok", "did it post to TikTok?", "why isn't it on TikTok", or schedules a short, reel or Short for Instagram, YouTube Shorts and TikTok together, eve.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a govern Azure costs with budgets, alerts, tags, and policy restrictions.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for design tokens, systematic design, brand-compliant presentations.
-- Not for: requests outside imported from nextlevelbuilder/ui-ux-pro-max-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside nextlevelbuilder/ui-ux-pro-max-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

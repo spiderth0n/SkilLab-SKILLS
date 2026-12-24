@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

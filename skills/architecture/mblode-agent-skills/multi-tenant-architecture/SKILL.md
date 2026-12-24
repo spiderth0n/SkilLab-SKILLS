@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked to "isolate tenant data", "support custom domains", "build a white-label platform", or assess PSL registration.
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

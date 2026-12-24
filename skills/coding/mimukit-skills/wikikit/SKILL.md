@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "write docs for this project", "update the docs", "our docs are stale", or "sync the docs to the GitHub wiki".
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

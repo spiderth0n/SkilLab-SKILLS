@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "this project has no tests", "add test coverage" to code that already runs, or "what should I test first".
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked to "build a verification harness", "add a doctor command", "prove every feature still works", or "reproduce this bug report".
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

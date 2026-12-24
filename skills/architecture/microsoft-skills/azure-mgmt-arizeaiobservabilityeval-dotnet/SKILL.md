@@ -22,7 +22,7 @@ metadata:
 - Use when managing Arize AI organizations 
 on Azure via Azure Marketplace, creating/updating/deleting Arize resources, or integrating Arize ML observability 
 into.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when deploying an existing web application or API to an already-running Azure Kubernetes Service cluster.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

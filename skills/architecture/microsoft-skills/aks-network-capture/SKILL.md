@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for explicit packet-capture intent after read-only diagnostics, not general AKS connectivity or ingress troubleshooting.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

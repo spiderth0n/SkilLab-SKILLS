@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when implementing DefaultAzureCredential, managed identity, service principal, or any Azure authentication pattern in Java applications.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

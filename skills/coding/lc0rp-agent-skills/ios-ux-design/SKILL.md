@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when designing, reviewing, or refining iPhone and iOS interfaces, SwiftUI screens, onboarding, forms, lists, tab/navigation architecture, search, modal flows, settings, accessibility, and visual polish.
-- Not for: requests outside imported from lc0rp/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside lc0rp/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

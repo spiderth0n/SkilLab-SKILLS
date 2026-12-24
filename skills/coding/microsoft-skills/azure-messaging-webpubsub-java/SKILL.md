@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when implementing WebSocket-based messaging, live updates, chat applications, or server-to-client push notifications.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

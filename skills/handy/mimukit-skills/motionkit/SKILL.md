@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user says "animate this dropdown", "this animation feels off", "audit the animations in this app", "this transition is janky", or asks "what's it called when an element slides in and settles".
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

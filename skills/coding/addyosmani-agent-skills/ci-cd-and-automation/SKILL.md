@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when setting up or modifying build and deployment pipelines.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

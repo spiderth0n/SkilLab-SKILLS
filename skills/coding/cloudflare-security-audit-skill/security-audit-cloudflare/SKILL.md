@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for security questions, focused reviews, vulnerability research, security audits, pen tests, or the security review of one change (a diff, branch, merge request, or pull request, in a session or in CI).
-- Not for: requests outside imported from cloudflare/security-audit-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside cloudflare/security-audit-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when user wants to scaffold exercises, create exercise stubs, or set up a new course section.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a use as a visualization advisor before or while revising scientific data figures: chart-type choice, anti-pattern interception (dual Y, pie, rainbow, truncated axes, mean bars with tiny n), and visual self-check checklists.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a design banners for social media, ads, website heroes, creative assets, and print.
-- Not for: requests outside imported from nextlevelbuilder/ui-ux-pro-max-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside nextlevelbuilder/ui-ux-pro-max-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

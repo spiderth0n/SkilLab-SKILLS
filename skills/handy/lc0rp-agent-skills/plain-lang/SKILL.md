@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user invokes or tags $plain-lang, asks for a plain-language version, or marks, highlights, comments on, selects, or attaches a phrase, passage, document, email, web page, PDF, DOCX, slide deck, spreadsheet text, or o.
-- Not for: requests outside imported from lc0rp/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside lc0rp/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

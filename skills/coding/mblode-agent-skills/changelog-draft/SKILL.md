@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when asked to "draft the changelog", "write the release entry", or "what changed since the last release".
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

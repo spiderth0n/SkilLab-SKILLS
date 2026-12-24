@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user asks for ElevenLabs, text-to-speech, TTS, narration, voiceover, speech audio, or voice generation; load voice names, voice ids, emails, owners, and account-specific defaults only from local config outside the sk.
-- Not for: requests outside imported from devinilabs/pro-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside devinilabs/pro-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

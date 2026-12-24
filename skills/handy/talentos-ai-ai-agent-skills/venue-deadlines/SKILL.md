@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when choosing where to submit a paper or tracking submission deadlines, to get official dates converted to local time plus sourced acceptance rates.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

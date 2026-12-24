@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user needs a guides Microsoft Entra ID app registration, OAuth 2.0 authentication, and MSAL integration.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

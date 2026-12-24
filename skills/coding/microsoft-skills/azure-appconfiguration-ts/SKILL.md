@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when working with configuration settings, feature flags, Key Vault references, dynamic refresh, or centralized configuration management.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

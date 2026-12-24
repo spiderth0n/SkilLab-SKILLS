@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when the user invokes $asd-ste100-lang, requests ASD-STE100 language or Simplified Technical English, or asks for an ASD-STE100-aligned rewrite.
-- Not for: requests outside imported from lc0rp/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside lc0rp/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

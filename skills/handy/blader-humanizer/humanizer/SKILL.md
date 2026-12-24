@@ -22,7 +22,7 @@ metadata:
 - Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line
 closers, staged openers, forced triads, dashes everywhere, inflated claims, sales
 language, stock AI words, bold labels, or filler.
-- Not for: requests outside imported from blader/humanizer. Say so and suggest a better-suited skill.
+- Not for: requests outside blader/humanizer's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use for GEO content briefs, answer maps, citation-ready claim review, answer-surface-informed optimization, or GEO audits.
-- Not for: requests outside imported from nightflight6/open-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside nightflight6/open-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

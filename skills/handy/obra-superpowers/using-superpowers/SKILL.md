@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when starting any conversation - establishes how to find and use skills, requiring skill invocation before ANY response including clarifying questions.
-- Not for: requests outside imported from obra/superpowers. Say so and suggest a better-suited skill.
+- Not for: requests outside obra/superpowers's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

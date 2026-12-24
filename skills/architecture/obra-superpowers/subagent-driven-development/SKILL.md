@@ -20,7 +20,7 @@ metadata:
 ## When to use
 
 - Use when executing implementation plans with independent tasks in the current session.
-- Not for: requests outside imported from obra/superpowers. Say so and suggest a better-suited skill.
+- Not for: requests outside obra/superpowers's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 
