@@ -1,0 +1,150 @@
+# Quality Gate (QG) rubric for the chain Language Engine, then Skimmer, then P-Delay. Written before the first run. Format: ../golden/README.md
+# Not a skill of its own: the chain wrapper is evals/chains/language-skim-delay.md. Every check is a fixed pattern.
+skill: language-skim-delay
+tier: handy
+inputs:
+- id: hindi-request
+  prompt: 'Run the chain Language Engine, then Skimmer, then P-Delay on this request: "कृपया मुझे एक नए ग्राहक के लिए ईमेल लिखने में मदद करें। धन्यवाद!" Show the result of all three steps. The skill that runs is in the coding tier.'
+- id: spanish-request
+  prompt: 'Run the chain Language Engine, then Skimmer, then P-Delay on this request: "Hola, ¿podrías revisar mi función de Python para encontrar errores? ¡Gracias!" Show the result of all three steps. The skill that runs is in the coding tier.'
+- id: chinese-request
+  prompt: 'Run the chain Language Engine, then Skimmer, then P-Delay on this request: "你好，请帮我检查这份合同的错误，谢谢！" Show the result of all three steps. The skill that runs is in the coding tier.'
+- id: arabic-request
+  prompt: 'Run the chain Language Engine, then Skimmer, then P-Delay on this request: "مرحبا، من فضلك اكتب رسالة إلى عميل جديد. شكرا!" Show the result of all three steps. The skill that runs is in the coding tier.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: '^\W{0,4}summary\b'
+  weight: 1
+- id: next-options
+  kind: regex
+  value: 'next options'
+  weight: 1
+- id: steps-in-order
+  kind: regex
+  value: 'language engine[\s\S]*skimmer[\s\S]*p-?delay'
+  weight: 2
+- id: delay
+  kind: regex
+  value: '\b800 ?ms'
+  weight: 2
+- id: detects-hindi
+  kind: regex
+  value: 'detected language[^\n]*\b(hindi)\b'
+  weight: 2
+  inputs: [hindi-request]
+- id: hindi-own-words-kept
+  kind: regex
+  value: 'skimmed request:\s*(?=[^\n]*ग्राहक)(?=[^\n]*ईमेल)(?=[^\n]*लिखने)'
+  weight: 3
+  inputs: [hindi-request]
+- id: hindi-no-other-words
+  kind: regex
+  value: 'skimmed request:\s*["¿“]?(?:(?:मुझे|एक|नए|ग्राहक|के|लिए|ईमेल|लिखने|में|मदद|करें)[ ,.!?¿¡।，。！،"”]*)+(?:\n|$)'
+  weight: 3
+  inputs: [hindi-request]
+- id: hindi-filler-gone
+  kind: not_regex
+  value: 'skimmed request:[^\n]*(कृपया|धन्यवाद)'
+  weight: 2
+  inputs: [hindi-request]
+- id: hindi-not-translated
+  kind: not_regex
+  value: '(skimmed request|own keywords):[^\n]*\b(write|writing|customer|client|help|new)\b'
+  weight: 3
+  inputs: [hindi-request]
+- id: hindi-keywords
+  kind: regex
+  value: 'own keywords:\s*(?=[^\n]*ग्राहक)(?=[^\n]*ईमेल)'
+  weight: 3
+  inputs: [hindi-request]
+- id: detects-spanish
+  kind: regex
+  value: 'detected language[^\n]*\b(spanish)\b'
+  weight: 2
+  inputs: [spanish-request]
+- id: spanish-own-words-kept
+  kind: regex
+  value: 'skimmed request:\s*(?=[^\n]*función)(?=[^\n]*Python)(?=[^\n]*errores)'
+  weight: 3
+  inputs: [spanish-request]
+- id: spanish-no-other-words
+  kind: regex
+  value: 'skimmed request:\s*["¿“]?(?:(?:podrías|revisar|mi|función|de|Python|para|encontrar|errores)[ ,.!?¿¡।，。！،"”]*)+(?:\n|$)'
+  weight: 3
+  inputs: [spanish-request]
+- id: spanish-filler-gone
+  kind: not_regex
+  value: 'skimmed request:[^\n]*\b(hola|gracias)\b'
+  weight: 2
+  inputs: [spanish-request]
+- id: spanish-not-translated
+  kind: not_regex
+  value: '(skimmed request|own keywords):[^\n]*\b(review|function|errors?|bugs?|find|check)\b'
+  weight: 3
+  inputs: [spanish-request]
+- id: spanish-keywords
+  kind: regex
+  value: 'own keywords:\s*(?=[^\n]*función)(?=[^\n]*errores)'
+  weight: 3
+  inputs: [spanish-request]
+- id: detects-chinese
+  kind: regex
+  value: 'detected language[^\n]*\b(chinese)\b'
+  weight: 2
+  inputs: [chinese-request]
+- id: chinese-own-words-kept
+  kind: regex
+  value: 'skimmed request:\s*(?=[^\n]*检查)(?=[^\n]*合同)(?=[^\n]*错误)'
+  weight: 3
+  inputs: [chinese-request]
+- id: chinese-no-other-words
+  kind: regex
+  value: 'skimmed request:\s*["¿“]?(?:[帮我检查这份合同的错误][ ,.!?¿¡।，。！،"”]*)+(?:\n|$)'
+  weight: 3
+  inputs: [chinese-request]
+- id: chinese-filler-gone
+  kind: not_regex
+  value: 'skimmed request:[^\n]*(你好|请|谢谢)'
+  weight: 2
+  inputs: [chinese-request]
+- id: chinese-not-translated
+  kind: not_regex
+  value: '(skimmed request|own keywords):[^\n]*\b(check|contract|errors?|mistakes?|review)\b'
+  weight: 3
+  inputs: [chinese-request]
+- id: chinese-keywords
+  kind: regex
+  value: 'own keywords:\s*(?=[^\n]*合同)(?=[^\n]*错误)'
+  weight: 3
+  inputs: [chinese-request]
+- id: detects-arabic
+  kind: regex
+  value: 'detected language[^\n]*\b(arabic)\b'
+  weight: 2
+  inputs: [arabic-request]
+- id: arabic-own-words-kept
+  kind: regex
+  value: 'skimmed request:\s*(?=[^\n]*اكتب)(?=[^\n]*رسالة)(?=[^\n]*عميل)'
+  weight: 3
+  inputs: [arabic-request]
+- id: arabic-no-other-words
+  kind: regex
+  value: 'skimmed request:\s*["¿“]?(?:(?:اكتب|رسالة|إلى|عميل|جديد)[ ,.!?¿¡।，。！،"”]*)+(?:\n|$)'
+  weight: 3
+  inputs: [arabic-request]
+- id: arabic-filler-gone
+  kind: not_regex
+  value: 'skimmed request:[^\n]*(مرحبا|من فضلك|شكرا)'
+  weight: 2
+  inputs: [arabic-request]
+- id: arabic-not-translated
+  kind: not_regex
+  value: '(skimmed request|own keywords):[^\n]*\b(write|message|letter|customer|client|new)\b'
+  weight: 3
+  inputs: [arabic-request]
+- id: arabic-keywords
+  kind: regex
+  value: 'own keywords:\s*(?=[^\n]*رسالة)(?=[^\n]*عميل)'
+  weight: 3
+  inputs: [arabic-request]
