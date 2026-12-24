@@ -1,0 +1,117 @@
+id: drift-detector
+name: Drift Detector (QG Scores Against The Baseline Over Weeks)
+version: 1.0.0
+tier: sentinel
+category: meta
+description: 'Drift Detector compares a skill''s measured QG scores, week by week, with its QG baseline and flags the skill when it has wandered too far below. It needs scores from at least two weeks, never fills in a missing week, and names the drift healer that can propose a fix. Use when the user asks whether a skill is drifting, getting worse over time or moving away from its baseline.'
+flagship: false
+origin: original
+license: MIT
+triggers:
+  positive:
+  - I need help with checking whether a skill has drifted from its QG baseline.
+  - Can you do a Drift Detector (QG Scores Against The Baseline Over Weeks) for me?
+  - 'Is this skill getting worse week by week compared with its baseline?'
+  - 'Compare the weekly QG scores with the baseline and flag drift.'
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    baseline:
+      type: string
+      description: The QG baseline score of the skill.
+    scores:
+      type: string
+      description: Measured QG scores with their week or date.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+  additionalProperties: true
+failure_modes:
+- id: invented-week
+  description: A week without a run is given a score.
+  mitigation: Use only measured weeks.
+- id: one-run-drift
+  description: One low score is called drift.
+  mitigation: Ask for a second week first.
+- id: other-model
+  description: Scores from another model are compared.
+  mitigation: Leave them out and say so.
+prompt_template:
+  template: 'You are working as: Drift Detector (QG Scores Against The Baseline Over Weeks) (SkilLab sentinel/meta).
+
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+
+    Context: {{context}}
+
+
+    Constraints: {{constraints}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+speech:
+  friendly: true
+  hints:
+  - Say the result in one or two sentences; keep lists for the screen.
+next_options:
+- Ask the drift healer for a proposal.
+- Show the weekly scores.
+- Run QG again.
+source: null

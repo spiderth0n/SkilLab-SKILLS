@@ -1,0 +1,44 @@
+# SkilLab-test cases for drift-detector. They pass offline with the fake model;
+# run e.g. skillab-test test skills/sentinel/meta/drift-detector --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need help with checking whether a skill has drifted from its QG baseline.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+- id: second-request
+  prompt: 'Is this skill getting worse week by week compared with its baseline?'
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+triggers:
+- id: positive-1
+  prompt: Can you do a Drift Detector (QG Scores Against The Baseline Over Weeks) for me?
+  expect_skill: true
+- id: positive-2
+  prompt: 'Compare the weekly QG scores with the baseline and flag drift.'
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

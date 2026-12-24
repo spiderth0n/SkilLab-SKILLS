@@ -83,3 +83,19 @@ Where it runs:
 
 Regenerate it with the other originals: `python tools/importers/build_originals.py`.
 
+## The four watching Sentinels
+
+These watch and report. They are not healers, so there are still 14 of those. Each has a script that runs offline with the
+standard library, and SkilLab-Router runs the same file around its own requests.
+
+- **Rate-limit Guardian** (`meta/rate-limit-guardian`) compares the tokens a session really used with its quota. Near the quota it
+  works out a pause, and it stops when the largest call so far would no longer fit. The waiting itself is P-Delay's job. Without a
+  quota it says NOT JUDGED.
+- **PII Scrubber** (`security/pii-scrubber`) replaces emails, phone numbers, cards, ID numbers, addresses and listed names with
+  placeholders before a text is logged or sent out. For keys and passwords it calls the audit-log skill's redaction. It goes by
+  patterns, so a name nobody listed stays in.
+- **Drift Detector** (`meta/drift-detector`) reads QG results from different weeks and compares them with the QG baseline. It needs two
+  measured weeks on the same model, and names the drift healer that can write a proposal.
+- **Cost Sentinel** (`meta/cost-sentinel`) adds up spend per skill and per request, and alerts when a request costs more than 3 times the
+  median of earlier ones. It has no built-in prices: a model without one stays UNPRICED.
+
