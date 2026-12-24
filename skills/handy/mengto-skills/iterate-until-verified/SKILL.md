@@ -4,7 +4,7 @@ description: Apply a prompt-agnostic execution and verification loop to any subs
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mengto-skills, mengto-skills
+  tags: handy, mengto-skills
   tier: handy
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Iterate Until Verified
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/codex/iterate-until-verified) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/codex/iterate-until-verified) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks to fan out work, use subagents or independent reviewers, loop until done, benchmark against references, apply a harsh critic, compare candidates blind, improve an existing prompt with verification, or conti.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

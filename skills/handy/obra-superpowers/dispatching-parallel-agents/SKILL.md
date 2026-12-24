@@ -4,7 +4,7 @@ description: Use when facing 2+ independent tasks that can be worked on without 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, obra-superpowers, obra-superpowers
+  tags: handy, obra-superpowers
   tier: handy
   category: obra-superpowers
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Dispatching Parallel Agents
 
-> Imported from obra/superpowers skill, imported from [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents) (MIT, by 2025 Jesse Vincent) and normalised for SkilLab.
+> Imported from [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/dispatching-parallel-agents) (MIT, by 2025 Jesse Vincent) and normalised for SkilLab.
 
 ## When to use
 
 - Use when facing 2+ independent tasks that can be worked on without shared state or sequential dependencies.
-- Not for: requests outside imported from obra/superpowers. Say so and suggest a better-suited skill.
+- Not for: requests outside obra/superpowers's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

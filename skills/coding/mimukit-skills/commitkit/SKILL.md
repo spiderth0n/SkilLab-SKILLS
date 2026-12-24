@@ -4,7 +4,7 @@ description: Commit this session's changes with Conventional Commits messages de
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mimukit-skills, mimukit-skills
+  tags: coding, mimukit-skills
   tier: coding
   category: mimukit-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Commitkit
 
-> Imported from mimukit/skills skill, imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/commitkit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
+> Imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/commitkit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks to commit changes, says "commit this", runs "/commitkit", runs "/commitkit all" to commit every change in the tree, or wants a well-formed commit message written for staged work, even if they don't spell ou.
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

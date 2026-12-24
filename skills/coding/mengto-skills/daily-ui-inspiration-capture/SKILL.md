@@ -4,7 +4,7 @@ description: Create a recurring daily UI inspiration capture. Use when the user 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Daily UI Inspiration Capture
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/codex/daily-ui-inspiration-capture) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/codex/daily-ui-inspiration-capture) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks to run, refresh, package, or validate dated UI inspiration bundles, especially for `articles/YYYY-MM-DD-ui-inspiration-capture/` outputs, Framer/Dribbble landing-page inspiration, motion-study screenshots/v.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -4,7 +4,7 @@ description: Rewrite a separate copy of supplied or selected content using ISO 2
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, lc0rp-agent-skills, lc0rp-agent-skills
+  tags: handy, lc0rp-agent-skills
   tier: handy
   category: lc0rp-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Plain Lang
 
-> Imported from lc0rp/agent-skills skill, imported from [lc0rp/agent-skills](https://github.com/lc0rp/agent-skills/tree/ea65d6de52ef2122c4090295f86d13d1c0374fd6/plain-lang) (MIT, by 2026 Luke (lc0rp)) and normalised for SkilLab.
+> Imported from [lc0rp/agent-skills](https://github.com/lc0rp/agent-skills/tree/ea65d6de52ef2122c4090295f86d13d1c0374fd6/plain-lang) (MIT, by 2026 Luke (lc0rp)) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user invokes or tags $plain-lang, asks for a plain-language version, or marks, highlights, comments on, selects, or attaches a phrase, passage, document, email, web page, PDF, DOCX, slide deck, spreadsheet text, or o.
-- Not for: requests outside imported from lc0rp/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside lc0rp/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -4,7 +4,7 @@ description: 'When the user wants press and media coverage, or asks what to say 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, coreyhaines31-marketingskills, coreyhaines31-marketingskills
+  tags: coding, coreyhaines31-marketingskills
   tier: coding
   category: coreyhaines31-marketingskills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Public Relations
 
-> Imported from coreyhaines31/marketingskills skill, imported from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c/skills/public-relations) (MIT, by 2025 Corey Haines) and normalised for SkilLab.
+> Imported from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c/skills/public-relations) (MIT, by 2025 Corey Haines) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user wants press and media coverage, or asks what to say to a reporter, whether a story is newsworthy, or how to handle a crisis: pitches, press releases, media lists, HARO, op-eds, podcast guest prep, newsjacking (p.
-- Not for: requests outside imported from coreyhaines31/marketingskills. Say so and suggest a better-suited skill.
+- Not for: requests outside coreyhaines31/marketingskills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

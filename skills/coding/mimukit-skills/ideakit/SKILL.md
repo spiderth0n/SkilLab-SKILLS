@@ -4,7 +4,7 @@ description: Think an idea through across many sessions, with one ideas repo hol
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mimukit-skills, mimukit-skills
+  tags: coding, mimukit-skills
   tier: coding
   category: mimukit-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Ideakit
 
-> Imported from mimukit/skills skill, imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/ideakit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
+> Imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/ideakit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user says "jot this down", "promote that jot", "capture this idea", "let's think about the <X> idea", "where do my ideas stand", "research <X> for this idea", "is the <X> idea worth building", "I'm dropping the <X> i.
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

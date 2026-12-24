@@ -4,7 +4,7 @@ description: Run the whole chain for a long YouTube tutorial (15 to 25 minutes) 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Landing Page To Tutorial
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/video-editing/landing-page-to-tutorial) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/video-editing/landing-page-to-tutorial) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when someone asks for a tutorial video from a landing page or a site build, "a tutorial like the last one", a long-form "how I built this page with AI" video, a sponsored build tutorial, or wants to know what to do next anywh.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -4,7 +4,7 @@ description: Generate an interactive bash wizard that walks a human through step
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mattpocock-skills, mattpocock-skills
+  tags: coding, mattpocock-skills
   tier: coding
   category: mattpocock-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Wizard
 
-> Imported from mattpocock/skills skill, imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/wizard) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
+> Imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/wizard) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
 
 ## When to use
 
 - Use when provisioning infrastructure, setting up credentials or CI secrets, walking an unfamiliar third-party dashboard, or running a one-off migration or cutover.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

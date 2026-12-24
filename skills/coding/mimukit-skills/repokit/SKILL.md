@@ -4,7 +4,7 @@ description: 'Configure a GitHub repo through gh in four modes: an inferred Abou
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mimukit-skills, mimukit-skills
+  tags: coding, mimukit-skills
   tier: coding
   category: mimukit-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Repokit
 
-> Imported from mimukit/skills skill, imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/repokit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
+> Imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/repokit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user says "set the repo description", "add topics", "provision the workflow labels", "set up this new repo", or "renumber the docs".
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

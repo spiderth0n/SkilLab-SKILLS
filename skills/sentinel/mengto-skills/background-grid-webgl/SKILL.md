@@ -4,7 +4,7 @@ description: Create a perspective WebGL background grid with fading lines, subtl
 license: MIT
 metadata:
   version: 1.0.0
-  tags: sentinel, mengto-skills, mengto-skills
+  tags: sentinel, mengto-skills
   tier: sentinel
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Background Grid Webgl
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/web-design/background-grid-webgl) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/web-design/background-grid-webgl) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a create a perspective WebGL background grid with fading lines, subtle particle haze, slow forward drift, and gentle camera parallax.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -4,7 +4,7 @@ description: 'Turn an article, case study, brand narrative, product journey, or 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, mengto-skills, mengto-skills
+  tags: architecture, mengto-skills
   tier: architecture
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Scroll World Storytelling
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/web-design/scroll-world-storytelling) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/web-design/scroll-world-storytelling) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks for a scroll world, fly-through landing page, article-to-website transformation, animated planet, data scrollytelling, video-scrubbed page, connected visual journey, or story-led alternative to ordinary sta.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

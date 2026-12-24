@@ -4,7 +4,7 @@ description: Build reversible scroll-controlled visual transformations with a pi
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, mengto-skills, mengto-skills
+  tags: architecture, mengto-skills
   tier: architecture
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Scroll Scrubbed Visual Sequence
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/web-design/scroll-scrubbed-visual-sequence) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/web-design/scroll-scrubbed-visual-sequence) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use for hero transformations, product assembly, interface state walkthroughs, object rotation, diagrams, or photo sequences that must move forward and backward with native scrolling.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

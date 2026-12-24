@@ -4,7 +4,7 @@ description: 将用户提供的现有文章草稿编辑为准确、连贯、可�
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, nightflight6-open-agent-skills, nightflight6-open-agent-skills
+  tags: handy, nightflight6-open-agent-skills
   tier: handy
   category: nightflight6-open-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Publication Ready Article Editor Nightflight6
 
-> Imported from Nightflight6/open-agent-skills skill, imported from [Nightflight6/open-agent-skills](https://github.com/Nightflight6/open-agent-skills/tree/0f46355067d30f4ebaa0326bb1d2c3ab06fc1c03/skills/zh-CN/publication-ready-article-editor) (MIT, by 2026 Nightflight6) and normalised for SkilLab.
+> Imported from [Nightflight6/open-agent-skills](https://github.com/Nightflight6/open-agent-skills/tree/0f46355067d30f4ebaa0326bb1d2c3ab06fc1c03/skills/zh-CN/publication-ready-article-editor) (MIT, by 2026 Nightflight6) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a 将用户提供的现有文章草稿编辑为准确、连贯、可直接发布的成稿，同时保留有依据的事实、原意和作者声音。适用于用户要求对完整文章进行结构编辑、实质编辑、行文编辑、文字编辑、校对或发布前终审。不适用于从零撰写文章、翻译、摘要、只生成标题、改写单句或短消息，以及关键词研究。.
-- Not for: requests outside imported from nightflight6/open-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside nightflight6/open-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

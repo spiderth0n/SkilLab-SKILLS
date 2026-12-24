@@ -4,7 +4,7 @@ description: Records decisions and documentation, and detects when documentation
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, addyosmani-agent-skills, addyosmani-agent-skills
+  tags: coding, addyosmani-agent-skills
   tier: coding
   category: addyosmani-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Documentation And Adrs
 
-> Imported from addyosmani/agent-skills skill, imported from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/documentation-and-adrs) (MIT, by 2025 Addy Osmani) and normalised for SkilLab.
+> Imported from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/documentation-and-adrs) (MIT, by 2025 Addy Osmani) and normalised for SkilLab.
 
 ## When to use
 
 - Use when you need to document an architecture decision (ADR) or the reasoning behind a design choice, when changing public APIs, shipping features, when docs may be stale or out of sync with the code they describe, when working o.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

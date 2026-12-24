@@ -4,7 +4,7 @@ description: Brand voice, visual identity, messaging frameworks, asset managemen
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, nextlevelbuilder-ui-ux-pro-max-skill, nextlevelbuilder-ui-ux-pro-max-skill
+  tags: handy, nextlevelbuilder-ui-ux-pro-max-skill
   tier: handy
   category: nextlevelbuilder-ui-ux-pro-max-skill
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Brand
 
-> Imported from nextlevelbuilder/ui-ux-pro-max-skill skill, imported from [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/4c3e245ba35b05be63768977a7e185acb95d77d4/.claude/skills/brand) (MIT, by 2024 Next Level Builder) and normalised for SkilLab.
+> Imported from [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/4c3e245ba35b05be63768977a7e185acb95d77d4/.claude/skills/brand) (MIT, by 2024 Next Level Builder) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a brand voice, visual identity, messaging frameworks, asset management, brand consistency.
-- Not for: requests outside imported from nextlevelbuilder/ui-ux-pro-max-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside nextlevelbuilder/ui-ux-pro-max-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 
