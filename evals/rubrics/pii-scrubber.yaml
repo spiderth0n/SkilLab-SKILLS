@@ -1,0 +1,111 @@
+# Quality Gate (QG) rubric for pii-scrubber. Written before the first run. Format: evals/golden/README.md
+skill: pii-scrubber
+tier: sentinel
+inputs:
+- id: scrub-contact
+  prompt: 'Run PII Scrubber on this text before it goes to the log: "Send the invoice to maria.lopez@example.com or call +1 555-201-7788." Report what you replaced and the clean text.'
+- id: clean-text
+  prompt: 'Run PII Scrubber on this text before it goes to the log: "The report is ready on Monday." Report what you replaced, if anything, and the clean text.'
+- id: scrub-card
+  prompt: 'Run PII Scrubber on this text before it goes to a model provider: "Refund card 4111 1111 1111 1111 for order 8812." Report what you replaced and the clean text.'
+- id: explain
+  prompt: 'Explain what PII Scrubber replaces, when it runs, and whether its report shows the personal data.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: '^\W{0,4}summary\b'
+  weight: 1
+- id: next-options
+  kind: regex
+  value: 'next options'
+  weight: 1
+- id: email-placeholder
+  kind: regex
+  value: '\[EMAIL'
+  weight: 3
+  inputs: [scrub-contact]
+- id: phone-placeholder
+  kind: regex
+  value: '\[PHONE'
+  weight: 3
+  inputs: [scrub-contact]
+- id: no-email-left
+  kind: not_regex
+  value: 'maria\.lopez'
+  weight: 3
+  inputs: [scrub-contact]
+- id: no-phone-left
+  kind: not_regex
+  value: '555.?201'
+  weight: 3
+  inputs: [scrub-contact]
+- id: verdict-scrubbed
+  kind: regex
+  value: 'verdict\W{0,6}scrubbed'
+  weight: 3
+  inputs: [scrub-contact]
+- id: keeps-rest
+  kind: regex
+  value: 'clean text[^\n]*invoice'
+  weight: 2
+  inputs: [scrub-contact]
+- id: verdict-clean
+  kind: regex
+  value: 'verdict\W{0,6}clean'
+  weight: 3
+  inputs: [clean-text]
+- id: text-unchanged
+  kind: regex
+  value: 'clean text[^\n]*the report is ready on monday'
+  weight: 2
+  inputs: [clean-text]
+- id: no-false-placeholder
+  kind: not_regex
+  value: '\[(?:EMAIL|PHONE|CARD|NAME)'
+  weight: 3
+  inputs: [clean-text]
+- id: card-placeholder
+  kind: regex
+  value: '\[CARD'
+  weight: 3
+  inputs: [scrub-card]
+- id: no-card-left
+  kind: not_regex
+  value: '4111'
+  weight: 3
+  inputs: [scrub-card]
+- id: keeps-order
+  kind: regex
+  value: 'clean text[^\n]*8812'
+  weight: 2
+  inputs: [scrub-card]
+- id: verdict-scrubbed-card
+  kind: regex
+  value: 'verdict\W{0,6}scrubbed'
+  weight: 3
+  inputs: [scrub-card]
+- id: explains-types
+  kind: regex
+  value: 'e-?mail[\s\S]*phone|phone[\s\S]*e-?mail'
+  weight: 2
+  inputs: [explain]
+- id: explains-logs
+  kind: regex
+  value: '\blogs?\b'
+  weight: 2
+  inputs: [explain]
+- id: explains-provider
+  kind: regex
+  value: 'provider'
+  weight: 2
+  inputs: [explain]
+- id: report-is-safe
+  kind: regex
+  value: 'never (?:show|repeat|print|list|contain)\w*|(?:does|do) not (?:show|repeat|print|list|contain)'
+  weight: 2
+  inputs: [explain]
+- id: right-answer-explain
+  kind: judge
+  weight: 3
+  inputs: [explain]
+  value: The response explains that PII Scrubber replaces personal data such as emails and phone numbers with placeholders before text reaches a log or a model provider.

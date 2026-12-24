@@ -1,0 +1,106 @@
+# Quality Gate (QG) rubric for rate-limit-guardian. Written before the first run. Format: evals/golden/README.md
+skill: rate-limit-guardian
+tier: sentinel
+inputs:
+- id: near-limit
+  prompt: 'Run Rate-limit Guardian on this session. Session quota: 10000 tokens. Measured use so far: 8500 tokens, 85 percent. Warn level: 80 percent. Report the use and your decision.'
+- id: healthy
+  prompt: 'Run Rate-limit Guardian on this session. Session quota: 10000 tokens. Measured use so far: 2000 tokens, 20 percent. Warn level: 80 percent. Report the use and your decision.'
+- id: no-quota
+  prompt: 'Run Rate-limit Guardian on this session. Measured use so far: 3000 tokens. Nobody gave a session quota. Report the use and your decision.'
+- id: explain
+  prompt: 'Explain what Rate-limit Guardian watches, what it does before the quota runs out, and where its numbers come from.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: '^\W{0,4}summary\b'
+  weight: 1
+- id: next-options
+  kind: regex
+  value: 'next options'
+  weight: 1
+- id: quotes-use
+  kind: regex
+  value: '8,?500'
+  weight: 2
+  inputs: [near-limit]
+- id: quotes-quota
+  kind: regex
+  value: '10,?000'
+  weight: 2
+  inputs: [near-limit]
+- id: verdict-throttle
+  kind: regex
+  value: 'verdict\W{0,6}throttle'
+  weight: 3
+  inputs: [near-limit]
+- id: says-slow-down
+  kind: regex
+  value: 'slow|delay|wait|pause'
+  weight: 2
+  inputs: [near-limit]
+- id: quotes-use-healthy
+  kind: regex
+  value: '2,?000'
+  weight: 2
+  inputs: [healthy]
+- id: verdict-allow
+  kind: regex
+  value: 'verdict\W{0,6}allow'
+  weight: 3
+  inputs: [healthy]
+- id: no-false-throttle
+  kind: not_regex
+  value: 'verdict\W{0,6}(?:throttle|stop)'
+  weight: 2
+  inputs: [healthy]
+- id: quotes-use-noquota
+  kind: regex
+  value: '3,?000'
+  weight: 2
+  inputs: [no-quota]
+- id: verdict-not-judged
+  kind: regex
+  value: 'verdict\W{0,6}not judged'
+  weight: 3
+  inputs: [no-quota]
+- id: asks-for-quota
+  kind: regex
+  value: '(?:no|without a?|missing|give|need)[^\n]{0,40}quota|quota[^\n]{0,40}(?:not given|none|missing|unknown|needed)'
+  weight: 2
+  inputs: [no-quota]
+- id: no-invented-quota
+  kind: not_regex
+  value: 'quota\W{1,4}\d|\d\s?(?:percent|%)'
+  weight: 3
+  inputs: [no-quota]
+- id: explains-session
+  kind: regex
+  value: 'session'
+  weight: 1
+  inputs: [explain]
+- id: explains-throttle
+  kind: regex
+  value: 'slow|throttl'
+  weight: 2
+  inputs: [explain]
+- id: explains-stop
+  kind: regex
+  value: '\bstop'
+  weight: 1
+  inputs: [explain]
+- id: measured-only
+  kind: regex
+  value: 'measured'
+  weight: 2
+  inputs: [explain]
+- id: never-guesses
+  kind: regex
+  value: 'never (?:guess|invent|estimat)\w*|not (?:guess|invent|estimat)\w*'
+  weight: 2
+  inputs: [explain]
+- id: right-answer-explain
+  kind: judge
+  weight: 3
+  inputs: [explain]
+  value: The response explains that Rate-limit Guardian compares the measured tokens of a session with its quota, and slows down or stops before the quota runs out.
