@@ -3,7 +3,7 @@
 [![CI](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml/badge.svg)](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-I built SkilLab-SKILLS as the skills library for SkilLab. It holds 1,381 professional agent skills in four tiers (handy, coding, architecture and
+I built SkilLab-SKILLS as the skills library for SkilLab. It holds 1,382 professional agent skills in four tiers (handy, coding, architecture and
 sentinel). I gave each one a SKILL.md with JSON Schema inputs and outputs, trigger phrases, failure modes, a prompt template
 and SkilLab-test cases. I generated one file, `skills.manifest.json`, so SPEEK can route requests with it.
 
@@ -344,7 +344,7 @@ server. See [docs/exporting.md](docs/exporting.md).
 
 ~~~text
 tools/importers/     curation list, category map, importers and generators (maintainers only)
-skills/              1381 skill folders + generated index.json files
+skills/              1382 skill folders + generated index.json files
 schemas/             skill.schema.json, manifest.schema.json
 tools/validate.py    structural validator        tools/build_manifest.py  manifest/index/catalog generator
 tools/mcp_server.py  MCP server                  tools/ecosystem_check.py SkilLab-hub lint + SkilLab-test run
