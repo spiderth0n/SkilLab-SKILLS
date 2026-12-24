@@ -1,7 +1,7 @@
 {
   "tier": "sentinel",
   "description": "Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.",
-  "count": 22,
+  "count": 29,
   "categories": [
     {
       "id": "drift",
@@ -26,7 +26,7 @@
     {
       "id": "meta",
       "title": "Self-expanding healer",
-      "count": 1
+      "count": 7
     },
     {
       "id": "mengto-skills",
@@ -36,7 +36,7 @@
     {
       "id": "security",
       "title": "Security healers",
-      "count": 2
+      "count": 3
     }
   ],
   "skills": [
@@ -364,6 +364,96 @@
       "speech_friendly": false
     },
     {
+      "id": "cost-sentinel",
+      "name": "Cost Sentinel (Spend Per Skill And Per Request)",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/cost-sentinel",
+      "description": "Cost Sentinel tracks what each skill and each request really cost, from measured tokens and the prices someone set, and alerts when a request costs far more than usual for that skill. A model without a price stays unpriced; it never guesses a price. Use when the user asks what a skill or request costs, wants spend tracked, or wants an alert on unusual cost or token use.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with tracking what each skill costs.",
+        "Can you do a Cost Sentinel (Spend Per Skill And Per Request) for me?",
+        "Which request cost far more than usual for this skill?",
+        "Alert me when the spend per request on a skill jumps."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "drift-detector",
+      "name": "Drift Detector (QG Scores Against The Baseline Over Weeks)",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/drift-detector",
+      "description": "Drift Detector compares a skill's measured QG scores, week by week, with its QG baseline and flags the skill when it has wandered too far below. It needs scores from at least two weeks, never fills in a missing week, and names the drift healer that can propose a fix. Use when the user asks whether a skill is drifting, getting worse over time or moving away from its baseline.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with checking whether a skill has drifted from its QG baseline.",
+        "Can you do a Drift Detector (QG Scores Against The Baseline Over Weeks) for me?",
+        "Is this skill getting worse week by week compared with its baseline?",
+        "Compare the weekly QG scores with the baseline and flag drift."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "hallucination-fix",
+      "name": "Hallucination Fix (Correct Or Quarantine Invented Content)",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/hallucination-fix",
+      "description": "Hallucination Fix finds invented content in generated interview questions or a seed profile, such as tools, habits or preferences the person never mentioned. It compares each item with the person's own answers, corrects what those answers can repair and quarantines the rest. It never guesses a replacement. Use when the user asks to fix or quarantine hallucinated content in SkilLab-RAID questions, a seed profile or a style profile, or to remove made-up facts about a person.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with fixing invented facts in an interview question.",
+        "Can you do a Hallucination Fix (Correct Or Quarantine Invented Content) for me?",
+        "Quarantine made-up keywords in this seed profile.",
+        "This RAID question mentions a tool the person never said they use. Correct it."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "hallucination-guard",
+      "name": "Hallucination Guard (Claim Check Before Output)",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/hallucination-guard",
+      "description": "Hallucination Guard checks an output before it passes. It pulls out checkable claims (skill names and ids, tiers, counts, tools, commands, versions and links), compares each one with the local skill catalog, manifests and known facts, and reports it as verified, unverified or in conflict, then gives a pass or flag verdict. It never edits the output and never guesses. Use when the user asks to check a reply, skill output or routing response for hallucinations, invented skills or wrong counts before it is sent, or to configure Hallucination Guard.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with checking an output for hallucinations before it is sent.",
+        "Can you do a Hallucination Guard (Claim Check Before Output) for me?",
+        "Check this reply for invented skill names and wrong counts.",
+        "Verify the claims in this routing response against the local skill catalog."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "rate-limit-guardian",
+      "name": "Rate-limit Guardian (Slow Down Before The Quota Runs Out)",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/rate-limit-guardian",
+      "description": "Rate-limit Guardian watches how many tokens a session has really used, compares that with the session quota, and slows down or stops before the quota runs out. It uses only measured token counts and a quota someone set, and never guesses either. Use when the user asks to watch token use, throttle a session, avoid hitting a rate limit or quota, or check how much of a token budget is left.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with keeping this session under its token quota.",
+        "Can you do a Rate-limit Guardian (Slow Down Before The Quota Runs Out) for me?",
+        "Throttle this session before the quota runs out.",
+        "How much of the session token budget is used? Slow down if it is close."
+      ],
+      "speech_friendly": true
+    },
+    {
       "id": "self-expanding-healer",
       "name": "Self-Expanding Healer",
       "category": "meta",
@@ -379,6 +469,24 @@
         "Use the self-expanding-healer skill on my request."
       ],
       "speech_friendly": false
+    },
+    {
+      "id": "skimmer",
+      "name": "Skimmer (Personal Keyword Skimming)",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/skimmer",
+      "description": "Skimmer skims a user's prompt down to the keywords that user actually used, dropping filler, pleasantries and repeated phrases while keeping every content keyword in the user's own order and wording, adding no new words. Where a style-twin profile exists it uses the user's personal keyword patterns from the captured corpus to decide what is theirs and keep it. It returns the skimmed prompt and the list of kept keywords, and is deterministic. Use when the user asks to skim, condense, shorten or clean up a prompt to its essential keywords without losing their own words or intent, or to configure Skimmer.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with skimming a prompt down to its essential keywords.",
+        "Can you do a Skimmer (Personal Keyword Skimming) for me?",
+        "Skim my prompt down to my own keywords without losing my wording.",
+        "Condense this prompt to its essential keywords and keep my personal keyword patterns."
+      ],
+      "speech_friendly": true
     },
     {
       "id": "audit-log",
@@ -416,6 +524,24 @@
         "Check whether this skill's MCP config exfiltrates credentials."
       ],
       "speech_friendly": false
+    },
+    {
+      "id": "pii-scrubber",
+      "name": "PII Scrubber (Personal Data Out Before Logs And Providers)",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/sentinel/security/pii-scrubber",
+      "description": "PII Scrubber replaces personal data in a text with placeholders before the text reaches a log or an external model provider. It covers emails, phone numbers, payment cards, bank and national ID numbers, public IP addresses, street addresses and names it is told about. Its report never shows the original values. Use when the user asks to scrub, mask, redact or anonymise personal data in a message, log, transcript or prompt.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with removing personal data from this message.",
+        "Can you do a PII Scrubber (Personal Data Out Before Logs And Providers) for me?",
+        "Scrub the emails and phone numbers before this goes to the log.",
+        "Mask the personal details in this transcript before we send it to a model provider."
+      ],
+      "speech_friendly": true
     }
   ]
 }

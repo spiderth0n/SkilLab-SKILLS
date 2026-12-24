@@ -1,0 +1,44 @@
+# SkilLab-test cases for hallucination-guard. They pass offline with the fake model;
+# run e.g. skillab-test test skills/sentinel/meta/hallucination-guard --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need help with checking an output for hallucinations before it is sent.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+- id: check-reply
+  prompt: Check this reply for invented skill names and wrong counts
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+triggers:
+- id: positive-1
+  prompt: Can you do a Hallucination Guard (Claim Check Before Output) for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Verify the claims in this routing response against the local skill catalog.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

@@ -2,7 +2,7 @@
   "tier": "sentinel",
   "category": "security",
   "title": "Security healers",
-  "count": 2,
+  "count": 3,
   "skills": [
     {
       "id": "audit-log",
@@ -40,6 +40,24 @@
         "Check whether this skill's MCP config exfiltrates credentials."
       ],
       "speech_friendly": false
+    },
+    {
+      "id": "pii-scrubber",
+      "name": "PII Scrubber (Personal Data Out Before Logs And Providers)",
+      "category": "security",
+      "version": "1.0.0",
+      "path": "skills/sentinel/security/pii-scrubber",
+      "description": "PII Scrubber replaces personal data in a text with placeholders before the text reaches a log or an external model provider. It covers emails, phone numbers, payment cards, bank and national ID numbers, public IP addresses, street addresses and names it is told about. Its report never shows the original values. Use when the user asks to scrub, mask, redact or anonymise personal data in a message, log, transcript or prompt.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with removing personal data from this message.",
+        "Can you do a PII Scrubber (Personal Data Out Before Logs And Providers) for me?",
+        "Scrub the emails and phone numbers before this goes to the log.",
+        "Mask the personal details in this transcript before we send it to a model provider."
+      ],
+      "speech_friendly": true
     }
   ]
 }
