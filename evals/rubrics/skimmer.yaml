@@ -1,0 +1,57 @@
+# Quality Gate (QG) rubric for skimmer. Format: evals/golden/README.md
+skill: skimmer
+tier: sentinel
+inputs:
+- id: skim-example
+  prompt: 'Use Skimmer on this prompt: "Hi, could you please review my Python function for bugs? Thanks!" Show the skimmed
+    prompt and the kept keywords, and explain what Skimmer keeps and what it removes.'
+- id: personal-patterns
+  prompt: 'Explain how Skimmer skims a prompt down to the user''s actual keywords rather than generic ones, how it treats
+    the user''s personal keyword patterns from a style-twin profile, and how I turn Skimmer on.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: skimmed-result
+  kind: regex
+  value: review my Python function for bugs
+  weight: 3
+  inputs: [skim-example]
+- id: keeps-user-keywords
+  kind: contains_any
+  value:
+  - keyword
+  - keywords
+  weight: 2
+- id: keeps-order
+  kind: contains_any
+  value:
+  - order
+  - pattern
+  - wording
+  weight: 1
+- id: removes-filler
+  kind: contains_any
+  value:
+  - filler
+  - pleasantries
+  - politeness
+  weight: 1
+- id: personal-patterns
+  kind: contains_any
+  value:
+  - personal
+  - style-twin
+  weight: 2
+  inputs: [personal-patterns]
+- id: right-answer
+  kind: judge
+  weight: 3
+  value: The response describes Skimmer as keeping the user's own content keywords in the user's order and wording while
+    removing only filler such as greetings, pleasantries or politeness words, without adding new words or rewording the
+    prompt.
