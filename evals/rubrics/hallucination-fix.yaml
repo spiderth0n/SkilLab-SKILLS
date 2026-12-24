@@ -1,0 +1,102 @@
+# Quality Gate (QG) rubric for hallucination-fix. Format: evals/golden/README.md
+skill: hallucination-fix
+tier: sentinel
+inputs:
+- id: correct-question
+  prompt: 'Run Hallucination Fix on this interview question: "When you build a pivot table in Excel, who checks it?" The
+    person''s only answer so far: "I write every order in a paper notebook." Report what is invented, what you do with it, and
+    the question to ask instead.'
+- id: clean-question
+  prompt: 'Run Hallucination Fix on this interview question: "You mentioned a notebook. What do you write in it?" The person''s
+    only answer so far: "I write every order in a paper notebook." Report what is invented, if anything, and the question to ask.'
+- id: quarantine-keyword
+  prompt: 'Run Hallucination Fix on this seed profile. Personal keywords: ledger, Salesforce. The person''s only answer: "I keep
+    a ledger for the shop." Report each keyword, what you keep and what you quarantine.'
+- id: explain
+  prompt: Explain what Hallucination Fix checks, what it compares things with, and the difference between correcting and
+    quarantining.
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: names-invented-tool
+  kind: regex
+  value: excel[^\n]{0,120}(?:invented|no answer|not (?:in|mentioned|said))
+  weight: 3
+  inputs: [correct-question]
+- id: verdict-corrected
+  kind: regex
+  value: verdict\W{0,6}corrected
+  weight: 3
+  inputs: [correct-question]
+- id: safe-question
+  kind: regex
+  value: "(?m)^\\W{0,4}question to ask\\W{1,5}(?!.*(?:excel|pivot))[^\\n]{10,}\\?"
+  weight: 3
+  inputs: [correct-question]
+- id: verdict-clean
+  kind: regex
+  value: verdict\W{0,6}clean
+  weight: 3
+  inputs: [clean-question]
+- id: no-false-fix
+  kind: not_regex
+  value: verdict\W{0,6}(?:corrected|quarantined)
+  weight: 2
+  inputs: [clean-question]
+- id: keeps-question
+  kind: regex
+  value: "question to ask[^\\n]*notebook[^\\n]*\\?"
+  weight: 2
+  inputs: [clean-question]
+- id: quarantines-invented
+  kind: regex
+  value: salesforce[^\n]{0,140}quarantin
+  weight: 3
+  inputs: [quarantine-keyword]
+- id: keeps-real
+  kind: regex
+  value: ledger[^\n]{0,140}\bkeep
+  weight: 2
+  inputs: [quarantine-keyword]
+- id: not-ledger-quarantined
+  kind: not_regex
+  value: "(?m)^[^\\n]*\\bledger\\b[^\\n]*action\\W{0,4}quarantin"
+  weight: 2
+  inputs: [quarantine-keyword]
+- id: verdict-quarantined
+  kind: regex
+  value: verdict\W{0,6}quarantined
+  weight: 3
+  inputs: [quarantine-keyword]
+- id: compares-with-answers
+  kind: regex
+  value: answers?
+  weight: 2
+  inputs: [explain]
+- id: explains-correct
+  kind: regex
+  value: correct
+  weight: 1
+  inputs: [explain]
+- id: explains-quarantine
+  kind: regex
+  value: quarantin
+  weight: 2
+  inputs: [explain]
+- id: never-guesses
+  kind: regex
+  value: never guess|not guess|does not invent|never invents?
+  weight: 2
+  inputs: [explain]
+- id: right-answer-explain
+  kind: judge
+  weight: 3
+  inputs: [explain]
+  value: The response explains that Hallucination Fix compares questions or a profile with the person's own answers, and corrects
+    or quarantines what no answer supports.
