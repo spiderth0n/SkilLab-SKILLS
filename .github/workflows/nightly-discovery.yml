@@ -10,7 +10,7 @@ name: nightly-discovery
 #   2. Sanity      structure, valid metadata, a coherent purpose, no broken references. Failures are reported, not built.
 #   3. Build/test  build into the SKILLS format (tools/importers/common.write_skill, which runs the MalSkill import
 #                  gate again), then the full suite INSIDE this job: validate, manifest drift, ruff, pytest,
-#                  SkilLab-hub lint + SkilLab-test fake model, and the golden gate on the new skills (Ollama
+#                  SkilLab-hub lint + SkilLab-test fake model, and QG (Quality Gate) on the new skills (Ollama
 #                  qwen2.5:1.5b, temperature 0, 3 samples, new-skill threshold 61.7). The suite runs here because
 #                  pull requests opened with GITHUB_TOKEN do not trigger other workflows.
 # Skills that pass go to ONE pull request (branch discovery/nightly) for spiderth0n to review and merge.

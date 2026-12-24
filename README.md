@@ -278,7 +278,7 @@ files, then a candidate skill's own folder), each clone is deleted as soon as it
 2. **Sanity check:** structure, valid metadata, a coherent purpose and no broken references. Failures are reported and not built.
 3. **Build and test:** the skill is built into the SKILLS format with `write_skill()` (which runs the MalSkill import gate
    again), then the full suite runs inside the discovery job: `validate.py`, the manifest drift check, ruff, pytest,
-   SkilLab-hub lint with the SkilLab-test fake model, and the golden gate on the new skills (Ollama `qwen2.5:1.5b`,
+   SkilLab-hub lint with the SkilLab-test fake model, and QG (Quality Gate, formerly Golden Gate) on the new skills (Ollama `qwen2.5:1.5b`,
    temperature 0, 3 samples, new-skill threshold 61.7, installed in the runner, no keys). The suite runs inside the job
    because pull requests opened with `GITHUB_TOKEN` do not trigger other workflows.
 
@@ -358,7 +358,7 @@ web/                 PWA catalog                 tests/                   pytest
 - Imported skills are adaptations, so check the upstream source linked on each skill for the original.
 - Health, legal and financial skills give general information and carry a disclaimer. They are not professional advice.
 
-## Golden set and quality gate
+## Golden set and QG (Quality Gate)
 
 **Golden-set baseline: 72.0 / 100.** That's 20 skills (6 handy, 6 coding, 4 architecture, 4 sentinel) scored with
 weighted rubrics against Ollama `qwen2.5:1.5b` (digest `65ec0654…`, temperature 0, 3 samples per input, seeds 42-44) on a
