@@ -1,0 +1,121 @@
+id: p-delay
+name: P-Delay (Professional Delay)
+version: 1.0.0
+tier: handy
+category: productivity
+description: P-Delay (Professional Delay) adds a configurable, considered pause before a skill runs, so replies are paced instead of instant bursts. It explains the three benefits (a considered response reads as more deliberate, pacing makes gaps read as natural when the system is busy, and the pause works as a throttle or backpressure window that spreads out bursts and helps avoid quota or rate-limit exhaustion), picks the delay from per-tier defaults, per-skill and per-request overrides, the style-twin delay preference or the global off switch, and reports the delay it would apply. Use when the user asks to delay, pace, slow down or throttle AI replies, to add a professional pause before a skill runs, or to configure P-Delay tiers and overrides.
+flagship: false
+origin: original
+license: MIT
+triggers:
+  positive:
+  - I need help with delaying, pacing or throttling AI replies.
+  - Can you do a P-Delay (Professional Delay) for me?
+  - Add a professional delay before my skills run and tell me the default delays per tier.
+  - How do I configure P-Delay tier defaults and overrides?
+  - Throttle burst requests with a pacing delay to avoid rate limits.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    tier:
+      type: string
+      description: The tier of the skill about to run.
+    delay_ms:
+      type: integer
+      description: Optional per-request delay in milliseconds.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+  additionalProperties: true
+failure_modes:
+- id: hardcoded-delay
+  description: A delay is fixed in code and cannot be changed.
+  mitigation: Keep every delay in config, with tier defaults and overrides.
+- id: token-restoration-claim
+  description: The pause is described as restoring or recovering tokens.
+  mitigation: Describe it honestly as rate pacing and backpressure.
+- id: ignored-off-switch
+  description: A delay is applied although P-Delay is switched off.
+  mitigation: The global off switch wins over every other source.
+- id: unbounded-delay
+  description: A very long delay blocks the user.
+  mitigation: Cap delays at the configured maximum (default 10 s).
+prompt_template:
+  template: 'You are working as: P-Delay (Professional Delay) (SkilLab handy/productivity).
+
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+
+    Context: {{context}}
+
+
+    Constraints: {{constraints}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+speech:
+  friendly: true
+  hints:
+  - Say the result in one or two sentences; keep lists for the screen.
+next_options:
+- Set a per-skill or per-request delay.
+- Show the delay for another tier.
+- Combine P-Delay with Skimmer, or turn P-Delay off.
+source: null

@@ -10,7 +10,11 @@ writing, files rotate by size with age and total-size retention, and a hash chai
 `python skills/sentinel/security/audit-log/scripts/audit_log.py verify`. Query and export (JSON or CSV) are built in.
 SkilLab-Router writes to the same log and offers `audit-log` commands, `GET /v1/audit-log` and MCP tools.
 
-The tier also holds **hallucination-fix** (sentinel/meta), which is not a healer either. It works on content about a person, such as the questions SkilLab-RAID writes and the seed profile it builds. It compares each item with the person's own answers, corrects what those answers can repair and quarantines the rest. Run it with `python skills/sentinel/meta/hallucination-fix/scripts/hallucination_fix.py check record.json`. RAID and the Router carry an identical copy of the script.
+The tier also holds **skimmer** (sentinel/meta), a prompt skill that is not a healer. It skims an incoming prompt down to the user's own keywords, keeping their order and wording and adding no words; see SkilLab-Router's README for its configuration.
+
+The tier also holds **hallucination-guard** (sentinel/meta), a check that is not a healer. Before an output passes, it compares claims such as skill names, tiers, counts, tools, commands, versions and links with the local catalog, manifests and known facts, reports each as verified, unverified or in conflict, and gives a pass or flag verdict. Run it with `python skills/sentinel/meta/hallucination-guard/scripts/hallucination_guard.py check "<output>"`; see SkilLab-Router's README for its configuration.
+
+The tier also holds **hallucination-fix** (sentinel/meta), the follow-up to the guard and also not a healer. It works on content about a person, such as the questions SkilLab-RAID writes and the seed profile it builds. It compares each item with the person's own answers, corrects what those answers can repair and quarantines the rest. Run it with `python skills/sentinel/meta/hallucination-fix/scripts/hallucination_fix.py check record.json`. RAID and the Router carry an identical copy of the script.
 
 ## Healers
 

@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1372 skills**: handy 573, coding 547, architecture 229, sentinel 23. 12 flagship templates, 59 original, 1313 imported with attribution.
+**1377 skills**: handy 575, coding 547, architecture 230, sentinel 25. 12 flagship templates, 64 original, 1313 imported with attribution.
 
-### Handy (573)
+### Handy (575)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -57,7 +57,7 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Education and tutoring](skills/handy/education/) | 18 | concept-map, debate-coach, explain-terms, flashcards |
 | [Design and creative](skills/handy/design/) | 13 | algorithmic-art, apple-hig-expert, brand-guidelines, cinematic-shot-prompting |
 | [Data and analysis](skills/handy/data-analysis/) | 8 | ab-test-analysis, chart-recommender, cohort-analysis, data-analyst |
-| [Productivity](skills/handy/productivity/) | 10 | **meeting-summarization**, convert-to-markdown, decision-logger, deep-work |
+| [Productivity](skills/handy/productivity/) | 12 | **meeting-summarization**, convert-to-markdown, decision-logger, deep-work |
 | [Customer support and success](skills/handy/customer-support/) | 6 | churn-prevention, complaint-deescalation, customer-success-manager, knowledge-base-article |
 | [Research](skills/handy/research/) | 27 | academic-paper, claim-analysis, clinical-research, compare-and-contrast |
 | [Health and fitness (general information)](skills/handy/health-fitness/) | 7 | desk-worker-fitness, health-info-explainer, healthcare-admin, meal-planning |
@@ -126,7 +126,7 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/coding/atlas-agents-hub-muse-hub/) | 14 | 1password, 3d-web-experience, 3dsmax-rendering, 3dsmax-scripting |
 
-### Architecture (229)
+### Architecture (230)
 
 System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.
 
@@ -135,7 +135,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Security architecture](skills/architecture/security/) | 21 | **security-architecture**, access-lifecycle, ad-security-reviewer, ai-security |
 | [Cloud architecture](skills/architecture/cloud/) | 6 | aws-solution-architect, azure-cloud-architect, azure-infra-engineer, cloud-architect |
 | [Infrastructure architecture](skills/architecture/infrastructure/) | 9 | infrastructure-architecture, m365-admin, network-engineer, network-troubleshooting |
-| [Solution architecture](skills/architecture/solution/) | 11 | architect-reviewer, architecture-decision-record, design-document, design-review |
+| [Solution architecture](skills/architecture/solution/) | 12 | architect-reviewer, architecture-decision-record, balance, design-document |
 | [Enterprise architecture](skills/architecture/enterprise/) | 2 | capability-mapping, enterprise-architecture |
 | [Data and AI architecture](skills/architecture/data/) | 4 | data-architecture, llm-architect, migration-architect, rag-architect |
 | [Reliability and incident response](skills/architecture/reliability/) | 8 | chaos-engineer, incident-commander, incident-responder, launch-readiness-auditor |
@@ -158,7 +158,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
 
-### Sentinel (23)
+### Sentinel (25)
 
 Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.
 
@@ -168,7 +168,7 @@ Healer skills that find where other skills fail and propose reviewed patches, pl
 | [Hallucination healers](skills/sentinel/hallucination/) | 3 | **hallucination-healer-architecture**, hallucination-healer-coding, hallucination-healer-handy |
 | [Format-loss healers](skills/sentinel/format-loss/) | 3 | **format-loss-healer-coding**, format-loss-healer-architecture, format-loss-healer-handy |
 | [Context-overflow healers](skills/sentinel/context-overflow/) | 3 | context-overflow-healer-architecture, context-overflow-healer-coding, context-overflow-healer-handy |
-| [Self-expanding healer](skills/sentinel/meta/) | 2 | **self-expanding-healer**, hallucination-fix |
+| [Self-expanding healer](skills/sentinel/meta/) | 4 | **self-expanding-healer**, hallucination-fix, hallucination-guard, skimmer |
 | [Imported from MengTo/Skills](skills/sentinel/mengto-skills/) | 7 | 3d-falling-leaves, 3d-underwater-god-rays, atmosphere-background, background-grid-webgl |
 | [Security healers](skills/sentinel/security/) | 2 | audit-log, malskill |
 
@@ -344,7 +344,7 @@ server. See [docs/exporting.md](docs/exporting.md).
 
 ~~~text
 tools/importers/     curation list, category map, importers and generators (maintainers only)
-skills/              1372 skill folders + generated index.json files
+skills/              1377 skill folders + generated index.json files
 schemas/             skill.schema.json, manifest.schema.json
 tools/validate.py    structural validator        tools/build_manifest.py  manifest/index/catalog generator
 tools/mcp_server.py  MCP server                  tools/ecosystem_check.py SkilLab-hub lint + SkilLab-test run
