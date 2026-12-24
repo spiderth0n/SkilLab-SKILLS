@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 575,
+  "count": 576,
   "categories": [
     {
       "id": "writing",
@@ -56,7 +56,7 @@
     {
       "id": "productivity",
       "title": "Productivity",
-      "count": 12
+      "count": 13
     },
     {
       "id": "customer-support",
@@ -8466,6 +8466,25 @@
         "I want their inbox processed ('triage my inbox', 'check my email').",
         "Can you do a Inbox Triage for me?",
         "Use the inbox-triage skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "language-engine",
+      "name": "Language Engine (Native-Language Prompts)",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/language-engine",
+      "description": "The Language Engine works in the user's own language from start to finish and never turns the request into English first. It detects the language (Hindi, Hinglish, Spanish, Tamil, Bengali, Arabic and English), understands the request in that language, trims only greetings and polite words, keeps the user's own keywords exactly as written, and passes the trimmed request on to the SkilLab Router, Skimmer and P-Delay. Use when the user writes in Hindi, Hinglish, Spanish, Tamil, Bengali or Arabic and wants native-language prompts with fewer tokens, or wants to turn the Language Engine on. Languages it does not support, such as Chinese, go to Polyglot.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "Understand my request in my own language and trim it without translating it to English.",
+        "Can you do a Language Engine (Native-Language Prompts) for me?",
+        "Turn on the Language Engine for my Hindi and Tamil requests.",
+        "Keep my Spanish prompt in Spanish and just cut the polite words.",
+        "Use the Language Engine so my prompts stay in my own language and use fewer tokens."
       ],
       "speech_friendly": true
     },
