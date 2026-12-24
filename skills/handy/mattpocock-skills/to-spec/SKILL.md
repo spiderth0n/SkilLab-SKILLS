@@ -4,7 +4,7 @@ description: 'Turn the current conversation into a spec and publish it to the pr
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mattpocock-skills, mattpocock-skills
+  tags: handy, mattpocock-skills
   tier: handy
   category: mattpocock-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # To Spec
 
-> Imported from mattpocock/skills skill, imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/to-spec) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
+> Imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/to-spec) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a turn the current conversation into a spec and publish it to the project issue tracker: no interview, just synthesis of what you've already discussed.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

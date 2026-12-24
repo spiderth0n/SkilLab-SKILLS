@@ -4,7 +4,7 @@ description: Lets an AI agent describe a user interface as declarative JSON that
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, atlas-agents-hub-muse-hub, atlas-agents-hub-muse-hub
+  tags: coding, atlas-agents-hub-muse-hub
   tier: coding
   category: atlas-agents-hub-muse-hub
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # A2ui
 
-> Discovered in Atlas-Agents-Hub/muse-hub skill, imported from [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/a2ui) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
+> Discovered in [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/a2ui) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
 
 ## When to use
 
 - Use when a user asks to generate forms, cards or dashboards from an agent, wants A skill to return UI instead of text, asks about the A2UI protocol, createSurface or updateComponents messages, catalogs, data binding, or the Lit,.
-- Not for: requests outside discovered in atlas-agents-hub/muse-hub. Say so and suggest a better-suited skill.
+- Not for: requests outside atlas-agents-hub/muse-hub's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

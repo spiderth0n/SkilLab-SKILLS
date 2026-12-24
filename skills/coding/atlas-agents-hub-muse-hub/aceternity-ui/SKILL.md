@@ -4,7 +4,7 @@ description: Aceternity UI is a collection of animated React components (3D card
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, atlas-agents-hub-muse-hub, atlas-agents-hub-muse-hub
+  tags: coding, atlas-agents-hub-muse-hub
   tier: coding
   category: atlas-agents-hub-muse-hub
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Aceternity UI
 
-> Discovered in Atlas-Agents-Hub/muse-hub skill, imported from [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/aceternity-ui) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
+> Discovered in [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/aceternity-ui) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
 
 ## When to use
 
 - Use when someone asks for "animated hero section", "3D tilt card", "spotlight effect", "moving border button", "Aceternity component", or "glowing background" in a React or Next.
-- Not for: requests outside discovered in atlas-agents-hub/muse-hub. Say so and suggest a better-suited skill.
+- Not for: requests outside atlas-agents-hub/muse-hub's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

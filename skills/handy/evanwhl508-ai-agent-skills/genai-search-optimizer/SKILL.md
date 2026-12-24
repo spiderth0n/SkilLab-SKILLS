@@ -4,7 +4,7 @@ description: Audit and improve a page or site for visibility in Google's generat
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, evanwhl508-ai-agent-skills, evanwhl508-ai-agent-skills
+  tags: handy, evanwhl508-ai-agent-skills
   tier: handy
   category: evanwhl508-ai-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Genai Search Optimizer
 
-> Imported from evanwhl508/ai-agent-skills skill, imported from [evanwhl508/ai-agent-skills](https://github.com/evanwhl508/ai-agent-skills/tree/178f40a083aa9b5b0e562a1fca165a28dc502ab1/skills/genai-search-optimizer) (MIT, by 2026 Evan Wong) and normalised for SkilLab.
+> Imported from [evanwhl508/ai-agent-skills](https://github.com/evanwhl508/ai-agent-skills/tree/178f40a083aa9b5b0e562a1fca165a28dc502ab1/skills/genai-search-optimizer) (MIT, by 2026 Evan Wong) and normalised for SkilLab.
 
 ## When to use
 
 - Use to evaluate content quality, diagnose technical SEO blockers, rewrite commodity content into non-commodity people-first content, review structured data and image/video SEO, check local and ecommerce signals, and refuse AEO/.
-- Not for: requests outside imported from evanwhl508/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside evanwhl508/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

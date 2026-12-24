@@ -4,7 +4,7 @@ description: Build or art-direct walkable Three.js environments in Kasumidera’
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, mengto-skills, mengto-skills
+  tags: architecture, mengto-skills
   tier: architecture
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # 3d Kasumidera Ultra Realism
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/3d-kasumidera-ultra-realism) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/3d-kasumidera-ultra-realism) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use for warm weathered architecture, layered mountain scenery, volumetric light, and close-up materials that hold up at player height and 200% optical zoom.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -4,7 +4,7 @@ description: 'Azure Resource Manager SDK for Redis in .NET. Use for MANAGEMENT P
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, microsoft-skills, microsoft-skills
+  tags: coding, microsoft-skills
   tier: coding
   category: microsoft-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Azure Resource Manager Redis Dotnet
 
-> Imported from microsoft/skills skill, imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-redis-dotnet) (MIT, by Microsoft Corporation) and normalised for SkilLab.
+> Imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-sdk-dotnet/skills/azure-resource-manager-redis-dotnet) (MIT, by Microsoft Corporation) and normalised for SkilLab.
 
 ## When to use
 
 - Use for MANAGEMENT PLANE operations: creating/managing Azure Cache for Redis instances, firewall rules, access keys, patch schedules, linked servers (geo-replication), and private endpoints via Azure Resource Manager.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

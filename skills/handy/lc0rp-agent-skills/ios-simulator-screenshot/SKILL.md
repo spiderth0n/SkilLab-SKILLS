@@ -4,7 +4,7 @@ description: Capture viewport and stitched full-page screenshots from a booted i
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, lc0rp-agent-skills, lc0rp-agent-skills
+  tags: handy, lc0rp-agent-skills
   tier: handy
   category: lc0rp-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # IOS Simulator Screenshot
 
-> Imported from lc0rp/agent-skills skill, imported from [lc0rp/agent-skills](https://github.com/lc0rp/agent-skills/tree/ea65d6de52ef2122c4090295f86d13d1c0374fd6/ios-simulator-screenshot) (MIT, by 2026 Luke (lc0rp)) and normalised for SkilLab.
+> Imported from [lc0rp/agent-skills](https://github.com/lc0rp/agent-skills/tree/ea65d6de52ef2122c4090295f86d13d1c0374fd6/ios-simulator-screenshot) (MIT, by 2026 Luke (lc0rp)) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks to show the current simulator screen, capture a specific iPhone UI, export a scrollable screen, or produce a stitched screenshot from multiple simulator viewports.
-- Not for: requests outside imported from lc0rp/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside lc0rp/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

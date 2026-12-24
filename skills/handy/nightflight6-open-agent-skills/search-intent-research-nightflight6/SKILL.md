@@ -4,7 +4,7 @@ description: 从搜索行为、垂直社区、社交平台、一方用户反馈�
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, nightflight6-open-agent-skills, nightflight6-open-agent-skills
+  tags: handy, nightflight6-open-agent-skills
   tier: handy
   category: nightflight6-open-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Search Intent Research Nightflight6
 
-> Imported from Nightflight6/open-agent-skills skill, imported from [Nightflight6/open-agent-skills](https://github.com/Nightflight6/open-agent-skills/tree/0f46355067d30f4ebaa0326bb1d2c3ab06fc1c03/skills/zh-CN/search-intent-research) (MIT, by 2026 Nightflight6) and normalised for SkilLab.
+> Imported from [Nightflight6/open-agent-skills](https://github.com/Nightflight6/open-agent-skills/tree/0f46355067d30f4ebaa0326bb1d2c3ab06fc1c03/skills/zh-CN/search-intent-research) (MIT, by 2026 Nightflight6) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a 从搜索行为、垂直社区、社交平台、一方用户反馈及其他可访问的真实来源中，构建有证据、可追溯的用户问题与搜索意图库。适用于真实用户问题研究、跨平台问题采集、公开与一方来源汇总、问题规范化、去重、聚类和意图分析。不应作为假设问题脑暴、只生成关键词、撰写 SEO 文章、只生成标题、回答单个问题、泛内容创意、只做摘要或只做情感分析的主要 Skill。.
-- Not for: requests outside imported from nightflight6/open-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside nightflight6/open-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -4,7 +4,7 @@ description: You MUST use this before any creative work - creating features, bui
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, obra-superpowers, obra-superpowers
+  tags: handy, obra-superpowers
   tier: handy
   category: obra-superpowers
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Brainstorming
 
-> Imported from obra/superpowers skill, imported from [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming) (MIT, by 2025 Jesse Vincent) and normalised for SkilLab.
+> Imported from [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/brainstorming) (MIT, by 2025 Jesse Vincent) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a you MUST use this before any creative work - creating features, building components, adding functionality, modifying behavior, or planning anything new, in software or out of it (a talk, a business, a renovation).
-- Not for: requests outside imported from obra/superpowers. Say so and suggest a better-suited skill.
+- Not for: requests outside obra/superpowers's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

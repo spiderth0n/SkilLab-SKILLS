@@ -4,7 +4,7 @@ description: 'For a public website or docs site: implements agent-readiness from
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mblode-agent-skills, mblode-agent-skills
+  tags: coding, mblode-agent-skills
   tier: coding
   category: mblode-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Agent Ready Site
 
-> Imported from mblode/agent-skills skill, imported from [mblode/agent-skills](https://github.com/mblode/agent-skills/tree/63e973e12d9bac2f69f10a7cda2bec2fbd399c5a/skills/agent-ready-site) (MIT, by 2026 Matthew Blode) and normalised for SkilLab.
+> Imported from [mblode/agent-skills](https://github.com/mblode/agent-skills/tree/63e973e12d9bac2f69f10a7cda2bec2fbd399c5a/skills/agent-ready-site) (MIT, by 2026 Matthew Blode) and normalised for SkilLab.
 
 ## When to use
 
 - Use when asked to "make our site agent-ready", "improve Agent Score", "fix llms.
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

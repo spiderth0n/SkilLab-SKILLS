@@ -4,7 +4,7 @@ description: 'Own the GitHub issue lifecycle in five modes: file issues from a p
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mimukit-skills, mimukit-skills
+  tags: handy, mimukit-skills
   tier: handy
   category: mimukit-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Issuekit
 
-> Imported from mimukit/skills skill, imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/issuekit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
+> Imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/skills/issuekit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user says "create issues from this plan", "file an issue", "start issue #42", "close #42", "sync my issues", "triage the backlog", "set the priority on #42", "#42 is grilled, mark it ready", "fix the titles on these.
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

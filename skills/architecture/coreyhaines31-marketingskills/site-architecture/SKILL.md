@@ -4,7 +4,7 @@ description: 'When the user wants to plan or restructure a website, or asks whic
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, coreyhaines31-marketingskills, coreyhaines31-marketingskills
+  tags: architecture, coreyhaines31-marketingskills
   tier: architecture
   category: coreyhaines31-marketingskills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Site Architecture
 
-> Imported from coreyhaines31/marketingskills skill, imported from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c/skills/site-architecture) (MIT, by 2025 Corey Haines) and normalised for SkilLab.
+> Imported from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c/skills/site-architecture) (MIT, by 2025 Corey Haines) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user wants to plan or restructure a website, or asks which pages they need or where something belongs: hierarchy, navigation, URL structure, internal linking, website builders and migrations.
-- Not for: requests outside imported from coreyhaines31/marketingskills. Say so and suggest a better-suited skill.
+- Not for: requests outside coreyhaines31/marketingskills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

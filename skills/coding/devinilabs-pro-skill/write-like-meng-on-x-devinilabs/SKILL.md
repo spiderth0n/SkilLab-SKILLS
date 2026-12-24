@@ -4,7 +4,7 @@ description: Write, rewrite, review, or continuously refine X/Twitter posts in M
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, devinilabs-pro-skill, devinilabs-pro-skill
+  tags: coding, devinilabs-pro-skill
   tier: coding
   category: devinilabs-pro-skill
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Write Like Meng On X Devinilabs
 
-> Imported from devinilabs/pro-skill skill, imported from [devinilabs/pro-skill](https://github.com/devinilabs/pro-skill/tree/134f0527a5400b4b51e017d6e17347289d60cec2/agent-skills/codex/write-like-meng-on-x) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [devinilabs/pro-skill](https://github.com/devinilabs/pro-skill/tree/134f0527a5400b4b51e017d6e17347289d60cec2/agent-skills/codex/write-like-meng-on-x) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when asked to improve a tweet in Meng's tone, draft an original post, reply, thread, resource share, or quote post as Meng, check whether an angle repeats an earlier post, study Meng's writing style, ingest another 20-50 auth.
-- Not for: requests outside imported from devinilabs/pro-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside devinilabs/pro-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

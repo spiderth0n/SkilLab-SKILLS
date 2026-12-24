@@ -4,7 +4,7 @@ description: Build call automation workflows with Azure Communication Services C
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, microsoft-skills, microsoft-skills
+  tags: coding, microsoft-skills
   tier: coding
   category: microsoft-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Azure Communication Callautomation Java
 
-> Imported from microsoft/skills skill, imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-sdk-java/skills/azure-communication-callautomation-java) (MIT, by Microsoft Corporation) and normalised for SkilLab.
+> Imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-sdk-java/skills/azure-communication-callautomation-java) (MIT, by Microsoft Corporation) and normalised for SkilLab.
 
 ## When to use
 
 - Use when implementing IVR systems, call routing, call recording, DTMF recognition, text-to-speech, or AI-powered call flows.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

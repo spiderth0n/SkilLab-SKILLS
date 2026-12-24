@@ -4,7 +4,7 @@ description: Create polished 60 fps 4:3 4K browser screen-recording style videos
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, devinilabs-pro-skill, devinilabs-pro-skill
+  tags: handy, devinilabs-pro-skill
   tier: handy
   category: devinilabs-pro-skill
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Browser Video Recording Devinilabs
 
-> Imported from devinilabs/pro-skill skill, imported from [devinilabs/pro-skill](https://github.com/devinilabs/pro-skill/tree/134f0527a5400b4b51e017d6e17347289d60cec2/agent-skills/codex/browser-video-recording) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [devinilabs/pro-skill](https://github.com/devinilabs/pro-skill/tree/134f0527a5400b4b51e017d6e17347289d60cec2/agent-skills/codex/browser-video-recording) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks to record or re-record browser actions, show cursor clicks and zooms, make Dribbble/UI inspiration or product demo recordings, or asks whether Codex, Playwright, or an MCP can produce a natural browser demo.
-- Not for: requests outside imported from devinilabs/pro-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside devinilabs/pro-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

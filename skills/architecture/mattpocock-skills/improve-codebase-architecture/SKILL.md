@@ -4,7 +4,7 @@ description: Scan a codebase for deepening opportunities, present them as a visu
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, mattpocock-skills, mattpocock-skills
+  tags: architecture, mattpocock-skills
   tier: architecture
   category: mattpocock-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Improve Codebase Architecture
 
-> Imported from mattpocock/skills skill, imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/improve-codebase-architecture) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
+> Imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/improve-codebase-architecture) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

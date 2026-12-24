@@ -256,6 +256,16 @@ def prompt_template(spec: dict) -> dict:
     return {"template": "\n".join(lines) + "\n", "variables": variables}
 
 
+def _scope(title: str) -> str:
+    """Category title as it reads after "requests outside". Titles like "Imported from owner/repo" (or
+    "Discovered in owner/repo") used to give "requests outside imported from owner/repo"."""
+    low = title.lower()
+    for prefix in ("imported from ", "discovered in "):
+        if low.startswith(prefix):
+            return low[len(prefix):] + "'s skills"
+    return low
+
+
 def _write_skill_unchecked(spec: dict) -> Path:
     tier, cat_key = spec["tier"], spec["category"]
     cat = CATEGORIES[tier + "/" + cat_key]
@@ -280,7 +290,10 @@ def _write_skill_unchecked(spec: dict) -> Path:
     src = spec.get("source")
     version = spec.get("version", "1.0.0")
 
-    meta = {"version": version, "tags": ", ".join([tier, cat_key] + spec.get("tags", [])), "tier": tier,
+    # Keep each tag once, in order. The batch importers pass the source-repo category as a tag too,
+    # which used to write it twice ("coding, mblode-agent-skills, mblode-agent-skills").
+    tags = list(dict.fromkeys([tier, cat_key] + list(spec.get("tags", []))))
+    meta = {"version": version, "tags": ", ".join(tags), "tier": tier,
             "category": cat_key, "origin": spec["origin"]}
     if src:
         meta.update({"source_url": src["url"], "source_license": src["license"], "source_author": src["author"]})
@@ -288,13 +301,17 @@ def _write_skill_unchecked(spec: dict) -> Path:
 
     body = ["# %s" % spec["title"], ""]
     if src:
-        body += ["> %s skill, imported from [%s](%s) (%s, by %s) and normalised for SkilLab." % (
-            cat["title"], src["repo"], src["url"], src["license"], src["author"]), ""]
+        # Categories named after a source repo have the title "Imported from <repo>" (or "Discovered in <repo>"
+        # for nightly discovery), which used to give "> Imported from <repo> skill, imported from [<repo>]".
+        attribution = ("> %s [%s](%s)" % (cat["title"][:cat["title"].rfind(" ")], src["repo"], src["url"])
+                       if cat["title"].lower() in ("imported from " + src["repo"].lower(), "discovered in " + src["repo"].lower())
+                       else "> %s skill, imported from [%s](%s)" % (cat["title"], src["repo"], src["url"]))
+        body += [attribution + " (%s, by %s) and normalised for SkilLab." % (src["license"], src["author"]), ""]
     else:
         body += ["> %s skill. Original work in SkilLab-SKILLS, MIT licence.%s" % (
             cat["title"], " Flagship template: copy its structure when writing new skills." if spec.get("flagship") else ""), ""]
     body += ["## When to use", "", "- " + when_sentence(spec["use"]),
-             "- Not for: " + (spec.get("not_for") or "requests outside %s. Say so and suggest a better-suited skill." % cat["title"].lower()), ""]
+             "- Not for: " + (spec.get("not_for") or "requests outside %s. Say so and suggest a better-suited skill." % _scope(cat["title"])), ""]
     body += ["## Inputs", ""]
     for k, v in inp["properties"].items():
         body.append("- **%s**%s: %s" % (k, " (required)" if k in inp["required"] else "", v["description"]))

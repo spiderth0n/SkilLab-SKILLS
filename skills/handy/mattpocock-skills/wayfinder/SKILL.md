@@ -4,7 +4,7 @@ description: Plan a huge chunk of work (more than one agent session can hold) as
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mattpocock-skills, mattpocock-skills
+  tags: handy, mattpocock-skills
   tier: handy
   category: mattpocock-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Wayfinder
 
-> Imported from mattpocock/skills skill, imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/wayfinder) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
+> Imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/wayfinder) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 
