@@ -7,7 +7,7 @@ TIERS = ["handy", "coding", "architecture"]
 HEALER = "skills/sentinel/meta/self-expanding-healer"
 
 
-NON_HEALERS = {"audit-log", "skimmer", "hallucination-guard"}  # original sentinel skills that are not healers (audit-log: local audit logging; skimmer: prompt skimming; hallucination-guard: claim checks)
+NON_HEALERS = {"audit-log", "skimmer", "hallucination-guard", "hallucination-fix"}  # original sentinel skills that are not healers (audit-log: local audit logging; skimmer: prompt skimming; hallucination-guard: claim checks; hallucination-fix: repairs content about a person)
 
 
 def test_fourteen_healers(manifest):
@@ -30,7 +30,7 @@ def test_sentinel_flagships(manifest):
 
 def test_healers_are_proposal_only(root, manifest):
     for s in manifest["skills"]:
-        if s["tier"] == "sentinel" and s["origin"] == "original" and s["id"] not in ("malskill", "audit-log", "skimmer", "hallucination-guard"):  # these are not healers
+        if s["tier"] == "sentinel" and s["origin"] == "original" and s["id"] not in ("malskill", "audit-log", "skimmer", "hallucination-guard", "hallucination-fix"):  # these are not healers
             md = (root / s["path"] / "SKILL.md").read_text(encoding="utf-8").lower()
             assert "diff" in md and "proposal" in md, s["id"]
             assert "never" in md, s["id"]
@@ -87,3 +87,19 @@ def test_hallucination_guard_script_against_the_manifest(root, manifest):
     assert verdict(f"I used the cold-email skill from the handy tier. The library has {total:,} skills.") == "pass"
     assert verdict("I used the quantum-invoice-wizard skill.") == "flag"
     assert verdict(f"The library has {total + 1:,} skills.") == "flag"
+
+
+def test_hallucination_fix_script(root):
+    script = root / "skills/sentinel/meta/hallucination-fix/scripts/hallucination_fix.py"
+
+    def run(record):
+        r = subprocess.run([sys.executable, str(script), "check", "-"], input=json.dumps(record), capture_output=True, text=True, encoding="utf-8")
+        assert r.returncode in (0, 1), r.stderr
+        return json.loads(r.stdout)
+
+    said = [{"id": "a1", "text": "I keep a paper ledger. My sister uses QuickBooks, and I never use Excel."}]
+    assert run({"answers": said, "questions": [{"id": "q", "text": "You keep a ledger. What goes in it?"}], "seed": {"personal_keywords": ["ledger"]}})["verdict"] == "clean"
+    rep = run({"answers": said, "questions": [{"id": "q", "text": "How do you set up your Excel sheets?", "fallback": "How do you keep records?"}]})
+    assert rep["verdict"] == "corrected" and rep["questions"][0]["text"] == "How do you keep records?"
+    rep = run({"answers": said, "seed": {"personal_keywords": ["ledger", "QuickBooks", "Excel", "Salesforce"]}})
+    assert rep["verdict"] == "quarantined" and rep["seed"]["personal_keywords"] == ["ledger"] and len(rep["quarantine"]) == 3

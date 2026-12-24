@@ -3,7 +3,7 @@
 [![CI](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml/badge.svg)](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-I built SkilLab-SKILLS as the skills library for SkilLab. It holds 1,376 professional agent skills in four tiers (handy, coding, architecture and
+I built SkilLab-SKILLS as the skills library for SkilLab. It holds 1,377 professional agent skills in four tiers (handy, coding, architecture and
 sentinel). I gave each one a SKILL.md with JSON Schema inputs and outputs, trigger phrases, failure modes, a prompt template
 and SkilLab-test cases. I generated one file, `skills.manifest.json`, so SPEEK can route requests with it.
 
@@ -39,7 +39,7 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1376 skills**: handy 575, coding 547, architecture 230, sentinel 24. 12 flagship templates, 63 original, 1313 imported with attribution.
+**1377 skills**: handy 575, coding 547, architecture 230, sentinel 25. 12 flagship templates, 64 original, 1313 imported with attribution.
 
 ### Handy (575)
 
@@ -158,7 +158,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
 
-### Sentinel (24)
+### Sentinel (25)
 
 Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.
 
@@ -168,7 +168,7 @@ Healer skills that find where other skills fail and propose reviewed patches, pl
 | [Hallucination healers](skills/sentinel/hallucination/) | 3 | **hallucination-healer-architecture**, hallucination-healer-coding, hallucination-healer-handy |
 | [Format-loss healers](skills/sentinel/format-loss/) | 3 | **format-loss-healer-coding**, format-loss-healer-architecture, format-loss-healer-handy |
 | [Context-overflow healers](skills/sentinel/context-overflow/) | 3 | context-overflow-healer-architecture, context-overflow-healer-coding, context-overflow-healer-handy |
-| [Self-expanding healer](skills/sentinel/meta/) | 3 | **self-expanding-healer**, hallucination-guard, skimmer |
+| [Self-expanding healer](skills/sentinel/meta/) | 4 | **self-expanding-healer**, hallucination-fix, hallucination-guard, skimmer |
 | [Imported from MengTo/Skills](skills/sentinel/mengto-skills/) | 7 | 3d-falling-leaves, 3d-underwater-god-rays, atmosphere-background, background-grid-webgl |
 | [Security healers](skills/sentinel/security/) | 2 | audit-log, malskill |
 
@@ -344,7 +344,7 @@ server. See [docs/exporting.md](docs/exporting.md).
 
 ~~~text
 tools/importers/     curation list, category map, importers and generators (maintainers only)
-skills/              1376 skill folders + generated index.json files
+skills/              1377 skill folders + generated index.json files
 schemas/             skill.schema.json, manifest.schema.json
 tools/validate.py    structural validator        tools/build_manifest.py  manifest/index/catalog generator
 tools/mcp_server.py  MCP server                  tools/ecosystem_check.py SkilLab-hub lint + SkilLab-test run

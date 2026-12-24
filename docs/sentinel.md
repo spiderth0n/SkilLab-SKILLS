@@ -14,6 +14,8 @@ The tier also holds **skimmer** (sentinel/meta), a prompt skill that is not a he
 
 The tier also holds **hallucination-guard** (sentinel/meta), a check that is not a healer. Before an output passes, it compares claims such as skill names, tiers, counts, tools, commands, versions and links with the local catalog, manifests and known facts, reports each as verified, unverified or in conflict, and gives a pass or flag verdict. Run it with `python skills/sentinel/meta/hallucination-guard/scripts/hallucination_guard.py check "<output>"`; see SkilLab-Router's README for its configuration.
 
+The tier also holds **hallucination-fix** (sentinel/meta), the follow-up to the guard and also not a healer. It works on content about a person, such as the questions SkilLab-RAID writes and the seed profile it builds. It compares each item with the person's own answers, corrects what those answers can repair and quarantines the rest. Run it with `python skills/sentinel/meta/hallucination-fix/scripts/hallucination_fix.py check record.json`. RAID and the Router carry an identical copy of the script.
+
 ## Healers
 
 One healer per failure class per tier, each tuned to that tier's typical symptoms:
