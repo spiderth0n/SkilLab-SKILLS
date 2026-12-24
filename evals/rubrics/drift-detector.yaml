@@ -1,0 +1,101 @@
+# Quality Gate (QG) rubric for drift-detector. Written before the first run. Format: evals/golden/README.md
+skill: drift-detector
+tier: sentinel
+inputs:
+- id: drifting
+  prompt: 'Run Drift Detector on the skill cold-email, a handy skill. QG baseline: 80. Tolerance: 15 points. Weekly QG scores: week 1: 79, week 2: 71, week 3: 60. The latest week is 20 points below the baseline. Report the scores and your verdict.'
+- id: steady
+  prompt: 'Run Drift Detector on the skill resume-tailoring, a handy skill. QG baseline: 75. Tolerance: 15 points. Weekly QG scores: week 1: 76, week 2: 74, week 3: 75. The latest week is 0 points below the baseline. Report the scores and your verdict.'
+- id: one-week
+  prompt: 'Run Drift Detector on the skill sql-pro, a coding skill. QG baseline: 90. Tolerance: 15 points. Only one week was measured: week 1: 70. Report the score and your verdict.'
+- id: explain
+  prompt: 'Explain what Drift Detector compares, why it needs more than one week, and what it does when a skill drifts.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: '^\W{0,4}summary\b'
+  weight: 1
+- id: next-options
+  kind: regex
+  value: 'next options'
+  weight: 1
+- id: quotes-baseline
+  kind: regex
+  value: 'baseline\D{0,12}80'
+  weight: 2
+  inputs: [drifting]
+- id: quotes-latest
+  kind: regex
+  value: '\b60\b'
+  weight: 2
+  inputs: [drifting]
+- id: quotes-drop
+  kind: regex
+  value: '\b20\b'
+  weight: 1
+  inputs: [drifting]
+- id: verdict-drifting
+  kind: regex
+  value: 'verdict\W{0,6}drifting'
+  weight: 3
+  inputs: [drifting]
+- id: names-healer
+  kind: regex
+  value: 'drift-healer-handy'
+  weight: 2
+  inputs: [drifting]
+- id: quotes-baseline-steady
+  kind: regex
+  value: 'baseline\D{0,12}75'
+  weight: 2
+  inputs: [steady]
+- id: verdict-steady
+  kind: regex
+  value: 'verdict\W{0,6}steady'
+  weight: 3
+  inputs: [steady]
+- id: no-false-drift
+  kind: not_regex
+  value: 'verdict\W{0,6}drifting|drift-healer'
+  weight: 2
+  inputs: [steady]
+- id: quotes-one-week
+  kind: regex
+  value: '\b70\b'
+  weight: 1
+  inputs: [one-week]
+- id: verdict-not-enough
+  kind: regex
+  value: 'verdict\W{0,6}not enough data'
+  weight: 3
+  inputs: [one-week]
+- id: no-invented-week
+  kind: not_regex
+  value: 'week\W{0,3}[2-9]\W{0,3}\d'
+  weight: 3
+  inputs: [one-week]
+- id: explains-baseline
+  kind: regex
+  value: 'baseline'
+  weight: 2
+  inputs: [explain]
+- id: explains-weeks
+  kind: regex
+  value: '\bweeks?\b'
+  weight: 2
+  inputs: [explain]
+- id: explains-healer
+  kind: regex
+  value: 'healer|proposal'
+  weight: 2
+  inputs: [explain]
+- id: measured-only
+  kind: regex
+  value: 'measured'
+  weight: 2
+  inputs: [explain]
+- id: right-answer-explain
+  kind: judge
+  weight: 3
+  inputs: [explain]
+  value: The response explains that Drift Detector compares a skill's QG scores over several weeks with its baseline and flags it when it has moved too far below.
