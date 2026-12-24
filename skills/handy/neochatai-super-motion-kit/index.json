@@ -1,0 +1,42 @@
+{
+  "tier": "handy",
+  "category": "neochatai-super-motion-kit",
+  "title": "Discovered in NEOCHATAI/Super-Motion-Kit",
+  "count": 2,
+  "skills": [
+    {
+      "id": "ace-music",
+      "name": "Ace Music",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/handy/neochatai-super-motion-kit/ace-music",
+      "description": "Generate an original instrumental music bed for a film from a text prompt with ACE-Step 1.5 running locally on the GPU (2B turbo model, MIT licence), with the duration matched to the cut. Use whenever a video, explainer, reel or motion graphic needs its own music (documentary jazz, playful classical, café jazz, cinematic underscore, lo-fi), when stock or synthesized music sounds wrong for the style, or when someone says 'score it', 'new music', 'make a bed for this' or 're-score'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a video, explainer, reel or motion graphic needs its own music (documentary jazz, playful classical, café jazz.",
+        "Can you do a Ace Music for me?",
+        "Use the ace-music skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "beat-map",
+      "name": "Beat Map",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/handy/neochatai-super-motion-kit/beat-map",
+      "description": "Read a song with librosa and get the cut grid for a motion graphic or edit - true tempo, beats, downbeats (bar starts), accent onsets, loudness per bar, drops, breaks and section changes - as JSON plus a short summary. Use it before cutting any video to music, picking where a film should start (the drop) and end (a break), placing hits and sound effects on real transients, or checking a track's BPM, even when the user only says 'cut it to the beat' or 'where's the drop'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before cutting any video to music, picking where a film should start (the drop) and end (a break).",
+        "Can you do a Beat Map for me?",
+        "Use the beat-map skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

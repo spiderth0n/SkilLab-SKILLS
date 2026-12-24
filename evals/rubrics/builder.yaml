@@ -1,0 +1,26 @@
+skill: builder
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need a detect a project's stack and recommend or apply the universal mechanical quality guards from planwright's
+    core catalog (formatter, linters.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Detect a project''s stack and recommend or apply the
+    universal mechanical quality guards from planwright''s core catalog (formatter, linters, type-checker, test runner, secret
+    scan, commit hooks, CI gate), plus the growable breadth dimensions.'

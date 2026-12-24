@@ -1,7 +1,7 @@
 {
   "tier": "architecture",
   "description": "System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.",
-  "count": 229,
+  "count": 233,
   "categories": [
     {
       "id": "security",
@@ -127,6 +127,16 @@
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
       "count": 1
+    },
+    {
+      "id": "neochatai-super-motion-kit",
+      "title": "Discovered in NEOCHATAI/Super-Motion-Kit",
+      "count": 1
+    },
+    {
+      "id": "fnadalrod-tintero-skills",
+      "title": "Discovered in fnadalrod/tintero-skills",
+      "count": 3
     }
   ],
   "skills": [
@@ -869,6 +879,57 @@
         "I need help with context structure, response prefill, conversation history, uncertainty rules, and evals.",
         "Act as my Prompt Harness Architect and take a look at this.",
         "Use the prompt-harness-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "character-and-world-sheets",
+      "name": "Character And World Sheets",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/fnadalrod-tintero-skills/character-and-world-sheets",
+      "description": "Use when the user asks Tintero to create or complete a character sheet or a worldbuilding element (a place, faction, object, culture, event) from what the novel or the notes say. Triggers on 'update the profile of', 'make me a sheet for this character', 'add the island to the world', 'what do we know about this place', 'fill in the profile'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero to create or complete a character sheet or a worldbuilding element (a place, faction, object, culture.",
+        "Can you do a Character And World Sheets for me?",
+        "Use the character-and-world-sheets skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "outlines-and-flowmaps",
+      "name": "Outlines And Flowmaps",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/fnadalrod-tintero-skills/outlines-and-flowmaps",
+      "description": "Use when the user asks Tintero for an outline, a concept map, a mind map or a diagram of causes and consequences from their notes, or asks for something 'at a glance'. Triggers on 'outline this unit', 'a concept map of this', 'show me how this fits together', 'diagram the causes', 'outline this document'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero for an outline, a concept map, a mind map or a diagram of causes and consequences from their notes, or asks for something \"at a glance\".",
+        "Can you do a Outlines And Flowmaps for me?",
+        "Use the outlines-and-flowmaps skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "timelines-grids-maps",
+      "name": "Timelines Grids Maps",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/fnadalrod-tintero-skills/timelines-grids-maps",
+      "description": "Use when the user asks Tintero for a timeline or chronology of their story, a plot grid chapter by chapter, or a structure map of parts, chapters and turning points. Triggers on 'when does each event happen in my story', 'a grid of the subplots', 'a diagram of the book's parts', 'put the events in order', 'which subplot moves in which chapter'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero for a timeline or chronology of their story, a plot grid chapter by chapter, or a structure map of parts, chapters and turning points.",
+        "Can you do a Timelines Grids Maps for me?",
+        "Use the timelines-grids-maps skill on my request."
       ],
       "speech_friendly": true
     },
@@ -3198,6 +3259,23 @@
       "license": "MIT",
       "triggers": [
         "I need help with a domain term needs pinning down, when a hard-to-reverse trade-off decision gets settled."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "launch-film",
+      "name": "Launch Film",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/architecture/neochatai-super-motion-kit/launch-film",
+      "description": "Make a fast, hit-driven motion-graphic launch film for a brand or product from its screenshots or photos, its real logo and a song - a cut on every eighth note, a hit on every beat, slammed all-caps type with glitch/flash/shake, spring landings, a dense sound-design layer locked to every visual hit, and a calm logo end card. Renders 1080p60 MP4 with HyperFrames (HTML to video). Use for a promo, launch, hype, sizzle or brand video, motion graphics for a product, an app or feature reveal, 'cut it to my song', 'add sound effects on top of the music', 'make it faster', even if nobody says 'launch film'. Also use it to re-time, re-cut or re-sound a film made this way.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a promo, launch, hype, sizzle or brand video, motion graphics for a product, an app or feature reveal, \"cut it to my song\".",
+        "Can you do a Launch Film for me?",
+        "Use the launch-film skill on my request."
       ],
       "speech_friendly": true
     },

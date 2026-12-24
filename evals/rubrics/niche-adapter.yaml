@@ -1,0 +1,27 @@
+skill: niche-adapter
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I name a niche, business or offer and wants video ideas, a content plan, "what should I make", or says "adapt this
+    to my niche".
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Ask the user''s niche and offer once, then map the kit''s
+    top, middle and bottom funnel formats onto that niche and write a slate of ideas - 10 top-of-funnel ideas (absurd what-ifs,
+    niche paradoxes, info shocks, each with the true comparison it needs), 5 middle, 3 bottom - each tested for ''not too
+    niche'' and each given a different style from styles/.'

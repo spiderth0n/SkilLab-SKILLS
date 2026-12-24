@@ -100,4 +100,8 @@ If you are an upstream author and want something changed or removed, open an iss
 
 | Source | Commit | Licence | Copyright | Skills |
 | --- | --- | --- | --- | ---: |
-| [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 42df6aa0b2b4 | MIT | Atlas-Agents-Hub | 35 |
+| [NEOCHATAI/Super-Motion-Kit](https://github.com/NEOCHATAI/Super-Motion-Kit) | ad1082769013 | MIT | NEOCHATAI | 6 |
+| [davigaborim/claude-skills-ptbr](https://github.com/davigaborim/claude-skills-ptbr) | d3cfe177a706 | MIT | davigaborim | 3 |
+| [fnadalrod/tintero-skills](https://github.com/fnadalrod/tintero-skills) | 8bef4608f255 | MIT | fnadalrod | 25 |
+| [idamadam/diff-anything](https://github.com/idamadam/diff-anything) | ca0e9ebc4aab | MIT | idamadam | 1 |
+| [inkatze/planwright](https://github.com/inkatze/planwright) | e4102caa610d | MIT | inkatze | 3 |

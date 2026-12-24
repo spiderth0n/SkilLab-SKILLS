@@ -1,0 +1,26 @@
+skill: explainer-studio
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I want an explainer, documentary, map, data, science, how-it-works or product-reveal film, wants to pick from the
+    code-drawn template library.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Our wrapper around the free doorlessai/explainer-video
+    engine - 132 deterministic Three.js and Canvas templates (3D maps, science cutaways, data posters, crime boards, product
+    reveals, essay looks) rendered in code in 16:9 or 9:16.'

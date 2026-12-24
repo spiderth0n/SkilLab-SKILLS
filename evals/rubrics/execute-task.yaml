@@ -1,0 +1,27 @@
+skill: execute-task
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: 'I need a implement one task (or a cohesion bundle) from a signed-off spec (Ready or Active): recompute the execution
+    freshness gate.'
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Implement one task (or a cohesion bundle) from a signed-off
+    spec (Ready or Active): recompute the execution freshness gate, write the verifying test first, implement to green, run
+    the project''s full CI with adaptive retry, converge via the steps_convergence list (default /polish --nested), then open
+    a draft PR referencing the brief, tasks, REQs, and tests.'

@@ -1,0 +1,55 @@
+{
+  "tier": "coding",
+  "category": "inkatze-planwright",
+  "title": "Discovered in inkatze/planwright",
+  "count": 3,
+  "skills": [
+    {
+      "id": "builder",
+      "name": "Builder",
+      "category": "inkatze-planwright",
+      "version": "1.0.0",
+      "path": "skills/coding/inkatze-planwright/builder",
+      "description": "Detect a project's stack and recommend or apply the universal mechanical quality guards from planwright's core catalog (formatter, linters, type-checker, test runner, secret scan, commit hooks, CI gate), plus the growable breadth dimensions. Escalates stake-bearing decisions (auth, data modeling, security posture, integration surface) into the deferral mechanism instead of auto-defaulting them. Plugs into /spec-draft's design phase and /execute-task's guard-application step. Use when the user needs a detect a project's stack and recommend or apply the universal mechanical quality guards from planwright's core catalog (formatter, linters, type-checker, test runner, secret scan, commit hooks, CI gate), plus the growable breadth dimensions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a detect a project's stack and recommend or apply the universal mechanical quality guards from planwright's core catalog (formatter, linters."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "drain",
+      "name": "Drain",
+      "category": "inkatze-planwright",
+      "version": "1.0.0",
+      "path": "skills/coding/inkatze-planwright/drain",
+      "description": "Run the on-demand drain pass over every spec bundle's Gate deferral entries: evaluate structured GATE(when:) conditions, surface date and free-text gates, report malformed ones, inventory each live bundle's [manual] test-spec entries, and surface the observations log's unmined state. Read-only; nothing is auto-resolved or auto-dropped. Use when the user needs a run the on-demand drain pass over every spec bundle's Gate deferral entries: evaluate structured GATE(when:) conditions, surface date and free-text gates, report malformed ones, inventory each live bundle's [manual] test-spec entries, and surface the observations log's unmined state.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a run the on-demand drain pass over every spec bundle's Gate deferral entries: evaluate structured GATE(when:) conditions."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "execute-task",
+      "name": "Execute Task",
+      "category": "inkatze-planwright",
+      "version": "1.0.0",
+      "path": "skills/coding/inkatze-planwright/execute-task",
+      "description": "Implement one task (or a cohesion bundle) from a signed-off spec (Ready or Active): recompute the execution freshness gate, write the verifying test first, implement to green, run the project's full CI with adaptive retry, converge via the steps_convergence list (default /polish --nested), then open a draft PR referencing the brief, tasks, REQs, and tests. Assumes the worktree already exists; never creates worktrees; merges or readies only through its helpers. Use when the user needs a implement one task (or a cohesion bundle) from a signed-off spec (Ready or Active): recompute the execution freshness gate, write the verifying test first, implement to green, run the project's full CI with adaptive retry, converge via the steps_convergence list (default /polish --nested), then open a draft PR referencing the brief, tasks, REQs, and tests.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a implement one task (or a cohesion bundle) from a signed-off spec (Ready or Active): recompute the execution freshness gate.",
+        "Can you do a Execute Task for me?",
+        "Use the execute-task skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

@@ -119,6 +119,16 @@ CATEGORIES: dict[str, dict] = {
     "handy/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Result"},
     "coding/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Code"},
     "architecture/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Design"},
+    "handy/davigaborim-claude-skills-ptbr": {"title": "Discovered in davigaborim/claude-skills-ptbr", "label": "Result"},
+    "coding/idamadam-diff-anything": {"title": "Discovered in idamadam/diff-anything", "label": "Code"},
+    "coding/bikemeardsley-where-my-hug": {"title": "Discovered in bikemeardsley/where-my-hug", "label": "Code"},
+    "handy/neochatai-super-motion-kit": {"title": "Discovered in NEOCHATAI/Super-Motion-Kit", "label": "Result"},
+    "coding/neochatai-super-motion-kit": {"title": "Discovered in NEOCHATAI/Super-Motion-Kit", "label": "Code"},
+    "architecture/neochatai-super-motion-kit": {"title": "Discovered in NEOCHATAI/Super-Motion-Kit", "label": "Design"},
+    "handy/fnadalrod-tintero-skills": {"title": "Discovered in fnadalrod/tintero-skills", "label": "Result"},
+    "coding/fnadalrod-tintero-skills": {"title": "Discovered in fnadalrod/tintero-skills", "label": "Code"},
+    "architecture/fnadalrod-tintero-skills": {"title": "Discovered in fnadalrod/tintero-skills", "label": "Design"},
+    "coding/inkatze-planwright": {"title": "Discovered in inkatze/planwright", "label": "Code"},
     # END GENERATED: discovery categories
     "sentinel/security": {"title": "Security healers", "label": "Verdict"},
 }

@@ -1,0 +1,26 @@
+skill: relink
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with the author wants the notes, documents or chapters of a Tintero project linked to each other so
+    they can jump between related topics.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Use when the author wants the notes, documents or chapters
+    of a Tintero project linked to each other so they can jump between related topics, or wants every unlinked mention of
+    one document or entity turned into an internal link.'

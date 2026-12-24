@@ -1,0 +1,127 @@
+{
+  "tier": "coding",
+  "category": "fnadalrod-tintero-skills",
+  "title": "Discovered in fnadalrod/tintero-skills",
+  "count": 7,
+  "skills": [
+    {
+      "id": "continuity-review",
+      "name": "Continuity Review",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/continuity-review",
+      "description": "Use when the user asks for a continuity or consistency review of a novel or long story beyond what the sheets say. Triggers on 'continuity review', 'does anyone know something before they should', 'check ages and dates', 'does the scar appear and disappear', 'did the name or eye colour change', 'plot holes in the timeline'. Goes on top of the continuity_check prompt, covering what it does not see (knowledge before learning, ages and dates against the timeline and story calendar, objects and wounds, renames and trait drift). Each finding has two quotes and chapters; report goes in a separate document or annotations; never rewrites. For style or scene quality, use manuscript-review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for a continuity or consistency review of a novel or long story beyond what the sheets say.",
+        "Can you do a Continuity Review for me?",
+        "Use the continuity-review skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "exercise-sheets",
+      "name": "Exercise Sheets",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/exercise-sheets",
+      "description": "Use when the user wants practice exercises, problems or case studies on a topic made from their notes, with the solutions kept apart. Triggers on 'practice exercises on this unit', 'problem sheet', 'practical cases for the exam', 'develop questions with a marking scheme', 'exercises the assistant can't see the answers of'. Creates graded exercises (easy to hard) with statements taken from the notes, solutions in a separate document and a marking scheme per exercise that exercise-review can use. Multiple-choice tests are practice-exams; to correct the student's answers use exercise-review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want practice exercises, problems or case studies on a topic made from their notes, with the solutions kept apart.",
+        "Can you do a Exercise Sheets for me?",
+        "Use the exercise-sheets skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "goal-cascade",
+      "name": "Goal Cascade",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/goal-cascade",
+      "description": "Use when the author states a long-term objective with a deadline in Tintero (finish the draft by June, pass the exam in May, document the API this quarter) and wants it broken down into milestones on the agenda and writing goals. Triggers on 'help me plan', 'the assistant want to finish X by Y', 'break this down', 'make me a schedule'. For a thesis or long report with chapters and bibliography, use thesis-planner.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with the author states a long-term objective with a deadline in Tintero (finish the draft by June, pass the exam in May.",
+        "Can you do a Goal Cascade for me?",
+        "Use the goal-cascade skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "practice-exams",
+      "name": "Practice Exams",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/practice-exams",
+      "description": "Use when the user asks Tintero for a practice test, quiz or multiple-choice exam from their notes (one topic, or a mock exam of the whole syllabus), or wants a test they took to be corrected and explained. Triggers on 'a full practice exam', 'test me on these notes', 'quiz me', 'correct my answers', 'why was the assistant wrong'. To schedule and track reviews from test results, use spaced-repetition.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero for a practice test, quiz or multiple-choice exam from their notes (one topic, or a mock exam of the whole syllabus).",
+        "Can you do a Practice Exams for me?",
+        "Use the practice-exams skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "spaced-repetition",
+      "name": "Spaced Repetition",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/spaced-repetition",
+      "description": "Use when the user wants spaced repetition scheduled and followed from their notes, or reports a review done or a test result. Triggers on 'plan my reviews', 'spaced repetition for these notes', 'the assistant reviewed topic 4', 'the assistant got 6 out of 10 on the test', 'what do the assistant review today', 'reschedule my reviews'. Builds a review plan in the agenda with growing intervals (1, 3, 7, 14, 30 days, fitted to the exam date), reschedules by Leitner boxes after each result, and keeps the state in project memory without duplicating reminders.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want spaced repetition scheduled and followed from their notes, or reports a review done or a test result.",
+        "Can you do a Spaced Repetition for me?",
+        "Use the spaced-repetition skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "study-pack",
+      "name": "Study Pack",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/study-pack",
+      "description": "Use when a student asks Tintero for a full study pack from their notes (a summary, a glossary, practice tests and spaced review reminders on the agenda) for one topic or a whole syllabus. Triggers on 'help me study this', 'make me a study pack', 'prepare me for the exam on', 'set up reviews for these notes'. For ongoing review scheduling with results and rescheduling, use spaced-repetition.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a student asks Tintero for a full study pack from their notes (a summary, a glossary.",
+        "Can you do a Study Pack for me?",
+        "Use the study-pack skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "technical-writing",
+      "name": "Technical Writing",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/technical-writing",
+      "description": "Use when the user asks Tintero to write or improve product documentation, a user manual, API docs, a how-to guide, a reference page, a decision record, a glossary or release notes, including in a project made from the Technical Documentation template. Triggers on 'document this feature', 'write a guide for', 'write the reference for', 'record this decision', 'release notes for version', 'set up the docs'. To check a document for unsupported claims or figures that disagree, use argument-check.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero to write or improve product documentation, a user manual, API docs, a how-to guide, a reference page, a decision record.",
+        "Can you do a Technical Writing for me?",
+        "Use the technical-writing skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

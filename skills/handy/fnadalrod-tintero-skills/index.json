@@ -1,0 +1,257 @@
+{
+  "tier": "handy",
+  "category": "fnadalrod-tintero-skills",
+  "title": "Discovered in fnadalrod/tintero-skills",
+  "count": 15,
+  "skills": [
+    {
+      "id": "ai-contributions-report",
+      "name": "AI Contributions Report",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/ai-contributions-report",
+      "description": "Use when the user wants to know, or declare, what the AI changed in their project, for a period or a session. Triggers on 'what did the AI change', 'report of AI use for my editor', 'declare AI use in my thesis', 'which documents did you edit', 'show me your changes'. Builds a faithful per-document report from the history Tintero keeps and says how to undo each change; it never invents changes and says what it cannot see. For restoring from backups use the backup tools; for a review of the text use manuscript-review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to know, or declare, what the AI changed in their project, for a period or a session.",
+        "Can you do a AI Contributions Report for me?",
+        "Use the ai-contributions-report skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "argument-check",
+      "name": "Argument Check",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/argument-check",
+      "description": "Use when the user wants an essay, report, thesis chapter, proposal or documentation checked for logic and internal consistency. Triggers on 'does my argument hold', 'find unsupported claims', 'check that the conclusions follow', 'do my numbers match', 'any contradictions in this report', 'terms used inconsistently'. Finds claims without support, conclusions that do not follow, terms with two meanings, contradictions and figures that disagree between sections, with literal quotes and a proposal for each; never rewrites without permission. Uses analyze_prose only for what it measures. For fiction, use continuity-review; for line-level style, use manuscript-review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an essay, report, thesis chapter, proposal or documentation checked for logic and internal consistency.",
+        "Can you do a Argument Check for me?",
+        "Use the argument-check skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "capture-source",
+      "name": "Capture Source",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/capture-source",
+      "description": "Use when the user gives a URL, a PDF, a paper, an article or pasted text and wants it kept as a citable source with reading notes inside Tintero. Triggers on 'save this paper', 'add this article to my sources', 'read this link and take notes', 'summarize this PDF with quotes', 'cite this web page later'. Creates the source with only the data the source states, then a reading note with ideas and verbatim quotes with page or section, linked to related notes. For text with no citation needs, just file it.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I give a URL, a PDF, a paper, an article or pasted text and wants it kept as a citable source with reading notes inside Tintero.",
+        "Can you do a Capture Source for me?",
+        "Use the capture-source skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "explain-topic",
+      "name": "Explain Topic",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/explain-topic",
+      "description": "Use when the user asks Tintero to explain a topic from their own notes because they do not understand it, at a level of their choice. Triggers on 'the assistant don't get this unit', 'explain it like the assistant am new to this', 'explain it simply', 'explain this chapter to me', 'teach me this part'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero to explain a topic from their own notes because they do not understand it, at a level of their choice.",
+        "Can you do a Explain Topic for me?",
+        "Use the explain-topic skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "fact-check",
+      "name": "Fact Check",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/fact-check",
+      "description": "Use when the user wants the claims of a document checked against the sources and notes of the project. Triggers on 'fact-check this chapter', 'are these dates right', 'check my claims against my sources', 'verify the figures', 'is this supported by my notes'. Marks each claim as confirmed, contradicted (with the source) or without source, in a separate report, leaving the document untouched; goes outside the project only if the user allows it. For internal logic use argument-check.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want the claims of a document checked against the sources and notes of the project.",
+        "Can you do a Fact Check for me?",
+        "Use the fact-check skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "learn-preferences",
+      "name": "Learn Preferences",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/learn-preferences",
+      "description": "Use whenever the author corrects, rejects or undoes something the agent did in Tintero (wording, format, structure, a habit), to record the correction in agent memory and, once the same correction repeats, to propose turning it into a rule in the project's agent guide. Triggers on 'no, the assistant told you', 'don't do that', 'the assistant prefer', 'stop using', 'again?'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with the author corrects, rejects or undoes something the agent did in Tintero (wording, format, structure, a habit).",
+        "Can you do a Learn Preferences for me?",
+        "Use the learn-preferences skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "manuscript-review",
+      "name": "Manuscript Review",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/manuscript-review",
+      "description": "Use when the user asks Tintero to review, diagnose or critique a chapter or a dialogue, fix typos, give a beta reader report, or asks whether a scene works. Triggers on 'give me notes on this chapter', 'the conversation in this scene feels stiff', 'clean up the spelling', 'read it as a beta reader', 'tell me what is wrong with this scene'. For continuity across a whole novel, use continuity-review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero to review, diagnose or critique a chapter or a dialogue, fix typos, give a beta reader report, or asks whether a scene works.",
+        "Can you do a Manuscript Review for me?",
+        "Use the manuscript-review skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "meeting-notes",
+      "name": "Meeting Notes",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/meeting-notes",
+      "description": "Use when the user gives notes or a transcript of a meeting, call or interview and wants minutes, decisions and tasks out of it. Triggers on 'write up this meeting', 'minutes from this transcript', 'what did we decide', 'extract the action items', 'put the tasks in my agenda'. Produces clean minutes, decisions with context and who decided, tasks with owner and date in the agenda, and marks what is doubtful without inventing. For filing text as it is with no extraction, use ingest.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I give notes or a transcript of a meeting, call or interview and wants minutes, decisions and tasks out of it.",
+        "Can you do a Meeting Notes for me?",
+        "Use the meeting-notes skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "plain-language",
+      "name": "Plain Language",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/plain-language",
+      "description": "Use when the user wants documentation or an explanation made clearer for a given reader. Triggers on 'make this easier to read', 'explain this for beginners', 'plain language version', 'easy read', 'simplify this guide', 'rewrite for non-native speakers'. Shorter sentences, one idea each, terms defined, examples, with no data lost; delivered as proposals or a separate version, the original intact unless the user allows changing it. For new documentation from scratch use technical-writing; for summaries use summaries.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want documentation or an explanation made clearer for a given reader.",
+        "Can you do a Plain Language for me?",
+        "Use the plain-language skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "relink",
+      "name": "Relink",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/relink",
+      "description": "Use when the author wants the notes, documents or chapters of a Tintero project linked to each other so they can jump between related topics, or wants every unlinked mention of one document or entity turned into an internal link. Changes only links, never the visible text. Triggers on 'link my notes together', 'connect related topics', 'link every mention of X', 'make my notes navigable'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with the author wants the notes, documents or chapters of a Tintero project linked to each other so they can jump between related topics."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "research-question",
+      "name": "Research Question",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/research-question",
+      "description": "Use when the user asks Tintero to investigate a question, find out what is known about a topic, or compare what their notes say with the outside world. Triggers on 'research this for me', 'what do the assistant have on X and what is missing', 'look this up and write it up', 'do the assistant have this right', 'find sources for this claim'. Searches the notes first, goes outside only if allowed or asked, and writes a synthesis note that separates notes from new findings, cites each external claim, and lists what stays open. For answering only from the notes with no new note, just answer and cite them.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero to investigate a question, find out what is known about a topic, or compare what their notes say with the outside world.",
+        "Can you do a Research Question for me?",
+        "Use the research-question skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "review",
+      "name": "Review",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/review",
+      "description": "Use when the author asks for a daily, weekly or monthly review of their work in Tintero (a book, documentation, a syllabus or research), covering how much they wrote, how goals and agenda went and what they touched, and wants a proposed next step. Triggers on 'weekly review', 'how did this month go', 'review my day', 'am the assistant on track'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with the author asks for a daily, weekly or monthly review of their work in Tintero (a book, documentation, a syllabus or research)."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "summaries",
+      "name": "Summaries",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/summaries",
+      "description": "Use when the user asks Tintero for a summary of a topic, a chapter or a technical document, a one-page review sheet, or a version at a given level (short summary, study summary, executive summary). Triggers on 'summarise this unit', 'make me a review sheet', 'the full scope on one page', 'an executive summary of this spec', 'what is in this chapter, short'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero for a summary of a topic, a chapter or a technical document, a one-page review sheet."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "thesis-planner",
+      "name": "Thesis Planner",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/thesis-planner",
+      "description": "Use when the user is writing a thesis, final degree project (TFG, TFM), dissertation or long report and needs the structure, the schedule or the bibliography set up. Triggers on 'plan my thesis', 'the assistant have to hand in my TFG on', 'chapter structure for my dissertation', 'schedule backwards from the deadline', 'set up my references'. Builds chapter structure, a schedule toward the deadline (goals and agenda, timeline if it fits), the bibliography in the configured citation style, and review milestones. For one objective with milestones and no document structure, use goal-cascade.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I writing a thesis, final degree project (TFG, TFM), dissertation or long report and needs the structure, the schedule or the bibliography set up.",
+        "Act as my Thesis Planner and take a look at this.",
+        "Use the thesis-planner skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "writing-coach",
+      "name": "Writing Coach",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/fnadalrod-tintero-skills/writing-coach",
+      "description": "Use when an author wants feedback to improve their own writing (novel, essay, documentation) without the agent rewriting it. Triggers on 'coach me on this chapter', 'what should the assistant improve', 'give me feedback but don't rewrite it', 'help me get better at dialogue', 'what are my habits as a writer'. Gives a few prioritised observations, each with a quote, the reason and a direction, never replacement text; left as annotations or a separate report. For a full chapter or dialogue review with edit proposals and typos use manuscript-review; for logic of an essay use argument-check.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with an author wants feedback to improve their own writing (novel, essay, documentation) without the agent rewriting it.",
+        "Act as my Writing Coach and take a look at this.",
+        "Use the writing-coach skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

@@ -1,0 +1,74 @@
+{
+  "tier": "coding",
+  "category": "neochatai-super-motion-kit",
+  "title": "Discovered in NEOCHATAI/Super-Motion-Kit",
+  "count": 4,
+  "skills": [
+    {
+      "id": "explainer-studio",
+      "name": "Explainer Studio",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/coding/neochatai-super-motion-kit/explainer-studio",
+      "description": "Our wrapper around the free doorlessai/explainer-video engine - 132 deterministic Three.js and Canvas templates (3D maps, science cutaways, data posters, crime boards, product reveals, essay looks) rendered in code in 16:9 or 9:16. Use when the user wants an explainer, documentary, map, data, science, how-it-works or product-reveal film, wants to pick from the code-drawn template library, asks for 'explainer-studio', or when a /videostyles look is one of the 132 templates. It runs the engine's picture, QA and render, and replaces its audio, voice and promotions with this kit's rules.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an explainer, documentary, map, data, science, how-it-works or product-reveal film, wants to pick from the code-drawn template library.",
+        "Can you do a Explainer Studio for me?",
+        "Use the explainer-studio skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "niche-adapter",
+      "name": "Niche Adapter",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/coding/neochatai-super-motion-kit/niche-adapter",
+      "description": "Ask the user's niche and offer once, then map the kit's top, middle and bottom funnel formats onto that niche and write a slate of ideas - 10 top-of-funnel ideas (absurd what-ifs, niche paradoxes, info shocks, each with the true comparison it needs), 5 middle, 3 bottom - each tested for 'not too niche' and each given a different style from styles/. Use when the user names a niche, business or offer and wants video ideas, a content plan, 'what should the assistant make', or says 'adapt this to my niche'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I name a niche, business or offer and wants video ideas, a content plan, \"what should I make\", or says \"adapt this to my niche\".",
+        "Act as my Niche Adapter and take a look at this.",
+        "Use the niche-adapter skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "render-polish",
+      "name": "Render Polish",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/coding/neochatai-super-motion-kit/render-polish",
+      "description": "Turn a flat, toy-looking 3D render into something that reads as filmed, with 17 passes (surface cracks, scattered grass, leaf cards, translucency, weathering, real glass, soft shadows, clouds, haze, depth of field, bloom, halation, lens flare, motion blur, air particles, colour grade, film grain). Blender module plus a lens script that finishes frames from any renderer. Use when a render looks cheap, flat, plastic, low-poly or 'like a game', or when someone asks to make it look real, cinematic, polished, filmic or photographed, or to add film grain, glow, flare or depth of field.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a render looks cheap, flat, plastic, low-poly or \"like a game\".",
+        "Can you do a Render Polish for me?",
+        "Use the render-polish skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "videostyles",
+      "name": "Videostyles",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/coding/neochatai-super-motion-kit/videostyles",
+      "description": "Show the user every main video style this kit can make, as one visual page they can browse and pick from. Use when the user types /videostyles, or asks 'what styles do you have', 'show me the looks', 'which styles can you make', 'what can the assistant choose from', or wants to pick a look before a film. Sends videostyles.html (17 styles that ship as source with previews, 11 more looks, 132 code-drawn explainer templates, 3 libraries), then helps them choose one.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I type /videostyles, or asks \"what styles do you have\", \"show me the looks\", \"which styles can you make\", \"what can I choose from\"."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

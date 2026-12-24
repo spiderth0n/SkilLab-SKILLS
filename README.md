@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1371 skills**: handy 573, coding 547, architecture 229, sentinel 22. 12 flagship templates, 58 original, 1313 imported with attribution.
+**1410 skills**: handy 593, coding 562, architecture 233, sentinel 22. 12 flagship templates, 58 original, 1352 imported with attribution.
 
-### Handy (573)
+### Handy (593)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -82,8 +82,11 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Imported from smkalami/skills](skills/handy/smkalami-skills/) | 1 | prompt-decorators |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/handy/talentos-ai-ai-agent-skills/) | 14 | acl-paper-figures, annotation-project, citation-audit, citation-verification |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/handy/atlas-agents-hub-muse-hub/) | 20 | 00-andruia-consultant, 10-andruia-skill-smith, 20-andruia-niche-intelligence, 3-statement-model |
+| [Discovered in davigaborim/claude-skills-ptbr](skills/handy/davigaborim-claude-skills-ptbr/) | 3 | passar-o-bastao, sem-cara-de-ia, viagem-grande |
+| [Discovered in NEOCHATAI/Super-Motion-Kit](skills/handy/neochatai-super-motion-kit/) | 2 | ace-music, beat-map |
+| [Discovered in fnadalrod/tintero-skills](skills/handy/fnadalrod-tintero-skills/) | 15 | ai-contributions-report, argument-check, capture-source, explain-topic |
 
-### Coding (547)
+### Coding (562)
 
 Software engineering, one skill per language, framework or engineering practice.
 
@@ -125,8 +128,12 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Imported from obra/superpowers](skills/coding/obra-superpowers/) | 9 | diagnosing-superpowers, finishing-a-development-branch, receiving-code-review, requesting-code-review |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/coding/atlas-agents-hub-muse-hub/) | 14 | 1password, 3d-web-experience, 3dsmax-rendering, 3dsmax-scripting |
+| [Discovered in idamadam/diff-anything](skills/coding/idamadam-diff-anything/) | 1 | diff-anything |
+| [Discovered in NEOCHATAI/Super-Motion-Kit](skills/coding/neochatai-super-motion-kit/) | 4 | explainer-studio, niche-adapter, render-polish, videostyles |
+| [Discovered in fnadalrod/tintero-skills](skills/coding/fnadalrod-tintero-skills/) | 7 | continuity-review, exercise-sheets, goal-cascade, practice-exams |
+| [Discovered in inkatze/planwright](skills/coding/inkatze-planwright/) | 3 | builder, drain, execute-task |
 
-### Architecture (229)
+### Architecture (233)
 
 System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.
 
@@ -157,6 +164,8 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from smkalami/skills](skills/architecture/smkalami-skills/) | 2 | evo-search, tournament-search |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
+| [Discovered in NEOCHATAI/Super-Motion-Kit](skills/architecture/neochatai-super-motion-kit/) | 1 | launch-film |
+| [Discovered in fnadalrod/tintero-skills](skills/architecture/fnadalrod-tintero-skills/) | 3 | character-and-world-sheets, outlines-and-flowmaps, timelines-grids-maps |
 
 ### Sentinel (22)
 
