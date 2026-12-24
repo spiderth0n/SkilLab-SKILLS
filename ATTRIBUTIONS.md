@@ -53,7 +53,7 @@ upstream LICENSE files are copied into the skill folder as `UPSTREAM-LICENSE*`.
 
 - Duplicates dropped (SHA-256 of SKILL.md, line endings normalised, whitespace collapsed): 131 (devinilabs/pro-skill 124, nextlevelbuilder/ui-ux-pro-max-skill 5, blader/humanizer 1, microsoft/skills 1).
 - Rejected by validation or strict hub lint: azure-diagnostics, ea, html-reel, long-video-to-short, pr.
-- Rejected by the golden-gate sample (score below the 61.7 ship threshold on qwen2.5:1.5b, scaffolded rubrics):
+- Rejected by the QG sample (score below the 61.7 ship threshold on qwen2.5:1.5b, scaffolded rubrics):
   scaffold-cli 11.1, add-mouse-driven-orbit 0.0, block-first-person-camera-motion 0.0, ui-verification 33.3.
 - Skipped: thirtysix/awesome-agent-skills (a catalog that links to third-party skills, many unlicensed; it copies none),
   nextlevelbuilder/ui-ux-pro-max-skill `ui-styling` (Apache-2.0 sub-licence).

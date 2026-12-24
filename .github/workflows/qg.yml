@@ -1,9 +1,10 @@
-name: golden-gate
+name: qg
 
-# Ship gate for new or changed skills (required check on main). For every skill changed in the PR it
+# QG (Quality Gate), formerly Golden Gate: ship gate for new or changed skills (required check on main). For every skill changed in the PR it
 #  1. requires a rubric at evals/rubrics/<id>.yaml (scaffold: skillab-test golden init <skill-folder> --out ...),
 #  2. runs the skill on the golden-set model (Ollama qwen2.5:1.5b, pinned in evals/golden/baseline.json) and scores it,
 #  3. fails unless the score meets the baseline's ship threshold (and a golden skill hasn't regressed > 10 points).
+# The gate command stays "skillab-test golden gate": SkilLab-test main has no "qg" command yet.
 # PRs that change no skills pass in seconds. Docs: evals/golden/README.md
 
 on:
@@ -25,6 +26,8 @@ env:
   GOLDEN_MODEL: "qwen2.5:1.5b"
 
 jobs:
+  # The job keeps the name golden-gate on purpose: main's ruleset requires a check called golden-gate,
+  # and a renamed job would never report it. Only the workflow and the docs are renamed to QG.
   golden-gate:
     name: golden-gate
     runs-on: ubuntu-latest
