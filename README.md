@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1381 skills**: handy 575, coding 547, architecture 230, sentinel 29. 12 flagship templates, 68 original, 1313 imported with attribution.
+**1382 skills**: handy 576, coding 547, architecture 230, sentinel 29. 12 flagship templates, 69 original, 1313 imported with attribution.
 
-### Handy (575)
+### Handy (576)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -57,7 +57,7 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Education and tutoring](skills/handy/education/) | 18 | concept-map, debate-coach, explain-terms, flashcards |
 | [Design and creative](skills/handy/design/) | 13 | algorithmic-art, apple-hig-expert, brand-guidelines, cinematic-shot-prompting |
 | [Data and analysis](skills/handy/data-analysis/) | 8 | ab-test-analysis, chart-recommender, cohort-analysis, data-analyst |
-| [Productivity](skills/handy/productivity/) | 12 | **meeting-summarization**, convert-to-markdown, decision-logger, deep-work |
+| [Productivity](skills/handy/productivity/) | 13 | **meeting-summarization**, convert-to-markdown, decision-logger, deep-work |
 | [Customer support and success](skills/handy/customer-support/) | 6 | churn-prevention, complaint-deescalation, customer-success-manager, knowledge-base-article |
 | [Research](skills/handy/research/) | 27 | academic-paper, claim-analysis, clinical-research, compare-and-contrast |
 | [Health and fitness (general information)](skills/handy/health-fitness/) | 7 | desk-worker-fitness, health-info-explainer, healthcare-admin, meal-planning |

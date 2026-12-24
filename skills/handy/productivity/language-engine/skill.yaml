@@ -1,0 +1,118 @@
+id: language-engine
+name: Language Engine (Native-Language Prompts)
+version: 1.0.0
+tier: handy
+category: productivity
+description: The Language Engine works in the user's own language from start to finish and never turns the request into English first. It detects the language (Hindi, Hinglish, Spanish, Tamil, Bengali, Arabic and English), understands the request in that language, trims only greetings and polite words, keeps the user's own keywords exactly as written, and passes the trimmed request on to the SkilLab Router, Skimmer and P-Delay. Use when the user writes in Hindi, Hinglish, Spanish, Tamil, Bengali or Arabic and wants native-language prompts with fewer tokens, or wants to turn the Language Engine on. Languages it does not support, such as Chinese, go to Polyglot.
+flagship: false
+origin: original
+license: MIT
+triggers:
+  positive:
+  - Understand my request in my own language and trim it without translating it to English.
+  - Can you do a Language Engine (Native-Language Prompts) for me?
+  - Turn on the Language Engine for my Hindi and Tamil requests.
+  - Keep my Spanish prompt in Spanish and just cut the polite words.
+  - Use the Language Engine so my prompts stay in my own language and use fewer tokens.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    language:
+      type: string
+      description: Optional language of the request, as a code or a name. Default is automatic detection.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+  additionalProperties: true
+failure_modes:
+- id: wrong-language
+  description: The request is detected as the wrong language, most often Bengali or Hinglish as Hindi.
+  mitigation: Use the script's letter and common-word rules, and let the user name the language.
+- id: turned-into-english
+  description: The trimmed request or a keyword is translated to English.
+  mitigation: Copy words from the request only; the English lookup words are used to find a skill and never enter the request.
+- id: lost-keyword
+  description: A word the user needs is cut with the greeting.
+  mitigation: Cut only words on the greeting and polite lists, and list everything that was left out.
+- id: unsupported-language
+  description: The language is not one the engine supports.
+  mitigation: Say so and hand the request to Polyglot.
+prompt_template:
+  template: 'You are working as: Language Engine (Native-Language Prompts) (SkilLab handy/productivity).
+
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+
+    Context: {{context}}
+
+
+    Constraints: {{constraints}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+speech:
+  friendly: true
+  hints:
+  - Say the result in one or two sentences; keep lists for the screen.
+next_options:
+- Run the trimmed request.
+- Change the request first, or name another language.
+- Chain it with Skimmer and P-Delay.
+source: null
