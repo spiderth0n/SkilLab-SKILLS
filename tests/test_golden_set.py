@@ -38,7 +38,7 @@ def test_every_rubric_is_sane():
     m = _manifest()
     for p in sorted((EVALS / "rubrics").glob("*.yaml")):
         r = yaml.safe_load(p.read_text(encoding="utf-8"))
-        assert r["skill"] == p.stem and r["skill"] in m, p.name
+        assert r["skill"] == p.stem.removesuffix("-more") and r["skill"] in m, p.name
         assert 1 <= len(r["inputs"]) <= 5, p.name
         input_ids = {i["id"] for i in r["inputs"]}
         assert len(r["criteria"]) >= 3 and any(c["kind"] != "judge" for c in r["criteria"]), p.name
