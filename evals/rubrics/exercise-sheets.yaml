@@ -1,0 +1,24 @@
+skill: exercise-sheets
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I want practice exercises, problems or case studies on a topic made from their notes, with the solutions kept apart.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Use when the user wants practice exercises, problems
+    or case studies on a topic made from their notes, with the solutions kept apart.'

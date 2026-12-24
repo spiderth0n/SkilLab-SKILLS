@@ -1,0 +1,25 @@
+{
+  "tier": "coding",
+  "category": "idamadam-diff-anything",
+  "title": "Discovered in idamadam/diff-anything",
+  "count": 1,
+  "skills": [
+    {
+      "id": "diff-anything",
+      "name": "Diff Anything",
+      "category": "idamadam-diff-anything",
+      "version": "1.0.0",
+      "path": "skills/coding/idamadam-diff-anything/diff-anything",
+      "description": "A visual diff of any request. Makes a before and after picture of two versions of a thing, with every change marked and named, and lists the changes as data. Finds changed words, colours, type, spacing, and items added, removed or moved. Use to see, check or show what changed between two versions of a UI, design, component, message, document, prompt, plan or drawing: a before and after picture for a pull request or a message, explaining a design or copy change to a person, or checking your own edit did what you meant and nothing else. The way in is HTML, so any request you can write as HTML can be compared. It cannot compare two images or screenshots, and for source code a text diff is the better tool.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to see, check or show what changed between two versions of a UI, design, component, message, document, prompt.",
+        "Can you do a Diff Anything for me?",
+        "Use the diff-anything skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

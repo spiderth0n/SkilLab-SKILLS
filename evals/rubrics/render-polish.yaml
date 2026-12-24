@@ -1,0 +1,25 @@
+skill: render-polish
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with a render looks cheap, flat, plastic, low-poly or "like a game".
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Turn a flat, toy-looking 3D render into something that
+    reads as filmed, with 17 passes (surface cracks, scattered grass, leaf cards, translucency, weathering, real glass, soft
+    shadows, clouds, haze, depth of field, bloom, halation, lens flare, motion blur, air particles, colour grade, film grain).'

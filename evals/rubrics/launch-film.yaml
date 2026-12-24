@@ -1,0 +1,27 @@
+skill: launch-film
+tier: architecture
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with a promo, launch, hype, sizzle or brand video, motion graphics for a product, an app or feature
+    reveal, "cut it to my song".
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Make a fast, hit-driven motion-graphic launch film for
+    a brand or product from its screenshots or photos, its real logo and a song - a cut on every eighth note, a hit on every
+    beat, slammed all-caps type with glitch/flash/shake, spring landings, a dense sound-design layer locked to every visual
+    hit, and a calm logo end card.'

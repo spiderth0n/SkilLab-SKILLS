@@ -1,7 +1,7 @@
 {
   "tier": "coding",
   "description": "Software engineering, one skill per language, framework or engineering practice.",
-  "count": 547,
+  "count": 562,
   "categories": [
     {
       "id": "python",
@@ -182,6 +182,26 @@
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
       "count": 14
+    },
+    {
+      "id": "idamadam-diff-anything",
+      "title": "Discovered in idamadam/diff-anything",
+      "count": 1
+    },
+    {
+      "id": "neochatai-super-motion-kit",
+      "title": "Discovered in NEOCHATAI/Super-Motion-Kit",
+      "count": 4
+    },
+    {
+      "id": "fnadalrod-tintero-skills",
+      "title": "Discovered in fnadalrod/tintero-skills",
+      "count": 7
+    },
+    {
+      "id": "inkatze-planwright",
+      "title": "Discovered in inkatze/planwright",
+      "count": 3
     }
   ],
   "skills": [
@@ -2153,6 +2173,125 @@
       "speech_friendly": false
     },
     {
+      "id": "continuity-review",
+      "name": "Continuity Review",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/continuity-review",
+      "description": "Use when the user asks for a continuity or consistency review of a novel or long story beyond what the sheets say. Triggers on 'continuity review', 'does anyone know something before they should', 'check ages and dates', 'does the scar appear and disappear', 'did the name or eye colour change', 'plot holes in the timeline'. Goes on top of the continuity_check prompt, covering what it does not see (knowledge before learning, ages and dates against the timeline and story calendar, objects and wounds, renames and trait drift). Each finding has two quotes and chapters; report goes in a separate document or annotations; never rewrites. For style or scene quality, use manuscript-review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for a continuity or consistency review of a novel or long story beyond what the sheets say.",
+        "Can you do a Continuity Review for me?",
+        "Use the continuity-review skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "exercise-sheets",
+      "name": "Exercise Sheets",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/exercise-sheets",
+      "description": "Use when the user wants practice exercises, problems or case studies on a topic made from their notes, with the solutions kept apart. Triggers on 'practice exercises on this unit', 'problem sheet', 'practical cases for the exam', 'develop questions with a marking scheme', 'exercises the assistant can't see the answers of'. Creates graded exercises (easy to hard) with statements taken from the notes, solutions in a separate document and a marking scheme per exercise that exercise-review can use. Multiple-choice tests are practice-exams; to correct the student's answers use exercise-review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want practice exercises, problems or case studies on a topic made from their notes, with the solutions kept apart.",
+        "Can you do a Exercise Sheets for me?",
+        "Use the exercise-sheets skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "goal-cascade",
+      "name": "Goal Cascade",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/goal-cascade",
+      "description": "Use when the author states a long-term objective with a deadline in Tintero (finish the draft by June, pass the exam in May, document the API this quarter) and wants it broken down into milestones on the agenda and writing goals. Triggers on 'help me plan', 'the assistant want to finish X by Y', 'break this down', 'make me a schedule'. For a thesis or long report with chapters and bibliography, use thesis-planner.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with the author states a long-term objective with a deadline in Tintero (finish the draft by June, pass the exam in May.",
+        "Can you do a Goal Cascade for me?",
+        "Use the goal-cascade skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "practice-exams",
+      "name": "Practice Exams",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/practice-exams",
+      "description": "Use when the user asks Tintero for a practice test, quiz or multiple-choice exam from their notes (one topic, or a mock exam of the whole syllabus), or wants a test they took to be corrected and explained. Triggers on 'a full practice exam', 'test me on these notes', 'quiz me', 'correct my answers', 'why was the assistant wrong'. To schedule and track reviews from test results, use spaced-repetition.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero for a practice test, quiz or multiple-choice exam from their notes (one topic, or a mock exam of the whole syllabus).",
+        "Can you do a Practice Exams for me?",
+        "Use the practice-exams skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "spaced-repetition",
+      "name": "Spaced Repetition",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/spaced-repetition",
+      "description": "Use when the user wants spaced repetition scheduled and followed from their notes, or reports a review done or a test result. Triggers on 'plan my reviews', 'spaced repetition for these notes', 'the assistant reviewed topic 4', 'the assistant got 6 out of 10 on the test', 'what do the assistant review today', 'reschedule my reviews'. Builds a review plan in the agenda with growing intervals (1, 3, 7, 14, 30 days, fitted to the exam date), reschedules by Leitner boxes after each result, and keeps the state in project memory without duplicating reminders.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want spaced repetition scheduled and followed from their notes, or reports a review done or a test result.",
+        "Can you do a Spaced Repetition for me?",
+        "Use the spaced-repetition skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "study-pack",
+      "name": "Study Pack",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/study-pack",
+      "description": "Use when a student asks Tintero for a full study pack from their notes (a summary, a glossary, practice tests and spaced review reminders on the agenda) for one topic or a whole syllabus. Triggers on 'help me study this', 'make me a study pack', 'prepare me for the exam on', 'set up reviews for these notes'. For ongoing review scheduling with results and rescheduling, use spaced-repetition.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a student asks Tintero for a full study pack from their notes (a summary, a glossary.",
+        "Can you do a Study Pack for me?",
+        "Use the study-pack skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "technical-writing",
+      "name": "Technical Writing",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/fnadalrod-tintero-skills/technical-writing",
+      "description": "Use when the user asks Tintero to write or improve product documentation, a user manual, API docs, a how-to guide, a reference page, a decision record, a glossary or release notes, including in a project made from the Technical Documentation template. Triggers on 'document this feature', 'write a guide for', 'write the reference for', 'record this decision', 'release notes for version', 'set up the docs'. To check a document for unsupported claims or figures that disagree, use argument-check.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero to write or improve product documentation, a user manual, API docs, a how-to guide, a reference page, a decision record.",
+        "Can you do a Technical Writing for me?",
+        "Use the technical-writing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
       "id": "angular-architect",
       "name": "Angular Architect",
       "category": "frontend",
@@ -2533,6 +2672,70 @@
         "I ask for OG images, social share cards, link previews, \"my link looks bad on X/Slack/LinkedIn/WeChat\", twitter:card, or before launching a site.",
         "Can you do a Og Image Kit for me?",
         "Use the og-image-kit skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "diff-anything",
+      "name": "Diff Anything",
+      "category": "idamadam-diff-anything",
+      "version": "1.0.0",
+      "path": "skills/coding/idamadam-diff-anything/diff-anything",
+      "description": "A visual diff of any request. Makes a before and after picture of two versions of a thing, with every change marked and named, and lists the changes as data. Finds changed words, colours, type, spacing, and items added, removed or moved. Use to see, check or show what changed between two versions of a UI, design, component, message, document, prompt, plan or drawing: a before and after picture for a pull request or a message, explaining a design or copy change to a person, or checking your own edit did what you meant and nothing else. The way in is HTML, so any request you can write as HTML can be compared. It cannot compare two images or screenshots, and for source code a text diff is the better tool.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to see, check or show what changed between two versions of a UI, design, component, message, document, prompt.",
+        "Can you do a Diff Anything for me?",
+        "Use the diff-anything skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "builder",
+      "name": "Builder",
+      "category": "inkatze-planwright",
+      "version": "1.0.0",
+      "path": "skills/coding/inkatze-planwright/builder",
+      "description": "Detect a project's stack and recommend or apply the universal mechanical quality guards from planwright's core catalog (formatter, linters, type-checker, test runner, secret scan, commit hooks, CI gate), plus the growable breadth dimensions. Escalates stake-bearing decisions (auth, data modeling, security posture, integration surface) into the deferral mechanism instead of auto-defaulting them. Plugs into /spec-draft's design phase and /execute-task's guard-application step. Use when the user needs a detect a project's stack and recommend or apply the universal mechanical quality guards from planwright's core catalog (formatter, linters, type-checker, test runner, secret scan, commit hooks, CI gate), plus the growable breadth dimensions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a detect a project's stack and recommend or apply the universal mechanical quality guards from planwright's core catalog (formatter, linters."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "drain",
+      "name": "Drain",
+      "category": "inkatze-planwright",
+      "version": "1.0.0",
+      "path": "skills/coding/inkatze-planwright/drain",
+      "description": "Run the on-demand drain pass over every spec bundle's Gate deferral entries: evaluate structured GATE(when:) conditions, surface date and free-text gates, report malformed ones, inventory each live bundle's [manual] test-spec entries, and surface the observations log's unmined state. Read-only; nothing is auto-resolved or auto-dropped. Use when the user needs a run the on-demand drain pass over every spec bundle's Gate deferral entries: evaluate structured GATE(when:) conditions, surface date and free-text gates, report malformed ones, inventory each live bundle's [manual] test-spec entries, and surface the observations log's unmined state.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a run the on-demand drain pass over every spec bundle's Gate deferral entries: evaluate structured GATE(when:) conditions."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "execute-task",
+      "name": "Execute Task",
+      "category": "inkatze-planwright",
+      "version": "1.0.0",
+      "path": "skills/coding/inkatze-planwright/execute-task",
+      "description": "Implement one task (or a cohesion bundle) from a signed-off spec (Ready or Active): recompute the execution freshness gate, write the verifying test first, implement to green, run the project's full CI with adaptive retry, converge via the steps_convergence list (default /polish --nested), then open a draft PR referencing the brief, tasks, REQs, and tests. Assumes the worktree already exists; never creates worktrees; merges or readies only through its helpers. Use when the user needs a implement one task (or a cohesion bundle) from a signed-off spec (Ready or Active): recompute the execution freshness gate, write the verifying test first, implement to green, run the project's full CI with adaptive retry, converge via the steps_convergence list (default /polish --nested), then open a draft PR referencing the brief, tasks, REQs, and tests.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a implement one task (or a cohesion bundle) from a signed-off spec (Ready or Active): recompute the execution freshness gate.",
+        "Can you do a Execute Task for me?",
+        "Use the execute-task skill on my request."
       ],
       "speech_friendly": false
     },
@@ -7992,6 +8195,72 @@
       "license": "CC0-1.0",
       "triggers": [
         "I build Apple platform UI with SwiftUI."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "explainer-studio",
+      "name": "Explainer Studio",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/coding/neochatai-super-motion-kit/explainer-studio",
+      "description": "Our wrapper around the free doorlessai/explainer-video engine - 132 deterministic Three.js and Canvas templates (3D maps, science cutaways, data posters, crime boards, product reveals, essay looks) rendered in code in 16:9 or 9:16. Use when the user wants an explainer, documentary, map, data, science, how-it-works or product-reveal film, wants to pick from the code-drawn template library, asks for 'explainer-studio', or when a /videostyles look is one of the 132 templates. It runs the engine's picture, QA and render, and replaces its audio, voice and promotions with this kit's rules.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want an explainer, documentary, map, data, science, how-it-works or product-reveal film, wants to pick from the code-drawn template library.",
+        "Can you do a Explainer Studio for me?",
+        "Use the explainer-studio skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "niche-adapter",
+      "name": "Niche Adapter",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/coding/neochatai-super-motion-kit/niche-adapter",
+      "description": "Ask the user's niche and offer once, then map the kit's top, middle and bottom funnel formats onto that niche and write a slate of ideas - 10 top-of-funnel ideas (absurd what-ifs, niche paradoxes, info shocks, each with the true comparison it needs), 5 middle, 3 bottom - each tested for 'not too niche' and each given a different style from styles/. Use when the user names a niche, business or offer and wants video ideas, a content plan, 'what should the assistant make', or says 'adapt this to my niche'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I name a niche, business or offer and wants video ideas, a content plan, \"what should I make\", or says \"adapt this to my niche\".",
+        "Act as my Niche Adapter and take a look at this.",
+        "Use the niche-adapter skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "render-polish",
+      "name": "Render Polish",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/coding/neochatai-super-motion-kit/render-polish",
+      "description": "Turn a flat, toy-looking 3D render into something that reads as filmed, with 17 passes (surface cracks, scattered grass, leaf cards, translucency, weathering, real glass, soft shadows, clouds, haze, depth of field, bloom, halation, lens flare, motion blur, air particles, colour grade, film grain). Blender module plus a lens script that finishes frames from any renderer. Use when a render looks cheap, flat, plastic, low-poly or 'like a game', or when someone asks to make it look real, cinematic, polished, filmic or photographed, or to add film grain, glow, flare or depth of field.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a render looks cheap, flat, plastic, low-poly or \"like a game\".",
+        "Can you do a Render Polish for me?",
+        "Use the render-polish skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "videostyles",
+      "name": "Videostyles",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/coding/neochatai-super-motion-kit/videostyles",
+      "description": "Show the user every main video style this kit can make, as one visual page they can browse and pick from. Use when the user types /videostyles, or asks 'what styles do you have', 'show me the looks', 'which styles can you make', 'what can the assistant choose from', or wants to pick a look before a film. Sends videostyles.html (17 styles that ship as source with previews, 11 more looks, 132 code-drawn explainer templates, 3 libraries), then helps them choose one.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I type /videostyles, or asks \"what styles do you have\", \"show me the looks\", \"which styles can you make\", \"what can I choose from\"."
       ],
       "speech_friendly": false
     },

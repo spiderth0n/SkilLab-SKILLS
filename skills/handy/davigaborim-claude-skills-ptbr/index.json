@@ -1,0 +1,59 @@
+{
+  "tier": "handy",
+  "category": "davigaborim-claude-skills-ptbr",
+  "title": "Discovered in davigaborim/claude-skills-ptbr",
+  "count": 3,
+  "skills": [
+    {
+      "id": "passar-o-bastao",
+      "name": "Passar O Bastao",
+      "category": "davigaborim-claude-skills-ptbr",
+      "version": "1.0.0",
+      "path": "skills/handy/davigaborim-claude-skills-ptbr/passar-o-bastao",
+      "description": "Fecha uma sessão longa sem perder nada - grava o estado (o que ficou pronto, decisões, o que falta, armadilhas, arquivos) num arquivo e devolve um prompt curto para colar na sessão nova. Usar quando o usuário disser 'faça um prompt para eu colar e continuar', 'vou continuar de outra sessão', 'a sessão tá enorme', 'salva o estado', 'passa o bastão', 'handoff'. Não continua o trabalho nem dá /clear sozinho. Use when the user needs a fecha uma sessão longa sem perder nada - grava o estado (o que ficou pronto, decisões, o que falta, armadilhas, arquivos) num arquivo e devolve um prompt curto para colar na sessão nova.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a fecha uma sessão longa sem perder nada - grava o estado (o que ficou pronto, decisões, o que falta, armadilhas.",
+        "Can you do a Passar O Bastao for me?",
+        "Use the passar-o-bastao skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "sem-cara-de-ia",
+      "name": "Sem Cara De Ia",
+      "category": "davigaborim-claude-skills-ptbr",
+      "version": "1.0.0",
+      "path": "skills/handy/davigaborim-claude-skills-ptbr/sem-cara-de-ia",
+      "description": "Tira a cara de IA de texto em português - título, hero, card, botão, sobre, legenda, alt, meta description, mensagem pronta de WhatsApp, título e legenda de slide, e-mail ou documento que o Claude escrever. Usar SEMPRE antes de entregar texto de site ou de slide escrito pelo Claude (prevenção), quando o usuário pedir para revisar um texto, perguntar se 'tem cara de IA', achar o texto 'esquisito', 'gpt' ou 'robótico', e para rodar uma rodada de treino ('me testa', 'treinar o revisor'). Use when the user needs a tira a cara de IA de texto em português - título, hero, card, botão, sobre, legenda, alt, meta description, mensagem pronta de WhatsApp, título e legenda de slide, e-mail ou documento que o Claude escrever.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a tira a cara de IA de texto em português - título, hero, card, botão, sobre, legenda, alt, meta description, mensagem pronta de WhatsApp.",
+        "Can you do a Sem Cara De Ia for me?",
+        "Use the sem-cara-de-ia skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "viagem-grande",
+      "name": "Viagem Grande",
+      "category": "davigaborim-claude-skills-ptbr",
+      "version": "1.0.0",
+      "path": "skills/handy/davigaborim-claude-skills-ptbr/viagem-grande",
+      "description": "Planeja viagem de vários dias em etapas, com a opinião do usuário entre elas - 1) como chegar (ônibus, trem, voo, passe regional), 2) onde dormir e quanto gastar antes da viagem (hostel, Airbnb, ingresso), 3) o que fazer. Usar em 'planeja a viagem', 'tenho um fim de semana livre', 'procura hostel', 'quanto vou gastar'. Nunca compra. O dia dentro de uma cidade é da skill roteiro. Use when the user needs a planeja viagem de vários dias em etapas, com a opinião do usuário entre elas - 1) como chegar (ônibus, trem, voo, passe regional), 2) onde dormir e quanto gastar antes da viagem (hostel, Airbnb, ingresso), 3) o que fazer.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a planeja viagem de vários dias em etapas, com a opinião do usuário entre elas - 1) como chegar (ônibus, trem, voo, passe regional).",
+        "Can you do a Viagem Grande for me?",
+        "Use the viagem-grande skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

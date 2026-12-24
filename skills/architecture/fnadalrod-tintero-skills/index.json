@@ -1,0 +1,59 @@
+{
+  "tier": "architecture",
+  "category": "fnadalrod-tintero-skills",
+  "title": "Discovered in fnadalrod/tintero-skills",
+  "count": 3,
+  "skills": [
+    {
+      "id": "character-and-world-sheets",
+      "name": "Character And World Sheets",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/fnadalrod-tintero-skills/character-and-world-sheets",
+      "description": "Use when the user asks Tintero to create or complete a character sheet or a worldbuilding element (a place, faction, object, culture, event) from what the novel or the notes say. Triggers on 'update the profile of', 'make me a sheet for this character', 'add the island to the world', 'what do we know about this place', 'fill in the profile'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero to create or complete a character sheet or a worldbuilding element (a place, faction, object, culture.",
+        "Can you do a Character And World Sheets for me?",
+        "Use the character-and-world-sheets skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "outlines-and-flowmaps",
+      "name": "Outlines And Flowmaps",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/fnadalrod-tintero-skills/outlines-and-flowmaps",
+      "description": "Use when the user asks Tintero for an outline, a concept map, a mind map or a diagram of causes and consequences from their notes, or asks for something 'at a glance'. Triggers on 'outline this unit', 'a concept map of this', 'show me how this fits together', 'diagram the causes', 'outline this document'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero for an outline, a concept map, a mind map or a diagram of causes and consequences from their notes, or asks for something \"at a glance\".",
+        "Can you do a Outlines And Flowmaps for me?",
+        "Use the outlines-and-flowmaps skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "timelines-grids-maps",
+      "name": "Timelines Grids Maps",
+      "category": "fnadalrod-tintero-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/fnadalrod-tintero-skills/timelines-grids-maps",
+      "description": "Use when the user asks Tintero for a timeline or chronology of their story, a plot grid chapter by chapter, or a structure map of parts, chapters and turning points. Triggers on 'when does each event happen in my story', 'a grid of the subplots', 'a diagram of the book's parts', 'put the events in order', 'which subplot moves in which chapter'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask Tintero for a timeline or chronology of their story, a plot grid chapter by chapter, or a structure map of parts, chapters and turning points.",
+        "Can you do a Timelines Grids Maps for me?",
+        "Use the timelines-grids-maps skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

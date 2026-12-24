@@ -1,0 +1,31 @@
+# SkilLab-test cases for drain. They pass offline with the fake model;
+# run e.g. skillab-test test skills/coding/inkatze-planwright/drain --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: 'I need a run the on-demand drain pass over every spec bundle''s Gate deferral entries: evaluate structured GATE(when:)
+    conditions.'
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Code:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

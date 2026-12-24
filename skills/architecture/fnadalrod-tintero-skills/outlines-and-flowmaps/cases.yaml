@@ -1,0 +1,37 @@
+# SkilLab-test cases for outlines-and-flowmaps. They pass offline with the fake model;
+# run e.g. skillab-test test skills/architecture/fnadalrod-tintero-skills/outlines-and-flowmaps --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I ask Tintero for an outline, a concept map, a mind map or a diagram of causes and consequences from their notes,
+    or asks for something "at a glance".
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Design:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Can you do a Outlines And Flowmaps for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the outlines-and-flowmaps skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

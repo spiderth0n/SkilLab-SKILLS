@@ -1,0 +1,25 @@
+{
+  "tier": "architecture",
+  "category": "neochatai-super-motion-kit",
+  "title": "Discovered in NEOCHATAI/Super-Motion-Kit",
+  "count": 1,
+  "skills": [
+    {
+      "id": "launch-film",
+      "name": "Launch Film",
+      "category": "neochatai-super-motion-kit",
+      "version": "1.0.0",
+      "path": "skills/architecture/neochatai-super-motion-kit/launch-film",
+      "description": "Make a fast, hit-driven motion-graphic launch film for a brand or product from its screenshots or photos, its real logo and a song - a cut on every eighth note, a hit on every beat, slammed all-caps type with glitch/flash/shake, spring landings, a dense sound-design layer locked to every visual hit, and a calm logo end card. Renders 1080p60 MP4 with HyperFrames (HTML to video). Use for a promo, launch, hype, sizzle or brand video, motion graphics for a product, an app or feature reveal, 'cut it to my song', 'add sound effects on top of the music', 'make it faster', even if nobody says 'launch film'. Also use it to re-time, re-cut or re-sound a film made this way.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a promo, launch, hype, sizzle or brand video, motion graphics for a product, an app or feature reveal, \"cut it to my song\".",
+        "Can you do a Launch Film for me?",
+        "Use the launch-film skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}
