@@ -1,0 +1,24 @@
+skill: web3-testing
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with testing Solidity contracts, setting up blockchain test suites, or validating DeFi protocols.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Test smart contracts comprehensively using Hardhat and
+    Foundry with unit tests, integration tests, and mainnet forking.'

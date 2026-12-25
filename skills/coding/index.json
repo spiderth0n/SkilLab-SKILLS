@@ -1,7 +1,7 @@
 {
   "tier": "coding",
   "description": "Software engineering, one skill per language, framework or engineering practice.",
-  "count": 547,
+  "count": 556,
   "categories": [
     {
       "id": "python",
@@ -182,6 +182,11 @@
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
       "count": 14
+    },
+    {
+      "id": "wshobson-agents",
+      "title": "Discovered in wshobson/agents",
+      "count": 9
     }
   ],
   "skills": [
@@ -9285,6 +9290,159 @@
         "I need help with you need to architect, optimize.",
         "Act as my WordPress Master and take a look at this.",
         "Use the wordpress-master skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "airflow-dag-patterns",
+      "name": "Airflow Dag Patterns",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/coding/wshobson-agents/airflow-dag-patterns",
+      "description": "Build production Apache Airflow DAGs with best practices for operators, sensors, testing, and deployment. Use when creating data pipelines, orchestrating workflows, or scheduling batch jobs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating data pipelines, orchestrating workflows, or scheduling batch jobs.",
+        "Can you do a Airflow Dag Patterns for me?",
+        "Use the airflow-dag-patterns skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "api-design-principles",
+      "name": "API Design Principles",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/coding/wshobson-agents/api-design-principles",
+      "description": "Master REST and GraphQL API design principles to build intuitive, scalable, and maintainable APIs that delight developers. Use when designing new APIs, reviewing API specifications, or establishing API design standards.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing new APIs, reviewing API specifications, or establishing API design standards.",
+        "Can you do a API Design Principles for me?",
+        "Use the api-design-principles skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "block-no-verify-hook",
+      "name": "Block No Verify Hook",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/coding/wshobson-agents/block-no-verify-hook",
+      "description": "Configure a PreToolUse hook to prevent AI agents from skipping git pre-commit hooks with --no-verify and other bypass flags. Use when setting up Claude Code projects that enforce commit quality gates.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with setting up Claude Code projects that enforce commit quality gates.",
+        "Can you do a Block No Verify Hook for me?",
+        "Use the block-no-verify-hook skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "dbt-transformation-patterns",
+      "name": "DBT Transformation Patterns",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/coding/wshobson-agents/dbt-transformation-patterns",
+      "description": "Master dbt (data build tool) for analytics engineering with model organization, testing, documentation, and incremental strategies. Use when building data transformations, creating data models, or implementing analytics engineering best practices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building data transformations, creating data models, or implementing analytics engineering best practices.",
+        "Can you do a DBT Transformation Patterns for me?",
+        "Use the dbt-transformation-patterns skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "deployment-pipeline-design",
+      "name": "Deployment Pipeline Design",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/coding/wshobson-agents/deployment-pipeline-design",
+      "description": "Design multi-stage CI/CD pipelines with approval gates, security checks, and deployment orchestration. Use this skill when designing zero-downtime deployment pipelines, implementing canary rollout strategies, setting up multi-environment promotion workflows, or debugging failed deployment gates in CI/CD.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing zero-downtime deployment pipelines, implementing canary rollout strategies.",
+        "Can you do a Deployment Pipeline Design for me?",
+        "Use the deployment-pipeline-design skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "linkerd-patterns",
+      "name": "Linkerd Patterns",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/coding/wshobson-agents/linkerd-patterns",
+      "description": "Implement Linkerd service mesh patterns for lightweight, security-focused service mesh deployments. Use when setting up Linkerd, configuring traffic policies, or implementing zero-trust networking with minimal overhead.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with setting up Linkerd, configuring traffic policies, or implementing zero-trust networking with minimal overhead.",
+        "Can you do a Linkerd Patterns for me?",
+        "Use the linkerd-patterns skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "team-composition-patterns",
+      "name": "Team Composition Patterns",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/coding/wshobson-agents/team-composition-patterns",
+      "description": "Design optimal agent team compositions with sizing heuristics, preset configurations, and agent type selection. Use this skill when deciding how many agents to spawn for a task, when choosing between a review team versus a feature team versus a debug team, when selecting the correct subagent_type for each role to ensure agents have the tools they need, when configuring display modes (tmux, iTerm2, in-process) for a CI or local environment, or when building a custom team composition for a non-standard workflow such as a migration or security audit.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with deciding how many agents to spawn for a task, when choosing between a review team versus a feature team versus a debug team.",
+        "Can you do a Team Composition Patterns for me?",
+        "Use the team-composition-patterns skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "wcag-audit-patterns",
+      "name": "Wcag Audit Patterns",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/coding/wshobson-agents/wcag-audit-patterns",
+      "description": "Conduct WCAG 2.2 accessibility audits with automated testing, manual verification, and remediation guidance. Use when auditing websites for accessibility, fixing WCAG violations, or implementing accessible design patterns.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with auditing websites for accessibility, fixing WCAG violations, or implementing accessible design patterns.",
+        "Can you do a Wcag Audit Patterns for me?",
+        "Use the wcag-audit-patterns skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "web3-testing",
+      "name": "Web3 Testing",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/coding/wshobson-agents/web3-testing",
+      "description": "Test smart contracts comprehensively using Hardhat and Foundry with unit tests, integration tests, and mainnet forking. Use when testing Solidity contracts, setting up blockchain test suites, or validating DeFi protocols.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with testing Solidity contracts, setting up blockchain test suites, or validating DeFi protocols.",
+        "Can you do a Web3 Testing for me?",
+        "Use the web3-testing skill on my request."
       ],
       "speech_friendly": false
     }
