@@ -119,6 +119,12 @@ CATEGORIES: dict[str, dict] = {
     "handy/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Result"},
     "coding/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Code"},
     "architecture/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Design"},
+    "coding/majiayu000-peerscope": {"title": "Discovered in majiayu000/peerscope", "label": "Code"},
+    "coding/chordpli-asis-tobe": {"title": "Discovered in chordpli/asis-tobe", "label": "Code"},
+    "coding/dhanabhon-persona-swarm": {"title": "Discovered in Dhanabhon/persona-swarm", "label": "Code"},
+    "coding/wshobson-agents": {"title": "Discovered in wshobson/agents", "label": "Code"},
+    "architecture/wshobson-agents": {"title": "Discovered in wshobson/agents", "label": "Design"},
+    "handy/wshobson-agents": {"title": "Discovered in wshobson/agents", "label": "Result"},
     # END GENERATED: discovery categories
     "sentinel/security": {"title": "Security healers", "label": "Verdict"},
 }

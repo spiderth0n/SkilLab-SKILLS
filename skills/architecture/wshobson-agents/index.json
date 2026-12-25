@@ -1,0 +1,178 @@
+{
+  "tier": "architecture",
+  "category": "wshobson-agents",
+  "title": "Discovered in wshobson/agents",
+  "count": 10,
+  "skills": [
+    {
+      "id": "architecture-patterns",
+      "name": "Architecture Patterns",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/architecture/wshobson-agents/architecture-patterns",
+      "description": "Implement proven backend architecture patterns including Clean Architecture, Hexagonal Architecture, and Domain-Driven Design. Use this skill when designing clean architecture for a new microservice, when refactoring a monolith to use bounded contexts, when implementing hexagonal or onion architecture patterns, or when debugging dependency cycles between application layers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing clean architecture for a new microservice, when refactoring a monolith to use bounded contexts.",
+        "Can you do a Architecture Patterns for me?",
+        "Use the architecture-patterns skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "context-driven-development",
+      "name": "Context Driven Development",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/architecture/wshobson-agents/context-driven-development",
+      "description": "Creates and maintains project context artifacts (product.md, tech-stack.md, workflow.md, tracks.md) in a `conductor/` directory. Scaffolds new projects from scratch, extracts context from existing codebases, validates artifact consistency before implementation, and synchronizes documents as the project evolves. Use when setting up a project, creating or updating product docs, managing a tech stack file, defining development workflows, tracking work units, onboarding to an existing codebase, or running project scaffolding.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with setting up a project, creating or updating product docs, managing a tech stack file, defining development workflows.",
+        "Can you do a Context Driven Development for me?",
+        "Use the context-driven-development skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "kpi-dashboard-design",
+      "name": "Kpi Dashboard Design",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/architecture/wshobson-agents/kpi-dashboard-design",
+      "description": "Design effective KPI dashboards with metrics selection, visualization best practices, and real-time monitoring patterns. Use this skill when building an executive SaaS metrics dashboard tracking MRR, churn, and LTV/CAC ratios; designing an operations center with live service health and request throughput; creating a cohort retention analysis view for a product team; or debugging a dashboard where metrics contradict each other due to inconsistent calculation methodology.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building an executive SaaS metrics dashboard tracking MRR, churn.",
+        "Can you do a Kpi Dashboard Design for me?",
+        "Use the kpi-dashboard-design skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "microservices-patterns",
+      "name": "Microservices Patterns",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/architecture/wshobson-agents/microservices-patterns",
+      "description": "Design microservices architectures with service boundaries, event-driven communication, and resilience patterns. Use when building distributed systems, decomposing monoliths, or implementing microservices.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building distributed systems, decomposing monoliths, or implementing microservices.",
+        "Can you do a Microservices Patterns for me?",
+        "Use the microservices-patterns skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "multi-cloud-architecture",
+      "name": "Multi Cloud Architecture",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/architecture/wshobson-agents/multi-cloud-architecture",
+      "description": "Design multi-cloud architectures using a decision framework to select and integrate services across AWS, Azure, GCP, and OCI. Use when building multi-cloud systems, avoiding vendor lock-in, or leveraging best-of-breed services from multiple providers.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building multi-cloud systems, avoiding vendor lock-in, or leveraging best-of-breed services from multiple providers.",
+        "Can you do a Multi Cloud Architecture for me?",
+        "Use the multi-cloud-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "saga-orchestration",
+      "name": "Saga Orchestration",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/architecture/wshobson-agents/saga-orchestration",
+      "description": "Implement saga patterns for distributed transactions and cross-aggregate workflows. Use this skill when implementing distributed transactions across microservices where 2PC is unavailable, designing compensating actions for failed order workflows that span inventory, payment, and shipping services, building event-driven saga coordinators for travel booking systems that must roll back hotel, flight, and car rental reservations atomically, or debugging stuck saga states in production where compensation steps never complete.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing distributed transactions across microservices where 2PC is unavailable.",
+        "Can you do a Saga Orchestration for me?",
+        "Use the saga-orchestration skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "secrets-management",
+      "name": "Secrets Management",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/architecture/wshobson-agents/secrets-management",
+      "description": "Implement secure secrets management for CI/CD pipelines using Vault, AWS Secrets Manager, or native platform solutions. Use when handling sensitive credentials, rotating secrets, or securing CI/CD environments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with handling sensitive credentials, rotating secrets, or securing CI/CD environments.",
+        "Can you do a Secrets Management for me?",
+        "Use the secrets-management skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "service-mesh-observability",
+      "name": "Service Mesh Observability",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/architecture/wshobson-agents/service-mesh-observability",
+      "description": "Implement comprehensive observability for service meshes including distributed tracing, metrics, and visualization. Use when setting up mesh monitoring, debugging latency issues, or implementing SLOs for service communication.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with setting up mesh monitoring, debugging latency issues, or implementing SLOs for service communication.",
+        "Can you do a Service Mesh Observability for me?",
+        "Use the service-mesh-observability skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "task-coordination-strategies",
+      "name": "Task Coordination Strategies",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/architecture/wshobson-agents/task-coordination-strategies",
+      "description": "Decompose complex tasks, design dependency graphs, and coordinate multi-agent work with proper task descriptions and workload balancing. Use this skill when breaking down work for agent teams, managing task dependencies, or monitoring team progress.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with breaking down work for agent teams, managing task dependencies, or monitoring team progress.",
+        "Can you do a Task Coordination Strategies for me?",
+        "Use the task-coordination-strategies skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "terraform-module-library",
+      "name": "Terraform Module Library",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/architecture/wshobson-agents/terraform-module-library",
+      "description": "Build reusable Terraform modules for AWS, Azure, GCP, and OCI infrastructure following infrastructure-as-code best practices. Use when creating infrastructure modules, standardizing cloud provisioning, or implementing reusable IaC components.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating infrastructure modules, standardizing cloud provisioning, or implementing reusable IaC components.",
+        "Can you do a Terraform Module Library for me?",
+        "Use the terraform-module-library skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+skill: task-coordination-strategies
+tier: architecture
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with breaking down work for agent teams, managing task dependencies, or monitoring team progress.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Decompose complex tasks, design dependency graphs, and
+    coordinate multi-agent work with proper task descriptions and workload balancing.'

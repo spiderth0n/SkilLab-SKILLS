@@ -1,0 +1,24 @@
+skill: block-no-verify-hook
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with setting up Claude Code projects that enforce commit quality gates.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Configure a PreToolUse hook to prevent AI agents from
+    skipping git pre-commit hooks with --no-verify and other bypass flags.'

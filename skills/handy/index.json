@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 573,
+  "count": 579,
   "categories": [
     {
       "id": "writing",
@@ -177,6 +177,11 @@
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
       "count": 20
+    },
+    {
+      "id": "wshobson-agents",
+      "title": "Discovered in wshobson/agents",
+      "count": 6
     }
   ],
   "skills": [
@@ -9785,6 +9790,108 @@
         "I want text translated into English and polished.",
         "Can you do a Translation And Polish for me?",
         "Use the translation-and-polish skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "before-you-build",
+      "name": "Before You Build",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/handy/wshobson-agents/before-you-build",
+      "description": "Pre-build product and feature risk review for founders, product managers, and AI-assisted builders. Use this skill when the user is about to build a landing page, MVP, SaaS product, internal tool, agent workflow, or major feature and needs to check demand, positioning, monetization, retention, trust, distribution, and adoption risk before implementation starts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I about to build a landing page, MVP, SaaS product, internal tool, agent workflow.",
+        "Can you do a Before You Build for me?",
+        "Use the before-you-build skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "data-storytelling",
+      "name": "Data Storytelling",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/handy/wshobson-agents/data-storytelling",
+      "description": "Transform data into compelling narratives using visualization, context, and persuasive structure. Use when presenting analytics to stakeholders, creating data reports, or building executive presentations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with presenting analytics to stakeholders, creating data reports, or building executive presentations.",
+        "Can you do a Data Storytelling for me?",
+        "Use the data-storytelling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "defi-protocol-templates",
+      "name": "Defi Protocol Templates",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/handy/wshobson-agents/defi-protocol-templates",
+      "description": "Implement DeFi protocols with production-ready templates for staking, AMMs, governance, and flash loans. Use when building decentralized finance applications or smart contract protocols.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building decentralized finance applications or smart contract protocols.",
+        "Can you do a Defi Protocol Templates for me?",
+        "Use the defi-protocol-templates skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "mtls-configuration",
+      "name": "Mtls Configuration",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/handy/wshobson-agents/mtls-configuration",
+      "description": "Configure mutual TLS (mTLS) for zero-trust service-to-service communication. Use when implementing zero-trust networking, certificate management, or securing internal service communication.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with implementing zero-trust networking, certificate management, or securing internal service communication.",
+        "Can you do a Mtls Configuration for me?",
+        "Use the mtls-configuration skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "nft-standards",
+      "name": "Nft Standards",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/handy/wshobson-agents/nft-standards",
+      "description": "Implement NFT standards (ERC-721, ERC-1155) with proper metadata handling, minting strategies, and marketplace integration. Use when creating NFT contracts, building NFT marketplaces, or implementing digital asset systems.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating NFT contracts, building NFT marketplaces, or implementing digital asset systems.",
+        "Can you do a Nft Standards for me?",
+        "Use the nft-standards skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "spark-optimization",
+      "name": "Spark Optimization",
+      "category": "wshobson-agents",
+      "version": "1.0.0",
+      "path": "skills/handy/wshobson-agents/spark-optimization",
+      "description": "Optimize Apache Spark jobs with partitioning, caching, shuffle optimization, and memory tuning. Use when improving Spark performance, debugging slow jobs, or scaling data processing pipelines.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with improving Spark performance, debugging slow jobs, or scaling data processing pipelines.",
+        "Can you do a Spark Optimization for me?",
+        "Use the spark-optimization skill on my request."
       ],
       "speech_friendly": true
     }
