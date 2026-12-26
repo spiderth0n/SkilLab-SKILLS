@@ -1,0 +1,26 @@
+skill: afe-spec-retro
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: 'I need help with you need to write specs for an area of a project that already exists and has none: read the code,
+    docs and tests.'
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Use when you need to write specs for an area of a project
+    that already exists and has none: read the code, docs and tests, write what the software really does today, tag the tests
+    that prove it.'

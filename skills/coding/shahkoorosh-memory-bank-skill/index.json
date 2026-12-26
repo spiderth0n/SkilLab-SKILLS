@@ -1,0 +1,59 @@
+{
+  "tier": "coding",
+  "category": "shahkoorosh-memory-bank-skill",
+  "title": "Discovered in shahkoorosh/Memory-Bank-Skill",
+  "count": 3,
+  "skills": [
+    {
+      "id": "memory-bank",
+      "name": "Memory Bank",
+      "category": "shahkoorosh-memory-bank-skill",
+      "version": "1.0.0",
+      "path": "skills/coding/shahkoorosh-memory-bank-skill/memory-bank",
+      "description": "Persistent project memory and task tracking for AI coding agents. Use when starting a session in a project with a memory-bank/ folder, initializing a Memory Bank and AGENTS.md guide, capturing IDEA: notes verbatim, logging out-of-scope issues, or checking task status and blockers with the bundled zero-dependency Node.js CLI.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with starting a session in a project with a memory-bank/ folder, initializing a Memory Bank and AGENTS.",
+        "Can you do a Memory Bank for me?",
+        "Use the memory-bank skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "memory-bank-close",
+      "name": "Memory Bank Close",
+      "category": "shahkoorosh-memory-bank-skill",
+      "version": "1.0.0",
+      "path": "skills/coding/shahkoorosh-memory-bank-skill/memory-bank-close",
+      "description": "Verify, review, checkpoint, and close completed tasks inside a Memory Bank project. Use when finishing implementation work, conducting a prioritized Senior Engineering Code Review, enforcing open-blocker checks, creating Git Checkpoint commits, syncing tasks/_index.md rollups, logging feedback, or archiving a completed phase.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with finishing implementation work, conducting a prioritized Senior Engineering Code Review, enforcing open-blocker checks.",
+        "Can you do a Memory Bank Close for me?",
+        "Use the memory-bank-close skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "memory-bank-plan",
+      "name": "Memory Bank Plan",
+      "category": "shahkoorosh-memory-bank-skill",
+      "version": "1.0.0",
+      "path": "skills/coding/shahkoorosh-memory-bank-skill/memory-bank-plan",
+      "description": "Structured planning, risk assessment, and task decomposition workflow for AI coding agents. Use when asked to plan or design a feature, architect a change, start a new Epic or phase, or break complex work into executable Memory Bank task packets with 96%+ confidence checks, ranked Risk Matrix, and 80% ASD-STE100 approval gates.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to plan or design a feature, architect a change, start a new Epic or phase.",
+        "Can you do a Memory Bank Plan for me?",
+        "Use the memory-bank-plan skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+skill: pdlc-status
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need a 查看各功能走到哪一步、哪个卡住了、下一步该跑什么（读 docs/.pdlc-state/ 输出进度）.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: 查看各功能走到哪一步、哪个卡住了、下一步该跑什么（读 docs/.pdlc-state/ 输出进度）.'

@@ -1,0 +1,42 @@
+{
+  "tier": "handy",
+  "category": "plantaeart-afe-sanctuary-skills",
+  "title": "Discovered in plantaeart/afe-sanctuary-skills",
+  "count": 2,
+  "skills": [
+    {
+      "id": "afe-godot-new",
+      "name": "Afe Godot New",
+      "category": "plantaeart-afe-sanctuary-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/plantaeart-afe-sanctuary-skills/afe-godot-new",
+      "description": "Use when the user wants to create a new Godot 4 game, start a game from an idea, or scaffold a Godot project. Settles the idea (grill), writes the design brief, scaffolds the project with GUT and specs/, then writes the first specs and stops for the user's acceptance.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to create a new Godot 4 game, start a game from an idea, or scaffold a Godot project.",
+        "Can you do a Afe Godot New for me?",
+        "Use the afe-godot-new skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "afe-ui-design",
+      "name": "Afe UI Design",
+      "category": "plantaeart-afe-sanctuary-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/plantaeart-afe-sanctuary-skills/afe-ui-design",
+      "description": "Use when creating or changing any request visible (components, pages, styles) in any UI project. Hard design rules for a calm, breathable, responsive interface - one primary action, quiet resting edges, no nested boxes, one spacing scale, three named responsive tiers, every state, tokens with light and dark values, contrast - plus a component finder so an existing component is reused before a new one is built, and a visual hand-over check.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with creating or changing anything visible (components, pages, styles) in any UI project.",
+        "Can you do a Afe UI Design for me?",
+        "Use the afe-ui-design skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

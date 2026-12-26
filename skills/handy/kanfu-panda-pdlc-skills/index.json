@@ -1,0 +1,110 @@
+{
+  "tier": "handy",
+  "category": "kanfu-panda-pdlc-skills",
+  "title": "Discovered in kanfu-panda/pdlc-skills",
+  "count": 6,
+  "skills": [
+    {
+      "id": "pdlc-adopt",
+      "name": "Pdlc Adopt",
+      "category": "kanfu-panda-pdlc-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/kanfu-panda-pdlc-skills/pdlc-adopt",
+      "description": "已有代码、还没有 PDLC 文档的老项目接入——只读扫描后逆向生成基线文档并做健康检查，不改代码；note 往 CLAUDE.md / AGENTS.md 写一段本项目的 PDLC 用法说明；空目录新项目用 /pdlc-bootstrap. Use when the user needs a 已有代码、还没有 PDLC 文档的老项目接入——只读扫描后逆向生成基线文档并做健康检查，不改代码；note 往 CLAUDE.md / AGENTS.md 写一段本项目的 PDLC 用法说明；空目录新项目用 /pdlc-bootstrap.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 已有代码、还没有 PDLC 文档的老项目接入——只读扫描后逆向生成基线文档并做健康检查，不改代码；note 往 CLAUDE.md / AGENTS.md 写一段本项目的 PDLC 用法说明；空目录新项目用 /pdlc-bootstrap.",
+        "Can you do a Pdlc Adopt for me?",
+        "Use the pdlc-adopt skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "pdlc-loop-run",
+      "name": "Pdlc Loop Run",
+      "category": "kanfu-panda-pdlc-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/kanfu-panda-pdlc-skills/pdlc-loop-run",
+      "description": "收敛循环引擎——自动推进 tdd → implement → review，直到评审通过、待发布（next_step 为 pdlc-ship）或阻塞；发布永远由人做. Use when the user needs a 收敛循环引擎——自动推进 tdd → implement → review，直到评审通过、待发布（next_step 为 pdlc-ship）或阻塞；发布永远由人做.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 收敛循环引擎——自动推进 tdd → implement → review，直到评审通过、待发布（next_step 为 pdlc-ship）或阻塞；发布永远由人做.",
+        "Can you do a Pdlc Loop Run for me?",
+        "Use the pdlc-loop-run skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "pdlc-onboard",
+      "name": "Pdlc Onboard",
+      "category": "kanfu-panda-pdlc-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/kanfu-panda-pdlc-skills/pdlc-onboard",
+      "description": "为新加入的开发者生成项目上手文档（docs/03_development/onboard-guide.md）；老项目首次接入 PDLC 用 /pdlc-adopt. Use when the user needs a 为新加入的开发者生成项目上手文档（docs/03_development/onboard-guide.md）；老项目首次接入 PDLC 用 /pdlc-adopt.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 为新加入的开发者生成项目上手文档（docs/03_development/onboard-guide.md）；老项目首次接入 PDLC 用 /pdlc-adopt.",
+        "Can you do a Pdlc Onboard for me?",
+        "Use the pdlc-onboard skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "pdlc-settings",
+      "name": "Pdlc Settings",
+      "category": "kanfu-panda-pdlc-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/kanfu-panda-pdlc-skills/pdlc-settings",
+      "description": "交互式配置 PDLC：状态栏 statusline 的启用/停用/展示项，以及项目级护栏 hooks 的开关. Use when the user needs a 交互式配置 PDLC：状态栏 statusline 的启用/停用/展示项，以及项目级护栏 hooks 的开关.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 交互式配置 PDLC：状态栏 statusline 的启用/停用/展示项，以及项目级护栏 hooks 的开关.",
+        "Can you do a Pdlc Settings for me?",
+        "Use the pdlc-settings skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "pdlc-ship",
+      "name": "Pdlc Ship",
+      "category": "kanfu-panda-pdlc-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/kanfu-panda-pdlc-skills/pdlc-ship",
+      "description": "发布工作流（收评审通过的功能 → 跑测试 → bump VERSION → 更 CHANGELOG → tag）；已经用团队自己的流程发了版、状态还是待发布时，用 --record 只登记成已发布. Use when the user needs a 发布工作流（收评审通过的功能 → 跑测试 → bump VERSION → 更 CHANGELOG → tag）；已经用团队自己的流程发了版、状态还是待发布时，用 --record 只登记成已发布.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 发布工作流（收评审通过的功能 → 跑测试 → bump VERSION → 更 CHANGELOG → tag）；已经用团队自己的流程发了版、状态还是待发布时，用 --record 只登记成已发布.",
+        "Can you do a Pdlc Ship for me?",
+        "Use the pdlc-ship skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "pdlc-status",
+      "name": "Pdlc Status",
+      "category": "kanfu-panda-pdlc-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/kanfu-panda-pdlc-skills/pdlc-status",
+      "description": "查看各功能走到哪一步、哪个卡住了、下一步该跑什么（读 docs/.pdlc-state/ 输出进度）. Use when the user needs a 查看各功能走到哪一步、哪个卡住了、下一步该跑什么（读 docs/.pdlc-state/ 输出进度）.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 查看各功能走到哪一步、哪个卡住了、下一步该跑什么（读 docs/.pdlc-state/ 输出进度）.",
+        "Can you do a Pdlc Status for me?",
+        "Use the pdlc-status skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

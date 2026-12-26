@@ -100,4 +100,6 @@ If you are an upstream author and want something changed or removed, open an iss
 
 | Source | Commit | Licence | Copyright | Skills |
 | --- | --- | --- | --- | ---: |
-| [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 42df6aa0b2b4 | MIT | Atlas-Agents-Hub | 35 |
+| [kanfu-panda/pdlc-skills](https://github.com/kanfu-panda/pdlc-skills) | b2f0e718ae7b | MIT | kanfu-panda | 7 |
+| [plantaeart/afe-sanctuary-skills](https://github.com/plantaeart/afe-sanctuary-skills) | 7409bca5b2e4 | MIT | plantaeart | 23 |
+| [shahkoorosh/Memory-Bank-Skill](https://github.com/shahkoorosh/Memory-Bank-Skill) | fce73ea1e23d | MIT | shahkoorosh | 3 |
