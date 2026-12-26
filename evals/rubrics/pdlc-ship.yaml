@@ -1,0 +1,24 @@
+skill: pdlc-ship
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need a 发布工作流（收评审通过的功能 → 跑测试 → bump VERSION → 更 CHANGELOG → tag）；已经用团队自己的流程发了版、状态还是待发布时，用 --record 只登记成已发布.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: 发布工作流（收评审通过的功能 → 跑测试 → bump VERSION → 更 CHANGELOG → tag）；已经用团队自己的流程发了版、状态还是待发布时，用
+    --record 只登记成已发布.'

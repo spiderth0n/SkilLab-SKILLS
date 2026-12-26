@@ -1,0 +1,25 @@
+skill: afe-godot-commit-target
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need a use when, together with afe-godot-commit, the user asks for a commit.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Use when, together with afe-godot-commit, the user asks
+    for a commit, a release or to ship a change and several Godot game repositories sit side by side (a workspace folder of
+    games) or the user names a game or gives its path.'

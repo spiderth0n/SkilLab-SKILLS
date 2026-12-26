@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1371 skills**: handy 573, coding 547, architecture 229, sentinel 22. 12 flagship templates, 58 original, 1313 imported with attribution.
+**1404 skills**: handy 581, coding 572, architecture 229, sentinel 22. 12 flagship templates, 58 original, 1346 imported with attribution.
 
-### Handy (573)
+### Handy (581)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -82,8 +82,10 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Imported from smkalami/skills](skills/handy/smkalami-skills/) | 1 | prompt-decorators |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/handy/talentos-ai-ai-agent-skills/) | 14 | acl-paper-figures, annotation-project, citation-audit, citation-verification |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/handy/atlas-agents-hub-muse-hub/) | 20 | 00-andruia-consultant, 10-andruia-skill-smith, 20-andruia-niche-intelligence, 3-statement-model |
+| [Discovered in plantaeart/afe-sanctuary-skills](skills/handy/plantaeart-afe-sanctuary-skills/) | 2 | afe-godot-new, afe-ui-design |
+| [Discovered in kanfu-panda/pdlc-skills](skills/handy/kanfu-panda-pdlc-skills/) | 6 | pdlc-adopt, pdlc-loop-run, pdlc-onboard, pdlc-settings |
 
-### Coding (547)
+### Coding (572)
 
 Software engineering, one skill per language, framework or engineering practice.
 
@@ -125,6 +127,9 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Imported from obra/superpowers](skills/coding/obra-superpowers/) | 9 | diagnosing-superpowers, finishing-a-development-branch, receiving-code-review, requesting-code-review |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/coding/atlas-agents-hub-muse-hub/) | 14 | 1password, 3d-web-experience, 3dsmax-rendering, 3dsmax-scripting |
+| [Discovered in plantaeart/afe-sanctuary-skills](skills/coding/plantaeart-afe-sanctuary-skills/) | 21 | afe-ci-check, afe-commit, afe-delegation-plan, afe-go-public |
+| [Discovered in shahkoorosh/Memory-Bank-Skill](skills/coding/shahkoorosh-memory-bank-skill/) | 3 | memory-bank, memory-bank-close, memory-bank-plan |
+| [Discovered in kanfu-panda/pdlc-skills](skills/coding/kanfu-panda-pdlc-skills/) | 1 | pdlc-deploy |
 
 ### Architecture (229)
 

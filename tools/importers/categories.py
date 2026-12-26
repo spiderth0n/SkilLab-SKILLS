@@ -119,6 +119,11 @@ CATEGORIES: dict[str, dict] = {
     "handy/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Result"},
     "coding/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Code"},
     "architecture/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Design"},
+    "coding/plantaeart-afe-sanctuary-skills": {"title": "Discovered in plantaeart/afe-sanctuary-skills", "label": "Code"},
+    "handy/plantaeart-afe-sanctuary-skills": {"title": "Discovered in plantaeart/afe-sanctuary-skills", "label": "Result"},
+    "coding/shahkoorosh-memory-bank-skill": {"title": "Discovered in shahkoorosh/Memory-Bank-Skill", "label": "Code"},
+    "handy/kanfu-panda-pdlc-skills": {"title": "Discovered in kanfu-panda/pdlc-skills", "label": "Result"},
+    "coding/kanfu-panda-pdlc-skills": {"title": "Discovered in kanfu-panda/pdlc-skills", "label": "Code"},
     # END GENERATED: discovery categories
     "sentinel/security": {"title": "Security healers", "label": "Verdict"},
 }

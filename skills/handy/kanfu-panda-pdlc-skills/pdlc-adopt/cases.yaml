@@ -1,0 +1,37 @@
+# SkilLab-test cases for pdlc-adopt. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/kanfu-panda-pdlc-skills/pdlc-adopt --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need a 已有代码、还没有 PDLC 文档的老项目接入——只读扫描后逆向生成基线文档并做健康检查，不改代码；note 往 CLAUDE.md / AGENTS.md 写一段本项目的 PDLC 用法说明；空目录新项目用
+    /pdlc-bootstrap.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Result:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Can you do a Pdlc Adopt for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the pdlc-adopt skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

@@ -1,0 +1,25 @@
+{
+  "tier": "coding",
+  "category": "kanfu-panda-pdlc-skills",
+  "title": "Discovered in kanfu-panda/pdlc-skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "pdlc-deploy",
+      "name": "Pdlc Deploy",
+      "category": "kanfu-panda-pdlc-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/kanfu-panda-pdlc-skills/pdlc-deploy",
+      "description": "按已评审的功能或发布版本写部署手册（docs/05_deployment/guides/），不执行真实部署；要发布版本先用 /pdlc-ship. Use when the user needs a 按已评审的功能或发布版本写部署手册（docs/05_deployment/guides/），不执行真实部署；要发布版本先用 /pdlc-ship.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 按已评审的功能或发布版本写部署手册（docs/05_deployment/guides/），不执行真实部署；要发布版本先用 /pdlc-ship.",
+        "Can you do a Pdlc Deploy for me?",
+        "Use the pdlc-deploy skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}
