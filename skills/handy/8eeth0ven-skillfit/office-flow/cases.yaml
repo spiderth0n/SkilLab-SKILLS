@@ -1,0 +1,37 @@
+# SkilLab-test cases for office-flow. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/8eeth0ven-skillfit/office-flow --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need a 办公与文档处理自动化：Office 三件套（Word/Excel/PPT）程序化读写、PDF 分层处理（提取/合并/生成/OCR）、格式转换、简历与求职文档。当用户提到：处理 word、excel 表格、批量改文档、pdf
+    提取、pdf.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Result:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Can you do a Office Flow for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the office-flow skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

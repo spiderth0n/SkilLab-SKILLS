@@ -1,7 +1,7 @@
 {
   "tier": "coding",
   "description": "Software engineering, one skill per language, framework or engineering practice.",
-  "count": 547,
+  "count": 562,
   "categories": [
     {
       "id": "python",
@@ -182,9 +182,263 @@
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
       "count": 14
+    },
+    {
+      "id": "8eeth0ven-skillfit",
+      "title": "Discovered in 8eeth0ven/skillfit",
+      "count": 15
     }
   ],
   "skills": [
+    {
+      "id": "ad-environment-constraints",
+      "name": "AD Environment Constraints",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/ad-environment-constraints",
+      "description": "Real-world Active Directory environment constraints that silently break attacks when ignored: NTLM disabled (Kerberos fallback), AES-only KDCs (RC4 blocked by GPO), LDAP signing and channel binding requiring LDAPS on 636, Kerberos clock skew (KRB_AP_ERR_SKEW), SPNs that must be FQDNs never short names or IPs (the misleading invalidCredentials), Protected Users / LAPS / gMSA / MachineAccountQuota, LDAP 1000-object paging, and VPN latency. Use this whenever a bind, TGT request, LDAP query, or SMB negotiation fails in a way that looks like bad credentials but is really hardening, or before running any AD tooling against a domain you have not fingerprinted. Standard-tooling knowledge (netexec, impacket, certipy, bloodyAD, kerbrute), no vendor-specific engine.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with ignored: NTLM disabled (Kerberos fallback), AES-only KDCs (RC4 blocked by GPO).",
+        "Can you do a AD Environment Constraints for me?",
+        "Use the ad-environment-constraints skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ad-methodology",
+      "name": "AD Methodology",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/ad-methodology",
+      "description": "The order of operations for an Active Directory penetration test: setup, collection, exploitation, post-processing. Use this whenever you are planning or driving an AD assessment and need to know what to run before what and why (map before you exploit; harvest easy credentials before spraying to avoid lockouts; collect the graph before you reason about paths). Covers phase sequencing with standard tooling: netexec/nxc, impacket, certipy, bloodyAD, kerbrute, BloodHound CE. Invoke it at the start of an engagement, when deciding the next phase, or when a step feels out of order.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with deciding the next phase, or when a step feels out of order."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ags-1-6-c2",
+      "name": "Ags 1 6 C2",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/ags-1-6-c2",
+      "description": "This project is a Counter-Strike 1.6 cheat written in C++ that demonstrates classic GoldSource engine game hacking techniques. It implements ESP, aimbot, and movement hacks through the HL1 client DLL. Use when the user needs a this project is a Counter-Strike 1.6 cheat written in C++ that demonstrates classic GoldSource engine game hacking techniques.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a this project is a Counter-Strike 1.6 cheat written in C++ that demonstrates classic GoldSource engine game hacking techniques."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ags-2pack",
+      "name": "Ags 2pack",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/ags-2pack",
+      "description": "This project focuses on rust Based PE & Shellcode Packer. Use when the user needs a this project focuses on rust Based PE & Shellcode Packer.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a this project focuses on rust Based PE & Shellcode Packer.",
+        "Can you do a Ags 2pack for me?",
+        "Use the ags-2pack skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ags-5paceman-nightshade",
+      "name": "Ags 5paceman Nightshade",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/ags-5paceman-nightshade",
+      "description": "This project is a Windows internal game framework for injection, runtime hooking, and modular feature toggling. It is written in C++ and includes components for Direct3D rendering hooks, DirectInput i. Use when the user needs a this project is a Windows internal game framework for injection, runtime hooking, and modular feature toggling.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a this project is a Windows internal game framework for injection, runtime hooking, and modular feature toggling.",
+        "Can you do a Ags 5paceman Nightshade for me?",
+        "Use the ags-5paceman-nightshade skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ags-7dtd",
+      "name": "Ags 7dtd",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/ags-7dtd",
+      "description": "This repository is a full cheat ecosystem for 7 Days to Die, including in-game modules and backend infrastructure. It describes a Unity/Mono-based loading approach, anti-cheat bypass concepts, and fea. Use when the user needs a this repository is a full cheat ecosystem for 7 Days to Die, including in-game modules and backend infrastructure.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a this repository is a full cheat ecosystem for 7 Days to Die, including in-game modules and backend infrastructure.",
+        "Can you do a Ags 7dtd for me?",
+        "Use the ags-7dtd skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ags-a-pasted-rust-script",
+      "name": "Ags A Pasted Rust Script",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/ags-a-pasted-rust-script",
+      "description": "This project is a Rust game cheat with an ImGui-based loader featuring anti-debugging protections, Base64 encoding utilities, and a feature module system. The C++ codebase includes a Visual Studio sol. Use when the user needs a this project is a Rust game cheat with an ImGui-based loader featuring anti-debugging protections, Base64 encoding utilities, and a feature module system.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a this project is a Rust game cheat with an ImGui-based loader featuring anti-debugging protections, Base64 encoding utilities.",
+        "Can you do a Ags A Pasted Rust Script for me?",
+        "Use the ags-a-pasted-rust-script skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "api-pentest",
+      "name": "API Pentest",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/api-pentest",
+      "description": "API 接口安全测试（REST/GraphQL/RPC）：鉴权矩阵、水平垂直越权、对象图构建、参数 fuzz、幂等竞态、限流绕过、业务逻辑缺陷定位与分级。当用户提到 API 测试、接口测试、接口安全、REST、GraphQL、鉴权、越权、fuzz、幂等、限流、接口渗透、Swagger/OpenAPI 测试时触发。. Use when the user needs a aPI 接口安全测试（REST/GraphQL/RPC）：鉴权矩阵、水平垂直越权、对象图构建、参数 fuzz、幂等竞态、限流绕过、业务逻辑缺陷定位与分级。当用户提到 API 测试、接口测试、接口安全、REST、GraphQL、鉴权、越权、fuzz、幂等、限流、接口渗透、Swagger/OpenAPI 测试时触发。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a aPI 接口安全测试（REST/GraphQL/RPC）：鉴权矩阵、水平垂直越权、对象图构建、参数 fuzz、幂等竞态、限流绕过、业务逻辑缺陷定位与分级。当用户提到 API.",
+        "Can you do a API Pentest for me?",
+        "Use the api-pentest skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "codex",
+      "name": "Codex",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/codex",
+      "description": "Hand off a scoped implementation, code review, or technical second opinion to the OpenAI Codex CLI from Claude Code. Use when the user asks to delegate work to Codex or get an independent review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to delegate work to Codex or get an independent review."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "papercut-build",
+      "name": "Papercut Build",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/papercut-build",
+      "description": "Build and render a papercut episode from a storyboard with the library. Scaffolds the project, builds scenes with parallel agents, assets and audio, renders the mp4, then harvests reusables. Use for 'build the reel', 'scaffold an episode', 'rebuild scene 4', 'render it'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with \"build the reel\", \"scaffold an episode\", \"rebuild scene 4\", \"render it\".",
+        "Can you do a Papercut Build for me?",
+        "Use the papercut-build skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "papercut-setup",
+      "name": "Papercut Setup",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/papercut-setup",
+      "description": "Install, check or upgrade the papercut toolchain. Runs the doctor, asks how much to set up (Minimal, Standard, Full), then runs install.sh with flags and fixes dependency errors. Use for 'set up papercut-explainer', 'install papercut', 'check my papercut install', 'set up the voice', 'why won't it render'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with \"set up papercut-explainer\", \"install papercut\", \"check my papercut install\", \"set up the voice\", \"why won't it render\".",
+        "Can you do a Papercut Setup for me?",
+        "Use the papercut-setup skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "papercut-strategy",
+      "name": "Papercut Strategy",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/papercut-strategy",
+      "description": "Decide what a papercut reel should be. Picks the topic, one familiar format, the audience level, the comment-keyword funnel and caption, studies competitor reels, and runs the post-publish autopsy. Use it before any hook or script, or when reviewing how a posted reel did.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before any hook or script, or when reviewing how a posted reel did.",
+        "Can you do a Papercut Strategy for me?",
+        "Use the papercut-strategy skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "secure-code-audit",
+      "name": "Secure Code Audit",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/secure-code-audit",
+      "description": "白盒源码安全审计：从入口到利用链到报告的全流程。多栈 sink 速查（Java/PHP/Python/Go/Node）、污点链追踪、鉴权矩阵、历史 CVE 模式匹配。当用户提到：代码审计、白盒审计、安全审计、审代码、审计这个项目、找漏洞（有源码）、漏洞挖掘（源码）、source/sink、污点分析、反序列化审计、SQL 注入审计 等时触发。. Use when the user needs a 白盒源码安全审计：从入口到利用链到报告的全流程。多栈 sink 速查（Java/PHP/Python/Go/Node）、污点链追踪、鉴权矩阵、历史 CVE 模式匹配。当用户提到：代码审计、白盒审计、安全审计、审代码、审计这个项目、找漏洞（有源码）、漏洞挖掘（源码）、source/sink、污点分析、反序列化审计、SQL 注入审计 等时触发。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 白盒源码安全审计：从入口到利用链到报告的全流程。多栈 sink 速查（Java/PHP/Python/Go/Node）、污点链追踪、鉴权矩阵、历史 CVE.",
+        "Can you do a Secure Code Audit for me?",
+        "Use the secure-code-audit skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "tech-doc",
+      "name": "Tech Doc",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/tech-doc",
+      "description": "工程文档写作：README、API 文档、架构文档、changelog、技术报告、说明书的结构、排版与防腐。当用户提到 写文档、README、API文档、架构文档、changelog、技术报告、排版、说明书、更新日志 时触发。. Use when the user needs a 工程文档写作：README、API 文档、架构文档、changelog、技术报告、说明书的结构、排版与防腐。当用户提到 写文档、README、API文档、架构文档、changelog、技术报告、排版、说明书、更新日志 时触发。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 工程文档写作：README、API 文档、架构文档、changelog、技术报告、说明书的结构、排版与防腐。当用户提到 写文档、README、API文档、架构文档、changelog、技术报告、排版、说明书、更新日志 时触发。.",
+        "Can you do a Tech Doc for me?",
+        "Use the tech-doc skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "zotero-cli",
+      "name": "Zotero CLI",
+      "category": "8eeth0ven-skillfit",
+      "version": "1.0.0",
+      "path": "skills/coding/8eeth0ven-skillfit/zotero-cli",
+      "description": "Read and write a Zotero library from the shell with the `zotero-cli` command - search papers by keyword or meaning, read PDF full text and page ranges, get and set metadata, manage collections, tags, notes and annotations, add items by DOI/URL/ISBN, and export bibliographies. Use whenever the user asks about their Zotero library, references, citations, papers they have saved, or their reading notes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask about their Zotero library, references, citations, papers they have saved, or their reading notes.",
+        "Can you do a Zotero CLI for me?",
+        "Use the zotero-cli skill on my request."
+      ],
+      "speech_friendly": false
+    },
     {
       "id": "api-and-interface-design",
       "name": "API And Interface Design",

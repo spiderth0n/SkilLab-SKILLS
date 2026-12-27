@@ -1,0 +1,27 @@
+skill: ancient-rap-battle
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need a 古人说唱 Battle：把两个历史上的死对头（诸葛亮 vs 司马懿、岳飞 vs 秦桧……）做成一条 AI 说唱对决短视频，从选题写词（每句配史料注释）、Suno 做歌、Midjourney 定妆、即梦 Seedance
+    2.5 网页版分段生成（提示词按半句精确到 0.01.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: 古人说唱 Battle：把两个历史上的死对头（诸葛亮 vs 司马懿、岳飞 vs 秦桧……）做成一条 AI
+    说唱对决短视频，从选题写词（每句配史料注释）、Suno 做歌、Midjourney 定妆、即梦 Seedance 2.5 网页版分段生成（提示词按半句精确到 0.01 秒写歌词，口型一次对好），到自动逐镜头对齐、拼接、字幕包装、封面和发布文案一条龙。用户说''做一期
+    A vs B''、''古人说唱 battle''、''历史人物说唱''、''rap battle 视频''，或者要改已有一期的歌词、镜头、字幕、封面时使用。Make an AI rap-battle short between two
+    historical rivals, end to end, with Seedance 2.5 (or MiniMax H3).'

@@ -1,0 +1,25 @@
+skill: office-flow
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need a 办公与文档处理自动化：Office 三件套（Word/Excel/PPT）程序化读写、PDF 分层处理（提取/合并/生成/OCR）、格式转换、简历与求职文档。当用户提到：处理 word、excel 表格、批量改文档、pdf
+    提取、pdf.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: 办公与文档处理自动化：Office 三件套（Word/Excel/PPT）程序化读写、PDF 分层处理（提取/合并/生成/OCR）、格式转换、简历与求职文档。当用户提到：处理
+    word、excel 表格、批量改文档、pdf 提取、pdf 合并拆分、格式转换、做简历、批量生成报告、发票/合同处理 等时触发。.'

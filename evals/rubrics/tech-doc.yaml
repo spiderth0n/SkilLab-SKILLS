@@ -1,0 +1,25 @@
+skill: tech-doc
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need a 工程文档写作：README、API 文档、架构文档、changelog、技术报告、说明书的结构、排版与防腐。当用户提到 写文档、README、API文档、架构文档、changelog、技术报告、排版、说明书、更新日志
+    时触发。.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: 工程文档写作：README、API 文档、架构文档、changelog、技术报告、说明书的结构、排版与防腐。当用户提到
+    写文档、README、API文档、架构文档、changelog、技术报告、排版、说明书、更新日志 时触发。.'
