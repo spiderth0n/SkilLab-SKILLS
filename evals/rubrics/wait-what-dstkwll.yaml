@@ -1,0 +1,24 @@
+skill: wait-what-dstkwll
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I cannot follow it; not for surprise or disagreement alone.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Re-explain the assistant''s last message when the user
+    cannot follow it; not for surprise or disagreement alone.'

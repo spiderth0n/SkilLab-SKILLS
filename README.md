@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1371 skills**: handy 573, coding 547, architecture 229, sentinel 22. 12 flagship templates, 58 original, 1313 imported with attribution.
+**1405 skills**: handy 602, coding 551, architecture 230, sentinel 22. 12 flagship templates, 58 original, 1347 imported with attribution.
 
-### Handy (573)
+### Handy (602)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -82,8 +82,11 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Imported from smkalami/skills](skills/handy/smkalami-skills/) | 1 | prompt-decorators |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/handy/talentos-ai-ai-agent-skills/) | 14 | acl-paper-figures, annotation-project, citation-audit, citation-verification |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/handy/atlas-agents-hub-muse-hub/) | 20 | 00-andruia-consultant, 10-andruia-skill-smith, 20-andruia-niche-intelligence, 3-statement-model |
+| [Discovered in dstkwll/atlas](skills/handy/dstkwll-atlas/) | 16 | atlas, atlas-blast-radius, atlas-handoff, atlas-reflect |
+| [Discovered in career-ops-hq/career-ops](skills/handy/career-ops-hq-career-ops/) | 2 | career-ops-plugin-apify, career-ops-plugin-gmail |
+| [Discovered in ai-gtm-co/revenue-skills](skills/handy/ai-gtm-co-revenue-skills/) | 11 | gtm-advocate-load, gtm-answer-reuse, gtm-audience-pressure, gtm-audience-transition |
 
-### Coding (547)
+### Coding (551)
 
 Software engineering, one skill per language, framework or engineering practice.
 
@@ -125,8 +128,11 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Imported from obra/superpowers](skills/coding/obra-superpowers/) | 9 | diagnosing-superpowers, finishing-a-development-branch, receiving-code-review, requesting-code-review |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/coding/atlas-agents-hub-muse-hub/) | 14 | 1password, 3d-web-experience, 3dsmax-rendering, 3dsmax-scripting |
+| [Discovered in dstkwll/atlas](skills/coding/dstkwll-atlas/) | 2 | atlas-show-me, did-we-agree-to-this |
+| [Discovered in career-ops-hq/career-ops](skills/coding/career-ops-hq-career-ops/) | 1 | career-ops-plugin-notion |
+| [Discovered in ai-gtm-co/revenue-skills](skills/coding/ai-gtm-co-revenue-skills/) | 1 | gtm-backfill-budget |
 
-### Architecture (229)
+### Architecture (230)
 
 System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.
 
@@ -157,6 +163,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from smkalami/skills](skills/architecture/smkalami-skills/) | 2 | evo-search, tournament-search |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
+| [Discovered in dstkwll/atlas](skills/architecture/dstkwll-atlas/) | 1 | atlas-to-documentation |
 
 ### Sentinel (22)
 

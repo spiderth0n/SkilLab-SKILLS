@@ -1,0 +1,36 @@
+# SkilLab-test cases for to-questionnaire-dstkwll. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/dstkwll-atlas/to-questionnaire-dstkwll --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need a draft a questionnaire for another person or group to supply missing facts or decisions.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Result:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Can you do a To Questionnaire Dstkwll for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Use the to-questionnaire-dstkwll skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

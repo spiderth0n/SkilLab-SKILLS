@@ -100,4 +100,6 @@ If you are an upstream author and want something changed or removed, open an iss
 
 | Source | Commit | Licence | Copyright | Skills |
 | --- | --- | --- | --- | ---: |
-| [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 42df6aa0b2b4 | MIT | Atlas-Agents-Hub | 35 |
+| [ai-gtm-co/revenue-skills](https://github.com/ai-gtm-co/revenue-skills) | ac134d21c754 | MIT | ai-gtm-co | 12 |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | aa0029c70154 | MIT | career-ops-hq | 3 |
+| [dstkwll/atlas](https://github.com/dstkwll/atlas) | f04dbf702ac6 | MIT | dstkwll | 19 |

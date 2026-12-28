@@ -1,7 +1,7 @@
 {
   "tier": "architecture",
   "description": "System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.",
-  "count": 229,
+  "count": 230,
   "categories": [
     {
       "id": "security",
@@ -126,6 +126,11 @@
     {
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
+      "count": 1
+    },
+    {
+      "id": "dstkwll-atlas",
+      "title": "Discovered in dstkwll/atlas",
       "count": 1
     }
   ],
@@ -801,6 +806,23 @@
         "I supply HR, CSV or directory data and wants an org chart.",
         "Can you do a Org Chart Fetch for me?",
         "Use the org-chart-fetch skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "atlas-to-documentation",
+      "name": "Atlas To Documentation",
+      "category": "dstkwll-atlas",
+      "version": "1.0.0",
+      "path": "skills/architecture/dstkwll-atlas/atlas-to-documentation",
+      "description": "Create or update a PRD, guide, architecture explanation or reference from the current task and its evidence. Use when the user needs a create or update a PRD, guide, architecture explanation or reference from the current task and its evidence.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a create or update a PRD, guide, architecture explanation or reference from the current task and its evidence.",
+        "Can you do a Atlas To Documentation for me?",
+        "Use the atlas-to-documentation skill on my request."
       ],
       "speech_friendly": true
     },
