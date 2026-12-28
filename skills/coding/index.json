@@ -1,7 +1,7 @@
 {
   "tier": "coding",
   "description": "Software engineering, one skill per language, framework or engineering practice.",
-  "count": 547,
+  "count": 551,
   "categories": [
     {
       "id": "python",
@@ -182,6 +182,21 @@
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
       "count": 14
+    },
+    {
+      "id": "dstkwll-atlas",
+      "title": "Discovered in dstkwll/atlas",
+      "count": 2
+    },
+    {
+      "id": "career-ops-hq-career-ops",
+      "title": "Discovered in career-ops-hq/career-ops",
+      "count": 1
+    },
+    {
+      "id": "ai-gtm-co-revenue-skills",
+      "title": "Discovered in ai-gtm-co/revenue-skills",
+      "count": 1
     }
   ],
   "skills": [
@@ -552,6 +567,23 @@
         "I need help with implementing any logic, fixing any bug, or changing any behavior.",
         "Can you do a Test Driven Development for me?",
         "Use the test-driven-development skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gtm-backfill-budget",
+      "name": "Gtm Backfill Budget",
+      "category": "ai-gtm-co-revenue-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/ai-gtm-co-revenue-skills/gtm-backfill-budget",
+      "description": "Plan a dry-run warehouse backfill in dependency order with revision checks, a fixed time window and compute credits. Stop before ambiguous writes, drifted revisions or downstream tasks with unresolved inputs. Use when the user needs a plan a dry-run warehouse backfill in dependency order with revision checks, a fixed time window and compute credits.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a plan a dry-run warehouse backfill in dependency order with revision checks, a fixed time window and compute credits.",
+        "Can you do a Gtm Backfill Budget for me?",
+        "Use the gtm-backfill-budget skill on my request."
       ],
       "speech_friendly": false
     },
@@ -929,6 +961,23 @@
         "I need help with implementing real-time bidirectional communication features using WebSockets, Socket.",
         "Act as my Websocket Engineer and take a look at this.",
         "Use the websocket-engineer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "career-ops-plugin-notion",
+      "name": "Career Ops Plugin Notion",
+      "category": "career-ops-hq-career-ops",
+      "version": "1.0.0",
+      "path": "skills/coding/career-ops-hq-career-ops/career-ops-plugin-notion",
+      "description": "How to mirror the career-ops tracker to a Notion database and read records back as job leads. Use when the user needs a how to mirror the career-ops tracker to a Notion database and read records back as job leads.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a how to mirror the career-ops tracker to a Notion database and read records back as job leads.",
+        "Can you do a Career Ops Plugin Notion for me?",
+        "Use the career-ops-plugin-notion skill on my request."
       ],
       "speech_friendly": false
     },
@@ -2149,6 +2198,36 @@
         "I need help with working on legacy.",
         "Act as my .NET Framework 4.8 Expert and take a look at this.",
         "Use the dotnet-framework-48 skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "atlas-show-me",
+      "name": "Atlas Show Me",
+      "category": "dstkwll-atlas",
+      "version": "1.0.0",
+      "path": "skills/coding/dstkwll-atlas/atlas-show-me",
+      "description": "Help the user understand the current topic visually with concise diagrams, code-shape skhes, and focused HTML artifacts. Use when the user needs a help the user understand the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a help the user understand the current topic visually with concise diagrams, code-shape sketches, and focused HTML artifacts."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "did-we-agree-to-this",
+      "name": "Did We Agree To This",
+      "category": "dstkwll-atlas",
+      "version": "1.0.0",
+      "path": "skills/coding/dstkwll-atlas/did-we-agree-to-this",
+      "description": "Check a draft for promises we never made and commitments it left out. Use when the user needs a check a draft for promises we never made and commitments it left out.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a check a draft for promises we never made and commitments it left out."
       ],
       "speech_friendly": false
     },

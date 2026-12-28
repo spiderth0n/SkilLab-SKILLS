@@ -1,0 +1,25 @@
+{
+  "tier": "coding",
+  "category": "career-ops-hq-career-ops",
+  "title": "Discovered in career-ops-hq/career-ops",
+  "count": 1,
+  "skills": [
+    {
+      "id": "career-ops-plugin-notion",
+      "name": "Career Ops Plugin Notion",
+      "category": "career-ops-hq-career-ops",
+      "version": "1.0.0",
+      "path": "skills/coding/career-ops-hq-career-ops/career-ops-plugin-notion",
+      "description": "How to mirror the career-ops tracker to a Notion database and read records back as job leads. Use when the user needs a how to mirror the career-ops tracker to a Notion database and read records back as job leads.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a how to mirror the career-ops tracker to a Notion database and read records back as job leads.",
+        "Can you do a Career Ops Plugin Notion for me?",
+        "Use the career-ops-plugin-notion skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}
