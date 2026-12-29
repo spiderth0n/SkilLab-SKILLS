@@ -1,0 +1,24 @@
+skill: new-hook
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help before adding any file under `app/hooks/`, and whenever components need to share state, a browser event
+    or an Effect.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Scaffolds a custom React hook and its test file.'

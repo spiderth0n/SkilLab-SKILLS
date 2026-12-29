@@ -1,0 +1,6 @@
+interface:
+  display_name: "Humanize AI Copy & Kill Generic AI Slop"
+  short_description: "Rewrite robotic AI drafts into natural, register-accurate prose in EN/DE with a 0-100 score."
+  default_prompt: "Humanize this draft while keeping every fact, number, citation, and technical term intact."
+policy:
+  allow_implicit_invocation: true

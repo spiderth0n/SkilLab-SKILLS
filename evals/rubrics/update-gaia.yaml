@@ -1,0 +1,25 @@
+skill: update-gaia
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I click the statusline `🚀 /update-gaia` indicator or asks "update GAIA", "pull the latest GAIA", "apply the new
+    GAIA release".
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Pulls the latest GAIA release into this project without
+    clobbering customizations, with a three-way merge per file using .gaia/manifest.json classes.'

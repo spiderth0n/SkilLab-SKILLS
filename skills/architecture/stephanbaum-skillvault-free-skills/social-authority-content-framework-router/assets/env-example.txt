@@ -1,0 +1,17 @@
+# Social Authority Frameworks: AIDA, STAR, SCQA & HEAR (social-authority-content-framework-router) — Portable BYOK / .env Configuration
+# Copy this file to .env in your working directory (or export variables in your shell).
+# Never commit a populated .env file to version control.
+#
+# Execution Priority:
+#   1. Any already-connected standard MCP server (Firecrawl MCP, Brave MCP, Fetch MCP, etc.) or built-in agent web/browser tools
+#   2. BYOK API keys configured below via `node scripts/byok-tools.mjs`
+#   3. Free zero-key public fallbacks where available (run `node scripts/byok-tools.mjs check-env`)
+
+# Capabilities that work immediately with ZERO API keys (free fallbacks):
+#   - scrape: Free native Node fetch + HTML metadata/CTA/JSON-LD extractor (no API key needed)
+
+# Firecrawl — Rendered JS scraping & clean markdown extraction (optional; falls back to free native fetch)
+FIRECRAWL_API_KEY=
+
+# Jina Reader — Optional markdown reader fallback via r.jina.ai
+JINA_API_KEY=

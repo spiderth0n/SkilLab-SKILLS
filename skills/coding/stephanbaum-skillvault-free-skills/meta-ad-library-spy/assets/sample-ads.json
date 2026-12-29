@@ -1,0 +1,70 @@
+{
+  "ads": [
+    {
+      "adId": "meta-1001",
+      "advertiser": "Summit Roasters Co",
+      "headline": "Barista-Grade Pour-Over in 90 Seconds",
+      "primaryText": "Tired of bitter morning coffee from messy plastic drippers? Switch to thermal borosilicate glass with 14,200+ five-star reviews.",
+      "cta": "Shop Now",
+      "format": "Video",
+      "startDate": "2026-07-10",
+      "isActive": true,
+      "landingUrl": "https://summitroasters.example/pages/why-thermal-glass"
+    },
+    {
+      "adId": "meta-1002",
+      "advertiser": "Summit Roasters Co",
+      "headline": "Glass vs. Plastic Drippers: Lab Taste Test",
+      "primaryText": "Unlike thin ceramic cones that drop 12 degrees mid-brew, double-wall glass locks extraction at 201F.",
+      "cta": "Learn More",
+      "format": "Static",
+      "startDate": "2026-08-22",
+      "isActive": true,
+      "landingUrl": "https://summitroasters.example/products/brewer"
+    },
+    {
+      "adId": "meta-1003",
+      "advertiser": "Kettler Brew Labs",
+      "headline": "Save 25% on the Starter Barista Bundle",
+      "primaryText": "Limited time starter bundle with free precision scale and 2-year warranty.",
+      "cta": "Get Offer",
+      "format": "Carousel",
+      "startDate": "2026-10-18",
+      "isActive": true,
+      "landingUrl": "https://kettlerbrew.example/collections/bundles"
+    },
+    {
+      "adId": "meta-1004",
+      "advertiser": "Peak Grind Supply",
+      "headline": "Why 42,000 Home Brewers Switched",
+      "primaryText": "Rated #1 for clean single-origin clarity. Backed by a 60-day home trial.",
+      "cta": "Shop Now",
+      "format": "Video",
+      "startDate": "2026-06-05",
+      "isActive": true,
+      "landingUrl": "https://peakgrind.example/pages/home-trial"
+    },
+    {
+      "adId": "meta-1005",
+      "advertiser": "Peak Grind Supply",
+      "headline": "Why 42,000 Home Brewers Switched",
+      "primaryText": "Rated #1 for clean single-origin clarity. Backed by a 60-day home trial.",
+      "cta": "Shop Now",
+      "format": "Video",
+      "startDate": "2026-09-12",
+      "isActive": true,
+      "landingUrl": "https://peakgrind.example/pages/home-trial"
+    },
+    {
+      "adId": "meta-1006",
+      "advertiser": "Apex Roasts",
+      "headline": "New Autumn Micro-Lot Drop",
+      "primaryText": "Small batch washed Ethiopian beans roasted every Tuesday.",
+      "cta": "Order Now",
+      "format": "Static",
+      "startDate": "2026-11-12",
+      "isActive": true,
+      "landingUrl": "https://apexroasts.example/drop"
+    }
+  ]
+}

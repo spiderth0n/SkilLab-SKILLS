@@ -1,0 +1,42 @@
+{
+  "style": "apa7",
+  "text": "Early work argued that \"systematic retrieval practice produces durable learning gains across delayed classroom exams\" (Müller, 2023). Other scholars disagree, writing that (Smith, Jones, & Lee, 2022) found mixed effects, while (Chen and Park, 2024) confirmed boundary conditions. Additionally, Carter & Diaz (2021) noted replication limits, and (Ghost, 2020) remains unverified.",
+  "references": [
+    {
+      "authors": ["Müller, H."],
+      "year": 2023,
+      "title": "Retrieval practice in university lectures",
+      "journal": "Journal of Educational Psychology",
+      "volume": "115",
+      "issue": "2",
+      "pages": "210–225",
+      "doi": "http://dx.doi.org/10.1037/edu0000789"
+    },
+    {
+      "authors": ["Smith, A.", "Jones, B.", "Lee, C."],
+      "year": 2022,
+      "title": "Boundary conditions of spaced testing",
+      "journal": "Cognitive Science Quarterly",
+      "volume": "48",
+      "pages": "88–104",
+      "doi": "10.1111/cogs.13100"
+    },
+    {
+      "authors": ["Chen, L.", "Park, S."],
+      "year": 2024,
+      "title": "Classroom moderators of retrieval effects",
+      "journal": "Learning & Instruction",
+      "volume": "89",
+      "pages": "101842",
+      "doi": "10.1016/j.learninstruc.2023.101842"
+    },
+    {
+      "authors": ["Carter, R.", "Diaz, M."],
+      "year": 2021,
+      "title": "Replication challenges in applied memory research",
+      "journal": "Psychological Review",
+      "volume": "128",
+      "pages": "412–430"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+skill: fire-coast-fire-freedom-advisor
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I ask for a FIRE number, Coast-FIRE calculator, early retirement date, or safe withdrawal check.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Calculate exact Lean, Regular, and Fat FIRE freedom numbers
+    at both 4.0% (25x) and 3.5% (28.57x) safe withdrawal rates, exact Coast-FIRE number today, Barista-FIRE annual gap, monthly-compounded
+    years to financial independence, +5% savings-rate sensitivity, and a 24-month sequence-of-returns cash-buffer check.'

@@ -1,0 +1,54 @@
+{
+  "documentTitle": "Series A SaaS Market Brief (Draft)",
+  "documentType": "pitch-deck",
+  "claims": [
+    {
+      "id": "C1",
+      "text": "Enterprise buyers spend an average of 42 hours per quarter reviewing vendor security questionnaires.",
+      "claimedValue": 42,
+      "claimedUnit": "hours",
+      "verifiedValue": 40,
+      "verifiedUnit": "hours",
+      "sourceName": "Vendor Risk Benchmark",
+      "sourceUrl": "https://www.nist.gov/cyberframework",
+      "sourceYear": 2025,
+      "httpStatus": 200,
+      "claimedQuote": "40 hours per quarter reviewing vendor security",
+      "sourceExcerpt": "Surveyed teams reported spending roughly 40 hours per quarter reviewing vendor security packages.",
+      "verified": true
+    },
+    {
+      "id": "C2",
+      "text": "Global workflow automation spending grew 68% year-over-year according to AnalystCo.",
+      "claimedValue": 68,
+      "claimedUnit": "%",
+      "verifiedValue": 24,
+      "verifiedUnit": "%",
+      "sourceName": "AnalystCo Annual Index",
+      "sourceUrl": "https://www.oecd.org/digital",
+      "sourceYear": 2025,
+      "httpStatus": 200,
+      "verified": true
+    },
+    {
+      "id": "C3",
+      "text": "Remote SaaS teams save 19% on software waste per the 2022 SaaS Waste Report.",
+      "claimedValue": 19,
+      "claimedUnit": "%",
+      "verifiedValue": 19,
+      "verifiedUnit": "%",
+      "sourceName": "2022 SaaS Waste Report",
+      "sourceUrl": "https://www.sec.gov/edgar",
+      "sourceYear": 2022,
+      "httpStatus": 200,
+      "verified": true
+    },
+    {
+      "id": "C4",
+      "text": "Our category is the fastest growing AI workflow segment on the market.",
+      "sourceUrl": "https://example.com/fake-report-2026",
+      "httpStatus": 404,
+      "verified": false
+    }
+  ]
+}

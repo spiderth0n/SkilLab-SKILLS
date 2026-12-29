@@ -1,0 +1,178 @@
+{
+  "tier": "coding",
+  "category": "stephanbaum-skillvault-free-skills",
+  "title": "Discovered in StephanBaum/skillvault-free-skills",
+  "count": 10,
+  "skills": [
+    {
+      "id": "academic-quote-citation-standards",
+      "name": "Academic Quote Citation Standards",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/stephanbaum-skillvault-free-skills/academic-quote-citation-standards",
+      "description": "Audit direct quotes, block-quote thresholds, pinpoint locators, and reference lists against APA 7, MLA 9, Chicago 17, IEEE, and Harvard rules offline. Catches APA 6-to-7 traps, MLA 9 punctuation errors, IEEE bracket bounds, missing quote page numbers, orphan citations, uncited references, and author-year mismatches with BibTeX export. Use when the user asks to check quote standards, audit APA/MLA/Chicago/IEEE citations, or match references. Not for verifying claim support or inventing bibliographic data.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to check quote standards, audit APA/MLA/Chicago/IEEE citations, or match references.",
+        "Can you do a Academic Quote Citation Standards for me?",
+        "Use the academic-quote-citation-standards skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ai-draft-report-fact-checker",
+      "name": "AI Draft Report Fact Checker",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/stephanbaum-skillvault-free-skills/ai-draft-report-fact-checker",
+      "description": "Audit AI-written business reports, investor pitch decks, newsletters, and whitepapers for hallucinated statistics, numeric drift, stale years, broken or placeholder links, and misquoted sources. Classifies atomic claims, computes a 0-100 Trust Score and publish verdict (SAFE_TO_PUBLISH, REVISE_BEFORE_SENDING, DO_NOT_PUBLISH), and writes claims-ledger.csv, fact-check-report.md, and fact-audit.json. Use when the user asks to fact-check a draft, verify AI-generated stats, audit a pitch deck, or catch fake links before publishing. Not for peer-reviewed BibTeX formatting or legal opinions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to fact-check a draft, verify AI-generated stats, audit a pitch deck, or catch fake links before publishing.",
+        "Act as my AI Draft Report Fact Checker and take a look at this.",
+        "Use the ai-draft-report-fact-checker skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "bogleheads-3-fund-fee-drag-advisor",
+      "name": "Bogleheads 3 Fund Fee Drag Advisor",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/stephanbaum-skillvault-free-skills/bogleheads-3-fund-fee-drag-advisor",
+      "description": "Audit any investment portfolio for hidden fund and advisor fee drag and design a simple Bogleheads 3-fund index allocation (US Total Market, International Total Market, Total Bond Market) directly in chat with zero setup, API keys, or terminal needed. Calculates exact monthly-compounded wealth lost to fees vs a 0.04% baseline, drift, and rebalance dollar trades. Use when the user asks to check mutual fund fees, calculate expense ratio drag, build a 3-fund portfolio, compare advisor fees vs index funds, or rebalance passively. Educational only; not registered investment or tax advice.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to check mutual fund fees, calculate expense ratio drag, build a 3-fund portfolio, compare advisor fees vs index funds, or rebalance passively.",
+        "Act as my Bogleheads 3 Fund Fee Drag Advisor and take a look at this.",
+        "Use the bogleheads-3-fund-fee-drag-advisor skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "buffett-munger-5-min-stock-screen",
+      "name": "Buffett Munger 5 Min Stock Screen",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/stephanbaum-skillvault-free-skills/buffett-munger-5-min-stock-screen",
+      "description": "Run a fast 5-minute Warren Buffett and Charlie Munger 10-point stock and moat screen directly in chat with zero setup, API keys, or terminal needed. Checks Circle of Competence, 5 durable moat sources, Owner Earnings quality, Debt-to-Earnings safety, ROE/ROIC hurdle, quick fair multiple and 30% Margin of Safety buy-below price, and top 3 Munger inversion failure flags. Use when the user asks to quickly screen a stock, check a moat, spot value traps, or do a Buffett/Munger sniff test. Educational only; not registered investment advice.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to quickly screen a stock, check a moat, spot value traps, or do a Buffett/Munger sniff test.",
+        "Can you do a Buffett Munger 5 Min Stock Screen for me?",
+        "Use the buffett-munger-5-min-stock-screen skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "eu-us-company-kyb-checker",
+      "name": "EU Us Company Kyb Checker",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/stephanbaum-skillvault-free-skills/eu-us-company-kyb-checker",
+      "description": "Use when the user asks to verify a European or US company against official government registries (KYB), check EU VAT VIES numbers, detect dissolved or newly formed shell entities, confirm a counterparty's legal standing before onboarding or invoicing, or generate a KYB verification register via BYOK .env company registry CLI, free SEC EDGAR fallback, or any connected KYB MCP.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to verify a European or US company against official government registries (KYB), check EU VAT VIES numbers.",
+        "Act as my EU Us Company Kyb Checker and take a look at this.",
+        "Use the eu-us-company-kyb-checker skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "fire-coast-fire-freedom-advisor",
+      "name": "Fire Coast Fire Freedom Advisor",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/stephanbaum-skillvault-free-skills/fire-coast-fire-freedom-advisor",
+      "description": "Calculate exact Lean, Regular, and Fat FIRE freedom numbers at both 4.0% (25x) and 3.5% (28.57x) safe withdrawal rates, exact Coast-FIRE number today, Barista-FIRE annual gap, monthly-compounded years to financial independence, +5% savings-rate sensitivity, and a 24-month sequence-of-returns cash-buffer check. Runs 100% free in pure chat with zero setup, API keys, or terminal required. Use when the user asks for a FIRE number, Coast-FIRE calculator, early retirement date, or safe withdrawal check. Educational software only; not registered financial or tax advice.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for a FIRE number, Coast-FIRE calculator, early retirement date, or safe withdrawal check.",
+        "Act as my Fire Coast Fire Freedom Advisor and take a look at this.",
+        "Use the fire-coast-fire-freedom-advisor skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "kinetic-captions-ffmpeg-shorts-cutter",
+      "name": "Kinetic Captions Ffmpeg Shorts Cutter",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/stephanbaum-skillvault-free-skills/kinetic-captions-ffmpeg-shorts-cutter",
+      "description": "Turn long videos or transcripts into retention-scored 9:16 Shorts/Reels with word-highlighted kinetic ASS subtitles, mobile safe-zone checks, silence-gap trimming, and ready-to-run FFmpeg cut scripts. Validates 0-3s hooks, flags captions covered by TikTok/Reels UI overlays, and exports clean cutlists plus ASS caption files. Use when the user asks for kinetic captions, ASS subtitles, or FFmpeg Shorts auto-cutting. Not for interactive multi-track editing inside Premiere or CapCut.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for kinetic captions, ASS subtitles, or FFmpeg Shorts auto-cutting.",
+        "Act as my Kinetic Captions Ffmpeg Shorts Cutter and take a look at this.",
+        "Use the kinetic-captions-ffmpeg-shorts-cutter skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "meta-ad-library-spy",
+      "name": "Meta AD Library Spy",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/stephanbaum-skillvault-free-skills/meta-ad-library-spy",
+      "description": "Use when the user asks to spy on competitor Facebook or Instagram ads, search the Meta Ad Library by brand or keyword, find longest-running winning ad hooks, analyze paid-social creative formats, or build an ad swipe file via BYOK .env search/scrape CLI, free native fh, or any connected Meta Ad Library MCP.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to spy on competitor Facebook or Instagram ads, search the Meta Ad Library by brand or keyword, find longest-running winning ad hooks.",
+        "Can you do a Meta AD Library Spy for me?",
+        "Use the meta-ad-library-spy skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "payload-zero-mod-operator",
+      "name": "Payload Zero Mod Operator",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/stephanbaum-skillvault-free-skills/payload-zero-mod-operator",
+      "description": "Use when the user asks to inspect, query, create, update, localize, migrate content into, or upload media to a live Payload CMS v2 or v3 instance without installing a backend MCP plugin. Combines GET /api/access zero-mod autodiscovery and a standalone REST CLI ($0) with optional BYOK / standard MCP tools for AI hero images, background removal, upscaling, URL scraping, and SEO keyword volume checks.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to inspect, query, create, update, localize, migrate content into.",
+        "Act as my Payload Zero Mod Operator and take a look at this.",
+        "Use the payload-zero-mod-operator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "viral-short-hook-script-studio",
+      "name": "Viral Short Hook Script Studio",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/stephanbaum-skillvault-free-skills/viral-short-hook-script-studio",
+      "description": "Write and score scroll-stopping hooks and timed 45-second shoot scripts for YouTube Shorts, Instagram Reels, and TikTok directly in chat with zero setup, API keys, or terminal needed. Scores opening lines 0-100 across 5 retention levers (<= 12 words / 2.5s spoken time, specificity, curiosity gap, zero slow intros, visual pattern interrupt) and outputs a 5-beat script with camera cues and caption pacing. Use when the user asks for Shorts scripts, TikTok hooks, Reels ideas, or short-form video scripts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for Shorts scripts, TikTok hooks, Reels ideas, or short-form video scripts.",
+        "Can you do a Viral Short Hook Script Studio for me?",
+        "Use the viral-short-hook-script-studio skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

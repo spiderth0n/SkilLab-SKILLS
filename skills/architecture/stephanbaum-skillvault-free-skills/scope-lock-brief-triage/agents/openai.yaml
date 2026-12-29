@@ -1,0 +1,6 @@
+interface:
+  display_name: "Scope Lock: Brief & Prompt Triage"
+  short_description: "Turn messy, multi-goal prompts or threads into a locked scope contract in EN/DE — zero setup."
+  default_prompt: "Triage this messy brief into a locked scope contract with one clear next action."
+policy:
+  allow_implicit_invocation: true

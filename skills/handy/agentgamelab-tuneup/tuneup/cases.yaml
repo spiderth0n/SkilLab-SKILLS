@@ -1,0 +1,31 @@
+# SkilLab-test cases for tuneup. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/agentgamelab-tuneup/tuneup --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need a 把模糊需求翻译成高信息密度 Prompt（智能分流 / 闭环契约 / 表达与方向探索 / 专家视角预设 / 理论锚点词典 / 性能优化极限框架 / 视觉可信框架 / 策划线与轻原型快轨 / 高风险领域安全边界）。
+    触发：① 明说「写或优化 prompt、system.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Result:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

@@ -1,0 +1,18 @@
+{
+  "ticker": "ACME",
+  "inCircleOfCompetence": true,
+  "simpleBusinessModel": true,
+  "pricingPower": true,
+  "moatSources": ["switching_costs", "brand", "cost_scale"],
+  "roicPct": 24,
+  "netIncome": 1000,
+  "depreciationAmortization": 200,
+  "maintenanceCapex": 180,
+  "operatingCashFlow": 1150,
+  "totalDebt": 1400,
+  "cash": 900,
+  "dilutedShares": 100,
+  "currentPrice": 128,
+  "alignedManagement": true,
+  "fatalInversionRisk": false
+}

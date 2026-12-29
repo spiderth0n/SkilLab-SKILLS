@@ -1,0 +1,17 @@
+{
+  "currentBalanceUsd": 120000,
+  "monthlyContributionUsd": 1500,
+  "horizonYears": 25,
+  "expectedGrossReturnPct": 7.0,
+  "currentExpenseRatioPct": 0.60,
+  "advisorFeePct": 0.50,
+  "indexFeePct": 0.04,
+  "age": 38,
+  "riskProfile": "balanced",
+  "usEquitySharePct": 70,
+  "currentAllocationPct": {
+    "usStockPct": 68,
+    "intlStockPct": 12,
+    "bondPct": 20
+  }
+}
