@@ -1,0 +1,10 @@
+{
+  "currentAge": 32,
+  "targetAge": 55,
+  "annualSpendingUsd": 50000,
+  "annualNetIncomeUsd": 92000,
+  "currentPortfolioUsd": 180000,
+  "liquidCashUsd": 35000,
+  "monthlyContributionUsd": 3500,
+  "expectedRealReturnPct": 5.0
+}

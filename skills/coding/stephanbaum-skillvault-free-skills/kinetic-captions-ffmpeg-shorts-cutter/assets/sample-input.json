@@ -1,0 +1,22 @@
+{
+  "style": "karaoke-kf",
+  "width": 1080,
+  "height": 1920,
+  "marginBottom": 420,
+  "marginRight": 160,
+  "maxWordsPerChunk": 3,
+  "sourceVideo": "raw-clip.mp4",
+  "outputVideo": "viral-short.mp4",
+  "words": [
+    { "word": "Stop", "start": 0.0, "end": 0.35 },
+    { "word": "burning", "start": 0.35, "end": 0.72 },
+    { "word": "hours", "start": 0.72, "end": 1.08 },
+    { "word": "on", "start": 1.08, "end": 1.24 },
+    { "word": "boring", "start": 1.24, "end": 1.62 },
+    { "word": "captions.", "start": 1.62, "end": 2.15 },
+    { "word": "Use", "start": 2.25, "end": 2.50 },
+    { "word": "safe-zone", "start": 2.50, "end": 2.98 },
+    { "word": "timing", "start": 2.98, "end": 3.40 },
+    { "word": "instead.", "start": 3.40, "end": 3.92 }
+  ]
+}

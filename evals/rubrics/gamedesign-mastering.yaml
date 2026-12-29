@@ -1,0 +1,26 @@
+skill: gamedesign-mastering
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: 'I need a técnicas de acabamento e qualidade para jogos 2D e 3D feitos com IA: como evitar falhas grotescas de modelo,
+    rig, animação.'
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Técnicas de acabamento e qualidade para jogos 2D e 3D
+    feitos com IA: como evitar falhas grotescas de modelo, rig, animação, render e sprites, e onde, quando e como usar VFX,
+    game feel, câmera, cutscenes, luz, texturas e áudio.'

@@ -1,0 +1,48 @@
+{
+  "entities": [
+    {
+      "tradingName": "Nordic Robotics",
+      "legalName": "Nordic Robotics GmbH",
+      "jurisdiction": "de",
+      "registrationNumber": "HRB 219844",
+      "status": "Active",
+      "incorporationDate": "2021-04-12",
+      "vatNumber": "DE319482710",
+      "vatStatus": "VALID",
+      "sourceUrl": "https://handelsregister.example/HRB219844"
+    },
+    {
+      "tradingName": "Beacon Cloud",
+      "legalName": "Beacon Cloud Systems Inc.",
+      "jurisdiction": "us_de",
+      "registrationNumber": "7419082",
+      "status": "Active / Good Standing",
+      "incorporationDate": "2022-09-01",
+      "vatNumber": "",
+      "vatStatus": "NOT_APPLICABLE",
+      "sourceUrl": "https://icis.corp.delaware.example/7419082"
+    },
+    {
+      "tradingName": "FlashPay Supply",
+      "legalName": "FlashPay Holdings LLC",
+      "jurisdiction": "us_wy",
+      "registrationNumber": "2026-0019283",
+      "status": "Active",
+      "incorporationDate": "2026-09-20",
+      "vatNumber": "",
+      "vatStatus": "NOT_APPLICABLE",
+      "sourceUrl": "https://wyobiz.example/2026-0019283"
+    },
+    {
+      "tradingName": "Vanguard Logistics",
+      "legalName": "Meridian Freight Solutions Ltd",
+      "jurisdiction": "gb",
+      "registrationNumber": "11402911",
+      "status": "Dissolved",
+      "incorporationDate": "2018-06-15",
+      "vatNumber": "GB999000111",
+      "vatStatus": "INVALID",
+      "sourceUrl": "https://companieshouse.example/11402911"
+    }
+  ]
+}

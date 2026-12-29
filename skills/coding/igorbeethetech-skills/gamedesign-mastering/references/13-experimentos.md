@@ -1,0 +1,82 @@
+# Experimentos
+
+Cada linha é uma técnica do estudo transformada em teste, com critério objetivo. Só entra em regra de projeto ou em material de ensino o que foi aprovado. Registre cada execução com `assets/modelos/EXPERIMENTO.md`, incluindo o custo real.
+
+Status possíveis: A testar, Testando, Aprovado, Reprovado. Todos começam em "A testar".
+
+## Modelo e rig
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 1 | Folha ortográfica, mãos vazias, vistas nos encaixes certos | Sem segundo rosto e sem adereço fundido | A testar |
+| 2 | Limpeza, decimação e bake de cor e normal | Orçamento de triângulos atingido sem perda visível lado a lado | A testar |
+| 3 | Pesos por regra e teste de poses | Aresta mais esticada cai e não há espinhos | A testar |
+| 4 | Prop por código com lista de números | Vão zero entre peças e medidas iguais à lista | A testar |
+| 34 | Personagem gerado: remalha e bake do gerador contra decimação e bake no Blender, com o equipamento já nas referências | No orçamento de triângulos, o rosto e o detalhe de superfície ficam iguais ou melhores lado a lado na câmera do jogo, sem editar a malha | A testar |
+| 35 | Prop por código com peças que giram: origem no eixo e varredura de folga em passos de 5 graus | Zero sobreposições fora da zona do eixo numa volta inteira de cada peça móvel | A testar |
+
+## Animação
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 5 | Animação por vídeo de referência, corrigida lado a lado | Sem estalo, loop aberto ou pé deslizando nas métricas | A testar |
+| 6 | Primeiro quadro seguro | Nada sai do quadro em nenhum frame | A testar |
+| 7 | A/B com e sem esqueleto pintado | Menos rodadas de correção até passar no teste 5 | A testar |
+| 8 | Mesmo movimento em vários modelos de vídeo | Melhor resultado no teste 5 pelo menor custo | A testar |
+| 9 | Clipes por código com limites de junta e IK nos pés | Números da verificação dentro do limite definido | A testar |
+| 10 | Prompt de vídeo com câmera e posição travadas | Personagem não anda nem gira no quadro | A testar |
+| 31 | Camada de dedos do Handcraft num personagem com arma ou ferramenta na mão | Nenhum dedo atravessa o cabo nos quadros amostrados e a animação do braço não muda | A testar |
+| 32 | Fluxo por vídeo ponta a ponta numa caminhada: modelo, imagem com esqueleto, vídeo, agente | Passa nas três conferências (pé, salto de osso, partes se atravessando) em 8 quadros de lado e de frente; custo real perto do relatado | A testar |
+| 33 | Vídeo de celular de uma pessoa andando de lado como referência | Passa no teste 5 sem custo de vídeo | A testar |
+
+## VFX e game feel
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 11 | VFX: keyframes, vídeo, shader em tempo real | Lado a lado aprovado e custo de quadro no orçamento | A testar |
+| 12 | Hierarquia de VFX | Em tons de cinza, o pico de brilho está no impacto | A testar |
+| 13 | Timing em três estágios, pico no primeiro quarto | Golpe lê melhor que com curva linear, em teste com jogador | A testar |
+| 14 | Camadas de game feel, uma por vez | Cada camada melhora a leitura do golpe | A testar |
+
+## Render e cena
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 15 | Cena por nota contra a referência, LUT no fim | Nota sobe e estabiliza | A testar |
+| 16 | Luz por termos técnicos, com antes e depois | Leitura do personagem melhora em tons de cinza | A testar |
+| 17 | Painel de controles ao vivo com presets | Ajuste sai sem novo pedido | A testar |
+| 18 | Passe de visual separado do gameplay | Aproxima da imagem de clima sem perder o orçamento de quadro | A testar |
+| 19 | Encaixe por raycast depois da decoração | Nenhum item fica acima da superfície | A testar |
+| 36 | GLB de navegador com texturas KTX2 (ETC1S na cor, UASTC no normal map) e geometria comprimida por último | Memória de textura na GPU cai pelo menos pela metade, medida na engine, sem diferença visível lado a lado nem blocos no normal map | A testar |
+
+## 2D
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 20 | Sprites: grade, paleta única e normal map | Uma cor por célula e a luz da engine reage | A testar |
+| 21 | Seleção de quadros: primeiro, último, meio | O loop não parece preso | A testar |
+| 22 | Mapa pintado sobre planta chapada, com vizinhos colados | Emendas contínuas entre os pedaços | A testar |
+| 23 | Caixa cinza ortográfica como base de cena pintada | Paredes e escala não entortam | A testar |
+| 24 | Alfa combinado em sprite com efeitos | Sem halo nem grão sob luz dinâmica | A testar |
+| 37 | Pivô na linha das solas em poses de alturas diferentes (em pé e agachado) | A linha mais baixa de pixels opacos fica na mesma altura da tela nas duas poses | A testar |
+
+## Processo, câmera, cutscene e áudio
+
+| # | Teste | Passa se | Status |
+|---|---|---|---|
+| 25 | Brief por sistema com cabeçalho fixo e registro de progresso | Nenhuma sessão estoura o limite; o que funcionava continua | A testar |
+| 26 | JSON de prompts aprovados e log de shaders | Asset novo não destoa dos antigos | A testar |
+| 27 | UI: gerar a imagem da tela e mandar o agente igualar | Lado a lado aprovado | A testar |
+| 28 | Cutscene com camera blend e animação de skip | Entra e sai sem tranco; pular restaura o gameplay | A testar |
+| 29 | Câmera com distância e FOV derivados do pitch | Sem salto ao olhar para cima ou para baixo | A testar |
+| 30 | Som a partir de espectrograma pintado | Som reconhecível depois da conversão | A testar |
+| 38 | Mesma tarefa em dois modelos, por tipo de tarefa (código, UI, efeito, animação) | Um deles passa no critério da tarefa em menos tempo ou custo, sem mais rodadas de correção; a divisão fica escrita no projeto | A testar |
+| 39 | Retopologia automática no Blender (CurioMesh) num asset orgânico pesado | Contagem de faces cai pelo menos 90%, sem diferença visível lado a lado e sem face quebrada | A testar |
+| 40 | Agente ligado ao editor por MCP (Godot MCP) num erro de execução real | O agente lê o erro e corrige sem ninguém copiar log nem captura | A testar |
+| 41 | Playwright dirigindo a versão de navegador do jogo | Um roteiro de dois minutos roda sozinho, com capturas e sem erro no console | A testar |
+| 42 | Rig por IA aberto (UniRig) contra o rig automático pago, no mesmo personagem | Aresta mais esticada no teste de poses igual ou menor, com custo menor | A testar |
+| 43 | Ossos e clipes prontos pelo navegador (Mesh2Motion) como primeira animação de um personagem novo | Passa nas métricas de animação (pé, loop, salto de osso) sem edição manual | A testar |
+
+## Ordem sugerida
+
+Modelo e rig (1 a 4, 34 e 35), animação (5 a 10 e 31 a 33), render (15 a 19 e 36), VFX e game feel (11 a 14), e o restante conforme o jogo pedir.

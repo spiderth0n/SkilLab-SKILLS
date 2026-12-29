@@ -1,0 +1,17 @@
+{
+  "topic": "Stop paying for unused SaaS tools",
+  "hooks": [
+    {
+      "text": "Hey guys welcome back, today I want to talk about saving money on software.",
+      "visualCue": ""
+    },
+    {
+      "text": "Stop paying $400/month for 3 tools you forgot existed.",
+      "visualCue": "Hold up red bank statement highlight"
+    },
+    {
+      "text": "Why 90% of solo founders waste $1,800 every year.",
+      "visualCue": "Split-screen subscription cancel animation"
+    }
+  ]
+}

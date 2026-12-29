@@ -1,0 +1,42 @@
+{
+  "tier": "architecture",
+  "category": "stephanbaum-skillvault-free-skills",
+  "title": "Discovered in StephanBaum/skillvault-free-skills",
+  "count": 2,
+  "skills": [
+    {
+      "id": "scope-lock-brief-triage",
+      "name": "Scope Lock Brief Triage",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/stephanbaum-skillvault-free-skills/scope-lock-brief-triage",
+      "description": "Turn messy, overloaded, or vague prompts, Slack/meeting threads, and multi-goal feature requests into a crisp, locked Scope Contract before any work starts. Separates the single primary goal from deferred items, compresses long threads into facts/decisions/open questions, writes a ready-to-run prompt, and asks at most one unblocking question with a recommended default. Supports English and German (EN/DE). Use when a request feels too broad, risky, or cluttered, or when the user asks to triage, compress, or scope-lock a brief. Do not use for full strategic issue trees or deep system-prompt design.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a request feels too broad, risky, or cluttered, or when the user asks to triage, compress, or scope-lock a brief.",
+        "Can you do a Scope Lock Brief Triage for me?",
+        "Use the scope-lock-brief-triage skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "social-authority-content-framework-router",
+      "name": "Social Authority Content Framework Router",
+      "category": "stephanbaum-skillvault-free-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/stephanbaum-skillvault-free-skills/social-authority-content-framework-router",
+      "description": "Route any rough post idea or draft to the optimal social authority framework among AIDA, STAR, FAB, HERO, SCQA, and HEAR. Audits 4-beat completeness 0-100, platform above-the-fold limits (LinkedIn 210, IG 125, X 280, Shorts 18 words), paragraph density, and AI-slop cliches. Outputs verdict, framework-comparison.csv, and authority-post-brief.md. Use when asked which content framework fits a post or to audit a LinkedIn, Instagram, or X authority draft. Not for long-form SEO blog articles.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked which content framework fits a post or to audit a LinkedIn, Instagram, or X authority draft.",
+        "Act as my Social Authority Content Framework Router and take a look at this.",
+        "Use the social-authority-content-framework-router skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

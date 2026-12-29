@@ -1,0 +1,6 @@
+interface:
+  display_name: "Viral Reels, TikTok & YouTube Shorts Hook Writer"
+  short_description: "Generate 5 scored hooks and a timed 45-second 5-beat shoot script in EN/DE with zero setup."
+  default_prompt: "Write 5 scored opening hooks and a timed 45-second Shorts script for my topic."
+policy:
+  allow_implicit_invocation: true

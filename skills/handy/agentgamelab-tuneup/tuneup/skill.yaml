@@ -1,0 +1,139 @@
+id: tuneup
+name: Tuneup
+version: 1.0.0
+tier: handy
+category: agentgamelab-tuneup
+description: 把模糊需求翻译成高信息密度 Prompt（智能分流 / 闭环契约 / 表达与方向探索 / 专家视角预设 / 理论锚点词典 / 性能优化极限框架 / 视觉可信框架 / 策划线与轻原型快轨 / 高风险领域安全边界）。 触发：①
+  明说「写或优化 prompt、system prompt、结构化指令、Lisp 风格」；② 用户对输出不满、反复追问或纠正两轮以上、说「不是这个意思 / 你没理解 / 认真点」——他不知道问题出在 prompt，此时必须主动介入；③ 评估
+  / 诊断 / 审查 / 挑刺 / 性能优化类任务需要领域专家视角或第一性原理框架，财务法律医疗等不可逆决策硬触发并强制安全边界；④ 想把反复用的指令做成可复用模板。 ⑤ 视觉向任务——出图、3D 建模与 Blender、材质灯光渲染、视频、动效与特效、UI
+  视觉、美术验收，或用户说「太假 / CG 味 / AI 味 / 像游戏画面 / 塑料感 / 没质感 / 不够电影感」——唤醒视觉框架：观感判词定终态，先研究再造成因，分维找破绽，反复无改善时判断是否局部重做，交付前复验终版。 ⑥ 策划类任务——核心循环与玩法、系统（成长
+  / 经济 / 社交）、数值与平衡、关卡、难度与新手引导、拆解参考游戏、策划案、把原型调到好玩，或用户说「不好玩 / 没意思 / 不上头 / 太肝 / 数值崩了 / 留不住人」——唤醒策划线框架：轻原型用一瞬处境与删旁白可见反应，完整设计用体验曲线、骨架与血液。
+  ⑦ 游戏 IP 表达、叙事、演出与视听方向，或「更精致却不像原作」——先定共鸣和叙事厚度，再把因果交给导演、美术和声音。 直接用 /tuneup、$tuneup 或宿主的 skill command 调用时，优化本次输入并立即交付用户要的结果。只要制作提示词时，交可直接转发的短稿，保留接收者的实作和验收目标。专业任务自动补足专家视角。实际执行的大任务能切成两段以上时，自动分段、每段写任务书、派给宿主允许使用的执行者并验收。.
+  Use when the user needs a 把模糊需求翻译成高信息密度 Prompt（智能分流 / 闭环契约 / 表达与方向探索 / 专家视角预设 / 理论锚点词典 / 性能优化极限框架 / 视觉可信框架 / 策划线与轻原型快轨 /
+  高风险领域安全边界）。 触发：① 明说「写或优化.
+flagship: false
+origin: imported
+license: MIT
+triggers:
+  positive:
+  - I need a 把模糊需求翻译成高信息密度 Prompt（智能分流 / 闭环契约 / 表达与方向探索 / 专家视角预设 / 理论锚点词典 / 性能优化极限框架 / 视觉可信框架 / 策划线与轻原型快轨 / 高风险领域安全边界）。 触发：①
+    明说「写或优化 prompt、system.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    audience:
+      type: string
+      description: Who the result is for.
+    tone:
+      type: string
+      description: Desired tone or style.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+  additionalProperties: true
+failure_modes:
+- id: wrong-voice
+  description: The tone, audience or format does not match what the user asked for.
+  mitigation: Confirm audience and tone, and mirror any sample the user provided.
+- id: off-scope-use
+  description: The skill is applied to a request outside its scope.
+  mitigation: Say the request is out of scope and suggest a better-suited skill or a plain answer.
+- id: missing-context
+  description: Work starts without a key input, so the result rests on guesses.
+  mitigation: Ask one targeted question, or state the assumption clearly before proceeding.
+- id: ungrounded-claims
+  description: Facts, figures, quotes or citations are stated that are not in the input or verifiable.
+  mitigation: Ground every claim in the input or mark it as an assumption to verify.
+prompt_template:
+  template: 'You are working as: Tuneup (SkilLab handy/agentgamelab-tuneup).
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+    Context: {{context}}
+
+    Constraints: {{constraints}}
+
+    Audience: {{audience}}
+
+    Tone: {{tone}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+  - name: audience
+    required: false
+    description: Who the result is for.
+  - name: tone
+    required: false
+    description: Desired tone or style.
+speech:
+  friendly: true
+  hints:
+  - The summary is safe to read aloud; keep it under 40 words.
+  - Read lists as at most three items.
+next_options:
+- Refine the result (shorter, more detailed, different tone or format).
+- Apply the same approach to the next item.
+- Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.
+source:
+  repo: AgentGameLab/tuneup
+  url: https://github.com/AgentGameLab/tuneup/blob/2d214a1713046ad4ce7e98df929cecffbe3cf22f/SKILL.md
+  path: SKILL.md
+  commit: 2d214a171304
+  license: MIT
+  author: AgentGameLab

@@ -100,4 +100,7 @@ If you are an upstream author and want something changed or removed, open an iss
 
 | Source | Commit | Licence | Copyright | Skills |
 | --- | --- | --- | --- | ---: |
-| [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 42df6aa0b2b4 | MIT | Atlas-Agents-Hub | 35 |
+| [AgentGameLab/tuneup](https://github.com/AgentGameLab/tuneup) | 2d214a171304 | MIT | AgentGameLab | 1 |
+| [StephanBaum/skillvault-free-skills](https://github.com/StephanBaum/skillvault-free-skills) | c7c8dfd09df8 | MIT | StephanBaum | 14 |
+| [gaia-harness/gaia](https://github.com/gaia-harness/gaia) | ab81d15d38a4 | MIT | gaia-harness | 18 |
+| [igorbeethetech/skills](https://github.com/igorbeethetech/skills) | 6f0586224ae7 | MIT | igorbeethetech | 4 |

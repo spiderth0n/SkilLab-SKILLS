@@ -119,6 +119,15 @@ CATEGORIES: dict[str, dict] = {
     "handy/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Result"},
     "coding/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Code"},
     "architecture/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Design"},
+    "coding/igorbeethetech-skills": {"title": "Discovered in igorbeethetech/skills", "label": "Code"},
+    "handy/stephanbaum-skillvault-free-skills": {"title": "Discovered in StephanBaum/skillvault-free-skills", "label": "Result"},
+    "coding/stephanbaum-skillvault-free-skills": {"title": "Discovered in StephanBaum/skillvault-free-skills", "label": "Code"},
+    "architecture/stephanbaum-skillvault-free-skills": {"title": "Discovered in StephanBaum/skillvault-free-skills", "label": "Design"},
+    "handy/agentgamelab-tuneup": {"title": "Discovered in AgentGameLab/tuneup", "label": "Result"},
+    "coding/hector-ae21-ai-rup-flow": {"title": "Discovered in hector-ae21/ai_rup-flow", "label": "Code"},
+    "handy/conorbronsdon-write-like-me": {"title": "Discovered in conorbronsdon/write-like-me", "label": "Result"},
+    "coding/gaia-harness-gaia": {"title": "Discovered in gaia-harness/gaia", "label": "Code"},
+    "handy/gaia-harness-gaia": {"title": "Discovered in gaia-harness/gaia", "label": "Result"},
     # END GENERATED: discovery categories
     "sentinel/security": {"title": "Security healers", "label": "Verdict"},
 }

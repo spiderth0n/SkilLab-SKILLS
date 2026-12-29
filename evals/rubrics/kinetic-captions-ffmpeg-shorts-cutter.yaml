@@ -1,0 +1,25 @@
+skill: kinetic-captions-ffmpeg-shorts-cutter
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I ask for kinetic captions, ASS subtitles, or FFmpeg Shorts auto-cutting.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Turn long videos or transcripts into retention-scored
+    9:16 Shorts/Reels with word-highlighted kinetic ASS subtitles, mobile safe-zone checks, silence-gap trimming, and ready-to-run
+    FFmpeg cut scripts.'

@@ -1,0 +1,23 @@
+# EU & US Official Company KYB Checker (eu-us-company-kyb-checker) — Portable BYOK / .env Configuration
+# Copy this file to .env in your working directory (or export variables in your shell).
+# Never commit a populated .env file to version control.
+#
+# Execution Priority:
+#   1. Any already-connected standard MCP server (Firecrawl MCP, Brave MCP, Fetch MCP, etc.) or built-in agent web/browser tools
+#   2. BYOK API keys configured below via `node scripts/byok-tools.mjs`
+#   3. Free zero-key public fallbacks where available (run `node scripts/byok-tools.mjs check-env`)
+
+# Capabilities that work immediately with ZERO API keys (free fallbacks):
+#   - company: Free public OpenCorporates/SEC EDGAR company lookup (optional key raises rate limits)
+
+# OpenCorporates — Global corporate registry search
+OPENCORPORATES_API_TOKEN=
+
+# UK Companies House — UK official registry lookup
+COMPANIES_HOUSE_API_KEY=
+
+# Apollo.io — B2B firmographics & headcount data
+APOLLO_API_KEY=
+
+# US SEC EDGAR — Compliant User-Agent string (e.g. "AppName contact@domain.com") for free US filings
+SEC_USER_AGENT=
