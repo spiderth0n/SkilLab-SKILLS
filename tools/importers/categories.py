@@ -119,6 +119,9 @@ CATEGORIES: dict[str, dict] = {
     "handy/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Result"},
     "coding/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Code"},
     "architecture/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Design"},
+    "handy/kabaka-spc-player": {"title": "Discovered in kabaka/spc-player", "label": "Result"},
+    "architecture/kabaka-spc-player": {"title": "Discovered in kabaka/spc-player", "label": "Design"},
+    "coding/kabaka-spc-player": {"title": "Discovered in kabaka/spc-player", "label": "Code"},
     # END GENERATED: discovery categories
     "sentinel/security": {"title": "Security healers", "label": "Verdict"},
 }

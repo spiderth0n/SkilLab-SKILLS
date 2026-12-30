@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 573,
+  "count": 590,
   "categories": [
     {
       "id": "writing",
@@ -177,6 +177,11 @@
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
       "count": 20
+    },
+    {
+      "id": "kabaka-spc-player",
+      "title": "Discovered in kabaka/spc-player",
+      "count": 17
     }
   ],
   "skills": [
@@ -2518,6 +2523,291 @@
       "license": "MIT",
       "triggers": [
         "I want the hard and soft skills extracted from a job description or CV."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "audio-codecs",
+      "name": "Audio Codecs",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/audio-codecs",
+      "description": "Browser-compatible audio encoding — WAV, FLAC, OGG Vorbis, MP3 — for SPC export functionality. Use when the user needs a browser-compatible audio encoding — WAV, FLAC, OGG Vorbis, MP3 — for SPC export functionality.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a browser-compatible audio encoding — WAV, FLAC, OGG Vorbis, MP3 — for SPC export functionality.",
+        "Can you do a Audio Codecs for me?",
+        "Use the audio-codecs skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "audio-fundamentals",
+      "name": "Audio Fundamentals",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/audio-fundamentals",
+      "description": "PCM audio concepts, sample rates, bit depth, dithering, resampling, and digital audio theory. Use when the user needs a pCM audio concepts, sample rates, bit depth, dithering, resampling, and digital audio theory.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a pCM audio concepts, sample rates, bit depth, dithering, resampling, and digital audio theory.",
+        "Can you do a Audio Fundamentals for me?",
+        "Use the audio-fundamentals skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cache-management",
+      "name": "Cache Management",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/cache-management",
+      "description": "Cache busting strategies, versioned assets, and stale-while-revalidate patterns for PWA caching. Use when the user needs a cache busting strategies, versioned assets, and stale-while-revalidate patterns for PWA caching.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a cache busting strategies, versioned assets, and stale-while-revalidate patterns for PWA caching.",
+        "Can you do a Cache Management for me?",
+        "Use the cache-management skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "dark-light-mode",
+      "name": "Dark Light Mode",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/dark-light-mode",
+      "description": "Theme switching implementation, CSS custom properties, system preference detection, and persistence. Use when the user needs a theme switching implementation, CSS custom properties, system preference detection, and persistence.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a theme switching implementation, CSS custom properties, system preference detection, and persistence.",
+        "Can you do a Dark Light Mode for me?",
+        "Use the dark-light-mode skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "date-versioning",
+      "name": "Date Versioning",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/date-versioning",
+      "description": "Date-based version numbering scheme for continuous release without formal release cycles. Use when the user needs a date-based version numbering scheme for continuous release without formal release cycles.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a date-based version numbering scheme for continuous release without formal release cycles.",
+        "Can you do a Date Versioning for me?",
+        "Use the date-versioning skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "deep-linking",
+      "name": "Deep Linking",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/deep-linking",
+      "description": "URL routing, state serialization, and shareable deep links for SPC Player. Use when the user needs a uRL routing, state serialization, and shareable deep links for SPC Player.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a uRL routing, state serialization, and shareable deep links for SPC Player.",
+        "Can you do a Deep Linking for me?",
+        "Use the deep-linking skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ephemeral-files",
+      "name": "Ephemeral Files",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/ephemeral-files",
+      "description": "Usage conventions for .ephemeral/ scratch directory — research notes, drafts, and temporary artifacts. Use when the user needs a usage conventions for .ephemeral/ scratch directory — research notes, drafts, and temporary artifacts.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a usage conventions for .ephemeral/ scratch directory — research notes, drafts, and temporary artifacts.",
+        "Can you do a Ephemeral Files for me?",
+        "Use the ephemeral-files skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "file-organization",
+      "name": "File Organization",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/file-organization",
+      "description": "Project structure conventions, module boundaries, and file placement rules. Use when the user needs a project structure conventions, module boundaries, and file placement rules.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a project structure conventions, module boundaries, and file placement rules.",
+        "Can you do a File Organization for me?",
+        "Use the file-organization skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "music-player-ux",
+      "name": "Music Player UX",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/music-player-ux",
+      "description": "Audio player conventions, transport controls, playlist patterns, and music app interaction design. Use when the user needs a audio player conventions, transport controls, playlist patterns, and music app interaction design.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a audio player conventions, transport controls, playlist patterns, and music app interaction design.",
+        "Can you do a Music Player UX for me?",
+        "Use the music-player-ux skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "offline-storage",
+      "name": "Offline Storage",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/offline-storage",
+      "description": "IndexedDB patterns, storage quotas, and offline data persistence for SPC files and user data. Use when the user needs a indexedDB patterns, storage quotas, and offline data persistence for SPC files and user data.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a indexedDB patterns, storage quotas, and offline data persistence for SPC files and user data.",
+        "Can you do a Offline Storage for me?",
+        "Use the offline-storage skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "otel",
+      "name": "Otel",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/otel",
+      "description": "OpenTelemetry client-side instrumentation — spans, metrics, semantic conventions for browser observability. Use when the user needs a openTelemetry client-side instrumentation — spans, metrics, semantic conventions for browser observability.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a openTelemetry client-side instrumentation — spans, metrics, semantic conventions for browser observability."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "performance-evaluation",
+      "name": "Performance Evaluation",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/performance-evaluation",
+      "description": "Profiling methodology, metric collection, bottleneck analysis, and optimization verification. Use when the user needs a profiling methodology, metric collection, bottleneck analysis, and optimization verification.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a profiling methodology, metric collection, bottleneck analysis, and optimization verification.",
+        "Can you do a Performance Evaluation for me?",
+        "Use the performance-evaluation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "responsive-design",
+      "name": "Responsive Design",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/responsive-design",
+      "description": "Responsive layout patterns, breakpoints, touch targets, and viewport adaptation strategies. Use when the user needs a responsive layout patterns, breakpoints, touch targets, and viewport adaptation strategies.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a responsive layout patterns, breakpoints, touch targets, and viewport adaptation strategies.",
+        "Can you do a Responsive Design for me?",
+        "Use the responsive-design skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "security-threat-modeling",
+      "name": "Security Threat Modeling",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/security-threat-modeling",
+      "description": "STRIDE-based threat modeling for client-side web applications processing untrusted binary files. Use when the user needs a sTRIDE-based threat modeling for client-side web applications processing untrusted binary files.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a sTRIDE-based threat modeling for client-side web applications processing untrusted binary files.",
+        "Can you do a Security Threat Modeling for me?",
+        "Use the security-threat-modeling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "spc-format",
+      "name": "Spc Format",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/spc-format",
+      "description": "SPC file format structure, ID666 tags, xid6 extended tags, memory layout, and parsing requirements. Use when the user needs a sPC file format structure, ID666 tags, xid6 extended tags, memory layout, and parsing requirements.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a sPC file format structure, ID666 tags, xid6 extended tags, memory layout, and parsing requirements.",
+        "Can you do a Spc Format for me?",
+        "Use the spc-format skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "user-documentation",
+      "name": "User Documentation",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/user-documentation",
+      "description": "End-user facing documentation — guides, tutorials, help text, and in-app documentation. Use when the user needs a end-user facing documentation — guides, tutorials, help text, and in-app documentation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a end-user facing documentation — guides, tutorials, help text, and in-app documentation."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "wasm-integration",
+      "name": "Wasm Integration",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/handy/kabaka-spc-player/wasm-integration",
+      "description": "WebAssembly build pipeline, memory management, JS interop patterns, and AudioWorklet loading. Use when the user needs a webAssembly build pipeline, memory management, JS interop patterns, and AudioWorklet loading.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a webAssembly build pipeline, memory management, JS interop patterns, and AudioWorklet loading.",
+        "Can you do a Wasm Integration for me?",
+        "Use the wasm-integration skill on my request."
       ],
       "speech_friendly": true
     },

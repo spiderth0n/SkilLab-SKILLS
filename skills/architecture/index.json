@@ -1,7 +1,7 @@
 {
   "tier": "architecture",
   "description": "System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.",
-  "count": 229,
+  "count": 239,
   "categories": [
     {
       "id": "security",
@@ -127,6 +127,11 @@
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
       "count": 1
+    },
+    {
+      "id": "kabaka-spc-player",
+      "title": "Discovered in kabaka/spc-player",
+      "count": 10
     }
   ],
   "skills": [
@@ -1107,6 +1112,170 @@
         "I want a mock job interview, one question at a time.",
         "Act as my Mock Interviewer and take a look at this.",
         "Use the mock-interviewer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "adr",
+      "name": "Adr",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/architecture/kabaka-spc-player/adr",
+      "description": "Author MADR 4.0.0 architecture decision records for significant technical decisions. Use when the user needs a author MADR 4.0.0 architecture decision records for significant technical decisions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a author MADR 4.0.0 architecture decision records for significant technical decisions."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "brainstorming-kabaka",
+      "name": "Brainstorming Kabaka",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/architecture/kabaka-spc-player/brainstorming-kabaka",
+      "description": "Structured ideation, assumption challenging, and multi-perspective option analysis for planning and review. Use when the user needs a structured ideation, assumption challenging, and multi-perspective option analysis for planning and review.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a structured ideation, assumption challenging, and multi-perspective option analysis for planning and review.",
+        "Can you do a Brainstorming Kabaka for me?",
+        "Use the brainstorming-kabaka skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cross-platform",
+      "name": "Cross Platform",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/architecture/kabaka-spc-player/cross-platform",
+      "description": "Platform detection, graceful degradation, and cross-platform compatibility strategies. Use when the user needs a platform detection, graceful degradation, and cross-platform compatibility strategies.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a platform detection, graceful degradation, and cross-platform compatibility strategies.",
+        "Can you do a Cross Platform for me?",
+        "Use the cross-platform skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "developer-documentation",
+      "name": "Developer Documentation",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/architecture/kabaka-spc-player/developer-documentation",
+      "description": "Developer-facing documentation — architecture docs, onboarding guides, API references, and ADRs. Use when the user needs a developer-facing documentation — architecture docs, onboarding guides, API references, and ADRs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a developer-facing documentation — architecture docs, onboarding guides, API references, and ADRs.",
+        "Can you do a Developer Documentation for me?",
+        "Use the developer-documentation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "graphic-design",
+      "name": "Graphic Design",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/architecture/kabaka-spc-player/graphic-design",
+      "description": "Color system design, typography selection, iconography conventions, and visual asset creation. Use when the user needs a color system design, typography selection, iconography conventions, and visual asset creation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a color system design, typography selection, iconography conventions, and visual asset creation.",
+        "Can you do a Graphic Design for me?",
+        "Use the graphic-design skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "platform-audio",
+      "name": "Platform Audio",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/architecture/kabaka-spc-player/platform-audio",
+      "description": "Platform-specific audio behaviors — autoplay policies, background audio, hardware quirks, and mobile constraints. Use when the user needs a platform-specific audio behaviors — autoplay policies, background audio, hardware quirks, and mobile constraints.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a platform-specific audio behaviors — autoplay policies, background audio, hardware quirks, and mobile constraints.",
+        "Can you do a Platform Audio for me?",
+        "Use the platform-audio skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "pwa-development",
+      "name": "Pwa Development",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/architecture/kabaka-spc-player/pwa-development",
+      "description": "Progressive Web App development — manifest, service worker lifecycle, install prompts, and offline-first architecture. Use when the user needs a progressive Web App development — manifest, service worker lifecycle, install prompts, and offline-first architecture.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a progressive Web App development — manifest, service worker lifecycle, install prompts, and offline-first architecture.",
+        "Can you do a Pwa Development for me?",
+        "Use the pwa-development skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "snes-hardware",
+      "name": "Snes Hardware",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/architecture/kabaka-spc-player/snes-hardware",
+      "description": "SNES system architecture, memory map, timing, and hardware behavior relevant to audio emulation. Use when the user needs a sNES system architecture, memory map, timing, and hardware behavior relevant to audio emulation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a sNES system architecture, memory map, timing, and hardware behavior relevant to audio emulation.",
+        "Can you do a Snes Hardware for me?",
+        "Use the snes-hardware skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ux-design",
+      "name": "UX Design",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/architecture/kabaka-spc-player/ux-design",
+      "description": "Interaction design patterns, information architecture, visual hierarchy, and component UX for web applications. Use when the user needs a interaction design patterns, information architecture, visual hierarchy, and component UX for web applications.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a interaction design patterns, information architecture, visual hierarchy, and component UX for web applications."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "ux-research",
+      "name": "UX Research",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/architecture/kabaka-spc-player/ux-research",
+      "description": "Usability heuristic evaluation, persona-driven analysis, and competitive benchmarking for design decisions. Use when the user needs a usability heuristic evaluation, persona-driven analysis, and competitive benchmarking for design decisions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a usability heuristic evaluation, persona-driven analysis, and competitive benchmarking for design decisions."
       ],
       "speech_friendly": true
     },
