@@ -3,7 +3,7 @@
 [![CI](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml/badge.svg)](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-I built SkilLab-SKILLS as the skills library for SkilLab. It holds 1,382 professional agent skills in four tiers (handy, coding, architecture and
+I built SkilLab-SKILLS as the skills library for SkilLab. It holds 1,383 professional agent skills in four tiers (handy, coding, architecture and
 sentinel). I gave each one a SKILL.md with JSON Schema inputs and outputs, trigger phrases, failure modes, a prompt template
 and SkilLab-test cases. I generated one file, `skills.manifest.json`, so SPEEK can route requests with it.
 
@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1382 skills**: handy 576, coding 547, architecture 230, sentinel 29. 12 flagship templates, 69 original, 1313 imported with attribution.
+**1383 skills**: handy 577, coding 547, architecture 230, sentinel 29. 12 flagship templates, 70 original, 1313 imported with attribution.
 
-### Handy (576)
+### Handy (577)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -52,7 +52,7 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Sales and commercial](skills/handy/sales/) | 14 | channel-economics, cold-email, commercial-forecaster, contract-and-proposal-writer |
 | [Finance and accounting](skills/handy/finance/) | 11 | **invoice-drafting**, accounting-advisor, budget-planner, business-investment-advisor |
 | [Legal and compliance](skills/handy/legal-compliance/) | 12 | agreement-review, freelancer-legal-risk, gdpr-ccpa-compliance, general-counsel-advisor |
-| [HR and recruiting](skills/handy/hr-recruiting/) | 15 | **resume-tailoring**, candidate-comparison, career-counselor, cover-letter-writer |
+| [HR and recruiting](skills/handy/hr-recruiting/) | 16 | **resume-tailoring**, candidate-comparison, career-counselor, cover-letter-writer |
 | [Operations and project management](skills/handy/operations/) | 16 | business-analyst, capacity-planner, confluence-expert, event-logistics |
 | [Education and tutoring](skills/handy/education/) | 18 | concept-map, debate-coach, explain-terms, flashcards |
 | [Design and creative](skills/handy/design/) | 13 | algorithmic-art, apple-hig-expert, brand-guidelines, cinematic-shot-prompting |
@@ -344,7 +344,7 @@ server. See [docs/exporting.md](docs/exporting.md).
 
 ~~~text
 tools/importers/     curation list, category map, importers and generators (maintainers only)
-skills/              1382 skill folders + generated index.json files
+skills/              1383 skill folders + generated index.json files
 schemas/             skill.schema.json, manifest.schema.json
 tools/validate.py    structural validator        tools/build_manifest.py  manifest/index/catalog generator
 tools/mcp_server.py  MCP server                  tools/ecosystem_check.py SkilLab-hub lint + SkilLab-test run
