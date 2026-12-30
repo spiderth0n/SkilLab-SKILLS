@@ -66,3 +66,8 @@ cases.yaml added, a source and licence section appended). Their original LICENSE
 Imported content was normalised (descriptions rewritten as skill descriptions, agent-protocol sections removed,
 headings demoted, links to files that were not imported turned into plain text). Any errors introduced by that
 adaptation are ours, not the upstream authors'.
+
+The Language Engine's word list (skills/handy/productivity/language-engine/scripts/lexicon.json) is built from the
+translation tables of English Wiktionary (https://en.wiktionary.org), text under CC BY-SA 4.0
+(https://creativecommons.org/licenses/by-sa/4.0/), with some words checked against Wikidata (CC0). I selected and
+regrouped the words and added some of my own; the list as a whole is under CC BY-SA 4.0. The rest of that skill is MIT.
