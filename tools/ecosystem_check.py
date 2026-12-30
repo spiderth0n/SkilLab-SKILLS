@@ -32,7 +32,7 @@ def run_lint(dirs: list[Path], strict: bool) -> tuple[int, int, list[str]]:
     for d in dirs:
         _, issues = lint_path(d)
         for i in issues:
-            if i.severity == "error" or (i.severity == "warning"):
+            if i.severity in ("error", "warning"):
                 rel = d.relative_to(ROOT).as_posix()
                 problems.append("%s: %s %s %s" % (rel, i.code, i.severity, i.message))
                 errors += i.severity == "error"

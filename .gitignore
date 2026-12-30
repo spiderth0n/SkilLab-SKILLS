@@ -8,3 +8,8 @@ _site/
 qg-discovery.json
 nightly-report.md
 nightly-result.json
+
+# Local secrets and settings: never commit these
+.env
+.env.*
+!.env.example
