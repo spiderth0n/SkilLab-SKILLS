@@ -27,7 +27,7 @@ metadata:
 2. Trim: leave out greetings, "please" and "thank you" in that language, at the start and at the end, and list them after "Left out:". Copy every other word exactly as the user wrote it, in the same order.
 3. List the user's own keywords, copied from the request. Keep each word's ending as written, and never add a keyword that is not in it.
 4. Name the language in English. When the trimmed request is in Latin letters with words like mera, karo and hai, the language is Mixed Hinglish.
-5. Confirm with the line for that language from the list below, then the trimmed request.
+5. Confirm with the line for that language from the list below, then the trimmed request. For Tamil the Confirmation line always starts with the Tamil line நான் இதைப் பயன்படுத்துவேன்: copied exactly, never with the request alone. A Tamil request then goes on through Skimmer and P-Delay.
 6. Pass the trimmed request on to the Router, then Skimmer and P-Delay.
 
 Confirmation lines, copied exactly:
