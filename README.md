@@ -207,6 +207,22 @@ failure modes, entry prompt, speech lines, next options and source. There are al
 if it drifts from the skill folders. The spec is [docs/manifest-spec.md](docs/manifest-spec.md) and the schema is
 [schemas/manifest.schema.json](schemas/manifest.schema.json).
 
+### Router MCP tools
+
+[catalog/router-tools.json](catalog/router-tools.json) and [docs/ROUTER-TOOLS.md](docs/ROUTER-TOOLS.md) are generated pointers to the
+Router's live MCP tools. They are not skills and do not affect `skills.manifest.json` or skill counts. The
+`router-tools-index` workflow refreshes them hourly and on pushes to `SkilLab-SKILLS-V1`; its drift check fails when they are stale.
+
+~~~bash
+python tools/build_router_tools_index.py                         # refresh from the public Router V1 branch
+python tools/build_router_tools_index.py --check                 # check for drift
+python tools/build_router_tools_index.py --show --json           # read the committed index offline
+python tools/build_router_tools_index.py --show --live --json    # read full current definitions from the Router
+~~~
+
+Use `--router-dir ../SkilLab-Router` or `--installed` to read a local checkout or an installed Router instead.
+Python agents can import `load_index()` and `fetch_live_tools()` from `tools/build_router_tools_index.py`.
+
 ## Sentinel: self-healing, proposals only
 
 Sentinel has 14 healers. Twelve cover one failure class each (drift, hallucination, format loss and context overflow) in each tier
