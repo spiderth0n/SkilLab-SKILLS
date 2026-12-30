@@ -1,0 +1,325 @@
+{
+  "tier": "coding",
+  "category": "kabaka-spc-player",
+  "title": "Discovered in kabaka/spc-player",
+  "count": 19,
+  "skills": [
+    {
+      "id": "api-design",
+      "name": "API Design",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/api-design",
+      "description": "Internal API contract design, type-safe interfaces, and worker/WASM message protocols. Use when the user needs a internal API contract design, type-safe interfaces, and worker/WASM message protocols.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a internal API contract design, type-safe interfaces, and worker/WASM message protocols.",
+        "Can you do a API Design for me?",
+        "Use the api-design skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ci-cd",
+      "name": "CI CD",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/ci-cd",
+      "description": "GitHub Actions CI/CD — build, test, lint, and deploy pipeline for GitHub Pages. Use when the user needs a gitHub Actions CI/CD — build, test, lint, and deploy pipeline for GitHub Pages.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a gitHub Actions CI/CD — build, test, lint, and deploy pipeline for GitHub Pages."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "code-style",
+      "name": "Code Style",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/code-style",
+      "description": "TypeScript coding conventions, naming patterns, formatting rules, and idioms for this project. Use when the user needs a typeScript coding conventions, naming patterns, formatting rules, and idioms for this project.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a typeScript coding conventions, naming patterns, formatting rules, and idioms for this project.",
+        "Can you do a Code Style for me?",
+        "Use the code-style skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "conventional-commits",
+      "name": "Conventional Commits",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/conventional-commits",
+      "description": "Commit message format using Conventional Commits specification — mandatory for all commits. Use when the user needs a commit message format using Conventional Commits specification — mandatory for all commits.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a commit message format using Conventional Commits specification — mandatory for all commits.",
+        "Can you do a Conventional Commits for me?",
+        "Use the conventional-commits skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "correctness",
+      "name": "Correctness",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/correctness",
+      "description": "Logical correctness verification, edge case analysis, invariant checking, and bug prevention. Use when the user needs a logical correctness verification, edge case analysis, invariant checking, and bug prevention.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a logical correctness verification, edge case analysis, invariant checking, and bug prevention."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "e2e-testing",
+      "name": "E2E Testing",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/e2e-testing",
+      "description": "End-to-end test authoring with Playwright for complete user workflow verification. Use when the user needs a end-to-end test authoring with Playwright for complete user workflow verification.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a end-to-end test authoring with Playwright for complete user workflow verification.",
+        "Can you do a E2E Testing for me?",
+        "Use the e2e-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ephemeral-cleanup",
+      "name": "Ephemeral Cleanup",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/ephemeral-cleanup",
+      "description": "Pre-commit cleanup of .ephemeral/ — promote valuable content, then remove the rest. Use when the user needs a pre-commit cleanup of .ephemeral/ — promote valuable content, then remove the rest.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a pre-commit cleanup of .ephemeral/ — promote valuable content, then remove the rest.",
+        "Can you do a Ephemeral Cleanup for me?",
+        "Use the ephemeral-cleanup skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "git-workflow",
+      "name": "Git Workflow",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/git-workflow",
+      "description": "Git branching strategy, merge practices, and version control conventions for SPC Player. Use when the user needs a git branching strategy, merge practices, and version control conventions for SPC Player.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a git branching strategy, merge practices, and version control conventions for SPC Player.",
+        "Can you do a Git Workflow for me?",
+        "Use the git-workflow skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "integration-testing",
+      "name": "Integration Testing",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/integration-testing",
+      "description": "Integration test patterns for component interactions, service wiring, and audio pipeline verification. Use when the user needs a integration test patterns for component interactions, service wiring, and audio pipeline verification.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a integration test patterns for component interactions, service wiring, and audio pipeline verification.",
+        "Can you do a Integration Testing for me?",
+        "Use the integration-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "library-evaluation",
+      "name": "Library Evaluation",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/library-evaluation",
+      "description": "Evaluate build-vs-buy decisions and compare libraries using structured criteria and evidence. Use when the user needs a evaluate build-vs-buy decisions and compare libraries using structured criteria and evidence.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a evaluate build-vs-buy decisions and compare libraries using structured criteria and evidence.",
+        "Can you do a Library Evaluation for me?",
+        "Use the library-evaluation skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "linting",
+      "name": "Linting",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/linting",
+      "description": "ESLint and Prettier configuration, rule selection rationale, and auto-fix conventions. Use when the user needs a eSLint and Prettier configuration, rule selection rationale, and auto-fix conventions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a eSLint and Prettier configuration, rule selection rationale, and auto-fix conventions."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "midi-integration",
+      "name": "Midi Integration",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/midi-integration",
+      "description": "Web MIDI API — device discovery, note mapping, keyboard-to-instrument integration for SPC playback. Use when the user needs a web MIDI API — device discovery, note mapping, keyboard-to-instrument integration for SPC playback.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a web MIDI API — device discovery, note mapping, keyboard-to-instrument integration for SPC playback.",
+        "Can you do a Midi Integration for me?",
+        "Use the midi-integration skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "peer-review",
+      "name": "Peer Review",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/peer-review",
+      "description": "Code and design review checklists, feedback quality standards, and iterative review process. Use when the user needs a code and design review checklists, feedback quality standards, and iterative review process.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a code and design review checklists, feedback quality standards, and iterative review process.",
+        "Can you do a Peer Review for me?",
+        "Use the peer-review skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "react-typescript",
+      "name": "React Typescript",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/react-typescript",
+      "description": "React and TypeScript patterns, hooks, component design, and state management conventions. Use when the user needs a react and TypeScript patterns, hooks, component design, and state management conventions.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a react and TypeScript patterns, hooks, component design, and state management conventions.",
+        "Can you do a React Typescript for me?",
+        "Use the react-typescript skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "root-cause-analysis",
+      "name": "Root Cause Analysis",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/root-cause-analysis",
+      "description": "Active RCA methodology with hypothesis testing, evidence gathering, and systematic fault isolation. Use when the user needs a active RCA methodology with hypothesis testing, evidence gathering, and systematic fault isolation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a active RCA methodology with hypothesis testing, evidence gathering, and systematic fault isolation.",
+        "Can you do a Root Cause Analysis for me?",
+        "Use the root-cause-analysis skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "security-code-review",
+      "name": "Security Code Review",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/security-code-review",
+      "description": "OWASP-focused code review for client-side vulnerabilities, input validation, and dependency safety. Use when the user needs a oWASP-focused code review for client-side vulnerabilities, input validation, and dependency safety.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a oWASP-focused code review for client-side vulnerabilities, input validation, and dependency safety.",
+        "Can you do a Security Code Review for me?",
+        "Use the security-code-review skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "security-testing",
+      "name": "Security Testing",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/security-testing",
+      "description": "Security-focused testing strategies including fuzzing, boundary testing, and CSP validation. Use when the user needs a security-focused testing strategies including fuzzing, boundary testing, and CSP validation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a security-focused testing strategies including fuzzing, boundary testing, and CSP validation.",
+        "Can you do a Security Testing for me?",
+        "Use the security-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "unit-testing",
+      "name": "Unit Testing",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/unit-testing",
+      "description": "Unit test authoring conventions, mocking strategy, assertion patterns, and coverage expectations. Use when the user needs a unit test authoring conventions, mocking strategy, assertion patterns, and coverage expectations.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a unit test authoring conventions, mocking strategy, assertion patterns, and coverage expectations.",
+        "Can you do a Unit Testing for me?",
+        "Use the unit-testing skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "web-audio-api",
+      "name": "Web Audio API",
+      "category": "kabaka-spc-player",
+      "version": "1.0.0",
+      "path": "skills/coding/kabaka-spc-player/web-audio-api",
+      "description": "Web Audio API — AudioContext, AudioWorklet, real-time audio graph construction and management. Use when the user needs a web Audio API — AudioContext, AudioWorklet, real-time audio graph construction and management.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a web Audio API — AudioContext, AudioWorklet, real-time audio graph construction and management.",
+        "Can you do a Web Audio API for me?",
+        "Use the web-audio-api skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}
