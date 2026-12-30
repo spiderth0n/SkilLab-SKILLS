@@ -149,9 +149,9 @@ def test_committed_index_is_consistent_and_is_not_a_skill(root, manifest):
     assert data["source"]["commit"] in doc
     rows = [line for line in doc.splitlines() if line.startswith("| " + chr(96))]
     assert [line.split(chr(96))[1] for line in rows] == [t["name"] for t in data["tools"]]
-    assert not (root / "catalog" / "SKILL.md").exists()
+    assert not (root / "docs" / "SKILL.md").exists()
     paths = {s["path"] for s in manifest["skills"]}
-    assert idx.INDEX not in paths and "catalog" not in paths
+    assert idx.INDEX not in paths and "docs" not in paths
     r = subprocess.run([sys.executable, str(root / "tools" / "build_router_tools_index.py"), "--show", "--json"],
                        capture_output=True, text=True, encoding="utf-8")
     assert r.returncode == 0, r.stderr

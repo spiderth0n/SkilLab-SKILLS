@@ -209,7 +209,7 @@ if it drifts from the skill folders. The spec is [docs/manifest-spec.md](docs/ma
 
 ### Router MCP tools
 
-[catalog/router-tools.json](catalog/router-tools.json) and [docs/ROUTER-TOOLS.md](docs/ROUTER-TOOLS.md) are generated pointers to the
+[docs/router-tools.json](docs/router-tools.json) and [docs/ROUTER-TOOLS.md](docs/ROUTER-TOOLS.md) are generated pointers to the
 Router's live MCP tools. They are not skills and do not affect `skills.manifest.json` or skill counts. The
 `router-tools-index` workflow refreshes them hourly and on pushes to `SkilLab-SKILLS-V1`; its drift check fails when they are stale.
 
