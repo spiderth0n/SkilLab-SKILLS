@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""List skills changed since a git base, for the QG ship gate.
+"""List skills changed since a git base, for the golden-set ship gate.
 
 A skill counts as changed when any file under skills/<tier>/<category>/<id>/ is added or modified, or when its rubric
 evals/rubrics/<id>.yaml changes. Deleted skills and the Sentinel proposal queue (skills/sentinel/_proposals) are ignored.
@@ -35,7 +35,7 @@ def skills_from(files: list[str]) -> list[str]:
             if (d / "SKILL.md").is_file():
                 ids.add(parts[3])
         elif len(parts) == 3 and parts[:2] == ("evals", "rubrics") and f.endswith(".yaml"):
-            ids.add(Path(f).stem)
+            ids.add(Path(f).stem.removesuffix("-more"))  # <id>-more.yaml is a second rubric for the same skill
     return sorted(ids)
 
 
