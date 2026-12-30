@@ -1,4 +1,4 @@
-# Golden set and quality gate
+# Golden set and QG (Quality Gate)
 
 The golden set is 20 skills from this library (6 handy, 6 coding, 4 architecture, 4 sentinel; 12 of them flagships). Each
 skill has a weighted, checkable rubric. They are scored against one cheap real model to give **one baseline score**, and
@@ -104,8 +104,8 @@ criteria:                     # >= 3, at least one deterministic
 
 ## The gate
 
-[`.github/workflows/golden-gate.yml`](../../.github/workflows/golden-gate.yml) runs on every PR and on every push to main.
-Its `golden-gate` check is required on main.
+[`.github/workflows/qg.yml`](../../.github/workflows/qg.yml) runs on every PR and on every push to main.
+Its check keeps the name `golden-gate`, because main requires a check with that name; the gate itself is now called QG (Quality Gate).
 1. `tools/changed_skills.py` lists the skills whose folder or rubric changed.
 2. Each changed skill must have a valid `evals/rubrics/<id>.yaml`, or the check fails.
 3. Each skill is scored with the golden model and settings above (`skillab-test golden gate`), and must pass its bar:

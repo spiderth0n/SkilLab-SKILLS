@@ -4,7 +4,7 @@ Order for every discovered candidate skill (strict):
   1. MalSkill   - malicious: stop, own issue for the owner
   2. Sanity     - structure, valid metadata, coherent purpose, no broken references; failures reported, not built
   3. Build/test - build into the SKILLS format, then the full suite (validate, manifest, ruff, pytest, hub lint +
-                  fake model, golden gate on the new skills with Ollama qwen2.5:1.5b) inside this job
+                  fake model, QG on the new skills with Ollama qwen2.5:1.5b) inside this job
 Skills that pass go to ONE pull request on branch discovery/nightly for the owner to review and merge.
 Never auto-merged, never imported directly into main.
 """
@@ -254,7 +254,7 @@ def _failing_items(chain: Chain, suite: dict) -> dict[int, str]:
 
 
 def test_built(chain: Chain, golden: bool) -> dict:
-    """Run the full suite; drop skills that fail validation, lint, tests or the golden gate, then rerun."""
+    """Run the full suite; drop skills that fail validation, lint, tests or QG, then rerun."""
     import validate
 
     suite: dict = {"ok": True, "steps": {}, "golden_failed": {}}
@@ -278,7 +278,7 @@ def test_built(chain: Chain, golden: bool) -> dict:
         failed = suite["golden_failed"]
         for item in list(chain.stages["built"]):
             if item["id"] in failed:
-                drop(chain, item, "golden gate: " + failed[item["id"]])
+                drop(chain, item, "qg: " + failed[item["id"]])
                 dropped = True
         for i, why in sorted(_failing_items(chain, suite).items(), reverse=True):
             if i < len(chain.stages["built"]):
@@ -323,7 +323,7 @@ def open_pr(gh: GitHub, passed: list[dict], dry_run: bool) -> str:
         "Discovery: %d new skills that passed MalSkill, sanity and the full suite" % len(passed))
     git("push", "origin", "HEAD:refs/heads/" + branch)
     body = ["New skills found by the nightly discovery. Each passed, in order, MalSkill, the sanity check and the full "
-            "suite (validate, manifest, ruff, pytest, hub lint and fake model, golden gate).", "",
+            "suite (validate, manifest, ruff, pytest, hub lint and fake model, QG).", "",
             "Please review and merge yourself. Nothing is auto-merged.", ""]
     body += ["- `%s` from %s (`%s`)" % (p["id"], p["repo"], p["path"]) for p in passed]
     pr = gh.create_pull("Discovery: %d new skills for review" % len(passed), branch, "main", "\n".join(body))
