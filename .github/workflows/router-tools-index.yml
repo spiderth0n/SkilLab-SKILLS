@@ -1,0 +1,88 @@
+name: router-tools-index
+
+# Keeps docs/router-tools.json and docs/ROUTER-TOOLS.md in sync with the public Router main manifest.
+# Reads Router anonymously. Uses only the built-in GITHUB_TOKEN and opens a PR to main when changed.
+# Cross-repository instant triggers would need another token, so this polls on a schedule and on main pushes.
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  refresh:
+    name: Refresh Router tools index
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: >-
+      github.repository == 'spiderth0n/SkilLab-SKILLS' &&
+      (github.event_name == 'schedule' ||
+       ((github.event_name == 'workflow_dispatch' || github.event_name == 'push') &&
+        github.ref == 'refs/heads/main'))
+    permissions:
+      contents: write
+      pull-requests: write
+    concurrency:
+      group: router-tools-index-refresh
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          token: ${{ github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Regenerate and open PR only if changed
+        shell: bash
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          branch=main
+          pr_branch="chore/refresh-router-tools-index"
+          git config user.name "Replin Dev"
+          git config user.email "dev@example.com"
+          git fetch origin "+refs/heads/$branch:refs/remotes/origin/$branch"
+          git checkout -B "$pr_branch" "origin/$branch"
+          python tools/build_router_tools_index.py
+          python tools/build_router_tools_index.py --check
+          git add -- docs/router-tools.json docs/ROUTER-TOOLS.md
+          if git diff --cached --quiet; then
+            echo "Router tools index is unchanged; no commit."
+            exit 0
+          fi
+          git commit -m "Refresh generated Router MCP tools index"
+          if git ls-remote --exit-code --heads origin "$pr_branch" >/dev/null 2>&1; then
+            git fetch origin "$pr_branch"
+            git merge --no-edit -X ours "origin/$pr_branch" || true
+          fi
+          git push origin "HEAD:refs/heads/$pr_branch"
+          if ! gh pr list --base "$branch" --head "$pr_branch" --state open --json number --jq 'length' | grep -qv '^0$'; then
+            gh pr create --base "$branch" --head "$pr_branch" \
+              --title "Refresh generated Router MCP tools index" \
+              --body "Automated refresh of docs/router-tools.json and docs/ROUTER-TOOLS.md from spiderth0n/SkilLab-Router main."
+          fi
+
+  drift-check:
+    name: Router tools index drift check
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    if: github.event_name == 'push' || github.event_name == 'pull_request'
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Compare committed index with the current Router manifest
+        run: python tools/build_router_tools_index.py --check
