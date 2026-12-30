@@ -3,7 +3,7 @@ name: Language Engine (Native-Language Prompts)
 version: 1.0.0
 tier: handy
 category: productivity
-description: The Language Engine works in the user's own language from start to finish and never turns the request into English first. It detects the language (Hindi, Hinglish, Spanish, Tamil, Bengali, Arabic and English), understands the request in that language, trims only greetings and polite words, keeps the user's own keywords exactly as written, and passes the trimmed request on to the SkilLab Router, Skimmer and P-Delay. Use when the user writes in Hindi, Hinglish, Spanish, Tamil, Bengali or Arabic and wants native-language prompts with fewer tokens, or wants to turn the Language Engine on. Languages it does not support, such as Chinese, go to Polyglot.
+description: The Language Engine works in the user's own language from start to finish and never turns the request into English first. It detects the language (Hindi, Hinglish, Spanish, Tamil, Bengali, Arabic and English), understands the request in that language, trims only greetings and polite words, keeps the user's own keywords exactly as written, and passes the trimmed request on to the SkilLab Router, Skimmer and P-Delay. Use when the user writes in Hindi, Hinglish, Spanish, Tamil, Bengali or Arabic and wants native-language prompts with fewer tokens, or wants to turn the Language Engine on. Bengali and Hinglish are recognized but not supported yet, and they go to Polyglot, as do languages it does not support, such as Chinese.
 flagship: false
 origin: original
 license: MIT

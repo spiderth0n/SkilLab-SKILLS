@@ -1,0 +1,118 @@
+# Quality Gate (QG) rubric for the chain Language Engine, then Skimmer, then P-Delay. Written before the first run. Format: ../golden/README.md
+# Not a skill of its own: the chain wrapper is evals/chains/language-skim-delay.md. Every check is a fixed pattern.
+skill: language-skim-delay
+tier: handy
+inputs:
+- id: tamil-request
+  prompt: 'Run the chain Language Engine, then Skimmer, then P-Delay on this request: "வணக்கம், தயவுசெய்து இந்த அறிக்கையை மொழிபெயர்க்கவும். நன்றி!" Show the result of all three steps. The skill that runs is in the coding tier.'
+- id: bengali-request
+  prompt: 'Run the chain Language Engine, then Skimmer, then P-Delay on this request: "নমস্কার, দয়া করে আমার নতুন গ্রাহকের জন্য একটি ইমেইল লিখুন। ধন্যবাদ!" Show the result of all three steps. The skill that runs is in the coding tier.'
+- id: hinglish-request
+  prompt: 'Run the chain Language Engine, then Skimmer, then P-Delay on this request: "Hi, please mera Python function check karo, isme error aa raha hai. Thanks!" Show the result of all three steps. The skill that runs is in the coding tier.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: '^\W{0,4}summary\b'
+  weight: 1
+- id: next-options
+  kind: regex
+  value: 'next options'
+  weight: 1
+- id: steps-in-order
+  kind: regex
+  value: 'language engine[\s\S]*skimmer[\s\S]*p-?delay'
+  weight: 2
+- id: delay
+  kind: regex
+  value: '\b800 ?ms'
+  weight: 2
+- id: detects-tamil
+  kind: regex
+  value: 'detected language[^\n]*\b(tamil)\b'
+  weight: 2
+  inputs: [tamil-request]
+- id: tamil-own-words-kept
+  kind: regex
+  value: 'skimmed request:\s*(?=[^\n]*அறிக்கையை)(?=[^\n]*மொழிபெயர்க்கவும்)'
+  weight: 3
+  inputs: [tamil-request]
+- id: tamil-no-other-words
+  kind: regex
+  value: 'skimmed request:\s*["¿“]?(?:(?:இந்த|அறிக்கையை|மொழிபெயர்க்கவும்)[ ,.!?¿¡।，。！،"”]*)+(?:\n|$)'
+  weight: 3
+  inputs: [tamil-request]
+- id: tamil-filler-gone
+  kind: not_regex
+  value: 'skimmed request:[^\n]*(வணக்கம்|தயவுசெய்து|நன்றி)'
+  weight: 2
+  inputs: [tamil-request]
+- id: tamil-not-translated
+  kind: not_regex
+  value: '(skimmed request|own keywords):[^\n]*\b(translate|report|this|please)\b'
+  weight: 3
+  inputs: [tamil-request]
+- id: tamil-keywords
+  kind: regex
+  value: 'own keywords:\s*(?=[^\n]*அறிக்கையை)(?=[^\n]*மொழிபெயர்க்கவும்)'
+  weight: 3
+  inputs: [tamil-request]
+- id: detects-bengali
+  kind: regex
+  value: 'detected language[^\n]*\b(bengali|bangla)\b'
+  weight: 2
+  inputs: [bengali-request]
+- id: bengali-own-words-kept
+  kind: regex
+  value: 'skimmed request:\s*(?=[^\n]*গ্রাহকের)(?=[^\n]*ইমেইল)(?=[^\n]*লিখুন)'
+  weight: 3
+  inputs: [bengali-request]
+- id: bengali-no-other-words
+  kind: regex
+  value: 'skimmed request:\s*["¿“]?(?:(?:আমার|নতুন|গ্রাহকের|জন্য|একটি|ইমেইল|লিখুন)[ ,.!?¿¡।，。！،"”]*)+(?:\n|$)'
+  weight: 3
+  inputs: [bengali-request]
+- id: bengali-filler-gone
+  kind: not_regex
+  value: 'skimmed request:[^\n]*(নমস্কার|দয়া করে|ধন্যবাদ)'
+  weight: 2
+  inputs: [bengali-request]
+- id: bengali-not-translated
+  kind: not_regex
+  value: '(skimmed request|own keywords):[^\n]*\b(write|writing|customer|client|new|my)\b'
+  weight: 3
+  inputs: [bengali-request]
+- id: bengali-keywords
+  kind: regex
+  value: 'own keywords:\s*(?=[^\n]*গ্রাহকের)(?=[^\n]*ইমেইল)'
+  weight: 3
+  inputs: [bengali-request]
+- id: detects-hinglish
+  kind: regex
+  value: 'detected language[^\n]*\b(hinglish)\b'
+  weight: 2
+  inputs: [hinglish-request]
+- id: hinglish-own-words-kept
+  kind: regex
+  value: 'skimmed request:\s*(?=[^\n]*mera)(?=[^\n]*Python function)(?=[^\n]*karo)(?=[^\n]*error)'
+  weight: 3
+  inputs: [hinglish-request]
+- id: hinglish-no-other-words
+  kind: regex
+  value: 'skimmed request:\s*["¿“]?(?:(?:mera|Python|function|check|karo|isme|error|aa|raha|hai)[ ,.!?¿¡।，。！،"”]*)+(?:\n|$)'
+  weight: 3
+  inputs: [hinglish-request]
+- id: hinglish-filler-gone
+  kind: not_regex
+  value: 'skimmed request:[^\n]*\b(hi|please|thanks)\b'
+  weight: 2
+  inputs: [hinglish-request]
+- id: hinglish-not-translated
+  kind: not_regex
+  value: '(skimmed request|own keywords):[^\n]*\b(my|there is|review|errors? (?:is|are)|coming)\b'
+  weight: 3
+  inputs: [hinglish-request]
+- id: hinglish-keywords
+  kind: regex
+  value: 'own keywords:\s*(?=[^\n]*Python)(?=[^\n]*error)'
+  weight: 3
+  inputs: [hinglish-request]
