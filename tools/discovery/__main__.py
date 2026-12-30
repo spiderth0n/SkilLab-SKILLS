@@ -32,7 +32,7 @@ def main(argv: list[str] | None = None) -> int:
                    help="do everything locally but push no branch and open, comment on or assign no issue or PR")
     n.add_argument("--max-repos", type=int, default=40)
     n.add_argument("--max-skills", type=int, default=25, help="build and test at most this many new skills per run")
-    n.add_argument("--no-golden", action="store_true", help="skip the golden gate (local debugging only)")
+    n.add_argument("--no-golden", action="store_true", help="skip QG (local debugging only)")
     n.add_argument("--report-out", type=Path, help="write the report Markdown here")
     n.add_argument("--result-out", type=Path, help="write the machine-readable result JSON here")
 

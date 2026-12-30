@@ -2,7 +2,7 @@
 
 MalSkill flagged (verdict malicious) stops the skill at (a). Sanity failures are reported and never built.
 Build writes the skill in the SKILLS format through tools/importers/common.write_skill(), which itself runs the
-mandatory MalSkill pre-import gate. The suite (validate, manifest, ruff, pytest, hub lint + fake model, golden gate)
+mandatory MalSkill pre-import gate. The suite (validate, manifest, ruff, pytest, hub lint + fake model, QG)
 then runs on the built skills.
 """
 
@@ -254,7 +254,7 @@ def run_cmd(args: list[str], cwd: Path = ROOT, timeout: int = 3600, env: dict | 
 
 
 def run_suite(new_ids: list[str], golden: bool = True, python: str = sys.executable) -> dict:
-    """Full suite on the working tree: manifest rebuild, validate, ruff, pytest, hub lint + fake model, golden gate."""
+    """Full suite on the working tree: manifest rebuild, validate, ruff, pytest, hub lint + fake model, QG."""
     bindir = str(Path(python).parent)
     steps: dict[str, dict] = {}
 

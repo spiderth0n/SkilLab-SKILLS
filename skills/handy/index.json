@@ -31,7 +31,7 @@
     {
       "id": "hr-recruiting",
       "title": "HR and recruiting",
-      "count": 15
+      "count": 16
     },
     {
       "id": "operations",
@@ -2469,6 +2469,25 @@
         "I want a strategy to source and attract candidates for a role.",
         "Can you do a Recruiting Strategy for me?",
         "Use the recruiting-strategy skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "resume-decryptor",
+      "name": "Resume Decryptor (A Resume Into A Style-Twin Seed Profile)",
+      "category": "hr-recruiting",
+      "version": "1.0.0",
+      "path": "skills/handy/hr-recruiting/resume-decryptor",
+      "description": "Resume Decryptor reads a resume (text, PDF or DOCX) and builds a persona from it, meaning the person's skills, experience patterns, communication style and career trajectory, plus the public profile links listed on the resume itself. It follows only those listed links, with no logins, nothing behind a wall and no other searching, and it respects robots.txt. Before it reads the resume, the requester confirms once that they are authorized to process the resume. Every trait cites its source, a resume line or a listed link, and the result is a seed profile in the style-twin modulator schema (style profile and proficiency vector). Use when the user asks to decrypt, decode or profile a resume, or to turn a resume into a style-twin seed profile.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I confirm I am authorized to process this resume. Run Resume Decryptor on it.",
+        "Can you do a Resume Decryptor (A Resume Into A Style-Twin Seed Profile) for me?",
+        "Decrypt this resume into a style-twin seed profile.",
+        "Build a persona from this resume and the public links listed on it.",
+        "Turn this resume into a seed profile for style-twin."
       ],
       "speech_friendly": true
     },
