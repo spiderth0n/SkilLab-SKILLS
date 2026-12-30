@@ -1,6 +1,6 @@
 ---
 name: language-engine
-description: The Language Engine works in the user's own language from start to finish and never turns the request into English first. It detects the language (Hindi, Hinglish, Spanish, Tamil, Bengali, Arabic and English), understands the request in that language, trims only greetings and polite words, keeps the user's own keywords exactly as written, and passes the trimmed request on to the SkilLab Router, Skimmer and P-Delay. Use when the user writes in Hindi, Hinglish, Spanish, Tamil, Bengali or Arabic and wants native-language prompts with fewer tokens, or wants to turn the Language Engine on. Languages it does not support, such as Chinese, go to Polyglot.
+description: The Language Engine works in the user's own language from start to finish and never turns the request into English first. It detects the language (Hindi, Hinglish, Spanish, Tamil, Bengali, Arabic and English), understands the request in that language, trims only greetings and polite words, keeps the user's own keywords exactly as written, and passes the trimmed request on to the SkilLab Router, Skimmer and P-Delay. Use when the user writes in Hindi, Hinglish, Spanish, Tamil, Bengali or Arabic and wants native-language prompts with fewer tokens, or wants to turn the Language Engine on. Bengali and Hinglish are recognized but not supported yet, and they go to Polyglot, as do languages it does not support, such as Chinese.
 license: MIT
 metadata:
   version: 1.0.0
@@ -107,6 +107,8 @@ Next options:
 3. Use Polyglot and work in English instead
 ~~~
 
+The two examples below show how Bengali and Hinglish are detected and trimmed. They are not supported yet: when either is detected, say that it is recognized but not supported yet and that Polyglot handles it, and do not route it natively.
+
 For a request in Bengali, "নমস্কার, দয়া করে আমার বন্ধুর জন্য এই চুক্তিটি অনুবাদ করুন। ধন্যবাদ!", the response follows this shape:
 
 ~~~text
@@ -147,8 +149,24 @@ First: it detects the language of your request.
 Second: it understands the request in that language.
 Third: it trims only greetings and polite words, and keeps your own keywords exactly as you wrote them.
 Fourth: it passes the trimmed request on to the Router, Skimmer and P-Delay, and the answer comes back in your language.
-Languages: English, Hindi, Hinglish, Spanish, Tamil, Bengali and Arabic.
+Languages: English, Hindi, Spanish, Tamil and Arabic.
+Bengali and Hinglish: I recognize them, but they are not supported yet. Polyglot handles them, and I say so in the reply.
 Other languages, such as Chinese: they go to Polyglot, which works on an English prompt.
+
+Support by language (latest Quality Gate scores, seeds 42, 43 and 44):
+
+| Language | Status | Alone (seeds 42, 43, 44) | Chained (seeds 42, 43, 44) |
+|---|---|---|---|
+| English | supported (trims only) | not scored | not scored |
+| Hindi | supported | 100, 100, 100 | 100, 86.36, 86.36 (missed on seeds 43 and 44) |
+| Spanish | supported | 100, 100, 100 | 100, 100, 100 |
+| Tamil | supported (chain path by default) | 85, 100, 100 (missed on seed 42) | 100, 100, 100 |
+| Arabic | supported | 100, 100, 100 | 100, 100, 100 |
+| Bengali | unsupported until it passes: detected, routed by Polyglot | 75, 100, 100 | 77.27, 77.27, 77.27 |
+| Hinglish | unsupported until it passes: detected, routed by Polyglot | 75, 75, 75 | 68.18, 77.27, 77.27 |
+| Chinese and every other language Polyglot knows | via Polyglot | 65, 65, 65 (Chinese) | 77.27, 77.27, 77.27 (Chinese) |
+
+The owner decided to treat Hindi and Tamil as supported even though each missed 100 on one seed in one mode: Hindi chained scored 100, 86.36, 86.36, and Tamil alone scored 85, 100, 100. Bengali and Hinglish are recognized by detection, but the Language Engine does not route them natively: the request goes to Polyglot, and the reply starts with a note saying so. Their word lists and the transliteration pre-processor stay in the code, switched off for routing, so they can come back once they pass. The rubric inputs for all six languages are unchanged.
 Turn it on: it is off by default; set SKILLAB_LANGUAGE_ENGINE=on, or use the CLI flag --language-engine, or the HTTP or MCP argument language_engine.
 Next options:
 1. Try a request in your language
