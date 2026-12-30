@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 577,
+  "count": 578,
   "categories": [
     {
       "id": "writing",
@@ -56,7 +56,7 @@
     {
       "id": "productivity",
       "title": "Productivity",
-      "count": 13
+      "count": 14
     },
     {
       "id": "customer-support",
@@ -8593,6 +8593,25 @@
         "I want a talk or presentation outlined slide by slide with speaker notes.",
         "Can you do a Slide Outlining for me?",
         "Use the slide-outlining skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "unknown-language-handler",
+      "name": "Unknown-Language Handler",
+      "category": "productivity",
+      "version": "1.0.0",
+      "path": "skills/handy/productivity/unknown-language-handler",
+      "description": "The Unknown-Language Handler deals with text whose language cannot be found. It never guesses a language. It flags the text as unknown, keeps a sample of at most 200 characters, and queues it for a person to review. Only when the text looks like an injection attempt, such as hidden or bidi control characters, mixed-script homoglyphs or instruction-like payloads, does it hand the text to MalSkill instead of the review queue. Use when a request's language is unknown or unclear, or when someone asks what happens to text in an unknown language.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "What happens when the language of a text cannot be found?",
+        "Flag this text whose language is unknown and queue it for review.",
+        "Can you do an Unknown-Language Handler for me?",
+        "Check whether this text looks like an injection attempt in an unknown language.",
+        "Show the review queue of unknown-language samples."
       ],
       "speech_friendly": true
     },
