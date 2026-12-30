@@ -26,7 +26,7 @@ metadata:
 1. Understand the request in its own language. Never translate it.
 2. Trim: leave out greetings, "please" and "thank you" in that language, at the start and at the end, and list them after "Left out:". Copy every other word exactly as the user wrote it, in the same order.
 3. List the user's own keywords, copied from the request. Keep each word's ending as written, and never add a keyword that is not in it.
-4. Name the language in English. If the request is in Latin letters and has Hindi words such as mera, meri, karo, karna, isme, hai, nahi or mujhe, it is Hinglish: write "Detected language: Mixed Hinglish", never Hindi and never English, and start its Confirmation line with Yeh prompt istemal kiya jayega:. Leave out Hi, Hello, please and Thanks.
+4. Name the language in English. When the trimmed request is in Latin letters with words like mera, karo and hai, the language is Mixed Hinglish.
 5. Confirm with the line for that language from the list below, then the trimmed request. For Tamil the Confirmation line always starts with the Tamil line நான் இதைப் பயன்படுத்துவேன்: copied exactly, never with the request alone. A Tamil request then goes on through Skimmer and P-Delay. For Arabic the Confirmation line always starts with the Arabic line هذا ما سأستخدمه: copied exactly. Arabic is written in Arabic letters; Persian and Urdu share the script but are not Arabic, and their requests go to Polyglot.
 6. Pass the trimmed request on to the Router, then Skimmer and P-Delay.
 
