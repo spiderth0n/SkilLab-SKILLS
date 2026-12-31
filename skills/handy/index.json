@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 607,
+  "count": 608,
   "categories": [
     {
       "id": "writing",
@@ -11,7 +11,7 @@
     {
       "id": "creative-writing",
       "title": "Storytelling and creative writing",
-      "count": 29
+      "count": 30
     },
     {
       "id": "marketing",
@@ -1418,7 +1418,7 @@
       "category": "creative-writing",
       "version": "1.0.0",
       "path": "skills/handy/creative-writing/poetry",
-      "description": "中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到'诗歌'、'古诗'、'诗词'、'唐诗'、'宋词'、'展示诗篇'、'找一首诗'等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill 负责从数据库中检索诗歌并按照特定格式展示，包括诗歌内容和作者简介。. Use when the user needs a 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到\"诗歌\"、\"古诗\"、\"诗词\"、\"唐诗\"、\"宋词\"、\"展示诗篇\"、\"找一首诗\"等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill 负责从数据库中检索诗歌并按照特定格式展示，包括诗歌内容和作者简介。.",
+      "description": "Presents and looks up classical Chinese poetry (Tang poems, Song lyrics and poems of other dynasties), showing each poem with its author biography. 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到'诗歌'、'古诗'、'诗词'、'唐诗'、'宋词'、'展示诗篇'、'找一首诗'等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill 负责从数据库中检索诗歌并按照特定格式展示，包括诗歌内容和作者简介。. Use when the user needs a 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到\"诗歌\"、\"古诗\"、\"诗词\"、\"唐诗\"、\"宋词\"、\"展示诗篇\"、\"找一首诗\"等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill 负责从数据库中检索诗歌并按照特定格式展示，包括诗歌内容和作者简介。.",
       "flagship": false,
       "origin": "imported",
       "license": "Apache-2.0",
@@ -1587,6 +1587,23 @@
         "I need help with building a world bible and deciding how lore reaches the player — the iceberg principle (author the whole world, surface ~10%).",
         "Can you do a Worldbuilding and lore for me?",
         "Use the worldbuilding-and-lore skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "worldbuilding-bible",
+      "name": "Worldbuilding Bible",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/worldbuilding-bible",
+      "description": "Covers game world creation: rules, history, geography, factions, culture, tone and the world bible. Use when a game or story needs a setting, lore, factions or regions designed.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a game or story needs a setting, lore, factions or regions designed.",
+        "Can you do a Worldbuilding Bible for me?",
+        "Use the worldbuilding-bible skill on my request."
       ],
       "speech_friendly": true
     },

@@ -123,3 +123,4 @@ If you are an upstream author and want something changed or removed, open an iss
 | [lihaizhong/ai-agent-upgrade](https://github.com/lihaizhong/ai-agent-upgrade) | f8f3aee75346 | Apache-2.0 | lihaizhong | 1 |
 | [rondorkerin/gamestack](https://github.com/rondorkerin/gamestack) | 0419358df314 | MIT | Arcos Labs | 1 |
 | [Sugamdeol/storyloom](https://github.com/Sugamdeol/storyloom) | 5ed53cde92ac | MIT | Sugamdeol | 1 |
+| [fcsouza/agent-skills](https://github.com/fcsouza/agent-skills) | 776c147ce315 | MIT | Fabricio Cavalcante | 1 |
