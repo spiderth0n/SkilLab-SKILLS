@@ -1,0 +1,25 @@
+skill: dialogue-writing
+tier: handy
+notes: QG rubric for dialogue-writing. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: Write a short dialogue scene between a detective and a suspect who is hiding something, an interrogation where neither
+    says exactly what they mean.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Writes and audits fiction dialogue that keeps distinct
+    character voices, respects what each character knows, uses subtext and gives every exchange a conversational function.'

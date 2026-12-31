@@ -1,0 +1,25 @@
+skill: business-storytelling
+tier: handy
+notes: QG rubric for business-storytelling. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: 'Tell the story of our product launch for executives: we launched a budgeting app, signups grew from 200 to 5,000
+    in three months, and churn fell after we added shared budgets.'
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Builds business and brand stories with setup, tension
+    and resolution, tailored for executives, customers, boards and teams, including data stories, product and strategy narratives.'

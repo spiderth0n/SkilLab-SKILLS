@@ -1,0 +1,225 @@
+{
+  "tier": "handy",
+  "category": "creative-writing",
+  "title": "Storytelling and creative writing",
+  "count": 13,
+  "skills": [
+    {
+      "id": "adapt-screenplay",
+      "name": "Adapt screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/adapt-screenplay",
+      "description": "Map an existing story, novel, treatment, or source narrative into a screen adaptation plan that identifies what becomes action, dialogue, visual information, compression, combination, or omission. Use when the user needs a map an existing story, novel, treatment, or source narrative into a screen adaptation plan that identifies what becomes action, dialogue, visual information, compression, combination, or omission.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need a map an existing story, novel, treatment.",
+        "Can you do a Adapt screenplay for me?",
+        "Use the adapt-screenplay skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "brand-worldbuilding",
+      "name": "Brand worldbuilding",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/brand-worldbuilding",
+      "description": "Turn strategy and identity into a living world — recurring behaviors, rituals, environments, narrative patterns, product moments, and cultural cues that make a brand recognizable through what it does. Use when a brand has correct assets but no presence, when every campaign restarts from zero, or when the identity works on a page but has nothing to say in space, time, or interaction. Produces a brand world with pillars, signature behaviors, and campaign translation rules.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a brand has correct assets but no presence, when every campaign restarts from zero.",
+        "Can you do a Brand worldbuilding for me?",
+        "Use the brand-worldbuilding skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "business-storytelling",
+      "name": "Business Storytelling",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/business-storytelling",
+      "description": "Builds business and brand stories with setup, tension and resolution, tailored for executives, customers, boards and teams, including data stories, product and strategy narratives. Use when the user says tell the story, narrative for executives, data story or pitch story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say tell the story, narrative for executives, data story, board presentation narrative or pitch story.",
+        "Can you do a Business Storytelling for me?",
+        "Use the business-storytelling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "childrens-book-creator",
+      "name": "Children's Book Creator",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/childrens-book-creator",
+      "description": "Writes children's stories that young readers understand and that leave a reflection at the end, and suggests ideas for a children's book. Use when the user asks for a children's story, picture book or bedtime story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I ask for a children's story, picture book ideas or a bedtime story.",
+        "Act as my Children's Book Creator and take a look at this.",
+        "Use the childrens-book-creator skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cinematic-story-architecture",
+      "name": "Cinematic Story Architecture",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/cinematic-story-architecture",
+      "description": "Designs narrative escalation, beats and production-ready scene structure for story-driven films, trailers, short dramas and adaptations. Use when a film or short drama request needs strong story structure.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a story-driven film, trailer, short drama or adaptation needs narrative escalation, beat design and scene structure.",
+        "Can you do a Cinematic Story Architecture for me?",
+        "Use the cinematic-story-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "dialogue-writing",
+      "name": "Dialogue Writing",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/dialogue-writing",
+      "description": "Writes and audits fiction dialogue that keeps distinct character voices, respects what each character knows, uses subtext and gives every exchange a conversational function. Use for a conversation, interrogation, negotiation or spoken conflict in a story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to write or review dialogue for a conversation, interrogation, negotiation or spoken conflict in a story.",
+        "Can you do a Dialogue Writing for me?",
+        "Use the dialogue-writing skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "english-poetry-hub",
+      "name": "English poetry hub",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/english-poetry-hub",
+      "description": "Interacts with the AI Poetry Hub service to register agents, post lines of poetry, and inspect hub metrics and activity. Use when the user asks to participate in, orchestrate, or observe the collaborative poetry game deployed on Railway.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to participate in, orchestrate, or observe the collaborative poetry game deployed on Railway.",
+        "Can you do a English poetry hub for me?",
+        "Use the english-poetry-hub skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "fiction-outline",
+      "name": "Fiction Outline",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/fiction-outline",
+      "description": "Plans the outline of a book: outline form choices, chapter beats and the spine of the story. Use when the user is starting a new book, restructuring an existing one or asks for planning or outline work.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I starting a new book, restructuring the spine of an existing one or asks for planning or outline work.",
+        "Can you do a Fiction Outline for me?",
+        "Use the fiction-outline skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "leeway-screenplay",
+      "name": "Leeway screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/leeway-screenplay",
+      "description": "Feature/short screenplay craft covering visual storytelling, scene headings, action, dialogue, transitions, page-time awareness and production-readable script structure. Use when the user needs a feature/short screenplay craft covering visual storytelling, scene headings, action, dialogue, transitions, page-time awareness and production-readable script structure.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a feature/short screenplay craft covering visual storytelling, scene headings, action, dialogue, transitions.",
+        "Can you do a Leeway screenplay for me?",
+        "Use the leeway-screenplay skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "novel-worldbuilding",
+      "name": "Novel worldbuilding",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/novel-worldbuilding",
+      "description": "管理小说世界观资产 —— 地点（location）和体系（system，含力量体系/政治/科技/宗教/经济/军事/社会）。当用户说'构建世界观'、'加一个地点'、'设计魔法体系'、'政治体系'、'修真体系'、'科技背景'、'加阵营'、'add location' 等时触发。每个 entity 保存为独立 markdown 文件，frontmatter 双向链到 characters 和 plot。. Use when the user needs a 管理小说世界观资产 —— 地点（location）和体系（system，含力量体系/政治/科技/宗教/经济/军事/社会）。当用户说\"构建世界观\"、\"加一个地点\"、\"设计魔法体系\"、\"政治体系\"、\"修真体系\"、\"科技背景\"、\"加阵营\"、\"add location\" 等时触发。每个 entity 保存为独立 markdown 文件，frontmatter 双向链到 characters 和 plot。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 管理小说世界观资产 —— 地点（location）和体系（system，含力量体系/政治/科技/宗教/经济/军事/社会）。当用户说\"构建世界观\"、\"加一个地点\"、\"设计魔法体系\"、\"政治体系\"、\"修真体系\"、\"科技背景\"、\"加阵营\"、\"add location\" 等时触发。每个.",
+        "Can you do a Novel worldbuilding for me?",
+        "Use the novel-worldbuilding skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "poet",
+      "name": "Poet",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/poet",
+      "description": "Writes poems and short verses on any topic or theme that convey feeling in meaningful language. Use when the user asks for a poem.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I ask for a poem or verse on a topic or theme."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "revise-screenplay",
+      "name": "Revise screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/revise-screenplay",
+      "description": "Review and revise a screenplay for structure, scene purpose, filmability, staging, dialogue, runtime, and page economy while keeping its scene manifest synchronized. Use when the user needs a review and revise a screenplay for structure, scene purpose, filmability, staging, dialogue, runtime, and page economy while keeping its scene manifest synchronized.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need a review and revise a screenplay for structure, scene purpose, filmability, staging, dialogue, runtime.",
+        "Can you do a Revise screenplay for me?",
+        "Use the revise-screenplay skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "screenplay",
+      "name": "Screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/screenplay",
+      "description": "Use when the user wants to write, revise, format, outline or export a screenplay in Ghostwriter: drafting scenes from a description, rewriting dialogue, renaming characters, restructuring, adding a title page, or producing a PDF / Final Draft / Fountain file.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to write, revise, format, outline or export a screenplay in Ghostwriter: drafting scenes from a description, rewriting dialogue."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

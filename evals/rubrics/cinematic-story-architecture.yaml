@@ -1,0 +1,25 @@
+skill: cinematic-story-architecture
+tier: handy
+notes: QG rubric for cinematic-story-architecture. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: Design the story structure for a five-minute short film about a boy who returns a lost wallet, with beats and scene
+    structure.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Designs narrative escalation, beats and production-ready
+    scene structure for story-driven films, trailers, short dramas and adaptations.'

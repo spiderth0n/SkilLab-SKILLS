@@ -19,7 +19,7 @@ Full licence texts are in [licenses/](licenses/). [docs/CATALOG.md](docs/CATALOG
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 40b19f3 | MIT | Alireza Rezvani and contributors | 167 |
 | [danielmiessler/fabric](https://github.com/danielmiessler/fabric) (patterns) | 0ba0e07 | MIT | Daniel Miessler and contributors | 74 |
 | [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | b044f95 | CC0-1.0 | PatrickJS and contributors | 47 |
-| [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) (prompts.csv) | 0b5fb18 | CC0-1.0 | Fatih Kadir Akın and contributors | 35 |
+| [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) (prompts.csv) | 0b5fb18 | CC0-1.0 | Fatih Kadir Akın and contributors | 37 |
 | [anthropics/skills](https://github.com/anthropics/skills) | c82f95b | Apache-2.0 (per skill) | Anthropic | 7 |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 57d90c8 | MIT | 2025 Addy Osmani | 26 |
 | [blader/humanizer](https://github.com/blader/humanizer) | a7d8ee0 | MIT | 2025 Siqi Chen | 1 |
@@ -101,3 +101,13 @@ If you are an upstream author and want something changed or removed, open an iss
 | Source | Commit | Licence | Copyright | Skills |
 | --- | --- | --- | --- | ---: |
 | [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 42df6aa0b2b4 | MIT | Atlas-Agents-Hub | 35 |
+| [20Youssef10/NovelForge](https://github.com/20Youssef10/NovelForge) | ddfb46055ce5 | MIT | ShinZero | 1 |
+| [4citeB4U/LeeWay-Agent-Skills](https://github.com/4citeB4U/LeeWay-Agent-Skills) | 28d5a68e4561 | MIT | Leeway Industries | 1 |
+| [Dragoon0x/10x-branding](https://github.com/Dragoon0x/10x-branding) | bf1ba0e841ba | MIT | 10x branding | 1 |
+| [Eicbro3ding/pi-write](https://github.com/Eicbro3ding/pi-write) | d39171d7987a | MIT | Eicbro3ding | 1 |
+| [alonegg/novel-suite](https://github.com/alonegg/novel-suite) | 0ba506707fb2 | MIT | novel-suite contributors | 1 |
+| [badgids/Story-Film-Skills](https://github.com/badgids/Story-Film-Skills) | 5ec9daf3950a | Apache-2.0 | badgids | 2 |
+| [modbender/skill-library-mcp](https://github.com/modbender/skill-library-mcp) | d9c8fe903b5b | MIT | skill-library-mcp contributors | 1 |
+| [nevpit/ghostwriter](https://github.com/nevpit/ghostwriter) | 90a9f5364e68 | MIT | Nevio Salvatore | 1 |
+| [nolanx-ai/nolanx.ai](https://github.com/nolanx-ai/nolanx.ai) | 973671342926 | MIT | NolanX | 1 |
+| [rade-nugroho/Agentic-Enteprises-Skill](https://github.com/rade-nugroho/Agentic-Enteprises-Skill) | 526df1c1377e | MIT | daemon | 1 |
