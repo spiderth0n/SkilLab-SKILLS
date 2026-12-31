@@ -1,0 +1,25 @@
+skill: pipefit
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I ask to validate, pack, or verify a skill folder, diagnose a skill that does not trigger or MCP token cost, audit
+    a CLI for agent or CI use.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Lint Claude Code / Codex skill folders, audit why installed
+    skills/MCP never trigger (listing visibility), and check whether a CLI is agent-friendly.'

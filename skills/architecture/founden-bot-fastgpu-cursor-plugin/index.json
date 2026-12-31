@@ -1,0 +1,25 @@
+{
+  "tier": "architecture",
+  "category": "founden-bot-fastgpu-cursor-plugin",
+  "title": "Discovered in founden-bot/fastgpu-cursor-plugin",
+  "count": 1,
+  "skills": [
+    {
+      "id": "gpu-procurement",
+      "name": "Gpu Procurement",
+      "category": "founden-bot-fastgpu-cursor-plugin",
+      "version": "1.0.0",
+      "path": "skills/architecture/founden-bot-fastgpu-cursor-plugin/gpu-procurement",
+      "description": "Find the cheapest cloud GPU setup that can run an AI job and keep it inside a budget before any request is rented. Sizes the job against FastGPU's live rental prices across GPU clouds, applies hard limits (maximum price per hour, maximum total for the job, maximum age of the price quote), then hands the launch to the provider's own tooling (Runpod's MCP server, SkyPilot, Hugging Face Jobs) or the provider's page. Use when the user wants to rent, launch, provision or price a GPU for training, fine-tuning or inference, asks which GPU or GPU cloud to use, asks what a GPU job will cost, sets a GPU budget, or has to put the cost of GPU work into a grant proposal. The FastGPU tools it uses only compare prices: they never rent, launch or pay for any request.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to rent, launch, provision or price a GPU for training, fine-tuning or inference, asks which GPU or GPU cloud to use.",
+        "Can you do a Gpu Procurement for me?",
+        "Use the gpu-procurement skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

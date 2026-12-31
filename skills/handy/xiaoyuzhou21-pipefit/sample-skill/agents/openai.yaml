@@ -1,0 +1,4 @@
+interface:
+  display_name: "示例 Skill"
+  short_description: "演示合规的 SKILL.md 写法"
+  default_prompt: "用示例 Skill 讲解技能包的文件结构。"

@@ -1,0 +1,27 @@
+skill: gd-pixel-art
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I ask to draw, generate, pixelize, fix or review sprites or pixel art, says the source art looks blurry, noisy,
+    floating or mismatched.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Makes and reviews pixel art drawn by an AI agent (units,
+    tiles, props, buildings, portraits, effects, scenes) by code, 3D render, AI image or a mix, brought onto one grid and
+    palette - route per asset family, what to lock before drawing, eye rules, pixel_check.py, lettered comparison sheets with
+    compare_sheet.py, owner sign-off with a stop rule, AI licence records.'

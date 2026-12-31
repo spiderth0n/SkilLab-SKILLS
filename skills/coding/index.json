@@ -1,7 +1,7 @@
 {
   "tier": "coding",
   "description": "Software engineering, one skill per language, framework or engineering practice.",
-  "count": 547,
+  "count": 567,
   "categories": [
     {
       "id": "python",
@@ -182,6 +182,36 @@
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
       "count": 14
+    },
+    {
+      "id": "xiaoyuzhou21-pipefit",
+      "title": "Discovered in xiaoyuzhou21/pipefit",
+      "count": 2
+    },
+    {
+      "id": "minh190902-gd-skills",
+      "title": "Discovered in minh190902/gd-skills",
+      "count": 9
+    },
+    {
+      "id": "avivsinai-agent-message-queue",
+      "title": "Discovered in avivsinai/agent-message-queue",
+      "count": 5
+    },
+    {
+      "id": "founden-bot-fastgpu-gemini",
+      "title": "Discovered in founden-bot/fastgpu-gemini",
+      "count": 2
+    },
+    {
+      "id": "founden-bot-fastgpu-cursor-plugin",
+      "title": "Discovered in founden-bot/fastgpu-cursor-plugin",
+      "count": 1
+    },
+    {
+      "id": "founden-bot-fastgpu-claude-plugin",
+      "title": "Discovered in founden-bot/fastgpu-claude-plugin",
+      "count": 1
     }
   ],
   "skills": [
@@ -778,6 +808,91 @@
       "license": "MIT",
       "triggers": [
         "I need help with someone asks to \"build a web app with Node."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "amq-builder",
+      "name": "Amq Builder",
+      "category": "avivsinai-agent-message-queue",
+      "version": "1.0.0",
+      "path": "skills/coding/avivsinai-agent-message-queue/amq-builder",
+      "description": "Work as the builder seat of an AMQ fleet. Use when a seat is told to act as the builder or receives a brief to build: do the work in the brief's scope, hand the candidate to the named reviewer, and report the result. Not for leading a fleet (use amq-lead) or for AMQ command mechanics (use amq-cli).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a seat is told to act as the builder or receives a brief to build: do the work in the brief's scope.",
+        "Act as my Amq Builder and take a look at this.",
+        "Use the amq-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "amq-lead",
+      "name": "Amq Lead",
+      "category": "avivsinai-agent-message-queue",
+      "version": "1.0.0",
+      "path": "skills/coding/avivsinai-agent-message-queue/amq-lead",
+      "description": "Lead an AMQ fleet when assigning work, checking stalled seats, reviewing a worker result, deciding whether to merge, running a retrospective, or escalating a decision to the owner. Not for sending one message (use amq-cli) or for reading the board alone (use amq-board). Use when assigning work, checking stalled seats, reviewing a worker result, deciding whether to merge, running a retrospective, or escalating a decision to the owner.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with assigning work, checking stalled seats, reviewing a worker result, deciding whether to merge, running a retrospective.",
+        "Can you do a Amq Lead for me?",
+        "Use the amq-lead skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "amq-quality-tuner",
+      "name": "Amq Quality Tuner",
+      "category": "avivsinai-agent-message-queue",
+      "version": "1.0.0",
+      "path": "skills/coding/avivsinai-agent-message-queue/amq-quality-tuner",
+      "description": "Propose one coder-template edit from reviewed model-quality misses when the AMQ tuner gate is due. Use only when a host explicitly invokes this opt-in workflow. Use when the AMQ tuner gate is due.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with the AMQ tuner gate is due.",
+        "Act as my Amq Quality Tuner and take a look at this.",
+        "Use the amq-quality-tuner skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "amq-reviewer",
+      "name": "Amq Reviewer",
+      "category": "avivsinai-agent-message-queue",
+      "version": "1.0.0",
+      "path": "skills/coding/avivsinai-agent-message-queue/amq-reviewer",
+      "description": "Work as the reviewer seat of an AMQ fleet. Use when a seat is told to act as the reviewer or receives a review request or a builder's hand-off: review a change it did not build and return findings to the seat that asked. Not for leading a fleet (use amq-lead) or for AMQ command mechanics (use amq-cli).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a seat is told to act as the reviewer or receives a review request.",
+        "Act as my Amq Reviewer and take a look at this.",
+        "Use the amq-reviewer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "amq-spec",
+      "name": "Amq Spec",
+      "category": "avivsinai-agent-message-queue",
+      "version": "1.0.0",
+      "path": "skills/coding/avivsinai-agent-message-queue/amq-spec",
+      "description": "Use two agents to research a design independently and converge on one specification through AMQ. Trigger for collaborative design or messages labeled workflow:spec; use amq-cli for ordinary coordination. Use when the user needs a use two agents to research a design independently and converge on one specification through AMQ.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a use two agents to research a design independently and converge on one specification through AMQ.",
+        "Can you do a Amq Spec for me?",
+        "Use the amq-spec skill on my request."
       ],
       "speech_friendly": false
     },
@@ -2149,6 +2264,74 @@
         "I need help with working on legacy.",
         "Act as my .NET Framework 4.8 Expert and take a look at this.",
         "Use the dotnet-framework-48 skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gpu-workload-budget-founden-bot-2",
+      "name": "Gpu Workload Budget Founden Bot 2",
+      "category": "founden-bot-fastgpu-claude-plugin",
+      "version": "1.0.0",
+      "path": "skills/coding/founden-bot-fastgpu-claude-plugin/gpu-workload-budget-founden-bot-2",
+      "description": "Compare a Q1 2027 GPU budget for repeated fine-tuning, an online inference endpoint and batch inference. Use for whole-quarter rental estimates, setup and disk costs, interrupted spot jobs, one cloud versus a mix, or repricing a saved FastGPU schedule.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with whole-quarter rental estimates, setup and disk costs, interrupted spot jobs, one cloud versus a mix.",
+        "Can you do a Gpu Workload Budget Founden Bot 2 for me?",
+        "Use the gpu-workload-budget-founden-bot-2 skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gpu-workload-budget-founden-bot",
+      "name": "Gpu Workload Budget Founden Bot",
+      "category": "founden-bot-fastgpu-cursor-plugin",
+      "version": "1.0.0",
+      "path": "skills/coding/founden-bot-fastgpu-cursor-plugin/gpu-workload-budget-founden-bot",
+      "description": "Compare a Q1 2027 GPU budget for repeated fine-tuning, an online inference endpoint and batch inference. Use for whole-quarter rental estimates, setup and disk costs, interrupted spot jobs, one cloud versus a mix, or repricing a saved FastGPU schedule.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with whole-quarter rental estimates, setup and disk costs, interrupted spot jobs, one cloud versus a mix.",
+        "Can you do a Gpu Workload Budget Founden Bot for me?",
+        "Use the gpu-workload-budget-founden-bot skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gpu-workload-budget",
+      "name": "Gpu Workload Budget",
+      "category": "founden-bot-fastgpu-gemini",
+      "version": "1.0.0",
+      "path": "skills/coding/founden-bot-fastgpu-gemini/gpu-workload-budget",
+      "description": "Compare a Q1 2027 GPU budget for repeated fine-tuning, an online inference endpoint and batch inference. Use for whole-quarter rental estimates, setup and disk costs, interrupted spot jobs, one cloud versus a mix, or repricing a saved FastGPU schedule.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with whole-quarter rental estimates, setup and disk costs, interrupted spot jobs, one cloud versus a mix.",
+        "Can you do a Gpu Workload Budget for me?",
+        "Use the gpu-workload-budget skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "short-gpu-job-bill",
+      "name": "Short Gpu Job Bill",
+      "category": "founden-bot-fastgpu-gemini",
+      "version": "1.0.0",
+      "path": "skills/coding/founden-bot-fastgpu-gemini/short-gpu-job-bill",
+      "description": "Compare actual cloud GPU bills for short, repeated jobs (CI runs, Whisper batches, ComfyUI bursts, OCR, short evals) after per-start minimum billing increments and startup overhead, exposing where minimum charges reverse hourly $/hr rankings. Use when the user needs a compare actual cloud GPU bills for short, repeated jobs (CI runs, Whisper batches, ComfyUI bursts, OCR, short evals) after per-start minimum billing increments and startup overhead, exposing where minimum charges reverse hourly $/hr rankings.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a compare actual cloud GPU bills for short, repeated jobs (CI runs, Whisper batches, ComfyUI bursts, OCR.",
+        "Can you do a Short Gpu Job Bill for me?",
+        "Use the short-gpu-job-bill skill on my request."
       ],
       "speech_friendly": false
     },
@@ -7549,6 +7732,151 @@
       "speech_friendly": false
     },
     {
+      "id": "gd-feature-audit",
+      "name": "Gd Feature Audit",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-feature-audit",
+      "description": "Audits features that already exist - purpose, core-loop fit, overlap matrix, scalability - and gives Keep, Deepen, Merge, Rework or Cut with ticketable actions. Use when the user asks whether an existing feature is worth keeping, says there are too many systems or wants to simplify, or before a refactor or milestone planning.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask whether an existing feature is worth keeping, says there are too many systems or wants to simplify, or before a refactor or milestone planning.",
+        "Can you do a Gd Feature Audit for me?",
+        "Use the gd-feature-audit skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-feature-spec",
+      "name": "Gd Feature Spec",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-feature-spec",
+      "description": "Writes the buildable spec of a feature that passed gd-design-review - Intention, Functionality, Parameters, state table, edge cases, affected readers, validation plan - into docs/specs. Use when the review verdict is Go, when the user asks for a spec or design doc of a feature, or when coding a reviewed feature that has no spec yet. Not for an idea nobody has challenged yet (gd-design-review first).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with the review verdict is Go, when the user asks for a spec or design doc of a feature.",
+        "Can you do a Gd Feature Spec for me?",
+        "Use the gd-feature-spec skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-game-analysis",
+      "name": "Gd Game Analysis",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-game-analysis",
+      "description": "Deconstructs a reference game, store page, video, review set or open-source repo into actionable lessons - core loop, systems, economy, UX and FTUE, narrative, monetization, market fit, side-by-side comparison. Use when the user shares a game to study, asks what we can learn from it, or researches competitors.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I share a game to study, asks what we can learn from it, or researches competitors.",
+        "Can you do a Gd Game Analysis for me?",
+        "Use the gd-game-analysis skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-pixel-art",
+      "name": "Gd Pixel Art",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-pixel-art",
+      "description": "Makes and reviews pixel art drawn by an AI agent (units, tiles, props, buildings, portraits, effects, scenes) by code, 3D render, AI image or a mix, brought onto one grid and palette - route per asset family, what to lock before drawing, eye rules, pixel_check.py, lettered comparison sheets with compare_sheet.py, owner sign-off with a stop rule, AI licence records. Use when the user asks to draw, generate, pixelize, fix or review sprites or pixel art, says the source art looks blurry, noisy, floating or mismatched, must pick between variants, or wants AI images in game art (any language). Not for shader recolors or runtime blur (gd-shaders), art direction, or screen UX.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to draw, generate, pixelize, fix or review sprites or pixel art, says the source art looks blurry, noisy, floating or mismatched.",
+        "Can you do a Gd Pixel Art for me?",
+        "Use the gd-pixel-art skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-playtest",
+      "name": "Gd Playtest",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-playtest",
+      "description": "Plans playtests and turns feedback into decisions - test goals, metrics, tester types, observation script, triage, insight-to-action tickets. Use when preparing a build for testers, writing questions for them, or processing playtest notes, recordings or 'people said X'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with preparing a build for testers, writing questions for them, or processing playtest notes, recordings or \"people said X\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-pose-ref",
+      "name": "Gd Pose Ref",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-pose-ref",
+      "description": "Finds pose reference images and reads them into pose numbers - hand spacing on a shaft, hand heights, weapon angle, torso turn, knee bend, stride - in three phases that keep images out of the agent's context until filtered - collect pin links in a signed-in browser with a JS snippet (no screenshots), fh them outside the repo with a capped, paced script once the user agrees, then triage on numbered contact sheets and read a few picks in detail, about six image reads a session. Ends in min, median and max ranges (pose_ranges.py) and a pose card for a 3D pose or animation config and a checker. References are for the eye only, never fed to an image or video model. Use when a new motion or weapon needs a pose (two-hand spear, bow draw, crossbow, sword and shield, run cycle, hit reaction), when a 3D pose looks wrong and nobody can say why, or when the user shares reference images (any language). Not for drawing or reviewing the pixel art (gd-pixel-art) or shader variants (gd-shaders).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a new motion or weapon needs a pose (two-hand spear, bow draw, crossbow, sword and shield, run cycle, hit reaction).",
+        "Can you do a Gd Pose Ref for me?",
+        "Use the gd-pose-ref skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-prototype",
+      "name": "Gd Prototype",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-prototype",
+      "description": "Plans, builds and judges a prototype that answers one design question - brief, timebox, keep/kill criteria dated before building, greybox, self-tests, bots on the real rules, rule switches with a parity baseline. Use when the user wants to prototype a mechanic or core loop, find out by building whether it is fun, get something playable fast, change a rule in a living prototype, or decide keep or kill. Not for tests with outside players (gd-playtest) or the full spec (gd-feature-spec).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to prototype a mechanic or core loop, find out by building whether it is fun, get something playable fast."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-shaders",
+      "name": "Gd Shaders",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-shaders",
+      "description": "Multiplies art with shaders instead of drawing more - recolors, faction colors, unit states, dissolves, time of day, weather, speaker dimming, flashbacks - keeping the pixel grid and the locked palette, and audits shaders, texture filtering and captures with shader_audit.py. Use when planning visual states or cheap asset variants, writing or reviewing a shader, asking what a shader is, or when sprites blur from texture filtering or colors drift off the palette at runtime (any language). Not for drawing or fixing the source art (gd-pixel-art) or choosing the art direction.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with planning visual states or cheap asset variants, writing or reviewing a shader, asking what a shader is."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-status",
+      "name": "Gd Status",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-status",
+      "description": "Project compass that keeps docs/design/STATE.md as the one-page truth of where the game stands. Use at the start of a session ('let's continue', 'where are we', 'where were we'), at the end of a session or task, when switching tasks, or when docs look stale against git (any language). Not for the next pipeline step of a beginner (gd-pipeline) or for confusion (gd-unstuck). Use when switching tasks, or when docs look stale against git (any language).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with switching tasks, or when docs look stale against git (any language)."
+      ],
+      "speech_friendly": false
+    },
+    {
       "id": "agent-designer",
       "name": "Agent Designer",
       "category": "ml-ai",
@@ -9285,6 +9613,38 @@
         "I need help with you need to architect, optimize.",
         "Act as my WordPress Master and take a look at this.",
         "Use the wordpress-master skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "pipefit",
+      "name": "Pipefit",
+      "category": "xiaoyuzhou21-pipefit",
+      "version": "1.0.0",
+      "path": "skills/coding/xiaoyuzhou21-pipefit/pipefit",
+      "description": "Lint Claude Code / Codex skill folders, audit why installed skills/MCP never trigger (listing visibility), and check whether a CLI is agent-friendly. Use when the user asks to validate, pack, or verify a skill folder, diagnose a skill that does not trigger or MCP token cost, audit a CLI for agent or CI use, or generate a score badge.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to validate, pack, or verify a skill folder, diagnose a skill that does not trigger or MCP token cost, audit a CLI for agent or CI use."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "release-notes-xiaoyuzhou21",
+      "name": "Release Notes Xiaoyuzhou21",
+      "category": "xiaoyuzhou21-pipefit",
+      "version": "1.0.0",
+      "path": "skills/coding/xiaoyuzhou21-pipefit/release-notes-xiaoyuzhou21",
+      "description": "Draft release notes and changelogs from merged pull requests. Use when the user asks to write, summarize, or publish release notes, a changelog, or a version announcement.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to write, summarize, or publish release notes, a changelog, or a version announcement.",
+        "Can you do a Release Notes Xiaoyuzhou21 for me?",
+        "Use the release-notes-xiaoyuzhou21 skill on my request."
       ],
       "speech_friendly": false
     }

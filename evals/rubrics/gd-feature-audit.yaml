@@ -1,0 +1,25 @@
+skill: gd-feature-audit
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I ask whether an existing feature is worth keeping, says there are too many systems or wants to simplify, or before
+    a refactor or milestone planning.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Audits features that already exist - purpose, core-loop
+    fit, overlap matrix, scalability - and gives Keep, Deepen, Merge, Rework or Cut with ticketable actions.'

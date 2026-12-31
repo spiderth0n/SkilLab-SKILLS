@@ -1,0 +1,25 @@
+{
+  "tier": "architecture",
+  "category": "minh190902-gd-skills",
+  "title": "Discovered in minh190902/gd-skills",
+  "count": 1,
+  "skills": [
+    {
+      "id": "gd-narrative-design",
+      "name": "Gd Narrative Design",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/minh190902-gd-skills/gd-narrative-design",
+      "description": "Narrative systems for branching games - choice and consequence tables, flag payoffs, character arcs, chapter and quest structure, agency checks - plus dialogue_audit.py for Godot Dialogue Manager files and story flags (unused flags, broken jumps, unreachable branches). Use when adding choices, planning story or arcs, designing quests or events, asking whether choices matter, or before and after editing .dialogue files. Not for the wording of lines or names (gd-originality).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding choices, planning story or arcs, designing quests or events, asking whether choices matter, or before and after editing.",
+        "Can you do a Gd Narrative Design for me?",
+        "Use the gd-narrative-design skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

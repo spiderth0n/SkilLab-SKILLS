@@ -1,0 +1,44 @@
+{
+  "topic": "spear-two-hand-guard",
+  "facing": "right",
+  "read_by": "agent, triage_01.png (240x320 cells), detail.png (500x700 cells, --grid 8)",
+  "triage": {
+    "sheets": ["triage_01.png"],
+    "keep": [1, 4, 7],
+    "mirror": [7],
+    "drop": {"2": "front view, grip spacing hidden", "3": "stylised, impossible grip", "5": "feet cropped"}
+  },
+  "poses": [
+    {
+      "image": 1,
+      "file": "raw/spear-two-hand-guard_001.jpg",
+      "view": "three_quarter",
+      "use": true,
+      "measures": {
+        "grip": "two_hand",
+        "grip_gap_sw": 1.3,
+        "rear_hand_at": "hip",
+        "front_hand_at": "extended",
+        "rear_hand_h": 0.52,
+        "front_hand_h": 0.62,
+        "front_hand_reach_sw": 1.1,
+        "shaft_deg": 12,
+        "torso_turn_deg": 50,
+        "back_lean_deg": 8,
+        "front_knee_deg": 35,
+        "rear_knee_deg": 10,
+        "lead_leg": "same_side_as_front_hand",
+        "stride_h": 0.45
+      },
+      "note": "rear hand near the butt end at the hip, front arm reaching; shoulders turned along the shaft"
+    },
+    {
+      "image": 2,
+      "file": "raw/spear-two-hand-guard_002.jpg",
+      "view": "front",
+      "use": false,
+      "measures": {},
+      "note": "front view: hand spacing cannot be read along the shaft; kept for the silhouette only"
+    }
+  ]
+}

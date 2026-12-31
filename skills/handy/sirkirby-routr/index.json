@@ -1,0 +1,42 @@
+{
+  "tier": "handy",
+  "category": "sirkirby-routr",
+  "title": "Discovered in sirkirby/routr",
+  "count": 2,
+  "skills": [
+    {
+      "id": "routr-orchestrate",
+      "name": "Routr Orchestrate",
+      "category": "sirkirby-routr",
+      "version": "1.0.0",
+      "path": "skills/handy/sirkirby-routr/routr-orchestrate",
+      "description": "Runs this session as the routr orchestrator for the work the user gives. Use ONLY when the user explicitly invokes /routr-orchestrate (or $routr-orchestrate in Codex); an agent never selects it on its own.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I explicitly invokes /routr-orchestrate (or $routr-orchestrate in Codex); an agent never selects it on its own.",
+        "Can you do a Routr Orchestrate for me?",
+        "Use the routr-orchestrate skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "routr-release",
+      "name": "Routr Release",
+      "category": "sirkirby-routr",
+      "version": "1.0.0",
+      "path": "skills/handy/sirkirby-routr/routr-release",
+      "description": "Prepare, publish, or verify a release of the routr repository, including upgrade guidance, squash merge, version tagging, and published artifact checks. Use for routr maintainer releases, not updating an installed copy.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with routr maintainer releases, not updating an installed copy.",
+        "Can you do a Routr Release for me?",
+        "Use the routr-release skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

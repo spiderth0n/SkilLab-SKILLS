@@ -1,0 +1,74 @@
+{
+  "tier": "handy",
+  "category": "xiaoyuzhou21-pipefit",
+  "title": "Discovered in xiaoyuzhou21/pipefit",
+  "count": 4,
+  "skills": [
+    {
+      "id": "data-export",
+      "name": "Data Export",
+      "category": "xiaoyuzhou21-pipefit",
+      "version": "1.0.0",
+      "path": "skills/handy/xiaoyuzhou21-pipefit/data-export",
+      "description": "把数据导出为 CSV、JSON 或 Excel 文件。当用户要导出、下载或保存数据报表时使用本 Skill。. Use when the user needs a 把数据导出为 CSV、JSON 或 Excel 文件。当用户要导出、下载或保存数据报表时使用本 Skill。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 把数据导出为 CSV、JSON 或 Excel 文件。当用户要导出、下载或保存数据报表时使用本 Skill。.",
+        "Can you do a Data Export for me?",
+        "Use the data-export skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "data-import",
+      "name": "Data Import",
+      "category": "xiaoyuzhou21-pipefit",
+      "version": "1.0.0",
+      "path": "skills/handy/xiaoyuzhou21-pipefit/data-import",
+      "description": "把 CSV、JSON 或 Excel 文件导入数据库。当用户要导入、上传或加载数据文件时使用本 Skill。. Use when the user needs a 把 CSV、JSON 或 Excel 文件导入数据库。当用户要导入、上传或加载数据文件时使用本 Skill。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 把 CSV、JSON 或 Excel 文件导入数据库。当用户要导入、上传或加载数据文件时使用本 Skill。.",
+        "Can you do a Data Import for me?",
+        "Use the data-import skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "pdf-extractor",
+      "name": "Pdf Extractor",
+      "category": "xiaoyuzhou21-pipefit",
+      "version": "1.0.0",
+      "path": "skills/handy/xiaoyuzhou21-pipefit/pdf-extractor",
+      "description": "从 PDF 中提取正文、表格与页码信息并输出为 Markdown。当用户提供 PDF 文件并要求提取文字、转成可编辑文本或整理其中表格时，使用本 Skill。. Use when the user needs a 从 PDF 中提取正文、表格与页码信息并输出为 Markdown。当用户提供 PDF 文件并要求提取文字、转成可编辑文本或整理其中表格时，使用本 Skill。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 从 PDF 中提取正文、表格与页码信息并输出为 Markdown。当用户提供 PDF 文件并要求提取文字、转成可编辑文本或整理其中表格时，使用本 Skill。.",
+        "Act as my Pdf Extractor and take a look at this.",
+        "Use the pdf-extractor skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "sample-skill",
+      "name": "Sample Skill",
+      "category": "xiaoyuzhou21-pipefit",
+      "version": "1.0.0",
+      "path": "skills/handy/xiaoyuzhou21-pipefit/sample-skill",
+      "description": "示例 Skill：演示合规的 SKILL.md 写法。当用户想了解 pipefit skill 的文件结构、frontmatter 字段或引用写法时，使用本 Skill 作为模板讲解。. Use when the user needs a 示例 Skill：演示合规的 SKILL.md 写法。当用户想了解 pipefit skill 的文件结构、frontmatter 字段或引用写法时，使用本 Skill 作为模板讲解。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 示例 Skill：演示合规的 SKILL.md 写法。当用户想了解 pipefit skill 的文件结构、frontmatter 字段或引用写法时，使用本 Skill 作为模板讲解。."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

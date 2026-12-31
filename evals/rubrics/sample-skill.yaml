@@ -1,0 +1,24 @@
+skill: sample-skill
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need a 示例 Skill：演示合规的 SKILL.md 写法。当用户想了解 pipefit skill 的文件结构、frontmatter 字段或引用写法时，使用本 Skill 作为模板讲解。.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: 示例 Skill：演示合规的 SKILL.md 写法。当用户想了解 pipefit skill 的文件结构、frontmatter
+    字段或引用写法时，使用本 Skill 作为模板讲解。.'
