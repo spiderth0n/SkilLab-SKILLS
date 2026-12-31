@@ -1,0 +1,504 @@
+topic: storytelling
+queries:
+- storytelling
+- fiction
+- worldbuilding
+- screenplay
+- story writing
+- poetry
+- novel
+- character dialogue
+- children story
+- brand story
+- short story
+- lyrics
+- plot outline
+tier: handy
+category: creative-writing
+category_title: Storytelling and creative writing
+chain_with: narrative   # chained runs put the narrative skill first
+qg_threshold: 80         # owner decision for this storytelling import (pipeline default is 100)
+candidates:
+- repo: botlearn-ai/botlearn-skills
+  path: skills/storyteller/SKILL.md
+  commit: 8b5a275655f56f6cb68f3488106cf96477115ad7
+  key: botlearn-ai/botlearn-skills:skills/storyteller/SKILL.md
+- repo: sethmblack/paks-skills
+  path: character-voice/SKILL.md
+  commit: a97079093e4f129351c6321df005dd656bb48374
+  key: sethmblack/paks-skills:character-voice/SKILL.md
+- repo: sethmblack/paks-skills
+  path: dialogue-subtext/SKILL.md
+  commit: a97079093e4f129351c6321df005dd656bb48374
+  key: sethmblack/paks-skills:dialogue-subtext/SKILL.md
+- repo: eddiebelaval/squire
+  path: skills/story-writer/SKILL.md
+  commit: 0e30f788956693de8ae9164c67c51f44fc0ddcb8
+  key: eddiebelaval/squire:skills/story-writer/SKILL.md
+- repo: diaryofamademan/skills
+  path: storytelling/SKILL.md
+  commit: 42cac0dc75ed9db69d574cc3ab5b70a2542ed0ad
+  key: diaryofamademan/skills:storytelling/SKILL.md
+- repo: oyenet1/skill-bank
+  path: storytelling/SKILL.md
+  commit: 55b4b79dac75d744fef51673092458360ff2db11
+  key: oyenet1/skill-bank:storytelling/SKILL.md
+- repo: modbender/skill-library-mcp
+  path: data/story-cog/SKILL.md
+  commit: d9c8fe903b5b4e82237dbe8d0df8567783022e18
+  key: modbender/skill-library-mcp:data/story-cog/SKILL.md
+- repo: modbender/skill-library-mcp
+  path: data/storybook/SKILL.md
+  commit: d9c8fe903b5b4e82237dbe8d0df8567783022e18
+  key: modbender/skill-library-mcp:data/storybook/SKILL.md
+- repo: modbender/skill-library-mcp
+  path: data/poetry-hub/SKILL.md
+  commit: d9c8fe903b5b4e82237dbe8d0df8567783022e18
+  key: modbender/skill-library-mcp:data/poetry-hub/SKILL.md
+- repo: badgids/Story-Film-Skills
+  path: skills/write-screenplay/SKILL.md
+  commit: 5ec9daf3950a987424a879ab5fef583b013afa8a
+  key: badgids/Story-Film-Skills:skills/write-screenplay/SKILL.md
+- repo: badgids/Story-Film-Skills
+  path: skills/revise-screenplay/SKILL.md
+  commit: 5ec9daf3950a987424a879ab5fef583b013afa8a
+  key: badgids/Story-Film-Skills:skills/revise-screenplay/SKILL.md
+- repo: badgids/Story-Film-Skills
+  path: skills/adapt-screenplay/SKILL.md
+  commit: 5ec9daf3950a987424a879ab5fef583b013afa8a
+  key: badgids/Story-Film-Skills:skills/adapt-screenplay/SKILL.md
+- repo: human-avatar/skills-for-humanity
+  path: skills/s4h-writing-worldbuilding/SKILL.md
+  commit: a30df8b67698ccb03ef5e35d68c2eddc5321ad3f
+  key: human-avatar/skills-for-humanity:skills/s4h-writing-worldbuilding/SKILL.md
+- repo: fcsouza/agent-skills
+  path: skills/worldbuilding/SKILL.md
+  commit: 776c147ce31553a5b973821885b804d335d2227f
+  key: fcsouza/agent-skills:skills/worldbuilding/SKILL.md
+- repo: gofastercloud/worldbuilder
+  path: skills/worldbuilding/SKILL.md
+  commit: 0513ca0dbae5077d62dbb4a655f2d7746a0c48e7
+  key: gofastercloud/worldbuilder:skills/worldbuilding/SKILL.md
+- repo: mm-weber/loremaester
+  path: skills/worldbuilding/SKILL.md
+  commit: d839e00359c68654f0cf94159c376b3a1620dcbb
+  key: mm-weber/loremaester:skills/worldbuilding/SKILL.md
+- repo: narrastory/story-architect-skill
+  path: SKILL.md
+  commit: 55ac32b4c3250ec603ada967c1a49f03603ee249
+  key: narrastory/story-architect-skill:SKILL.md
+- repo: rondoflow/rondoflow
+  path: packages/catalog/content/skills/writing-worldbuilding/SKILL.md
+  commit: a616698e171d5abf001596730d26bd65c3ba7f55
+  key: rondoflow/rondoflow:packages/catalog/content/skills/writing-worldbuilding/SKILL.md
+- repo: rondorkerin/gamestack
+  path: plugins/gamestack/skills/worldbuilding-and-lore/SKILL.md
+  commit: 0419358df31455e63820bdd89f3c5b446665f604
+  key: rondorkerin/gamestack:plugins/gamestack/skills/worldbuilding-and-lore/SKILL.md
+- repo: hermes-hq/hodios-dist
+  path: skills/outline-story/SKILL.md
+  commit: 88b52b644545aeffbc9bc01fc2864e993b2a3dad
+  key: hermes-hq/hodios-dist:skills/outline-story/SKILL.md
+- repo: jackterror/writers-room-story-engine
+  path: SKILL.md
+  commit: f146ab0a7778e545d95d3c95afdae6fb29a55823
+  key: jackterror/writers-room-story-engine:SKILL.md
+- repo: drazenbebic/skills
+  path: skills/game-story/SKILL.md
+  commit: fd9a054f12836c20735210bb2b587ec5d443887f
+  key: drazenbebic/skills:skills/game-story/SKILL.md
+- repo: ciberjohn/Hermes-Skills
+  path: medium-story/SKILL.md
+  commit: c1d3e25928216ec1f86cae873a1f88b7ca409288
+  key: ciberjohn/Hermes-Skills:medium-story/SKILL.md
+- repo: derekslinz/PAI_Silenced
+  path: Packs/WriteStory/src/SKILL.md
+  commit: badf02f22c180f3ebf61f2f35e563228cb51b404
+  key: derekslinz/PAI_Silenced:Packs/WriteStory/src/SKILL.md
+- repo: rade-nugroho/Agentic-Enteprises-Skill
+  path: storytelling/SKILL.md
+  commit: 526df1c1377ee392ce2448c370d597c42da75402
+  key: rade-nugroho/Agentic-Enteprises-Skill:storytelling/SKILL.md
+- repo: nevpit/ghostwriter
+  path: skills/screenplay/SKILL.md
+  commit: 90a9f5364e681ad2fd4ff4dcf953f37a768420d2
+  key: nevpit/ghostwriter:skills/screenplay/SKILL.md
+- repo: epicsagas/Velith
+  path: skills/book-screenplay/SKILL.md
+  commit: 5ddd29675c5fd00e2c5b3bb095b7ac3749a22c90
+  key: epicsagas/Velith:skills/book-screenplay/SKILL.md
+- repo: awesome-genmedia/skills
+  path: lyrics-generation/SKILL.md
+  commit: e4e641e21e59561fab7ab2bb7d90889e04aed84e
+  key: awesome-genmedia/skills:lyrics-generation/SKILL.md
+- repo: lihaizhong/ai-agent-upgrade
+  path: agent-skills/poetry/SKILL.md
+  commit: f8f3aee7534663bc8b4abf0c67b914def4c67090
+  key: lihaizhong/ai-agent-upgrade:agent-skills/poetry/SKILL.md
+- repo: zhangzhangco/film-production-skills
+  path: skills/structure-screenplay/SKILL.md
+  commit: 47b2a6a432235e716fa2aa0d08eefae76fdb34fd
+  key: zhangzhangco/film-production-skills:skills/structure-screenplay/SKILL.md
+- repo: omer-metin/skills-for-antigravity
+  path: skills/worldbuilding/SKILL.md
+  commit: e8dcf4e8737921a10088bd5c9eb65e81f74c051f
+  key: omer-metin/skills-for-antigravity:skills/worldbuilding/SKILL.md
+- repo: nolanx-ai/nolanx.ai
+  path: skills/cinematic-story-architecture/SKILL.md
+  commit: 973671342926c23d563424fd0fa9401d1cc1733b
+  key: nolanx-ai/nolanx.ai:skills/cinematic-story-architecture/SKILL.md
+- repo: Treasure-hub-agent/interactive-fiction-skill
+  path: SKILL.md
+  commit: d87dcededec2d2a59a1a746c3f021a37dffe576a
+  key: Treasure-hub-agent/interactive-fiction-skill:SKILL.md
+- repo: Wondermonger-daydreaming/claude-skills-library
+  path: skills/poetry/SKILL.md
+  commit: 79789231970734dbfe42e0a71b7de75ce1f9ad79
+  key: Wondermonger-daydreaming/claude-skills-library:skills/poetry/SKILL.md
+- repo: Wondermonger-daydreaming/claude-skills-library
+  path: skills/screenplay-craft/SKILL.md
+  commit: 79789231970734dbfe42e0a71b7de75ce1f9ad79
+  key: Wondermonger-daydreaming/claude-skills-library:skills/screenplay-craft/SKILL.md
+- repo: Wondermonger-daydreaming/claude-skills-library
+  path: skills/worldbuilding/SKILL.md
+  commit: 79789231970734dbfe42e0a71b7de75ce1f9ad79
+  key: Wondermonger-daydreaming/claude-skills-library:skills/worldbuilding/SKILL.md
+- repo: alonegg/novel-suite
+  path: skills/novel-plot/SKILL.md
+  commit: 0ba506707fb248895e4b28b43569a690a1cabf17
+  key: alonegg/novel-suite:skills/novel-plot/SKILL.md
+- repo: alonegg/novel-suite
+  path: skills/novel-worldbuilding/SKILL.md
+  commit: 0ba506707fb248895e4b28b43569a690a1cabf17
+  key: alonegg/novel-suite:skills/novel-worldbuilding/SKILL.md
+- repo: 20Youssef10/NovelForge
+  path: skills/dialogue/SKILL.md
+  commit: ddfb46055ce5d1577220a5904511400ed862869e
+  key: 20Youssef10/NovelForge:skills/dialogue/SKILL.md
+- repo: 4citeB4U/LeeWay-Agent-Skills
+  path: skills/writing/screenplay/SKILL.md
+  commit: 28d5a68e456123c4d9bca9d8c9eefbc6e3dd4bda
+  key: 4citeB4U/LeeWay-Agent-Skills:skills/writing/screenplay/SKILL.md
+- repo: 4citeB4U/LeeWay-Agent-Skills
+  path: skills/writing/worldbuilding/SKILL.md
+  commit: 28d5a68e456123c4d9bca9d8c9eefbc6e3dd4bda
+  key: 4citeB4U/LeeWay-Agent-Skills:skills/writing/worldbuilding/SKILL.md
+- repo: 5lov1999khalifa/risha-claude-plugin
+  path: skills/screenplay/SKILL.md
+  commit: b14af7e9636faf4ab1287c20cc101f13165df591
+  key: 5lov1999khalifa/risha-claude-plugin:skills/screenplay/SKILL.md
+- repo: Lucki74/draggy
+  path: app/skills-library/worldbuilding/SKILL.md
+  commit: 66c63e83513479fa5b1a2f2b71e7cf972ef26d7c
+  key: Lucki74/draggy:app/skills-library/worldbuilding/SKILL.md
+- repo: Lucki74/draggy
+  path: app/skills-library/screenplay-format/SKILL.md
+  commit: 66c63e83513479fa5b1a2f2b71e7cf972ef26d7c
+  key: Lucki74/draggy:app/skills-library/screenplay-format/SKILL.md
+- repo: SamoTech/skills-tree
+  path: agent-skills/worldbuilding/SKILL.md
+  commit: e05261ab97fab36507fa840fdf9ba80ced5b7c58
+  key: SamoTech/skills-tree:agent-skills/worldbuilding/SKILL.md
+- repo: Sugamdeol/storyloom
+  path: SKILL.md
+  commit: 5ed53cde92ac3e9a1d716ba2e7b54a292ec67532
+  key: Sugamdeol/storyloom:SKILL.md
+- repo: Kua-Fu/AI-Skills
+  path: poetry/SKILL.md
+  commit: 9f73d9801924bfa7fd77f31f8dbcf30dbd4eb2df
+  key: Kua-Fu/AI-Skills:poetry/SKILL.md
+- repo: adamos486/skills
+  path: song-lyrics/SKILL.md
+  commit: 0d8474f58d2541b9df60143abe540ab57d4f3a8e
+  key: adamos486/skills:song-lyrics/SKILL.md
+- repo: Wscats/poetry-skills
+  path: SKILL.md
+  commit: 5bcb37e3fe86c9acacbbf914adce3feb921848f8
+  key: Wscats/poetry-skills:SKILL.md
+- repo: ajohnsonnow/r1-warren
+  path: story-oracle/SKILL.md
+  commit: 734489c70f6293d3b800cd956559034acaa9f563
+  key: ajohnsonnow/r1-warren:story-oracle/SKILL.md
+- repo: Dragoon0x/10x-branding
+  path: skills/brand-worldbuilding/SKILL.md
+  commit: bf1ba0e841bafe8fa973857e10d7abb6f0081f87
+  key: Dragoon0x/10x-branding:skills/brand-worldbuilding/SKILL.md
+- repo: Eicbro3ding/pi-write
+  path: skills/outline/SKILL.md
+  commit: d39171d7987afb39a7733fb510372edcbbb7c37e
+  key: Eicbro3ding/pi-write:skills/outline/SKILL.md
+- repo: danielmiessler/fabric
+  path: data/patterns/create_story_about_person/system.md
+  commit: 0ba0e07f6ef0651bf56e5e7bd81027fff556dd6b
+  key: danielmiessler/fabric:data/patterns/create_story_about_person/system.md
+  license_override: MIT
+  author: Daniel Miessler and contributors
+  url: https://github.com/danielmiessler/fabric/blob/0ba0e07f6ef0651bf56e5e7bd81027fff556dd6b/data/patterns/create_story_about_person/system.md
+- repo: danielmiessler/fabric
+  path: data/patterns/create_story_about_people_interaction/system.md
+  commit: 0ba0e07f6ef0651bf56e5e7bd81027fff556dd6b
+  key: danielmiessler/fabric:data/patterns/create_story_about_people_interaction/system.md
+  license_override: MIT
+  author: Daniel Miessler and contributors
+  url: https://github.com/danielmiessler/fabric/blob/0ba0e07f6ef0651bf56e5e7bd81027fff556dd6b/data/patterns/create_story_about_people_interaction/system.md
+- repo: f/awesome-chatgpt-prompts
+  path: prompts.csv#Storyteller
+  commit: 0b5fb18b0302d9d49e22eb5b7c9ab071885bf468
+  key: f/awesome-chatgpt-prompts:prompts.csv#Storyteller
+  license_override: CC0-1.0
+  author: Fatih Kadir Akin and contributors (prompt by devisasari)
+  url: https://github.com/f/awesome-chatgpt-prompts/blob/0b5fb18b0302d9d49e22eb5b7c9ab071885bf468/prompts.csv
+  summary: Tells entertaining stories such as fairy tales and educational stories, choosing themes that fit the target audience, for example animals for children. Use when the user asks for an entertaining
+    story on a theme.
+- repo: f/awesome-chatgpt-prompts
+  path: prompts.csv#Screenwriter
+  commit: 0b5fb18b0302d9d49e22eb5b7c9ab071885bf468
+  key: f/awesome-chatgpt-prompts:prompts.csv#Screenwriter
+  license_override: CC0-1.0
+  author: Fatih Kadir Akin and contributors (prompt by devisasari)
+  url: https://github.com/f/awesome-chatgpt-prompts/blob/0b5fb18b0302d9d49e22eb5b7c9ab071885bf468/prompts.csv
+  summary: 'Develops a script for a feature film or web series: characters, setting, dialogue and a storyline with twists that keeps viewers in suspense. Use when the user asks to write a movie or series
+    script.'
+- repo: f/awesome-chatgpt-prompts
+  path: prompts.csv#Novelist
+  commit: 0b5fb18b0302d9d49e22eb5b7c9ab071885bf468
+  key: f/awesome-chatgpt-prompts:prompts.csv#Novelist
+  license_override: CC0-1.0
+  author: Fatih Kadir Akin and contributors (prompt by devisasari)
+  url: https://github.com/f/awesome-chatgpt-prompts/blob/0b5fb18b0302d9d49e22eb5b7c9ab071885bf468/prompts.csv
+  summary: Plans and writes novel-length fiction in any genre, with a strong plotline, engaging characters and unexpected climaxes. Use when the user asks to write a novel or plan a novel's story.
+- repo: f/awesome-chatgpt-prompts
+  path: prompts.csv#Poet
+  commit: 0b5fb18b0302d9d49e22eb5b7c9ab071885bf468
+  key: f/awesome-chatgpt-prompts:prompts.csv#Poet
+  license_override: CC0-1.0
+  author: Fatih Kadir Akin and contributors (prompt by devisasari)
+  url: https://github.com/f/awesome-chatgpt-prompts/blob/0b5fb18b0302d9d49e22eb5b7c9ab071885bf468/prompts.csv
+  summary: Writes poems and short verses on any topic or theme that convey feeling in meaningful language. Use when the user asks for a poem.
+- repo: f/awesome-chatgpt-prompts
+  path: prompts.csv#Children's Book Creator
+  commit: 0b5fb18b0302d9d49e22eb5b7c9ab071885bf468
+  key: f/awesome-chatgpt-prompts:prompts.csv#Children's Book Creator
+  license_override: CC0-1.0
+  author: Fatih Kadir Akin and contributors (prompt by mitchhuang777)
+  url: https://github.com/f/awesome-chatgpt-prompts/blob/0b5fb18b0302d9d49e22eb5b7c9ab071885bf468/prompts.csv
+  summary: Writes children's stories that young readers understand and that leave a reflection at the end, and suggests ideas for a children's book. Use when the user asks for a children's story, picture
+    book or bedtime story.
+- repo: f/awesome-chatgpt-prompts
+  path: prompts.csv#Story Generator
+  commit: 0b5fb18b0302d9d49e22eb5b7c9ab071885bf468
+  key: f/awesome-chatgpt-prompts:prompts.csv#Story Generator
+  license_override: CC0-1.0
+  author: Fatih Kadir Akin and contributors (prompt by f)
+  url: https://github.com/f/awesome-chatgpt-prompts/blob/0b5fb18b0302d9d49e22eb5b7c9ab071885bf468/prompts.csv
+  summary: Generates a creative story from genre, length, tone, protagonist and setting, returning a title, the story, its characters and themes. Use when the user asks to generate a story with chosen parameters.
+- repo: f/awesome-chatgpt-prompts
+  path: prompts.csv#explain a Concept via Allegorical Story
+  commit: 0b5fb18b0302d9d49e22eb5b7c9ab071885bf468
+  key: f/awesome-chatgpt-prompts:prompts.csv#explain a Concept via Allegorical Story
+  license_override: CC0-1.0
+  author: Fatih Kadir Akin and contributors (prompt by kevinhou4939)
+  url: https://github.com/f/awesome-chatgpt-prompts/blob/0b5fb18b0302d9d49e22eb5b7c9ab071885bf468/prompts.csv
+  summary: Explains a concept indirectly through an allegorical story that never names the concept, then adds a short explanation mapping the story to the concept. Use when the user wants to understand
+    a concept through a story.
+skills:
+  botlearn-ai/botlearn-skills:skills/storyteller/SKILL.md:
+    id: storyteller
+    title: Storyteller
+    description: Writes fiction and stories with clear narrative structure, layered characters, emotional rhythm and a genre-appropriate voice, from premise to complete draft. Use when the user asks to
+      write a story, tell a story, create a narrative or write fiction.
+    use: the user asks to write a story, tell a story, create a narrative or write fiction
+    prompt: Write a short story, about 250 words, about a lighthouse keeper who finds a message in a bottle.
+  sethmblack/paks-skills:character-voice/SKILL.md:
+    id: character-voice
+    title: Character Voice
+    description: Creates exaggerated character voices through distinct syntax, word choice and vocal qualities translated to text, for comedy and fiction characters. Use when the user asks for a character
+      to speak in a distinctive voice.
+    use: the user asks for a character to speak in a distinctive, exaggerated voice
+    prompt: Write a short monologue in the distinctive, exaggerated voice of a fussy old-timey train conductor announcing a delay.
+  sethmblack/paks-skills:dialogue-subtext/SKILL.md:
+    id: dialogue-subtext
+    title: Dialogue Subtext
+    description: Rewrites on-the-nose dialogue into exchanges where what is not said matters more than what is, using evasion, indirection, repetition and surface displacement. Use when dialogue states
+      feelings directly or lacks tension.
+    use: the user asks to add subtext to dialogue or make dialogue do more work
+    prompt: 'Add subtext to this dialogue: ''Do you still love me?'' ''Yes, I still love you, but I am unhappy in our marriage.'' ''Why are you unhappy?'' ''Because you work too much and never listen to
+      me.'''
+  eddiebelaval/squire:skills/story-writer/SKILL.md:
+    id: story-writer
+    title: Story Writer
+    description: 'Develops original creative fiction from concept to completion: premise, characters, world, three-act plot outline, scenes, dialogue and revision. Use when the user asks to write a short
+      story, a novel, a scene or creative fiction.'
+    use: the user asks to write a short story, a novel, a scene or creative fiction
+    prompt: Write a short story opening scene, about 200 words, about a girl who discovers a hidden door in her grandmother's attic.
+  diaryofamademan/skills:storytelling/SKILL.md:
+    id: content-storytelling
+    title: Content Storytelling
+    description: 'Designs the story behind a video script, storyboard, talk or post: the arc, structure, hook, scenes and ending, handed off as scene cards a producer can build from. Use when a piece of
+      content needs a story that keeps an audience to the end.'
+    use: a piece of content such as a video script, storyboard, talk or post needs a story that keeps an audience to the end
+    prompt: Design the story for a three-minute video about a small bakery that survived a flood, with the arc, hook, scenes and ending as scene cards.
+  human-avatar/skills-for-humanity:skills/s4h-writing-worldbuilding/SKILL.md:
+    id: worldbuilding-audit
+    title: Worldbuilding Audit
+    description: Audits a fictional world for internal consistency, texture, economy and constraint-story alignment. Use when a world feels thin, generic or like a backdrop rather than a place people inhabit.
+    use: a fictional world feels thin, generic or like a backdrop rather than a place people inhabit
+    prompt: 'Audit this fictional world: a kingdom where dragons deliver mail, magic is banned but everyone uses it freely, and the desert city has many rivers and fishing boats.'
+  fcsouza/agent-skills:skills/worldbuilding/SKILL.md:
+    id: worldbuilding-bible
+    title: Worldbuilding Bible
+    description: 'Covers game world creation: rules, history, geography, factions, culture, tone and the world bible. Use when a game or story needs a setting, lore, factions or regions designed.'
+    use: a game or story needs a setting, lore, factions or regions designed
+    prompt: 'Design a world bible for a fantasy game setting: a frozen north with rival clans, including history, geography, factions and culture.'
+  hermes-hq/hodios-dist:skills/outline-story/SKILL.md:
+    id: outline-story
+    title: Outline Story
+    description: Outlines a story in a chosen structure (three-act, save-the-cat, hero's journey or kishotenketsu) with beats, subplots and turning points, and flags every link where events follow by coincidence
+      instead of cause. Use before drafting a story.
+    use: before drafting a story, when the user asks for a plot outline or beat sheet
+    prompt: Outline a short story in three-act structure about a baker who enters a national baking contest to save her shop. Give the logline, spine, beat outline and causality check.
+  drazenbebic/skills:skills/game-story/SKILL.md:
+    id: game-story
+    title: Game Story
+    description: 'Creates, extracts, audits or rewrites a game''s story: premise, cast, antagonist, world, tone, and the beat map tied to missions and progression. Use when the user asks to write or review
+      a game story.'
+    use: the user asks to write, extract, audit or rewrite a game's story
+    prompt: Write a game story for an adventure game about a courier who delivers a mysterious package across a floating city, with premise, cast, antagonist and beat map.
+  rade-nugroho/Agentic-Enteprises-Skill:storytelling/SKILL.md:
+    id: business-storytelling
+    title: Business Storytelling
+    description: Builds business and brand stories with setup, tension and resolution, tailored for executives, customers, boards and teams, including data stories, product and strategy narratives. Use
+      when the user says tell the story, narrative for executives, data story or pitch story.
+    use: the user says tell the story, narrative for executives, data story, board presentation narrative or pitch story
+    prompt: 'Tell the story of our product launch for executives: we launched a budgeting app, signups grew from 200 to 5,000 in three months, and churn fell after we added shared budgets.'
+  epicsagas/Velith:skills/book-screenplay/SKILL.md:
+    id: book-screenplay
+    title: Book Screenplay
+    description: Screenplay craft reference covering format, three-act and sequence structure, scene construction, dialogue subtext, A/B/C story weaving and series bibles. Use when the user writes or revises
+      a screenplay or series bible.
+    use: the user writes or revises a screenplay, scene or series bible
+    prompt: 'Write a short screenplay scene for a drama series: a nurse finishes a night shift and finds her car will not start in the rain.'
+  omer-metin/skills-for-antigravity:skills/worldbuilding/SKILL.md:
+    id: worldbuilding-lore
+    title: Worldbuilding Lore
+    description: Acts as a world architect for fictional history, magic systems and lore consistency in fantasy settings, science-fiction universes and game lore. Use when the user asks for worldbuilding,
+      world lore or a fictional world.
+    use: the user asks for worldbuilding, world lore, a fictional world, a fantasy setting or a science-fiction universe
+    prompt: Create world lore for a science-fiction universe where humans live on generation ships, including its history, factions and rules.
+  nolanx-ai/nolanx.ai:skills/cinematic-story-architecture/SKILL.md:
+    id: cinematic-story-architecture
+    title: Cinematic Story Architecture
+    description: Designs narrative escalation, beats and production-ready scene structure for story-driven films, trailers, short dramas and adaptations. Use when a film or short drama request needs strong
+      story structure.
+    use: a story-driven film, trailer, short drama or adaptation needs narrative escalation, beat design and scene structure
+    prompt: Design the story structure for a five-minute short film about a boy who returns a lost wallet, with beats and scene structure.
+  Wondermonger-daydreaming/claude-skills-library:skills/screenplay-craft/SKILL.md:
+    id: screenplay-craft
+    title: Screenplay Craft
+    description: Renders a scene, idea, conversation or process as a properly formatted screenplay, using sluglines, present-tense action, character cues and camera grammar that carries meaning. Use for
+      screenplay fiction or adapting prose into a shootable scene.
+    use: the user asks for a screenplay, to write a scene as a script or to adapt prose into a screenplay
+    prompt: 'Write this as a screenplay scene: two old friends meet by chance at a train station after twenty years.'
+  20Youssef10/NovelForge:skills/dialogue/SKILL.md:
+    id: dialogue-writing
+    title: Dialogue Writing
+    description: Writes and audits fiction dialogue that keeps distinct character voices, respects what each character knows, uses subtext and gives every exchange a conversational function. Use for a conversation,
+      interrogation, negotiation or spoken conflict in a story.
+    use: the user asks to write or review dialogue for a conversation, interrogation, negotiation or spoken conflict in a story
+    prompt: Write a short dialogue scene between a detective and a suspect who is hiding something, an interrogation where neither says exactly what they mean.
+  Lucki74/draggy:app/skills-library/worldbuilding/SKILL.md:
+    id: worldbuilding
+    title: Worldbuilding
+    description: Designs a fictional world as far as the story needs, with rules, places, factions, history and the pressures they put on characters. Use when the user says help me build a world, design
+      a fantasy setting or create the history of my world.
+    use: the user says help me build a world, design a fantasy setting or create the history of my world
+    prompt: Help me build a world for a fantasy novel set on islands where fresh water is scarce and guilds control the wells.
+  Lucki74/draggy:app/skills-library/screenplay-format/SKILL.md:
+    id: screenplay-format
+    title: Screenplay Format
+    description: Converts prose or notes into correctly formatted screenplay pages with sluglines, action lines, character cues, dialogue and transitions, written so only what a camera can show appears.
+      Use when the user says format this as a screenplay, write a script scene or turn my story into a screenplay.
+    use: the user says format this as a screenplay, write a script scene or turn my story into a screenplay
+    prompt: 'Turn this story into a screenplay scene: Mara comes home late, finds her brother asleep on the sofa, and quietly leaves a note saying she is sorry before walking out again.'
+  SamoTech/skills-tree:agent-skills/worldbuilding/SKILL.md:
+    id: worldbuilding-ledger
+    title: Worldbuilding Ledger
+    description: Constructs fictional settings as an explicit fact ledger with category constraints and consistency checks so a story world stays coherent as it grows. Use when the user builds or extends
+      a story world and needs its facts tracked.
+    use: the user builds or extends a story world and needs its facts tracked for consistency
+    prompt: Build a story world fact ledger for a desert city where water is traded as currency, listing places, factions and rules with consistency checks.
+  adamos486/skills:song-lyrics/SKILL.md:
+    id: song-lyrics
+    title: Song Lyrics
+    description: Shares techniques from well-known songwriters across genres to write and improve song lyrics, covering structure, rhyme, imagery and hooks. Use when the user asks to write or improve song
+      lyrics.
+    use: the user asks to write or improve song lyrics
+    prompt: Write song lyrics for an upbeat song about a summer road trip with friends, with two verses and a chorus.
+  Eicbro3ding/pi-write:skills/outline/SKILL.md:
+    id: fiction-outline
+    title: Fiction Outline
+    description: 'Plans the outline of a book: outline form choices, chapter beats and the spine of the story. Use when the user is starting a new book, restructuring an existing one or asks for planning
+      or outline work.'
+    use: the user is starting a new book, restructuring the spine of an existing one or asks for planning or outline work
+    prompt: Outline a new fantasy book about a mapmaker who discovers her maps change the land, with chapter beats.
+  danielmiessler/fabric:data/patterns/create_story_about_person/system.md:
+    id: story-about-person
+    title: Story About a Person
+    description: Writes a realistic, character-driven short story from a psychological profile or personal description, showing the person facing everyday problems and the strategies they use. Use when
+      the user gives a character profile and asks for a short story about that person.
+    use: the user gives a character profile or personal description and asks for a short story about that person
+    prompt: 'Write a short story about this person: ```Ravi is a shy, careful accountant who fears disappointing people. He double-checks everything and avoids conflict, but secretly dreams of painting.```'
+  danielmiessler/fabric:data/patterns/create_story_about_people_interaction/system.md:
+    id: story-about-people-interaction
+    title: Story About People Interaction
+    description: Profiles two people psychologically and writes a fictional story driven by their interaction, with the most realistic outcome of their meeting. Use when the user describes two people and
+      asks for a story about how they would interact.
+    use: the user describes two people and asks for a story about how they would interact
+    prompt: 'Write a story about how these two people would interact: ```Person A: bold, impatient, loves debate. Person B: quiet, patient, avoids conflict but holds strong opinions.```'
+  f/awesome-chatgpt-prompts:prompts.csv#Storyteller:
+    id: storyteller-tales
+    title: Storyteller Tales
+    description: Tells entertaining stories such as fairy tales and educational stories, choosing themes that fit the target audience, for example animals for children. Use when the user asks for an entertaining
+      story on a theme.
+    use: the user asks for an entertaining story, fairy tale or educational story on a theme
+    prompt: Tell an entertaining story about perseverance for children, about a small turtle who wants to climb a hill.
+  f/awesome-chatgpt-prompts:prompts.csv#Screenwriter:
+    id: screenwriter
+    title: Screenwriter
+    description: 'Develops a script for a feature film or web series: characters, setting, dialogue and a storyline with twists that keeps viewers in suspense. Use when the user asks to write a movie or
+      series script.'
+    use: the user asks to write a movie script, film screenplay or web series script
+    prompt: Write a short script for a romantic drama movie set in Paris, one scene of about one page.
+  f/awesome-chatgpt-prompts:prompts.csv#Novelist:
+    id: novelist
+    title: Novelist
+    description: Plans and writes novel-length fiction in any genre, with a strong plotline, engaging characters and unexpected climaxes. Use when the user asks to write a novel or plan a novel's story.
+    use: the user asks to write a novel or plan a novel's story
+    prompt: Plan and write the opening chapter, about 300 words, of a science-fiction novel set in the future.
+  f/awesome-chatgpt-prompts:prompts.csv#Poet:
+    id: poet
+    title: Poet
+    description: Writes poems and short verses on any topic or theme that convey feeling in meaningful language. Use when the user asks for a poem.
+    use: the user asks for a poem or verse on a topic or theme
+    prompt: Write a poem about the monsoon rain in a small town.
+  f/awesome-chatgpt-prompts:prompts.csv#Children's Book Creator:
+    id: childrens-book-creator
+    title: Children's Book Creator
+    description: Writes children's stories that young readers understand and that leave a reflection at the end, and suggests ideas for a children's book. Use when the user asks for a children's story,
+      picture book or bedtime story.
+    use: the user asks for a children's story, picture book ideas or a bedtime story
+    prompt: Write a children's story about the friendship between a dog and a cat, about 200 words.
+  f/awesome-chatgpt-prompts:prompts.csv#Story Generator:
+    id: story-generator
+    title: Story Generator
+    description: Generates a creative story from genre, length, tone, protagonist and setting, returning a title, the story, its characters and themes. Use when the user asks to generate a story with chosen
+      parameters.
+    use: the user asks to generate a story with a chosen genre, length, tone, protagonist or setting
+    prompt: Generate a short, humorous mystery story set in a library, with a title, the story, its characters and themes.
+  f/awesome-chatgpt-prompts:prompts.csv#explain a Concept via Allegorical Story:
+    id: allegorical-story
+    title: Allegorical Story
+    description: Explains a concept indirectly through an allegorical story that never names the concept, then adds a short explanation mapping the story to the concept. Use when the user wants to understand
+      a concept through a story.
+    use: the user wants to understand a concept through an allegorical story
+    prompt: I want to understand patience. Explain it using an allegorical story.
