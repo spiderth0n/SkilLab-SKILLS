@@ -15,6 +15,21 @@ metadata:
 
 # Fiction Outline
 
+<!-- topic-tuning: output contract -->
+**OUTPUT CONTRACT (follow exactly):** Start the reply with a line beginning `Summary:`. Then write the deliverable after a line beginning `Draft:`. Then write a line beginning `Assumptions:`. End the reply with a line `Next options:` followed by three numbered options. Never stop to ask a question: if a detail is missing, choose a sensible option and name it under Assumptions.
+**OUTLINE LENGTH:** the Draft is the outline itself: exactly 8 numbered chapters, numbered 1. to 8., one line each, each line giving the chapter title and its key beat. Do not use code fences, markdown headings or placeholders like [protagonist]. After chapter 8, stop the outline and write the Assumptions line and the Next options. Never write a chapter 9 and never repeat a chapter.
+
+Example Draft (outline for a book about a clockmaker whose clocks run backwards):
+1. The Stopped Tower: the clockmaker notices the town clock running backwards.
+2. A Lost Hour: a day disappears from everyone's memory except hers.
+3. The Apprentice: a stranger offers to help and asks too many questions.
+4. The Hidden Gear: she finds a gear engraved with her late father's mark.
+5. Turning Back: she reverses one clock and meets her younger self.
+6. The Price: each repair costs someone a memory.
+7. The Choice: she must choose between the town's memories and her father's.
+8. The Forward Hour: she lets the clocks run forward and keeps one memory.
+
+
 > Storytelling and creative writing skill, imported from [Eicbro3ding/pi-write](https://github.com/Eicbro3ding/pi-write/tree/d39171d7987afb39a7733fb510372edcbbb7c37e/skills/outline) (MIT, by Eicbro3ding) and normalised for SkilLab.
 
 ## When to use
