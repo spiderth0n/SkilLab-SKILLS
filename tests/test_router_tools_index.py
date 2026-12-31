@@ -144,7 +144,7 @@ def test_committed_index_is_consistent_and_is_not_a_skill(root, manifest):
     assert data["generated"] is True
     assert data["tool_count"] == len(data["tools"])
     assert idx.SHA.fullmatch(data["source"]["commit"])
-    assert data["source"]["branch"] == "SkilLab-Router-V1"
+    assert data["source"]["branch"] == "SkilLab-Router-V2"
     doc = (root / idx.DOC).read_text(encoding="utf-8")
     assert data["source"]["commit"] in doc
     rows = [line for line in doc.splitlines() if line.startswith("| " + chr(96))]
@@ -167,8 +167,8 @@ def test_workflow_uses_only_builtin_token_and_v1(root):
     assert wf["permissions"] == {"contents": "read"}
     refresh = wf["jobs"]["refresh"]
     assert refresh["permissions"] == {"contents": "write"}
-    assert refresh["steps"][0]["with"] == {"ref": "SkilLab-SKILLS-V1", "token": "$" + "{{ github.token }}"}
+    assert refresh["steps"][0]["with"] == {"ref": "SkilLab-SKILLS-V2", "token": "$" + "{{ github.token }}"}
     script = refresh["steps"][-1]["run"]
-    assert "branch=SkilLab-SKILLS-V1" in script
+    assert "branch=SkilLab-SKILLS-V2" in script
     assert "--force" not in script
     assert "drift-check" in wf["jobs"]

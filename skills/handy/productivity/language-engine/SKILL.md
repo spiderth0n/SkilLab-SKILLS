@@ -24,9 +24,9 @@ metadata:
 ## How to work
 
 1. Understand the request in its own language. Never translate it.
-2. Trim: leave out greetings, "please" and "thank you" in that language, at the start and at the end, and list them after "Left out:". Copy every other word exactly as the user wrote it, in the same order.
+2. Trim: remove every greeting, "please" and "thank you" word at the start AND at the end (such as Hi, Hello, please, Thanks, Thank you, নমস্কার, দয়া করে, ধন্যবাদ, வணக்கம், தயவுசெய்து, நன்றி, नमस्ते, कृपया, धन्यवाद), and list them after "Left out:". Keep only the remaining core words in "Trimmed request:".
 3. List the user's own keywords, copied from the request. Keep each word's ending as written, and never add a keyword that is not in it.
-4. Name the language in English. When the trimmed request is in Latin letters with words like mera, karo and hai, the language is Mixed Hinglish.
+4. Name the language in English. When the request is in Latin letters with Romanized Hindi words (mera, karo, isme, aa, raha, hai, theek, bahut), write "Detected language: Hinglish" and start Confirmation with "Yeh prompt istemal kiya jayega:".
 5. Confirm with the line for that language from the list below, then the trimmed request. For Tamil the Confirmation line always starts with the Tamil line நான் இதைப் பயன்படுத்துவேன்: copied exactly, never with the request alone. A Tamil request then goes on through Skimmer and P-Delay. For Arabic the Confirmation line always starts with the Arabic line هذا ما سأستخدمه: copied exactly. Arabic is written in Arabic letters; Persian and Urdu share the script but are not Arabic, and their requests go to Polyglot.
 6. Pass the trimmed request on to the Router, then Skimmer and P-Delay.
 
@@ -125,15 +125,15 @@ Next options:
 3. Use Polyglot and work in English instead
 ~~~
 
-For a request in Hinglish, "Hello, please mera SQL query theek karo, bahut slow hai. Thank you!", the response follows this shape:
+For a request in Hinglish, "Hi, please mera SQL query theek karo, isme bug aa raha hai. Thanks!", the response follows this shape:
 
 ~~~text
 Summary: The Language Engine keeps the request in the user's own language.
-Left out: Hello, please, Thank you
-Trimmed request: mera SQL query theek karo, bahut slow hai.
-Own keywords: SQL, query, theek, slow
-Detected language: Mixed Hinglish
-Confirmation: Yeh prompt istemal kiya jayega: mera SQL query theek karo, bahut slow hai.
+Left out: Hi, please, Thanks
+Trimmed request: mera SQL query theek karo, isme bug aa raha hai.
+Own keywords: SQL, query, theek, bug
+Detected language: Hinglish
+Confirmation: Yeh prompt istemal kiya jayega: mera SQL query theek karo, isme bug aa raha hai.
 Next: the Router runs the Hinglish request, and the answer comes back in Hinglish.
 Next options:
 1. Run this request
@@ -185,3 +185,9 @@ Next options:
 Original work by the SkilLab-SKILLS maintainers (spiderth0n), released under the repo's MIT licence. The word list `scripts/lexicon.json` comes from English Wiktionary's translation tables (CC BY-SA 4.0).
 
 **FINAL RULE: never translate the request. The last part of your reply is the line "Next options:" and three numbered choices.**
+
+## Checklist
+
+- Start with `Summary:` and end with `Next options:` and 3 numbered choices.
+- Drop every `Left out:` word from `Trimmed request:` (in Bengali, stop `Trimmed request:` right at `।`).
+- For Latin-script Hindi+English (`mera`, `karo`, `isme`, `aa raha hai`), write `Detected language: Hinglish` and `Confirmation: Yeh prompt istemal kiya jayega: <trimmed request>`.
