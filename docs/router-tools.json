@@ -7,10 +7,10 @@
   "source": {
     "repository": "https://github.com/spiderth0n/SkilLab-Router",
     "branch": "SkilLab-Router-V2",
-    "commit": "8dec51b09b8eb90d7bf3b47b224109d688be0f94",
+    "commit": "8d1edd2e85a833ba55bbc3567b7e94cc9081b319",
     "manifest": "https://raw.githubusercontent.com/spiderth0n/SkilLab-Router/refs/heads/SkilLab-Router-V2/tools.manifest.json",
-    "manifest_at_commit": "https://raw.githubusercontent.com/spiderth0n/SkilLab-Router/8dec51b09b8eb90d7bf3b47b224109d688be0f94/tools.manifest.json",
-    "manifest_sha256": "66b49a505d46f6e7f9b0d2641fcfb0c8ffe1839ed6d88bdc4ddf24b1a7e2b13c"
+    "manifest_at_commit": "https://raw.githubusercontent.com/spiderth0n/SkilLab-Router/8d1edd2e85a833ba55bbc3567b7e94cc9081b319/tools.manifest.json",
+    "manifest_sha256": "b037907f9b40de1342cd5fdd2a6d6c35cb4800f2e1057581c6ce2b79bc5e19a6"
   },
   "live": {
     "mcp_stdio": "skillab-router-mcp",
@@ -19,7 +19,7 @@
     "cli": "skillab-router tools --json",
     "python": "skillab_router.tool_export.export_tools"
   },
-  "tool_count": 28,
+  "tool_count": 32,
   "tools": [
     {
       "name": "route_request",
@@ -130,8 +130,24 @@
       "pointer": "/tools/26"
     },
     {
-      "name": "router_info",
+      "name": "discovery_study",
       "pointer": "/tools/27"
+    },
+    {
+      "name": "discovery_proficiency_score",
+      "pointer": "/tools/28"
+    },
+    {
+      "name": "discovery_vm_sizing",
+      "pointer": "/tools/29"
+    },
+    {
+      "name": "discovery_handover",
+      "pointer": "/tools/30"
+    },
+    {
+      "name": "router_info",
+      "pointer": "/tools/31"
     }
   ]
 }

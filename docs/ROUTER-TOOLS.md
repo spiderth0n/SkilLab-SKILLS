@@ -7,9 +7,9 @@ Generated, do not edit. Refresh with `python tools/build_router_tools_index.py`.
 These are Router runtime tools, not skills. They are not included in `skills.manifest.json` or in skill counts.
 The Router's live MCP `tools/list` response is the only authoritative copy. This index points to it.
 
-- Source commit: [8dec51b09b8eb90d7bf3b47b224109d688be0f94](https://github.com/spiderth0n/SkilLab-Router/commit/8dec51b09b8eb90d7bf3b47b224109d688be0f94) on `SkilLab-Router-V2`
+- Source commit: [8d1edd2e85a833ba55bbc3567b7e94cc9081b319](https://github.com/spiderth0n/SkilLab-Router/commit/8d1edd2e85a833ba55bbc3567b7e94cc9081b319) on `SkilLab-Router-V2`
 - Full definitions (descriptions, input schemas, HTTP and CLI doors): [Router tools manifest](https://raw.githubusercontent.com/spiderth0n/SkilLab-Router/refs/heads/SkilLab-Router-V2/tools.manifest.json)
-- Tools: 28
+- Tools: 32
 
 Read the index with `python tools/build_router_tools_index.py --show --json` or `load_index()` in that script.
 Read full current definitions with `python tools/build_router_tools_index.py --show --live --json`,
@@ -44,4 +44,8 @@ Read full current definitions with `python tools/build_router_tools_index.py --s
 | `drift_detector` | <code>POST /mcp</code><br><code>POST /v1/drift-detector</code> | <code>skillab-router mcp --once drift_detector --args JSON</code><br><code>skillab-router drift-detector</code> |
 | `cost_sentinel` | <code>POST /mcp</code><br><code>POST /v1/cost-sentinel</code> | <code>skillab-router mcp --once cost_sentinel --args JSON</code><br><code>skillab-router cost-sentinel</code> |
 | `p_delay` | <code>POST /mcp</code><br><code>POST /v1/p-delay/resolve</code> | <code>skillab-router mcp --once p_delay --args JSON</code><br><code>skillab-router p-delay</code> |
+| `discovery_study` | <code>POST /mcp</code><br><code>POST /v1/discovery/study</code> | <code>skillab-router mcp --once discovery_study --args JSON</code> |
+| `discovery_proficiency_score` | <code>POST /mcp</code> | <code>skillab-router mcp --once discovery_proficiency_score --args JSON</code> |
+| `discovery_vm_sizing` | <code>POST /mcp</code><br><code>POST /v1/discovery/vm-sizing</code> | <code>skillab-router mcp --once discovery_vm_sizing --args JSON</code> |
+| `discovery_handover` | <code>POST /mcp</code> | <code>skillab-router mcp --once discovery_handover --args JSON</code> |
 | `router_info` | <code>POST /mcp</code><br><code>GET /v1/info</code> | <code>skillab-router mcp --once router_info --args JSON</code><br><code>skillab-router info</code> |
