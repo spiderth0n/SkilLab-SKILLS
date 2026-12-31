@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "creative-writing",
   "title": "Storytelling and creative writing",
-  "count": 24,
+  "count": 25,
   "skills": [
     {
       "id": "adapt-screenplay",
@@ -175,23 +175,6 @@
       "speech_friendly": true
     },
     {
-      "id": "game-story",
-      "name": "Game Story",
-      "category": "creative-writing",
-      "version": "1.0.0",
-      "path": "skills/handy/creative-writing/game-story",
-      "description": "Creates, extracts, audits or rewrites a game's story: premise, cast, antagonist, world, tone, and the beat map tied to missions and progression. Use when the user asks to write or review a game story.",
-      "flagship": false,
-      "origin": "imported",
-      "license": "MIT",
-      "triggers": [
-        "I ask to write, extract, audit or rewrite a game's story.",
-        "Can you do a Game Story for me?",
-        "Use the game-story skill on my request."
-      ],
-      "speech_friendly": true
-    },
-    {
       "id": "leeway-screenplay",
       "name": "Leeway screenplay",
       "category": "creative-writing",
@@ -222,6 +205,23 @@
         "I need a 管理小说世界观资产 —— 地点（location）和体系（system，含力量体系/政治/科技/宗教/经济/军事/社会）。当用户说\"构建世界观\"、\"加一个地点\"、\"设计魔法体系\"、\"政治体系\"、\"修真体系\"、\"科技背景\"、\"加阵营\"、\"add location\" 等时触发。每个.",
         "Can you do a Novel worldbuilding for me?",
         "Use the novel-worldbuilding skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "outline-story",
+      "name": "Outline Story",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/outline-story",
+      "description": "Outlines a story in a chosen structure (three-act, save-the-cat, hero's journey or kishotenketsu) with beats, subplots and turning points, and flags every link where events follow by coincidence instead of cause. Use it before drafting a story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I need help before drafting a story, when the user asks for a plot outline or beat sheet.",
+        "Can you do a Outline Story for me?",
+        "Use the outline-story skill on my request."
       ],
       "speech_friendly": true
     },
@@ -269,6 +269,23 @@
       "license": "MIT",
       "triggers": [
         "I want to write, revise, format, outline or export a screenplay in Ghostwriter: drafting scenes from a description, rewriting dialogue."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "screenplay-format",
+      "name": "Screenplay Format",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/screenplay-format",
+      "description": "Converts prose or notes into correctly formatted screenplay pages with sluglines, action lines, character cues, dialogue and transitions, written so only what a camera can show appears. Use when the user says format this as a screenplay, write a script scene or turn my story into a screenplay.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I say format this as a screenplay, write a script scene or turn my story into a screenplay.",
+        "Can you do a Screenplay Format for me?",
+        "Use the screenplay-format skill on my request."
       ],
       "speech_friendly": true
     },

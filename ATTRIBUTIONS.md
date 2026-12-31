@@ -117,5 +117,6 @@ If you are an upstream author and want something changed or removed, open an iss
 | [gofastercloud/worldbuilder](https://github.com/gofastercloud/worldbuilder) | 0513ca0dbae5 | MIT | Dave Barton | 1 |
 | [SamoTech/skills-tree](https://github.com/SamoTech/skills-tree) | e05261ab97fa | MIT | Ossama Hashim (https://github.com/SamoTech) | 1 |
 | [jackterror/writers-room-story-engine](https://github.com/jackterror/writers-room-story-engine) | f146ab0a7778 | MIT | Jack Dalrymple | 1 |
-| [drazenbebic/skills](https://github.com/drazenbebic/skills) | fd9a054f1283 | MIT | Drazen Bebic | 1 |
 | [diaryofamademan/skills](https://github.com/diaryofamademan/skills) | 42cac0dc75ed | MIT | Ian Balina | 1 |
+| [hermes-hq/hodios-dist](https://github.com/hermes-hq/hodios-dist) | 88b52b644545 | CC0-1.0 | hermes-hq | 1 |
+| [Lucki74/draggy](https://github.com/Lucki74/draggy) | 66c63e835134 | Apache-2.0 | The Draggy authors | 1 |

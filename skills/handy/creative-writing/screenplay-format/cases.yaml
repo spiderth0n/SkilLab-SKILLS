@@ -1,5 +1,5 @@
-# SkilLab-test cases for game-story. They pass offline with the fake model;
-# run e.g. skillab-test test skills/handy/creative-writing/game-story --model claude --judge claude for a real check.
+# SkilLab-test cases for screenplay-format. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/creative-writing/screenplay-format --model claude --judge claude for a real check.
 defaults:
   models:
   - fake
@@ -7,7 +7,7 @@ defaults:
   judge: fake
 cases:
 - id: core-request
-  prompt: I ask to write, extract, audit or rewrite a game's story.
+  prompt: I say format this as a screenplay, write a script scene or turn my story into a screenplay.
   expect:
     uses_skill: true
     output_contains:
@@ -23,10 +23,10 @@ cases:
     uses_skill: false
 triggers:
 - id: positive-1
-  prompt: Can you do a Game Story for me?
+  prompt: Can you do a Screenplay Format for me?
   expect_skill: true
 - id: positive-2
-  prompt: Use the game-story skill on my request.
+  prompt: Use the screenplay-format skill on my request.
   expect_skill: true
 - id: negative-1
   prompt: Write a haiku about the monsoon

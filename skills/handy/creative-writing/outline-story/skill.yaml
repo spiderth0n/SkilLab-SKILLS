@@ -1,18 +1,19 @@
-id: game-story
-name: Game Story
+id: outline-story
+name: Outline Story
 version: 1.0.0
 tier: handy
 category: creative-writing
-description: 'Creates, extracts, audits or rewrites a game''s story: premise, cast, antagonist, world, tone, and the beat
-  map tied to missions and progression. Use when the user asks to write or review a game story.'
+description: Outlines a story in a chosen structure (three-act, save-the-cat, hero's journey or kishotenketsu) with beats,
+  subplots and turning points, and flags every link where events follow by coincidence instead of cause. Use it before drafting
+  a story.
 flagship: false
 origin: imported
-license: MIT
+license: CC0-1.0
 triggers:
   positive:
-  - I ask to write, extract, audit or rewrite a game's story.
-  - Can you do a Game Story for me?
-  - Use the game-story skill on my request.
+  - I need help before drafting a story, when the user asks for a plot outline or beat sheet.
+  - Can you do a Outline Story for me?
+  - Use the outline-story skill on my request.
   negative:
   - What's the capital of France?
   - Write a haiku about the monsoon
@@ -81,7 +82,7 @@ failure_modes:
   description: Facts, figures, quotes or citations are stated that are not in the input or verifiable.
   mitigation: Ground every claim in the input or mark it as an assumption to verify.
 prompt_template:
-  template: 'You are working as: Game Story (SkilLab handy/creative-writing).
+  template: 'You are working as: Outline Story (SkilLab handy/creative-writing).
 
     Follow the instructions in SKILL.md for this skill.
 
@@ -126,9 +127,9 @@ next_options:
 - Apply the same approach to the next item.
 - Export this skill to another agent with SkilLab-hub, or test it with SkilLab-test.
 source:
-  repo: drazenbebic/skills
-  url: https://github.com/drazenbebic/skills/tree/fd9a054f12836c20735210bb2b587ec5d443887f/skills/game-story
-  path: skills/game-story/SKILL.md
-  commit: fd9a054f1283
-  license: MIT
-  author: Drazen Bebic
+  repo: hermes-hq/hodios-dist
+  url: https://github.com/hermes-hq/hodios-dist/tree/88b52b644545aeffbc9bc01fc2864e993b2a3dad/skills/outline-story
+  path: skills/outline-story/SKILL.md
+  commit: 88b52b644545
+  license: CC0-1.0
+  author: hermes-hq
