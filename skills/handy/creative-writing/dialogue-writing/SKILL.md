@@ -15,6 +15,23 @@ metadata:
 
 # Dialogue Writing
 
+<!-- topic-tuning: output contract -->
+**OUTPUT CONTRACT (follow exactly):** Start the reply with a line beginning `Summary:`. Then write the deliverable after a line beginning `Draft:`. Then write a line beginning `Assumptions:`. End the reply with a line `Next options:` followed by three numbered options. Never stop to ask a question: if a detail is missing, choose a sensible option and name it under Assumptions.
+**SCENE LENGTH:** the Draft is exactly 10 numbered dialogue lines, numbered 1. to 10., alternating speakers. After line 10, stop the dialogue and write the Assumptions line and the Next options. Never write a line 11 and never repeat a line.
+
+Example Draft:
+1. Detective: You were the last person to see her.
+2. Suspect: Lots of people saw her that night.
+3. Detective: But only your car was parked outside.
+4. Suspect: I lent my car to a friend.
+5. Detective: Which friend?
+6. Suspect: Someone you wouldn't know.
+7. Detective: Try me.
+8. Suspect: I'd rather talk about the weather.
+9. Detective: The weather didn't leave footprints by the door.
+10. Suspect: Then maybe you should ask the rain.
+
+
 > Storytelling and creative writing skill, imported from [20Youssef10/NovelForge](https://github.com/20Youssef10/NovelForge/tree/ddfb46055ce5d1577220a5904511400ed862869e/skills/dialogue) (MIT, by ShinZero) and normalised for SkilLab.
 
 ## When to use

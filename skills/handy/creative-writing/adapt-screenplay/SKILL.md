@@ -15,6 +15,12 @@ metadata:
 
 # Adapt screenplay
 
+<!-- topic-tuning: output contract -->
+**OUTPUT CONTRACT (follow exactly):** Start the reply with a line beginning `Summary:`. Then write the deliverable after a line beginning `Draft:`. Then write a line beginning `Assumptions:`. End the reply with a line `Next options:` followed by three numbered options. Never stop to ask a question: if a detail is missing, choose a sensible option and name it under Assumptions.
+**LENGTH:** keep the Draft under 260 words and never repeat a sentence or a phrase, so the `Next options:` lines always fit in the reply.
+**DO THE TASK:** write the actual story, outline, scene, poem, world sheet or revision the user asked for, not advice about how to write it and not a plan.
+
+
 > Storytelling and creative writing skill, imported from [badgids/Story-Film-Skills](https://github.com/badgids/Story-Film-Skills/tree/5ec9daf3950a987424a879ab5fef583b013afa8a/skills/adapt-screenplay) (Apache-2.0, by badgids) and normalised for SkilLab.
 
 ## When to use
