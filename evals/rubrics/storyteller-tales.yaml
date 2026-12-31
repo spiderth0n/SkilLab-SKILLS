@@ -1,0 +1,24 @@
+skill: storyteller-tales
+tier: handy
+notes: QG rubric for storyteller-tales. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: Tell an entertaining story about perseverance for children, about a small turtle who wants to climb a hill.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Tells entertaining stories such as fairy tales and educational
+    stories, choosing themes that fit the target audience, for example animals for children.'

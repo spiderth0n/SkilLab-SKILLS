@@ -1,0 +1,25 @@
+skill: worldbuilding-ledger
+tier: handy
+notes: QG rubric for worldbuilding-ledger. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: Build a story world fact ledger for a desert city where water is traded as currency, listing places, factions and
+    rules with consistency checks.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Constructs fictional settings as an explicit fact ledger
+    with category constraints and consistency checks so a story world stays coherent as it grows.'

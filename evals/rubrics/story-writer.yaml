@@ -1,0 +1,25 @@
+skill: story-writer
+tier: handy
+notes: QG rubric for story-writer. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: Write a short story opening scene, about 200 words, about a girl who discovers a hidden door in her grandmother's
+    attic.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Develops original creative fiction from concept to completion:
+    premise, characters, world, three-act plot outline, scenes, dialogue and revision.'
