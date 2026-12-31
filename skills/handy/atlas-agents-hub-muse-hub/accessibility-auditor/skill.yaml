@@ -8,7 +8,7 @@ description: Audit web pages and components for WCAG 2.2 accessibility complianc
   works, or prepare for accessibility regulations like the European Accessibility Act or ADA.
 flagship: false
 origin: imported
-license: MIT
+license: Apache-2.0
 triggers:
   positive:
   - I need help with a user asks to check accessibility, find a11y issues, audit for WCAG compliance, fix screen reader problems,
@@ -132,5 +132,5 @@ source:
   url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/accessibility-auditor
   path: collections/library/skills/accessibility-auditor/SKILL.md
   commit: 42df6aa0b2b4
-  license: MIT
+  license: Apache-2.0
   author: Muse AI Agent Presets contributors

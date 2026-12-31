@@ -13,6 +13,7 @@ from __future__ import annotations
 import argparse
 import csv
 import re
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -20,7 +21,9 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import ROOT, agent_to_skill, use_from_description, write_skill  # noqa: E402
+from license_files import resolve_license  # noqa: E402
 
 SOURCES = {
     "volt": {"repo": "VoltAgent/awesome-claude-code-subagents", "license": "MIT", "author": "VoltAgent and contributors",
@@ -242,6 +245,7 @@ def main() -> int:
             body = re.sub(r"^I want you to act as", "Act as", body, flags=re.I)
             body = re.sub(r"\bI will\b", "the user will", body)
             desc = ""
+        lic, own_license = resolve_license(dirs[src], p, meta["license"])
         sid = row["id"] or slug(row["name"])
         title = row["name"] if src == "chatgpt" and not row["id"] else title_of(sid)
         use = row["use"]
@@ -255,15 +259,25 @@ def main() -> int:
             else "https://github.com/%s/tree/%s/%s" % (meta["repo"], shas[src], folder)
         spec = {
             "id": sid, "tier": row["tier"], "category": row["category"], "title": title, "description": desc, "use": use,
-            "guidance": body if src == "anthropic" else agent_to_skill_body(sanitize(body)), "origin": "imported", "license": meta["license"],
+            "guidance": body if src == "anthropic" else agent_to_skill_body(sanitize(body)), "origin": "imported", "license": lic,
             "copy_dir": copy_dir,
             "source": {"repo": meta["repo"], "url": url, "path": rel_path + ("#" + row["name"] if src == "chatgpt" else ""),
-                       "commit": shas[src][:12], "license": meta["license"], "author": meta["author"]},
+                       "commit": shas[src][:12], "license": lic, "author": meta["author"]},
             "tags": [src],
         }
         if src == "chatgpt" and r.get("contributor"):
             spec["source"]["author"] = "%s (prompt by %s)" % (meta["author"], r["contributor"].strip())
-        written.append(write_skill(spec))
+        dest = write_skill(spec)
+        written.append(dest)
+        if own_license:
+            preserved = dest / own_license.name
+            if not preserved.exists():
+                shutil.copyfile(own_license, preserved)
+            licenses_dir = ROOT / "licenses"
+            licenses_dir.mkdir(exist_ok=True)
+            shared = licenses_dir / ("%s-%s.txt" % (meta["repo"].replace("/", "__"), lic))
+            if not shared.exists():
+                shared.write_text(own_license.read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
     lic = ROOT / "licenses"
     lic.mkdir(exist_ok=True)
     for k, meta in SOURCES.items():

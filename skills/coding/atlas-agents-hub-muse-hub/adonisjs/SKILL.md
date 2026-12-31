@@ -1,7 +1,7 @@
 ---
 name: adonisjs
 description: Builds full-stack web applications with AdonisJS — a batteries-included Node.js framework with ORM, auth, validation, and mailer built-in. Use when someone asks to 'build a web app with Node.js', 'Laravel for Node.js', 'full-stack Node framework', 'AdonisJS', 'batteries-included backend', or 'Node.js with built-in ORM and auth'. Covers Lucid ORM, auth (sessions, tokens, social), VineJS validation, Edge templates, and deployment.
-license: MIT
+license: Apache-2.0
 metadata:
   version: 1.0.0
   tags: coding, atlas-agents-hub-muse-hub
@@ -9,13 +9,13 @@ metadata:
   category: atlas-agents-hub-muse-hub
   origin: imported
   source_url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/adonisjs
-  source_license: MIT
+  source_license: Apache-2.0
   source_author: Muse AI Agent Presets contributors
 ---
 
 # Adonisjs
 
-> Discovered in [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/adonisjs) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
+> Discovered in [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/adonisjs) (Apache-2.0, by Muse AI Agent Presets contributors) and normalised for SkilLab.
 
 ## When to use
 
@@ -357,4 +357,4 @@ End most replies by offering choices like these:
 
 ## Source and licence
 
-Adapted from Atlas-Agents-Hub/muse-hub, file collections/library/skills/adonisjs/SKILL.md, at commit 42df6aa0b2b4. Licence: MIT. Copyright Muse AI Agent Presets contributors. See LICENSE.txt or the repo's licenses/ folder.
+Adapted from Atlas-Agents-Hub/muse-hub, file collections/library/skills/adonisjs/SKILL.md, at commit 42df6aa0b2b4. Licence: Apache-2.0. Copyright Muse AI Agent Presets contributors. See LICENSE.txt or the repo's licenses/ folder.

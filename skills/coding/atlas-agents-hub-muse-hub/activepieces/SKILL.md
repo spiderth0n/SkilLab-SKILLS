@@ -1,7 +1,7 @@
 ---
 name: activepieces
 description: Activepieces is an open-source workflow automation platform with a visual builder, 400+ integrations ('pieces'), code steps, branching, loops, and webhooks. Use when a user asks to self-host a Zapier or n8n alternative, automate workflows with a no-code builder, build a custom integration piece, or set up open-source business automation.
-license: MIT
+license: Apache-2.0
 metadata:
   version: 1.0.0
   tags: coding, atlas-agents-hub-muse-hub
@@ -9,13 +9,13 @@ metadata:
   category: atlas-agents-hub-muse-hub
   origin: imported
   source_url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/activepieces
-  source_license: MIT
+  source_license: Apache-2.0
   source_author: Muse AI Agent Presets contributors
 ---
 
 # Activepieces
 
-> Discovered in [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/activepieces) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
+> Discovered in [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/activepieces) (Apache-2.0, by Muse AI Agent Presets contributors) and normalised for SkilLab.
 
 ## When to use
 
@@ -206,4 +206,4 @@ End most replies by offering choices like these:
 
 ## Source and licence
 
-Adapted from Atlas-Agents-Hub/muse-hub, file collections/library/skills/activepieces/SKILL.md, at commit 42df6aa0b2b4. Licence: MIT. Copyright Muse AI Agent Presets contributors. See LICENSE.txt or the repo's licenses/ folder.
+Adapted from Atlas-Agents-Hub/muse-hub, file collections/library/skills/activepieces/SKILL.md, at commit 42df6aa0b2b4. Licence: Apache-2.0. Copyright Muse AI Agent Presets contributors. See LICENSE.txt or the repo's licenses/ folder.

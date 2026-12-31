@@ -8,7 +8,7 @@ description: Actix Web is a high-performance async web framework for Rust. It pr
   an Actix handler or middleware, handle errors with ResponseError, share a database pool, or test an Actix service.
 flagship: false
 origin: imported
-license: MIT
+license: Apache-2.0
 triggers:
   positive:
   - I need help with a user asks to build a Rust REST API, add an Actix handler or middleware, handle errors with ResponseError,
@@ -154,5 +154,5 @@ source:
   url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/actix-web
   path: collections/library/skills/actix-web/SKILL.md
   commit: 42df6aa0b2b4
-  license: MIT
+  license: Apache-2.0
   author: Muse AI Agent Presets contributors

@@ -23,8 +23,10 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from common import ROOT, SKILLS, use_from_description  # noqa: E402
 from import_sources import agent_to_skill_body, describe, git_sha, sanitize, slug, split_fm, title_of  # noqa: E402
+from license_files import folder_license_files, resolve_license  # noqa: E402
 
 # dir name -> (repo, licence file, copyright holder as written in the LICENSE)
 SOURCES = {
@@ -169,6 +171,8 @@ def main() -> int:
     log = []
     for s in keep:
         repo, _, holder = SOURCES[s["dir"]]
+        upstream = args.sources / s["dir"]
+        skill_license, own_license = resolve_license(upstream, upstream / s["path"], "MIT")
         sha = shas[s["dir"]]
         folder = str(Path(s["path"]).parent.as_posix())
         url = "https://github.com/%s/tree/%s/%s" % (repo, sha, folder)
@@ -176,20 +180,23 @@ def main() -> int:
         use = use_from_description(desc) if desc else "the user needs %s" % title_of(s["id"]).lower()
         spec = {"id": s["id"], "tier": s["tier"], "category": s["category"], "title": title_of(s["id"]),
                 "description": desc or describe(use), "use": use, "guidance": agent_to_skill_body(sanitize(s["body"])),
-                "origin": "imported", "license": "MIT",
-                "source": {"repo": repo, "url": url, "path": s["path"], "commit": sha[:12], "license": "MIT",
+                "origin": "imported", "license": skill_license,
+                "source": {"repo": repo, "url": url, "path": s["path"], "commit": sha[:12], "license": skill_license,
                            "author": holder},
                 "tags": [s["category"]]}
         dest = common.write_skill(spec)
         src_dir = args.sources / s["dir"] / folder
         extra = []
-        for f in sorted(src_dir.glob("LICEN[CS]E*")):  # per-skill licence files travel with the skill
+        for f in folder_license_files(src_dir):  # per-skill licence files travel with the skill
             shutil.copyfile(f, dest / ("UPSTREAM-" + f.name if f.suffix else "UPSTREAM-%s.txt" % f.name))
             extra.append(f.name)
+        shared = lic / ("%s-%s.txt" % (repo.replace("/", "__"), skill_license))
+        if own_license and not shared.exists():
+            shutil.copyfile(own_license, shared)
         log.append({"id": s["id"], "path": dest.relative_to(ROOT).as_posix(), "tier": s["tier"], "tier_cues": s["tier_cues"],
-                    "source_repo": repo, "source_path": s["path"], "commit": sha, "license": "MIT",
+                    "source_repo": repo, "source_path": s["path"], "commit": sha, "license": skill_license,
                     "copyright": "Copyright (c) %s" % holder, "sha256_upstream": s["sha256"],
-                    "license_text": "licenses/%s-MIT.txt" % repo.replace("/", "__"), "skill_license_files": extra})
+                    "license_text": "licenses/%s-%s.txt" % (repo.replace("/", "__"), skill_license), "skill_license_files": extra})
     (lic / "PROVENANCE-batch2.json").write_text(json.dumps({
         "classifier": "skillab_router.classify.tier_cues (unchanged); argmax of cues, handy when none",
         "dedupe": "sha256 of upstream SKILL.md, CRLF->LF, whitespace collapsed, stripped",

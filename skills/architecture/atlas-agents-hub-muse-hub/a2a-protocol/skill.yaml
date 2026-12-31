@@ -11,7 +11,7 @@ description: 'Builds Agent2Agent (A2A) servers and clients, the open protocol (o
   agent discovery, a2a sdk, a2a task.'
 flagship: false
 origin: imported
-license: MIT
+license: Apache-2.0
 triggers:
   positive:
   - I want to create an A2A-compliant agent, build an Agent Card, implement task management, connect agents across frameworks,
@@ -142,5 +142,5 @@ source:
   url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/a2a-protocol
   path: collections/library/skills/a2a-protocol/SKILL.md
   commit: 42df6aa0b2b4
-  license: MIT
+  license: Apache-2.0
   author: Muse AI Agent Presets contributors

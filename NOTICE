@@ -59,6 +59,14 @@ The full licence texts are in licenses/.
 - TalentOS-AI/ai-agent-skills @ 3b167bc - MIT License - Copyright (c) 2026 Jimmy Wang
   licenses/TalentOS-AI__ai-agent-skills-MIT.txt
   (2026-12 batch; per-skill provenance in licenses/PROVENANCE-batch2.json)
+- Atlas-Agents-Hub/muse-hub @ 42df6aa0b2b4 - MIT License (25 skills)
+  licenses/Atlas-Agents-Hub__muse-hub-MIT.txt
+- Atlas-Agents-Hub/muse-hub @ 42df6aa0b2b4 - Apache License 2.0 (10 skills; per-skill LICENSE.txt and NOTICE.txt)
+  licenses/Atlas-Agents-Hub__muse-hub-Apache-2.0.txt
+  Original source: TerminalSkills/skills (https://github.com/TerminalSkills/skills), author terminal-skills.
+  Skills: accessibility-auditor, 3dsmax-rendering, 3dsmax-scripting, a2ui, ably, aceternity-ui, activepieces, actix-web, adonisjs, a2a-protocol.
+  These skills were adapted for Muse Hub and then normalised for SkilLab. Their original LICENSE.txt and
+  NOTICE.txt files, which record the upstream revisions, are kept unchanged in each skill folder.
 
 Apache-2.0 notice: the skills from anthropics/skills were modified (frontmatter metadata added, skill.yaml and
 cases.yaml added, a source and licence section appended). Their original LICENSE.txt is kept in each folder.

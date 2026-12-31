@@ -198,7 +198,14 @@ def update_attributions(passed: list[dict]) -> None:
             continue
         url = items[0].get("url", "")
         commit = url.split("/blob/")[1].split("/")[0][:12] if "/blob/" in url else ""
-        add.append("| [%s](https://github.com/%s) | %s | MIT | %s | %d |\n" % (repo, repo, commit, repo.split("/")[0], len(items)))
+        licenses = set()
+        for item in items:
+            meta = ROOT / item.get("dest", "missing") / "skill.yaml"
+            data = yaml.safe_load(meta.read_text(encoding="utf-8")) if meta.is_file() else {}
+            licenses.add((data or {}).get("license", "MIT"))
+        license_text = "MIT" if licenses == {"MIT"} else ", ".join(sorted(licenses)) + " (per skill)"
+        add.append("| [%s](https://github.com/%s) | %s | %s | %s | %d |\n" % (
+            repo, repo, commit, license_text, repo.split("/")[0], len(items)))
     if not add:
         return
     if ATTRIB_MARK not in text:

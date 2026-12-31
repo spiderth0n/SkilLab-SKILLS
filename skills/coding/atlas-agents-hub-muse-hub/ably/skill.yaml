@@ -11,7 +11,7 @@ description: 'Ably is a hosted realtime messaging service: clients publish and s
   1.x SDK.'
 flagship: false
 origin: imported
-license: MIT
+license: Apache-2.0
 triggers:
   positive:
   - I need help with a user asks to "add realtime updates", "push live notifications to the browser", "show who is online".
@@ -154,5 +154,5 @@ source:
   url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/ably
   path: collections/library/skills/ably/SKILL.md
   commit: 42df6aa0b2b4
-  license: MIT
+  license: Apache-2.0
   author: Muse AI Agent Presets contributors

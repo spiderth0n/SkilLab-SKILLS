@@ -20,6 +20,7 @@ from urllib.parse import unquote
 import yaml
 from catalog import ROOT
 from discover import read_skill_file, slug
+from license_files import folder_license_files, resolve_license
 
 sys.path.insert(0, str(ROOT / "tools" / "importers"))
 sys.path.insert(0, str(ROOT / "tools"))
@@ -186,6 +187,7 @@ def build_skill(clone: Path, tree: list[tuple[str, int]], cand: dict, skill: dic
     src_file = clone / skill["path"]
     s = read_skill_file(src_file)
     repo = cand["repo"]
+    lic, own_license = resolve_license(clone, src_file, "MIT")
     desc = " ".join(str(s["description"]).split())
     tier = tier_for("%s %s %s" % (s["name"], Path(skill["path"]).parent.name.replace("-", " "), desc))
     category = category_of(repo)
@@ -199,8 +201,8 @@ def build_skill(clone: Path, tree: list[tuple[str, int]], cand: dict, skill: dic
     spec = {"id": sid, "tier": tier, "category": category, "title": title_of(sid),
             "description": desc or describe(use), "use": use,
             "guidance": agent_to_skill_body(sanitize(s["body"] or desc)),
-            "origin": "imported", "license": "MIT",
-            "source": {"repo": repo, "url": url, "path": skill["path"], "commit": sha[:12], "license": "MIT",
+            "origin": "imported", "license": lic,
+            "source": {"repo": repo, "url": url, "path": skill["path"], "commit": sha[:12], "license": lic,
                        "author": holder},
             "tags": [category]}
     dest = common.write_skill(spec)
@@ -220,10 +222,14 @@ def build_skill(clone: Path, tree: list[tuple[str, int]], cand: dict, skill: dic
                     target.chmod(target.stat().st_mode | 0o111)
         except OSError:
             pass
-    lf = license_file(clone)
+    for own in folder_license_files(own_license.parent) if own_license else []:
+        target = dest / own.name
+        if not target.exists():
+            shutil.copyfile(own, target)
+    lf = own_license or license_file(clone)
     lic_dir = ROOT / "licenses"
     lic_dir.mkdir(exist_ok=True)
-    lic_path = lic_dir / ("%s-MIT.txt" % repo.replace("/", "__"))
+    lic_path = lic_dir / ("%s-%s.txt" % (repo.replace("/", "__"), lic))
     if lf and not lic_path.exists():
         lic_path.write_text(lf.read_text(encoding="utf-8", errors="replace"), encoding="utf-8", newline="\n")
     rubric = ROOT / "evals" / "rubrics" / (sid + ".yaml")
