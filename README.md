@@ -1,5 +1,7 @@
 # SkilLab-SKILLS
 
+> **V2 documentation** for branch `SkilLab-SKILLS-V2`. Stable core is `main`; V2 changes reach it only through pull requests. See [SkilLab branches](https://github.com/spiderth0n/SkilLab/blob/SkilLabV2/docs/BRANCHES.md) and [installation on every OS](https://github.com/spiderth0n/SkilLab/blob/SkilLabV2/docs/INSTALL.md).
+
 [![CI](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml/badge.svg)](https://github.com/spiderth0n/SkilLab-SKILLS/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
@@ -23,7 +25,7 @@ on every skill. The rest were written here. See [ATTRIBUTIONS.md](ATTRIBUTIONS.m
 ## Quick start
 
 ~~~bash
-git clone https://github.com/spiderth0n/SkilLab-SKILLS && cd SkilLab-SKILLS
+git clone -b SkilLab-SKILLS-V2 https://github.com/spiderth0n/SkilLab-SKILLS && cd SkilLab-SKILLS
 make install      # venv + pyyaml, jsonschema, pytest, ruff
 make test         # ruff, validate every skill, check the manifest for drift, then pytest
 make demo         # route a few requests through the MCP server and run the self-expanding healer dry run
@@ -211,10 +213,10 @@ if it drifts from the skill folders. The spec is [docs/manifest-spec.md](docs/ma
 
 [docs/router-tools.json](docs/router-tools.json) and [docs/ROUTER-TOOLS.md](docs/ROUTER-TOOLS.md) are generated pointers to the
 Router's live MCP tools. They are not skills and do not affect `skills.manifest.json` or skill counts. The
-`router-tools-index` workflow refreshes them hourly and on pushes to `SkilLab-SKILLS-V1`; its drift check fails when they are stale.
+`router-tools-index` workflow refreshes them hourly and on pushes to `SkilLab-SKILLS-V2`; its drift check fails when they are stale.
 
 ~~~bash
-python tools/build_router_tools_index.py                         # refresh from the public Router V1 branch
+python tools/build_router_tools_index.py                         # refresh from the public Router V2 branch
 python tools/build_router_tools_index.py --check                 # check for drift
 python tools/build_router_tools_index.py --show --json           # read the committed index offline
 python tools/build_router_tools_index.py --show --live --json    # read full current definitions from the Router
@@ -332,16 +334,7 @@ pull request) and `issues: write` (flag issues, comments and the report).
 
 ## Package it with Replin
 
-[Replin](https://github.com/spiderth0n/Replin) turns the MCP server into plugins for Claude Desktop, generic MCP clients,
-Android and iOS. The manifest is at `replin/sample-manifest.json` (and also `replin.manifest.json`):
-
-~~~bash
-pip install git+https://github.com/spiderth0n/Replin
-replin convert replin/sample-manifest.json --target claude_desktop --out dist
-replin convert replin/sample-manifest.json --target generic_mcp    --out dist
-replin convert replin/sample-manifest.json --target android_shell  --out dist
-replin convert replin/sample-manifest.json --target ios_shell      --out dist
-~~~
+Use [Replin](https://github.com/spiderth0n/Replin) with `replin/sample-manifest.json` (also `replin.manifest.json`) to turn this MCP server into plugins for Claude Desktop, generic MCP clients, Android and iOS. Commands: [Packaging with Replin](https://github.com/spiderth0n/SkilLab/blob/SkilLabV2/docs/INSTALL.md#package-a-component-with-replin).
 
 ## Exporting to other agents
 
@@ -387,11 +380,7 @@ max(15 points, its baseline sample spread) below its baseline. Details, the list
 
 ## Quality gates
 
-This repo is part of the [SkilLab project](https://github.com/users/spiderth0n/projects/2). Every SkilLab repo requires a
-`nightly-gate / status` check on `main`: it fails when the project's nightly real-provider run (SkilLab-Router
-`nightly.yml`) is failing or more than 26 hours old. Add the `nightly-override` label to a pull request to bypass it
-(for example, a PR that fixes the nightly). Full rules, the rulesets and the board sync:
-[SkilLab-Router README, "Quality gates"](https://github.com/spiderth0n/SkilLab-Router#quality-gates).
+Pull requests into stable `main` require the `nightly-gate / status` check. See the [shared quality gate rules](https://github.com/spiderth0n/SkilLab-Router/blob/SkilLab-Router-V2/README.md#quality-gates).
 
 ## License
 

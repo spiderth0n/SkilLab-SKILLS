@@ -1,7 +1,7 @@
 # Exporting skills to other agents
 
 Every skill folder is a standard SKILL.md skill, so [SkilLab-hub](https://github.com/spiderth0n/SkilLab-hub) converts it
-to other agents' formats. Install it with `pip install git+https://github.com/spiderth0n/SkilLab-hub`.
+to other agents' formats. Install it with `pip install "git+https://github.com/spiderth0n/SkilLab-hub@SkilLab-hub-V2"`.
 
 ~~~bash
 S=skills/handy/finance/invoice-drafting
