@@ -1,0 +1,40 @@
+{
+  "tier": "coding",
+  "category": "xiaoyuzhou21-pipefit",
+  "title": "Discovered in xiaoyuzhou21/pipefit",
+  "count": 2,
+  "skills": [
+    {
+      "id": "pipefit",
+      "name": "Pipefit",
+      "category": "xiaoyuzhou21-pipefit",
+      "version": "1.0.0",
+      "path": "skills/coding/xiaoyuzhou21-pipefit/pipefit",
+      "description": "Lint Claude Code / Codex skill folders, audit why installed skills/MCP never trigger (listing visibility), and check whether a CLI is agent-friendly. Use when the user asks to validate, pack, or verify a skill folder, diagnose a skill that does not trigger or MCP token cost, audit a CLI for agent or CI use, or generate a score badge.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to validate, pack, or verify a skill folder, diagnose a skill that does not trigger or MCP token cost, audit a CLI for agent or CI use."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "release-notes-xiaoyuzhou21",
+      "name": "Release Notes Xiaoyuzhou21",
+      "category": "xiaoyuzhou21-pipefit",
+      "version": "1.0.0",
+      "path": "skills/coding/xiaoyuzhou21-pipefit/release-notes-xiaoyuzhou21",
+      "description": "Draft release notes and changelogs from merged pull requests. Use when the user asks to write, summarize, or publish release notes, a changelog, or a version announcement.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to write, summarize, or publish release notes, a changelog, or a version announcement.",
+        "Can you do a Release Notes Xiaoyuzhou21 for me?",
+        "Use the release-notes-xiaoyuzhou21 skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

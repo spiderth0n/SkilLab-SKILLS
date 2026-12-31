@@ -1,0 +1,26 @@
+skill: gd-unstuck
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I say they are confused, lost or overwhelmed or that it is all a mess (any language), asks many tangled questions
+    at once.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Untangles a user who is confused, overwhelmed or stuck
+    on game design or direction - sorts the brain dump into facts, decisions, settled items and worries, finds the one blocking
+    decision, recommends, gives one small next step.'

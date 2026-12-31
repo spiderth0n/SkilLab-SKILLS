@@ -1,0 +1,36 @@
+# SkilLab-test cases for pdf-extractor. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/xiaoyuzhou21-pipefit/pdf-extractor --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need a 从 PDF 中提取正文、表格与页码信息并输出为 Markdown。当用户提供 PDF 文件并要求提取文字、转成可编辑文本或整理其中表格时，使用本 Skill。.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Result:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Act as my Pdf Extractor and take a look at this.
+  expect_skill: true
+- id: positive-2
+  prompt: Use the pdf-extractor skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

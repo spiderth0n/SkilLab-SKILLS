@@ -1,0 +1,42 @@
+{
+  "tier": "coding",
+  "category": "founden-bot-fastgpu-gemini",
+  "title": "Discovered in founden-bot/fastgpu-gemini",
+  "count": 2,
+  "skills": [
+    {
+      "id": "gpu-workload-budget",
+      "name": "Gpu Workload Budget",
+      "category": "founden-bot-fastgpu-gemini",
+      "version": "1.0.0",
+      "path": "skills/coding/founden-bot-fastgpu-gemini/gpu-workload-budget",
+      "description": "Compare a Q1 2027 GPU budget for repeated fine-tuning, an online inference endpoint and batch inference. Use for whole-quarter rental estimates, setup and disk costs, interrupted spot jobs, one cloud versus a mix, or repricing a saved FastGPU schedule.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with whole-quarter rental estimates, setup and disk costs, interrupted spot jobs, one cloud versus a mix.",
+        "Can you do a Gpu Workload Budget for me?",
+        "Use the gpu-workload-budget skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "short-gpu-job-bill",
+      "name": "Short Gpu Job Bill",
+      "category": "founden-bot-fastgpu-gemini",
+      "version": "1.0.0",
+      "path": "skills/coding/founden-bot-fastgpu-gemini/short-gpu-job-bill",
+      "description": "Compare actual cloud GPU bills for short, repeated jobs (CI runs, Whisper batches, ComfyUI bursts, OCR, short evals) after per-start minimum billing increments and startup overhead, exposing where minimum charges reverse hourly $/hr rankings. Use when the user needs a compare actual cloud GPU bills for short, repeated jobs (CI runs, Whisper batches, ComfyUI bursts, OCR, short evals) after per-start minimum billing increments and startup overhead, exposing where minimum charges reverse hourly $/hr rankings.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a compare actual cloud GPU bills for short, repeated jobs (CI runs, Whisper batches, ComfyUI bursts, OCR.",
+        "Can you do a Short Gpu Job Bill for me?",
+        "Use the short-gpu-job-bill skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

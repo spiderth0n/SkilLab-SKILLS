@@ -100,4 +100,10 @@ If you are an upstream author and want something changed or removed, open an iss
 
 | Source | Commit | Licence | Copyright | Skills |
 | --- | --- | --- | --- | ---: |
-| [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 42df6aa0b2b4 | MIT | Atlas-Agents-Hub | 35 |
+| [avivsinai/agent-message-queue](https://github.com/avivsinai/agent-message-queue) | 718926949aae | MIT | avivsinai | 7 |
+| [founden-bot/fastgpu-claude-plugin](https://github.com/founden-bot/fastgpu-claude-plugin) | 57a92dc700d8 | MIT | founden-bot | 2 |
+| [founden-bot/fastgpu-cursor-plugin](https://github.com/founden-bot/fastgpu-cursor-plugin) | b43e7ef6ece2 | MIT | founden-bot | 2 |
+| [founden-bot/fastgpu-gemini](https://github.com/founden-bot/fastgpu-gemini) | bfc6556a5734 | MIT | founden-bot | 2 |
+| [minh190902/gd-skills](https://github.com/minh190902/gd-skills) | 8bd7579eebf4 | MIT | minh190902 | 17 |
+| [sirkirby/routr](https://github.com/sirkirby/routr) | 5ada90b590c4 | MIT | sirkirby | 2 |
+| [xiaoyuzhou21/pipefit](https://github.com/xiaoyuzhou21/pipefit) | 0f9465eacf7b | MIT | xiaoyuzhou21 | 6 |

@@ -1,7 +1,7 @@
 {
   "tier": "architecture",
   "description": "System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.",
-  "count": 230,
+  "count": 233,
   "categories": [
     {
       "id": "security",
@@ -126,6 +126,21 @@
     {
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
+      "count": 1
+    },
+    {
+      "id": "minh190902-gd-skills",
+      "title": "Discovered in minh190902/gd-skills",
+      "count": 1
+    },
+    {
+      "id": "founden-bot-fastgpu-cursor-plugin",
+      "title": "Discovered in founden-bot/fastgpu-cursor-plugin",
+      "count": 1
+    },
+    {
+      "id": "founden-bot-fastgpu-claude-plugin",
+      "title": "Discovered in founden-bot/fastgpu-claude-plugin",
       "count": 1
     }
   ],
@@ -869,6 +884,40 @@
         "I need help with context structure, response prefill, conversation history, uncertainty rules, and evals.",
         "Act as my Prompt Harness Architect and take a look at this.",
         "Use the prompt-harness-architect skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gpu-procurement-founden-bot",
+      "name": "Gpu Procurement Founden Bot",
+      "category": "founden-bot-fastgpu-claude-plugin",
+      "version": "1.0.0",
+      "path": "skills/architecture/founden-bot-fastgpu-claude-plugin/gpu-procurement-founden-bot",
+      "description": "Find the cheapest cloud GPU setup that can run an AI job and keep it inside a budget before any request is rented. Sizes the job against FastGPU's live rental prices across GPU clouds, applies hard limits (maximum price per hour, maximum total for the job, maximum age of the price quote), then hands the launch to the provider's own tooling (Runpod's MCP server, SkyPilot, Hugging Face Jobs) or the provider's page. Use when the user wants to rent, launch, provision or price a GPU for training, fine-tuning or inference, asks which GPU or GPU cloud to use, asks what a GPU job will cost, sets a GPU budget, or has to put the cost of GPU work into a grant proposal. The FastGPU tools it uses only compare prices: they never rent, launch or pay for any request.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to rent, launch, provision or price a GPU for training, fine-tuning or inference, asks which GPU or GPU cloud to use.",
+        "Can you do a Gpu Procurement Founden Bot for me?",
+        "Use the gpu-procurement-founden-bot skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gpu-procurement",
+      "name": "Gpu Procurement",
+      "category": "founden-bot-fastgpu-cursor-plugin",
+      "version": "1.0.0",
+      "path": "skills/architecture/founden-bot-fastgpu-cursor-plugin/gpu-procurement",
+      "description": "Find the cheapest cloud GPU setup that can run an AI job and keep it inside a budget before any request is rented. Sizes the job against FastGPU's live rental prices across GPU clouds, applies hard limits (maximum price per hour, maximum total for the job, maximum age of the price quote), then hands the launch to the provider's own tooling (Runpod's MCP server, SkyPilot, Hugging Face Jobs) or the provider's page. Use when the user wants to rent, launch, provision or price a GPU for training, fine-tuning or inference, asks which GPU or GPU cloud to use, asks what a GPU job will cost, sets a GPU budget, or has to put the cost of GPU work into a grant proposal. The FastGPU tools it uses only compare prices: they never rent, launch or pay for any request.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to rent, launch, provision or price a GPU for training, fine-tuning or inference, asks which GPU or GPU cloud to use.",
+        "Can you do a Gpu Procurement for me?",
+        "Use the gpu-procurement skill on my request."
       ],
       "speech_friendly": true
     },
@@ -3198,6 +3247,23 @@
       "license": "MIT",
       "triggers": [
         "I need help with a domain term needs pinning down, when a hard-to-reverse trade-off decision gets settled."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gd-narrative-design",
+      "name": "Gd Narrative Design",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/architecture/minh190902-gd-skills/gd-narrative-design",
+      "description": "Narrative systems for branching games - choice and consequence tables, flag payoffs, character arcs, chapter and quest structure, agency checks - plus dialogue_audit.py for Godot Dialogue Manager files and story flags (unused flags, broken jumps, unreachable branches). Use when adding choices, planning story or arcs, designing quests or events, asking whether choices matter, or before and after editing .dialogue files. Not for the wording of lines or names (gd-originality).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with adding choices, planning story or arcs, designing quests or events, asking whether choices matter, or before and after editing.",
+        "Can you do a Gd Narrative Design for me?",
+        "Use the gd-narrative-design skill on my request."
       ],
       "speech_friendly": true
     },

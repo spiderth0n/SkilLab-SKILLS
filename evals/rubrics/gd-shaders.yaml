@@ -1,0 +1,26 @@
+skill: gd-shaders
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with planning visual states or cheap asset variants, writing or reviewing a shader, asking what a shader
+    is.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Multiplies art with shaders instead of drawing more -
+    recolors, faction colors, unit states, dissolves, time of day, weather, speaker dimming, flashbacks - keeping the pixel
+    grid and the locked palette, and audits shaders, texture filtering and captures with shader_audit.py.'

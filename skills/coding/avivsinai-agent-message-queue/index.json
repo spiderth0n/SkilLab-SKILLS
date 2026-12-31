@@ -1,0 +1,93 @@
+{
+  "tier": "coding",
+  "category": "avivsinai-agent-message-queue",
+  "title": "Discovered in avivsinai/agent-message-queue",
+  "count": 5,
+  "skills": [
+    {
+      "id": "amq-builder",
+      "name": "Amq Builder",
+      "category": "avivsinai-agent-message-queue",
+      "version": "1.0.0",
+      "path": "skills/coding/avivsinai-agent-message-queue/amq-builder",
+      "description": "Work as the builder seat of an AMQ fleet. Use when a seat is told to act as the builder or receives a brief to build: do the work in the brief's scope, hand the candidate to the named reviewer, and report the result. Not for leading a fleet (use amq-lead) or for AMQ command mechanics (use amq-cli).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a seat is told to act as the builder or receives a brief to build: do the work in the brief's scope.",
+        "Act as my Amq Builder and take a look at this.",
+        "Use the amq-builder skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "amq-lead",
+      "name": "Amq Lead",
+      "category": "avivsinai-agent-message-queue",
+      "version": "1.0.0",
+      "path": "skills/coding/avivsinai-agent-message-queue/amq-lead",
+      "description": "Lead an AMQ fleet when assigning work, checking stalled seats, reviewing a worker result, deciding whether to merge, running a retrospective, or escalating a decision to the owner. Not for sending one message (use amq-cli) or for reading the board alone (use amq-board). Use when assigning work, checking stalled seats, reviewing a worker result, deciding whether to merge, running a retrospective, or escalating a decision to the owner.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with assigning work, checking stalled seats, reviewing a worker result, deciding whether to merge, running a retrospective.",
+        "Can you do a Amq Lead for me?",
+        "Use the amq-lead skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "amq-quality-tuner",
+      "name": "Amq Quality Tuner",
+      "category": "avivsinai-agent-message-queue",
+      "version": "1.0.0",
+      "path": "skills/coding/avivsinai-agent-message-queue/amq-quality-tuner",
+      "description": "Propose one coder-template edit from reviewed model-quality misses when the AMQ tuner gate is due. Use only when a host explicitly invokes this opt-in workflow. Use when the AMQ tuner gate is due.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with the AMQ tuner gate is due.",
+        "Act as my Amq Quality Tuner and take a look at this.",
+        "Use the amq-quality-tuner skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "amq-reviewer",
+      "name": "Amq Reviewer",
+      "category": "avivsinai-agent-message-queue",
+      "version": "1.0.0",
+      "path": "skills/coding/avivsinai-agent-message-queue/amq-reviewer",
+      "description": "Work as the reviewer seat of an AMQ fleet. Use when a seat is told to act as the reviewer or receives a review request or a builder's hand-off: review a change it did not build and return findings to the seat that asked. Not for leading a fleet (use amq-lead) or for AMQ command mechanics (use amq-cli).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a seat is told to act as the reviewer or receives a review request.",
+        "Act as my Amq Reviewer and take a look at this.",
+        "Use the amq-reviewer skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "amq-spec",
+      "name": "Amq Spec",
+      "category": "avivsinai-agent-message-queue",
+      "version": "1.0.0",
+      "path": "skills/coding/avivsinai-agent-message-queue/amq-spec",
+      "description": "Use two agents to research a design independently and converge on one specification through AMQ. Trigger for collaborative design or messages labeled workflow:spec; use amq-cli for ordinary coordination. Use when the user needs a use two agents to research a design independently and converge on one specification through AMQ.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a use two agents to research a design independently and converge on one specification through AMQ.",
+        "Can you do a Amq Spec for me?",
+        "Use the amq-spec skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

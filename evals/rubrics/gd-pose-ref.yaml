@@ -1,0 +1,28 @@
+skill: gd-pose-ref
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with a new motion or weapon needs a pose (two-hand spear, bow draw, crossbow, sword and shield, run
+    cycle, hit reaction).
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Finds pose reference images and reads them into pose
+    numbers - hand spacing on a shaft, hand heights, weapon angle, torso turn, knee bend, stride - in three phases that keep
+    images out of the agent''s context until filtered - collect pin links in a signed-in browser with a JS snippet (no screenshots),
+    fh them outside the repo with a capped, paced script once the user agrees, then triage on numbered contact sheets and
+    read a few picks in detail, about six image reads a session.'

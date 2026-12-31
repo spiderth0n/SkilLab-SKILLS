@@ -1,0 +1,25 @@
+skill: gd-design-review
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need a devil's-advocate review of a gameplay, story or system idea or change BEFORE it is built.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Devil''s-advocate review of a gameplay, story or system
+    idea or change BEFORE it is built, and of the diff after it - blast radius on shared state, conflicts with pillars and
+    DECISIONS.md, overlap, scope, severity-rated objections, Go/Park/Reject.'

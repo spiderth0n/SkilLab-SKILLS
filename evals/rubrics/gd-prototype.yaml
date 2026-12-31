@@ -1,0 +1,25 @@
+skill: gd-prototype
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I want to prototype a mechanic or core loop, find out by building whether it is fun, get something playable fast.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Plans, builds and judges a prototype that answers one
+    design question - brief, timebox, keep/kill criteria dated before building, greybox, self-tests, bots on the real rules,
+    rule switches with a parity baseline.'

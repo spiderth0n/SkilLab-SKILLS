@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1384 skills**: handy 578, coding 547, architecture 230, sentinel 29. 12 flagship templates, 71 original, 1313 imported with attribution.
+**1422 skills**: handy 593, coding 567, architecture 233, sentinel 29. 12 flagship templates, 71 original, 1351 imported with attribution.
 
-### Handy (578)
+### Handy (593)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -82,8 +82,12 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Imported from smkalami/skills](skills/handy/smkalami-skills/) | 1 | prompt-decorators |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/handy/talentos-ai-ai-agent-skills/) | 14 | acl-paper-figures, annotation-project, citation-audit, citation-verification |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/handy/atlas-agents-hub-muse-hub/) | 20 | 00-andruia-consultant, 10-andruia-skill-smith, 20-andruia-niche-intelligence, 3-statement-model |
+| [Discovered in sirkirby/routr](skills/handy/sirkirby-routr/) | 2 | routr-orchestrate, routr-release |
+| [Discovered in xiaoyuzhou21/pipefit](skills/handy/xiaoyuzhou21-pipefit/) | 4 | data-export, data-import, pdf-extractor, sample-skill |
+| [Discovered in minh190902/gd-skills](skills/handy/minh190902-gd-skills/) | 7 | gd-core, gd-design-review, gd-economy-balance, gd-pacing-progression |
+| [Discovered in avivsinai/agent-message-queue](skills/handy/avivsinai-agent-message-queue/) | 2 | amq-board, amq-quality-audit |
 
-### Coding (547)
+### Coding (567)
 
 Software engineering, one skill per language, framework or engineering practice.
 
@@ -125,8 +129,14 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Imported from obra/superpowers](skills/coding/obra-superpowers/) | 9 | diagnosing-superpowers, finishing-a-development-branch, receiving-code-review, requesting-code-review |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/coding/atlas-agents-hub-muse-hub/) | 14 | 1password, 3d-web-experience, 3dsmax-rendering, 3dsmax-scripting |
+| [Discovered in xiaoyuzhou21/pipefit](skills/coding/xiaoyuzhou21-pipefit/) | 2 | pipefit, release-notes-xiaoyuzhou21 |
+| [Discovered in minh190902/gd-skills](skills/coding/minh190902-gd-skills/) | 9 | gd-feature-audit, gd-feature-spec, gd-game-analysis, gd-pixel-art |
+| [Discovered in avivsinai/agent-message-queue](skills/coding/avivsinai-agent-message-queue/) | 5 | amq-builder, amq-lead, amq-quality-tuner, amq-reviewer |
+| [Discovered in founden-bot/fastgpu-gemini](skills/coding/founden-bot-fastgpu-gemini/) | 2 | gpu-workload-budget, short-gpu-job-bill |
+| [Discovered in founden-bot/fastgpu-cursor-plugin](skills/coding/founden-bot-fastgpu-cursor-plugin/) | 1 | gpu-workload-budget-founden-bot |
+| [Discovered in founden-bot/fastgpu-claude-plugin](skills/coding/founden-bot-fastgpu-claude-plugin/) | 1 | gpu-workload-budget-founden-bot-2 |
 
-### Architecture (230)
+### Architecture (233)
 
 System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.
 
@@ -157,6 +167,9 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from smkalami/skills](skills/architecture/smkalami-skills/) | 2 | evo-search, tournament-search |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
+| [Discovered in minh190902/gd-skills](skills/architecture/minh190902-gd-skills/) | 1 | gd-narrative-design |
+| [Discovered in founden-bot/fastgpu-cursor-plugin](skills/architecture/founden-bot-fastgpu-cursor-plugin/) | 1 | gpu-procurement |
+| [Discovered in founden-bot/fastgpu-claude-plugin](skills/architecture/founden-bot-fastgpu-claude-plugin/) | 1 | gpu-procurement-founden-bot |
 
 ### Sentinel (29)
 

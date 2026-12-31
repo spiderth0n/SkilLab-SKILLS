@@ -1,0 +1,153 @@
+{
+  "tier": "coding",
+  "category": "minh190902-gd-skills",
+  "title": "Discovered in minh190902/gd-skills",
+  "count": 9,
+  "skills": [
+    {
+      "id": "gd-feature-audit",
+      "name": "Gd Feature Audit",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-feature-audit",
+      "description": "Audits features that already exist - purpose, core-loop fit, overlap matrix, scalability - and gives Keep, Deepen, Merge, Rework or Cut with ticketable actions. Use when the user asks whether an existing feature is worth keeping, says there are too many systems or wants to simplify, or before a refactor or milestone planning.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask whether an existing feature is worth keeping, says there are too many systems or wants to simplify, or before a refactor or milestone planning.",
+        "Can you do a Gd Feature Audit for me?",
+        "Use the gd-feature-audit skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-feature-spec",
+      "name": "Gd Feature Spec",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-feature-spec",
+      "description": "Writes the buildable spec of a feature that passed gd-design-review - Intention, Functionality, Parameters, state table, edge cases, affected readers, validation plan - into docs/specs. Use when the review verdict is Go, when the user asks for a spec or design doc of a feature, or when coding a reviewed feature that has no spec yet. Not for an idea nobody has challenged yet (gd-design-review first).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with the review verdict is Go, when the user asks for a spec or design doc of a feature.",
+        "Can you do a Gd Feature Spec for me?",
+        "Use the gd-feature-spec skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-game-analysis",
+      "name": "Gd Game Analysis",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-game-analysis",
+      "description": "Deconstructs a reference game, store page, video, review set or open-source repo into actionable lessons - core loop, systems, economy, UX and FTUE, narrative, monetization, market fit, side-by-side comparison. Use when the user shares a game to study, asks what we can learn from it, or researches competitors.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I share a game to study, asks what we can learn from it, or researches competitors.",
+        "Can you do a Gd Game Analysis for me?",
+        "Use the gd-game-analysis skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-pixel-art",
+      "name": "Gd Pixel Art",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-pixel-art",
+      "description": "Makes and reviews pixel art drawn by an AI agent (units, tiles, props, buildings, portraits, effects, scenes) by code, 3D render, AI image or a mix, brought onto one grid and palette - route per asset family, what to lock before drawing, eye rules, pixel_check.py, lettered comparison sheets with compare_sheet.py, owner sign-off with a stop rule, AI licence records. Use when the user asks to draw, generate, pixelize, fix or review sprites or pixel art, says the source art looks blurry, noisy, floating or mismatched, must pick between variants, or wants AI images in game art (any language). Not for shader recolors or runtime blur (gd-shaders), art direction, or screen UX.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to draw, generate, pixelize, fix or review sprites or pixel art, says the source art looks blurry, noisy, floating or mismatched.",
+        "Can you do a Gd Pixel Art for me?",
+        "Use the gd-pixel-art skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-playtest",
+      "name": "Gd Playtest",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-playtest",
+      "description": "Plans playtests and turns feedback into decisions - test goals, metrics, tester types, observation script, triage, insight-to-action tickets. Use when preparing a build for testers, writing questions for them, or processing playtest notes, recordings or 'people said X'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with preparing a build for testers, writing questions for them, or processing playtest notes, recordings or \"people said X\"."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-pose-ref",
+      "name": "Gd Pose Ref",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-pose-ref",
+      "description": "Finds pose reference images and reads them into pose numbers - hand spacing on a shaft, hand heights, weapon angle, torso turn, knee bend, stride - in three phases that keep images out of the agent's context until filtered - collect pin links in a signed-in browser with a JS snippet (no screenshots), fh them outside the repo with a capped, paced script once the user agrees, then triage on numbered contact sheets and read a few picks in detail, about six image reads a session. Ends in min, median and max ranges (pose_ranges.py) and a pose card for a 3D pose or animation config and a checker. References are for the eye only, never fed to an image or video model. Use when a new motion or weapon needs a pose (two-hand spear, bow draw, crossbow, sword and shield, run cycle, hit reaction), when a 3D pose looks wrong and nobody can say why, or when the user shares reference images (any language). Not for drawing or reviewing the pixel art (gd-pixel-art) or shader variants (gd-shaders).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a new motion or weapon needs a pose (two-hand spear, bow draw, crossbow, sword and shield, run cycle, hit reaction).",
+        "Can you do a Gd Pose Ref for me?",
+        "Use the gd-pose-ref skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-prototype",
+      "name": "Gd Prototype",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-prototype",
+      "description": "Plans, builds and judges a prototype that answers one design question - brief, timebox, keep/kill criteria dated before building, greybox, self-tests, bots on the real rules, rule switches with a parity baseline. Use when the user wants to prototype a mechanic or core loop, find out by building whether it is fun, get something playable fast, change a rule in a living prototype, or decide keep or kill. Not for tests with outside players (gd-playtest) or the full spec (gd-feature-spec).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to prototype a mechanic or core loop, find out by building whether it is fun, get something playable fast."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-shaders",
+      "name": "Gd Shaders",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-shaders",
+      "description": "Multiplies art with shaders instead of drawing more - recolors, faction colors, unit states, dissolves, time of day, weather, speaker dimming, flashbacks - keeping the pixel grid and the locked palette, and audits shaders, texture filtering and captures with shader_audit.py. Use when planning visual states or cheap asset variants, writing or reviewing a shader, asking what a shader is, or when sprites blur from texture filtering or colors drift off the palette at runtime (any language). Not for drawing or fixing the source art (gd-pixel-art) or choosing the art direction.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with planning visual states or cheap asset variants, writing or reviewing a shader, asking what a shader is."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "gd-status",
+      "name": "Gd Status",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/minh190902-gd-skills/gd-status",
+      "description": "Project compass that keeps docs/design/STATE.md as the one-page truth of where the game stands. Use at the start of a session ('let's continue', 'where are we', 'where were we'), at the end of a session or task, when switching tasks, or when docs look stale against git (any language). Not for the next pipeline step of a beginner (gd-pipeline) or for confusion (gd-unstuck). Use when switching tasks, or when docs look stale against git (any language).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with switching tasks, or when docs look stale against git (any language)."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

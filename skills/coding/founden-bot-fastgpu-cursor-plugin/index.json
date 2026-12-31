@@ -1,0 +1,25 @@
+{
+  "tier": "coding",
+  "category": "founden-bot-fastgpu-cursor-plugin",
+  "title": "Discovered in founden-bot/fastgpu-cursor-plugin",
+  "count": 1,
+  "skills": [
+    {
+      "id": "gpu-workload-budget-founden-bot",
+      "name": "Gpu Workload Budget Founden Bot",
+      "category": "founden-bot-fastgpu-cursor-plugin",
+      "version": "1.0.0",
+      "path": "skills/coding/founden-bot-fastgpu-cursor-plugin/gpu-workload-budget-founden-bot",
+      "description": "Compare a Q1 2027 GPU budget for repeated fine-tuning, an online inference endpoint and batch inference. Use for whole-quarter rental estimates, setup and disk costs, interrupted spot jobs, one cloud versus a mix, or repricing a saved FastGPU schedule.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with whole-quarter rental estimates, setup and disk costs, interrupted spot jobs, one cloud versus a mix.",
+        "Can you do a Gpu Workload Budget Founden Bot for me?",
+        "Use the gpu-workload-budget-founden-bot skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "tier": "handy",
+  "category": "minh190902-gd-skills",
+  "title": "Discovered in minh190902/gd-skills",
+  "count": 7,
+  "skills": [
+    {
+      "id": "gd-core",
+      "name": "Gd Core",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/minh190902-gd-skills/gd-core",
+      "description": "Game design lens and router for the gd-* skills. Use when a request needs design thinking with no concrete proposal yet (brainstorming a mechanic, pillars, core loop, a 1-pager, choosing a design direction, diagnosing why a game is not fun) or when a game has no docs/design/PROJECT.md yet (setup). Not for a concrete proposal (gd-design-review) or building something to find the fun (gd-prototype).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a request needs design thinking with no concrete proposal yet (brainstorming a mechanic, pillars, core loop, a 1-pager.",
+        "Use the gd-core skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gd-design-review",
+      "name": "Gd Design Review",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/minh190902-gd-skills/gd-design-review",
+      "description": "Devil's-advocate review of a gameplay, story or system idea or change BEFORE it is built, and of the diff after it - blast radius on shared state, conflicts with pillars and DECISIONS.md, overlap, scope, severity-rated objections, Go/Park/Reject. Use EVERY time the user proposes or asks to build an idea not yet reviewed ('the assistant want to add', 'should we add X', 'what if', 'change X to Y'; any language). Not for the spec after a Go (gd-feature-spec) or for features that already exist (gd-feature-audit). Use when the user needs a devil's-advocate review of a gameplay, story or system idea or change BEFORE it is built, and of the diff after it - blast radius on shared state, conflicts with pillars and DECISIONS.md, overlap, scope, severity-rated objections, Go/Park/Reject.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a devil's-advocate review of a gameplay, story or system idea or change BEFORE it is built.",
+        "Can you do a Gd Design Review for me?",
+        "Use the gd-design-review skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gd-economy-balance",
+      "name": "Gd Economy Balance",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/minh190902-gd-skills/gd-economy-balance",
+      "description": "Economy and balance - sources and sinks, currency flow, cost and tier curves, stat scaling, dominant strategies - with economy_sim.py (Monte Carlo per stage, x1.2 curve check). Use when changing gameplay numbers in data, designing a currency, cost or reward, or asking whether something is too easy, too hard or too strong. Not for when each system unlocks (gd-pacing-progression).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with changing gameplay numbers in data, designing a currency, cost or reward.",
+        "Can you do a Gd Economy Balance for me?",
+        "Use the gd-economy-balance skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gd-pacing-progression",
+      "name": "Gd Pacing Progression",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/minh190902-gd-skills/gd-pacing-progression",
+      "description": "Pacing and progression - tension maps, complexity curve (when each mechanic arrives), difficulty curve, emotion arc, tutorial and first 15 minutes, unlock schedule, session length. Use when planning a chapter or a batch of levels, deciding when to unlock a system, designing the tutorial, or when the mid-game drags, too much arrives at once or players quit early. Not for the numbers themselves (gd-economy-balance).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with planning a chapter or a batch of levels, deciding when to unlock a system, designing the tutorial.",
+        "Can you do a Gd Pacing Progression for me?",
+        "Use the gd-pacing-progression skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gd-pipeline",
+      "name": "Gd Pipeline",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/minh190902-gd-skills/gd-pipeline",
+      "description": "Producer's guide from idea to launch - 10 stages with written gates, commercial and business tracks, stage debt, one next step at a time for beginners. Use when the user asks what to do next or how studios do it, is new to game development, closes a milestone (gate review), starts work that belongs to a later stage (content or art before the core loop is validated), or the game has no docs/design/ROADMAP.md. Not for session bookkeeping (gd-status), confusion (gd-unstuck), or store page, wishlist and launch questions (/gd-go-to-market).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask what to do next or how studios do it, is new to game development, closes a milestone (gate review)."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gd-production-plan",
+      "name": "Gd Production Plan",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/minh190902-gd-skills/gd-production-plan",
+      "description": "Production planning for solo and small teams - scope inventory, estimates from measured unit costs, milestones, MoSCoW cut list, risk register, budget and runway, re-estimation at each gate. Use when the user asks how long it will take, whether the scope is realistic or what to cut, plans milestones, enters Pre-production, closes a Vertical Slice, or milestones slip.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask how long it will take, whether the scope is realistic or what to cut, plans milestones, enters Pre-production, closes a Vertical Slice.",
+        "Can you do a Gd Production Plan for me?",
+        "Use the gd-production-plan skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "gd-unstuck",
+      "name": "Gd Unstuck",
+      "category": "minh190902-gd-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/minh190902-gd-skills/gd-unstuck",
+      "description": "Untangles a user who is confused, overwhelmed or stuck on game design or direction - sorts the brain dump into facts, decisions, settled items and worries, finds the one blocking decision, recommends, gives one small next step. Use when the user says they are confused, lost or overwhelmed or that it is all a mess (any language), asks many tangled questions at once, or contradicts earlier decisions. Not for one clear idea (gd-design-review) or a calm 'what next' (gd-pipeline).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say they are confused, lost or overwhelmed or that it is all a mess (any language), asks many tangled questions at once."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

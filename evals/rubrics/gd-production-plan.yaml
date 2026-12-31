@@ -1,0 +1,26 @@
+skill: gd-production-plan
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I ask how long it will take, whether the scope is realistic or what to cut, plans milestones, enters Pre-production,
+    closes a Vertical Slice.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Production planning for solo and small teams - scope
+    inventory, estimates from measured unit costs, milestones, MoSCoW cut list, risk register, budget and runway, re-estimation
+    at each gate.'
