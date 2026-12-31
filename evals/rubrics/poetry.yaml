@@ -1,0 +1,25 @@
+skill: poetry
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: 'Poetry: 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到''诗歌''、''古诗''、''诗词''、''唐诗''、''宋词''、''展示诗篇''、''找一首诗''等相关表达，或指定具体的诗人、诗名、诗句关键词。此
+    skill 负责从数据库中检索诗歌并按照特定格式展示，包括'
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此
+    skill。用户可能提到''诗歌''、''古诗''、''诗词''、''唐诗''、''宋词''、''展示诗篇''、''找一首诗''等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill 负责从数据库中检索诗歌并按照特定格式展示，包括诗歌内容和作者简介。.'

@@ -19,7 +19,7 @@ Full licence texts are in [licenses/](licenses/). [docs/CATALOG.md](docs/CATALOG
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 40b19f3 | MIT | Alireza Rezvani and contributors | 167 |
 | [danielmiessler/fabric](https://github.com/danielmiessler/fabric) (patterns) | 0ba0e07 | MIT | Daniel Miessler and contributors | 74 |
 | [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | b044f95 | CC0-1.0 | PatrickJS and contributors | 47 |
-| [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) (prompts.csv) | 0b5fb18 | CC0-1.0 | Fatih Kadir Akın and contributors | 39 |
+| [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) (prompts.csv) | 0b5fb18 | CC0-1.0 | Fatih Kadir Akın and contributors | 40 |
 | [anthropics/skills](https://github.com/anthropics/skills) | c82f95b | Apache-2.0 (per skill) | Anthropic | 7 |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 57d90c8 | MIT | 2025 Addy Osmani | 26 |
 | [blader/humanizer](https://github.com/blader/humanizer) | a7d8ee0 | MIT | 2025 Siqi Chen | 1 |
@@ -120,3 +120,6 @@ If you are an upstream author and want something changed or removed, open an iss
 | [diaryofamademan/skills](https://github.com/diaryofamademan/skills) | 42cac0dc75ed | MIT | Ian Balina | 1 |
 | [hermes-hq/hodios-dist](https://github.com/hermes-hq/hodios-dist) | 88b52b644545 | CC0-1.0 | hermes-hq | 1 |
 | [Lucki74/draggy](https://github.com/Lucki74/draggy) | 66c63e835134 | Apache-2.0 | The Draggy authors | 1 |
+| [lihaizhong/ai-agent-upgrade](https://github.com/lihaizhong/ai-agent-upgrade) | f8f3aee75346 | Apache-2.0 | lihaizhong | 1 |
+| [rondorkerin/gamestack](https://github.com/rondorkerin/gamestack) | 0419358df314 | MIT | Arcos Labs | 1 |
+| [Sugamdeol/storyloom](https://github.com/Sugamdeol/storyloom) | 5ed53cde92ac | MIT | Sugamdeol | 1 |

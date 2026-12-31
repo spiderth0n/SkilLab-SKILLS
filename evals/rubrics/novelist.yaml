@@ -1,0 +1,24 @@
+skill: novelist
+tier: handy
+notes: QG rubric for novelist. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: Plan and write the opening chapter, about 300 words, of a science-fiction novel set in the future.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Plans and writes novel-length fiction in any genre, with
+    a strong plotline, engaging characters and unexpected climaxes.'

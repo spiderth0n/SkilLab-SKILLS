@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 603,
+  "count": 607,
   "categories": [
     {
       "id": "writing",
@@ -11,7 +11,7 @@
     {
       "id": "creative-writing",
       "title": "Storytelling and creative writing",
-      "count": 25
+      "count": 29
     },
     {
       "id": "marketing",
@@ -1366,6 +1366,21 @@
       "speech_friendly": true
     },
     {
+      "id": "novelist",
+      "name": "Novelist",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/novelist",
+      "description": "Plans and writes novel-length fiction in any genre, with a strong plotline, engaging characters and unexpected climaxes. Use when the user asks to write a novel or plan a novel's story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I ask to write a novel or plan a novel's story."
+      ],
+      "speech_friendly": true
+    },
+    {
       "id": "outline-story",
       "name": "Outline Story",
       "category": "creative-writing",
@@ -1394,6 +1409,24 @@
       "license": "CC0-1.0",
       "triggers": [
         "I ask for a poem or verse on a topic or theme."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "poetry",
+      "name": "Poetry",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/poetry",
+      "description": "中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到'诗歌'、'古诗'、'诗词'、'唐诗'、'宋词'、'展示诗篇'、'找一首诗'等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill 负责从数据库中检索诗歌并按照特定格式展示，包括诗歌内容和作者简介。. Use when the user needs a 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到\"诗歌\"、\"古诗\"、\"诗词\"、\"唐诗\"、\"宋词\"、\"展示诗篇\"、\"找一首诗\"等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill 负责从数据库中检索诗歌并按照特定格式展示，包括诗歌内容和作者简介。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "Poetry: 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到'诗歌'、'古诗'、'诗词'、'唐诗'、'宋词'、'展示诗篇'、'找一首诗'等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill 负责从数据库中检索诗歌并按照特定格式展示，包括",
+        "I need a 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到\"诗歌\"、\"古诗\"、\"诗词\"、\"唐诗\"、\"宋词\"、\"展示诗篇\"、\"找一首诗\"等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill.",
+        "Can you do a Poetry for me?",
+        "Use the poetry skill on my request."
       ],
       "speech_friendly": true
     },
@@ -1464,6 +1497,21 @@
       "speech_friendly": true
     },
     {
+      "id": "storyloom",
+      "name": "Storyloom",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/storyloom",
+      "description": "Turns one sentence into an illustrated mini story with Pollinations text and image models. Use when the user asks for a picture book, an illustrated story, a comic, a storyboard or a visual tale from a premise, a dream, a character or a single line, or asks to illustrate a story with AI pictures.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for a picture book, an illustrated story, a comic, a storyboard or a visual tale from a premise, a dream, a character or a single line."
+      ],
+      "speech_friendly": true
+    },
+    {
       "id": "storyteller",
       "name": "Storyteller",
       "category": "creative-writing",
@@ -1522,6 +1570,23 @@
       "license": "MIT",
       "triggers": [
         "I building, expanding, checking or querying a world's history, geography, climate, economy, peoples, languages, factions, magic or events."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "worldbuilding-and-lore",
+      "name": "Worldbuilding and lore",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/worldbuilding-and-lore",
+      "description": "Use when building a world bible and deciding how lore reaches the player — the iceberg principle (author the whole world, surface ~10%), environmental & item-description storytelling, an 'alien but coherent' identity that survives procedural generation, deep history as faction-proxy pantheons, and ludonarrative harmony (mechanics that are the story). Also use to diagnose lore that info-dumps, feels generic-fantasy, or has gaps that read as contradictions rather than mystery. Triggers on 'worldbuilding', 'world bible', 'lore', 'iceberg', 'environmental storytelling', 'item descriptions', 'show don't tell', 'alien but coherent', 'ludonarrative', 'lore dump', 'deep history', 'mythology'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building a world bible and deciding how lore reaches the player — the iceberg principle (author the whole world, surface ~10%).",
+        "Can you do a Worldbuilding and lore for me?",
+        "Use the worldbuilding-and-lore skill on my request."
       ],
       "speech_friendly": true
     },

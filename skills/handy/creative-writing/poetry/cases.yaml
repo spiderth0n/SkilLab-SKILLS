@@ -1,0 +1,31 @@
+# SkilLab-test cases for poetry. They pass offline with the fake model;
+# run e.g. skillab-test test skills/handy/creative-writing/poetry --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: 'Poetry: 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到''诗歌''、''古诗''、''诗词''、''唐诗''、''宋词''、''展示诗篇''、''找一首诗''等相关表达，或指定具体的诗人、诗名、诗句关键词。此
+    skill 负责从数据库中检索诗歌并按照特定格式展示，包括'
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Draft:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null
