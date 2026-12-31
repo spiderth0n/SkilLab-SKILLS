@@ -1,0 +1,25 @@
+skill: content-storytelling
+tier: handy
+notes: QG rubric for content-storytelling. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: Design the story for a three-minute video about a small bakery that survived a flood, with the arc, hook, scenes
+    and ending as scene cards.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Designs the story behind a video script, storyboard,
+    talk or post: the arc, structure, hook, scenes and ending, handed off as scene cards a producer can build from.'

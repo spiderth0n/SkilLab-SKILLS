@@ -1,0 +1,25 @@
+skill: game-story
+tier: handy
+notes: QG rubric for game-story. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: Write a game story for an adventure game about a courier who delivers a mysterious package across a floating city,
+    with premise, cast, antagonist and beat map.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Creates, extracts, audits or rewrites a game''s story:
+    premise, cast, antagonist, world, tone, and the beat map tied to missions and progression.'

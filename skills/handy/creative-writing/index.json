@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "creative-writing",
   "title": "Storytelling and creative writing",
-  "count": 21,
+  "count": 24,
   "skills": [
     {
       "id": "adapt-screenplay",
@@ -18,6 +18,23 @@
         "I need a map an existing story, novel, treatment.",
         "Can you do a Adapt screenplay for me?",
         "Use the adapt-screenplay skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "allegorical-story",
+      "name": "Allegorical Story",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/allegorical-story",
+      "description": "Explains a concept indirectly through an allegorical story that never names the concept, then adds a short explanation mapping the story to the concept. Use when the user wants to understand a concept through a story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want to understand a concept through an allegorical story.",
+        "Can you do a Allegorical Story for me?",
+        "Use the allegorical-story skill on my request."
       ],
       "speech_friendly": true
     },
@@ -90,6 +107,23 @@
       "speech_friendly": true
     },
     {
+      "id": "content-storytelling",
+      "name": "Content Storytelling",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/content-storytelling",
+      "description": "Designs the story behind a video script, storyboard, talk or post: the arc, structure, hook, scenes and ending, handed off as scene cards a producer can build from. Use when a piece of content needs a story that keeps an audience to the end.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a piece of content such as a video script, storyboard, talk or post needs a story that keeps an audience to the end.",
+        "Can you do a Content Storytelling for me?",
+        "Use the content-storytelling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
       "id": "dialogue-writing",
       "name": "Dialogue Writing",
       "category": "creative-writing",
@@ -137,6 +171,23 @@
         "I starting a new book, restructuring the spine of an existing one or asks for planning or outline work.",
         "Can you do a Fiction Outline for me?",
         "Use the fiction-outline skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "game-story",
+      "name": "Game Story",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/game-story",
+      "description": "Creates, extracts, audits or rewrites a game's story: premise, cast, antagonist, world, tone, and the beat map tied to missions and progression. Use when the user asks to write or review a game story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to write, extract, audit or rewrite a game's story.",
+        "Can you do a Game Story for me?",
+        "Use the game-story skill on my request."
       ],
       "speech_friendly": true
     },

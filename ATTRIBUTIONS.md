@@ -19,7 +19,7 @@ Full licence texts are in [licenses/](licenses/). [docs/CATALOG.md](docs/CATALOG
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 40b19f3 | MIT | Alireza Rezvani and contributors | 167 |
 | [danielmiessler/fabric](https://github.com/danielmiessler/fabric) (patterns) | 0ba0e07 | MIT | Daniel Miessler and contributors | 74 |
 | [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | b044f95 | CC0-1.0 | PatrickJS and contributors | 47 |
-| [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) (prompts.csv) | 0b5fb18 | CC0-1.0 | Fatih Kadir Akın and contributors | 38 |
+| [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) (prompts.csv) | 0b5fb18 | CC0-1.0 | Fatih Kadir Akın and contributors | 39 |
 | [anthropics/skills](https://github.com/anthropics/skills) | c82f95b | Apache-2.0 (per skill) | Anthropic | 7 |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 57d90c8 | MIT | 2025 Addy Osmani | 26 |
 | [blader/humanizer](https://github.com/blader/humanizer) | a7d8ee0 | MIT | 2025 Siqi Chen | 1 |
@@ -117,3 +117,5 @@ If you are an upstream author and want something changed or removed, open an iss
 | [gofastercloud/worldbuilder](https://github.com/gofastercloud/worldbuilder) | 0513ca0dbae5 | MIT | Dave Barton | 1 |
 | [SamoTech/skills-tree](https://github.com/SamoTech/skills-tree) | e05261ab97fa | MIT | Ossama Hashim (https://github.com/SamoTech) | 1 |
 | [jackterror/writers-room-story-engine](https://github.com/jackterror/writers-room-story-engine) | f146ab0a7778 | MIT | Jack Dalrymple | 1 |
+| [drazenbebic/skills](https://github.com/drazenbebic/skills) | fd9a054f1283 | MIT | Drazen Bebic | 1 |
+| [diaryofamademan/skills](https://github.com/diaryofamademan/skills) | 42cac0dc75ed | MIT | Ian Balina | 1 |
