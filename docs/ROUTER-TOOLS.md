@@ -7,8 +7,8 @@ Generated, do not edit. Refresh with `python tools/build_router_tools_index.py`.
 These are Router runtime tools, not skills. They are not included in `skills.manifest.json` or in skill counts.
 The Router's live MCP `tools/list` response is the only authoritative copy. This index points to it.
 
-- Source commit: [8dec51b09b8eb90d7bf3b47b224109d688be0f94](https://github.com/spiderth0n/SkilLab-Router/commit/8dec51b09b8eb90d7bf3b47b224109d688be0f94) on `SkilLab-Router-V1`
-- Full definitions (descriptions, input schemas, HTTP and CLI doors): [Router tools manifest](https://raw.githubusercontent.com/spiderth0n/SkilLab-Router/refs/heads/SkilLab-Router-V1/tools.manifest.json)
+- Source commit: [8dec51b09b8eb90d7bf3b47b224109d688be0f94](https://github.com/spiderth0n/SkilLab-Router/commit/8dec51b09b8eb90d7bf3b47b224109d688be0f94) on `SkilLab-Router-V2`
+- Full definitions (descriptions, input schemas, HTTP and CLI doors): [Router tools manifest](https://raw.githubusercontent.com/spiderth0n/SkilLab-Router/refs/heads/SkilLab-Router-V2/tools.manifest.json)
 - Tools: 28
 
 Read the index with `python tools/build_router_tools_index.py --show --json` or `load_index()` in that script.

@@ -6,9 +6,9 @@
   "authoritative": "The live tools/list response of the SkilLab-Router MCP server.",
   "source": {
     "repository": "https://github.com/spiderth0n/SkilLab-Router",
-    "branch": "SkilLab-Router-V1",
+    "branch": "SkilLab-Router-V2",
     "commit": "8dec51b09b8eb90d7bf3b47b224109d688be0f94",
-    "manifest": "https://raw.githubusercontent.com/spiderth0n/SkilLab-Router/refs/heads/SkilLab-Router-V1/tools.manifest.json",
+    "manifest": "https://raw.githubusercontent.com/spiderth0n/SkilLab-Router/refs/heads/SkilLab-Router-V2/tools.manifest.json",
     "manifest_at_commit": "https://raw.githubusercontent.com/spiderth0n/SkilLab-Router/8dec51b09b8eb90d7bf3b47b224109d688be0f94/tools.manifest.json",
     "manifest_sha256": "66b49a505d46f6e7f9b0d2641fcfb0c8ffe1839ed6d88bdc4ddf24b1a7e2b13c"
   },
