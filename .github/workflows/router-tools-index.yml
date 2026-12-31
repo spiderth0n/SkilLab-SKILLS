@@ -1,15 +1,15 @@
 name: router-tools-index
 
-# Keeps docs/router-tools.json and docs/ROUTER-TOOLS.md in sync with the public Router V1 manifest.
-# Reads Router anonymously. Writes only to SkilLab-SKILLS-V1, using only the built-in GITHUB_TOKEN.
-# Cross-repository instant triggers would need another token, so this polls on a schedule and on V1 pushes.
+# Keeps docs/router-tools.json and docs/ROUTER-TOOLS.md in sync with the public Router V2 manifest.
+# Reads Router anonymously. Writes only to SkilLab-SKILLS-V2, using only the built-in GITHUB_TOKEN.
+# Cross-repository instant triggers would need another token, so this polls on a schedule and on V2 pushes.
 
 on:
   schedule:
     - cron: "17 * * * *"
   workflow_dispatch:
   push:
-    branches: [SkilLab-SKILLS-V1]
+    branches: [SkilLab-SKILLS-V2]
   pull_request:
 
 permissions:
@@ -24,7 +24,7 @@ jobs:
       github.repository == 'spiderth0n/SkilLab-SKILLS' &&
       (github.event_name == 'schedule' ||
        ((github.event_name == 'workflow_dispatch' || github.event_name == 'push') &&
-        github.ref == 'refs/heads/SkilLab-SKILLS-V1'))
+        github.ref == 'refs/heads/SkilLab-SKILLS-V2'))
     permissions:
       contents: write
     concurrency:
@@ -33,7 +33,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         with:
-          ref: SkilLab-SKILLS-V1
+          ref: SkilLab-SKILLS-V2
           token: ${{ github.token }}
       - uses: actions/setup-python@v5
         with:
@@ -42,7 +42,7 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          branch=SkilLab-SKILLS-V1
+          branch=SkilLab-SKILLS-V2
           git config user.name "Replin Dev"
           git config user.email "dev@example.com"
           for attempt in 1 2 3; do

@@ -73,7 +73,7 @@ jobs:
         run: |
           python -m pip install pyyaml jsonschema pytest ruff \
             "skillab-malskill @ https://github.com/spiderth0n/SkilLab-MalSkill/archive/refs/heads/main.zip" \
-            "skillab-test @ git+https://github.com/spiderth0n/SkilLab-test@SkilLab-test-V1" \
+            "skillab-test @ git+https://github.com/spiderth0n/SkilLab-test@SkilLab-test-V2" \
             "skillab-hub @ git+https://github.com/spiderth0n/SkilLab-hub" \
             "skillab-router @ git+https://github.com/spiderth0n/SkilLab-Router"
       - name: Cache Ollama binary and model

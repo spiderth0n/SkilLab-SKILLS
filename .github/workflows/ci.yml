@@ -2,7 +2,7 @@ name: CI
 
 on:
   push:
-    branches: [main, SkilLab-SKILLS-V1]
+    branches: [main, SkilLab-SKILLS-V1, SkilLab-SKILLS-V2]
   pull_request:
 
 permissions:

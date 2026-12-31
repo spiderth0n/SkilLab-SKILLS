@@ -34,7 +34,7 @@ from typing import Any
 
 ROOT = Path(__file__).resolve().parents[1]
 REPO = "spiderth0n/SkilLab-Router"
-BRANCH = "SkilLab-Router-V1"
+BRANCH = "SkilLab-Router-V2"
 GIT_URL = f"https://github.com/{REPO}.git"
 MANIFEST = "tools.manifest.json"
 INDEX = "docs/router-tools.json"

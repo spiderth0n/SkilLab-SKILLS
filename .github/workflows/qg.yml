@@ -53,7 +53,7 @@ jobs:
         run: echo "No skills changed; nothing to gate." | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Install SkilLab-test
         if: steps.changed.outputs.count != '0'
-        run: python -m pip install "skillab-test @ git+https://github.com/spiderth0n/SkilLab-test@SkilLab-test-V1"
+        run: python -m pip install "skillab-test @ git+https://github.com/spiderth0n/SkilLab-test@SkilLab-test-V2"
       - name: Every changed skill must have a valid rubric
         if: steps.changed.outputs.count != '0'
         shell: bash
