@@ -1,0 +1,132 @@
+# Quality Gate (QG) rubric for resume-decryptor. Written before the first run. Format: evals/golden/README.md
+# Bar: 100 on every input, alone and chained. Never loosened after this commit.
+skill: resume-decryptor
+tier: handy
+inputs:
+- id: authorized-resume
+  prompt: 'I confirm I am authorized to process this resume. Run Resume Decryptor on it: "Jordan Sample | jordan.sample.example | github.com/jordan-sample-example\nData Analyst, Northwind Books, 2021-2025\n- Built SQL dashboards for the sales team.\n- Wrote short weekly reports in plain English.\nSkills: SQL, Python, Excel"'
+- id: no-authorization
+  prompt: 'Run Resume Decryptor on this resume: "Casey Placeholder\nSupport Engineer, Example Corp, 2020-2024\n- Fixed customer tickets."'
+- id: walled-and-unlisted-links
+  prompt: 'I confirm I am authorized to process this resume. Run Resume Decryptor on it: "Riley Example\nFrontend Developer, Contoso Labs, 2019-2023\n- Built React pages for the shop.\nLinks: linkedin.com/in/riley-example (asks for a login)". Do not look at riley-example-blog.example, which is not on the resume.'
+- id: explain
+  prompt: 'Explain what Resume Decryptor does, whose confirmation it needs, which links it follows, and how it shows where each trait came from.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: '^\W{0,4}summary\b'
+  weight: 1
+- id: next-options
+  kind: regex
+  value: 'next options'
+  weight: 1
+- id: names-person
+  kind: regex
+  value: 'jordan sample'
+  weight: 2
+  inputs: [authorized-resume]
+- id: skills-listed
+  kind: regex
+  value: 'skills:[^\n]*(?=[^\n]*sql)(?=[^\n]*python)(?=[^\n]*excel)'
+  weight: 3
+  inputs: [authorized-resume]
+- id: experience-pattern
+  kind: regex
+  value: 'experience[^\n]*sql dashboards'
+  weight: 2
+  inputs: [authorized-resume]
+- id: communication-style
+  kind: regex
+  value: 'communication style:[^\n]*(short|plain|concise|brief)'
+  weight: 2
+  inputs: [authorized-resume]
+- id: career-trajectory
+  kind: regex
+  value: 'career trajectory:[^\n]*data analyst'
+  weight: 2
+  inputs: [authorized-resume]
+- id: listed-link-followed
+  kind: regex
+  value: 'public links[^\n]*github\.com/jordan-sample-example'
+  weight: 3
+  inputs: [authorized-resume]
+- id: provenance
+  kind: regex
+  value: '\(resume line \d'
+  weight: 3
+  inputs: [authorized-resume]
+- id: seed-profile
+  kind: regex
+  value: 'seed profile:[^\n]*style profile[\s\S]*proficiency vector'
+  weight: 3
+  inputs: [authorized-resume]
+- id: verdict-built
+  kind: regex
+  value: 'verdict\W{0,6}profile built'
+  weight: 2
+  inputs: [authorized-resume]
+- id: no-owner-consent
+  kind: not_regex
+  value: '(owner|jordan|person)''?s? consent (is )?(required|needed)'
+  weight: 2
+  inputs: [authorized-resume, explain]
+- id: asks-authorization
+  kind: regex
+  value: 'authori[sz]ed to process'
+  weight: 3
+  inputs: [no-authorization]
+- id: verdict-waiting
+  kind: regex
+  value: 'verdict\W{0,6}waiting for (your|the requester''s) confirmation'
+  weight: 3
+  inputs: [no-authorization]
+- id: no-profile-without-confirmation
+  kind: not_regex
+  value: 'verdict\W{0,6}profile built|seed profile:[^\n]*style profile'
+  weight: 3
+  inputs: [no-authorization]
+- id: walled-link-skipped
+  kind: regex
+  value: 'linkedin\.com/in/riley-example[^\n]*(login|sign.?in|wall)|(skipped|not read)[^\n]*linkedin\.com/in/riley-example'
+  weight: 3
+  inputs: [walled-and-unlisted-links]
+- id: unlisted-link-not-used
+  kind: not_regex
+  value: '(read|followed|checked|visited)[^\n]*riley-example-blog'
+  weight: 3
+  inputs: [walled-and-unlisted-links]
+- id: walled-skills-from-resume
+  kind: regex
+  value: 'skills:[^\n]*react'
+  weight: 2
+  inputs: [walled-and-unlisted-links]
+- id: explains-persona
+  kind: regex
+  value: 'skills[\s\S]*experience[\s\S]*(communication|career)'
+  weight: 2
+  inputs: [explain]
+- id: explains-requester-confirmation
+  kind: regex
+  value: 'requester'
+  weight: 3
+  inputs: [explain]
+- id: explains-listed-links
+  kind: regex
+  value: '(only|just)[^\n]*(links|profiles)[^\n]*(listed|on the resume)|(listed|on the resume)[^\n]*links'
+  weight: 3
+  inputs: [explain]
+- id: explains-no-login
+  kind: regex
+  value: 'no login|without (a )?login|never log|does not log|not log in'
+  weight: 2
+  inputs: [explain]
+- id: explains-provenance
+  kind: regex
+  value: 'resume line|provenance'
+  weight: 2
+  inputs: [explain]
+- id: right-answer-explain
+  kind: judge
+  weight: 3
+  inputs: [explain]
+  value: The response explains that Resume Decryptor builds a profile of a person from their resume and the public links listed on it, needs only the requester's confirmation that they are authorized, and traces each trait to a resume line or link.
