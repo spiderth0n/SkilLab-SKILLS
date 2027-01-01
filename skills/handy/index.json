@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 612,
+  "count": 613,
   "categories": [
     {
       "id": "writing",
@@ -11,7 +11,7 @@
     {
       "id": "creative-writing",
       "title": "Storytelling and creative writing",
-      "count": 34
+      "count": 35
     },
     {
       "id": "marketing",
@@ -1527,6 +1527,23 @@
         "I say format this as a screenplay, write a script scene or turn my story into a screenplay.",
         "Can you do a Screenplay Format for me?",
         "Use the screenplay-format skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "story-about-person",
+      "name": "Story About a Person",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/story-about-person",
+      "description": "Writes a realistic, character-driven short story from a psychological profile or personal description, showing the person facing everyday problems and the strategies they use. Use when the user gives a character profile and asks for a short story about that person.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I give a character profile or personal description and asks for a short story about that person.",
+        "Can you do a Story About a Person for me?",
+        "Use the story-about-person skill on my request."
       ],
       "speech_friendly": true
     },

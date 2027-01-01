@@ -17,7 +17,7 @@ Full licence texts are in [licenses/](licenses/). [docs/CATALOG.md](docs/CATALOG
 | --- | --- | --- | --- | ---: |
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | d58092e | MIT | VoltAgent and contributors | 148 |
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 40b19f3 | MIT | Alireza Rezvani and contributors | 167 |
-| [danielmiessler/fabric](https://github.com/danielmiessler/fabric) (patterns) | 0ba0e07 | MIT | Daniel Miessler and contributors | 74 |
+| [danielmiessler/fabric](https://github.com/danielmiessler/fabric) (patterns) | 0ba0e07 | MIT | Daniel Miessler and contributors | 75 |
 | [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | b044f95 | CC0-1.0 | PatrickJS and contributors | 47 |
 | [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) (prompts.csv) | 0b5fb18 | CC0-1.0 | Fatih Kadir Akın and contributors | 40 |
 | [anthropics/skills](https://github.com/anthropics/skills) | c82f95b | Apache-2.0 (per skill) | Anthropic | 7 |
