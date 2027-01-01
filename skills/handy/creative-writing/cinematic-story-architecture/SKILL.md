@@ -3,6 +3,7 @@ name: cinematic-story-architecture
 description: Designs narrative escalation, beats and production-ready scene structure for story-driven films, trailers, short dramas and adaptations. Use when a film or short drama request needs strong story structure.
 license: MIT
 metadata:
+  additional_guidance: 'Additional guidance for related requests: references/film-and-series-development.md, references/screenplay-rendering.md'
   version: 1.0.0
   tags: handy, creative-writing, creative-writing
   tier: handy
