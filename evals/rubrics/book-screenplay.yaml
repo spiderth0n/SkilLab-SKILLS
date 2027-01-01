@@ -1,0 +1,25 @@
+skill: book-screenplay
+tier: handy
+notes: QG rubric for book-screenplay. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: 'Write a short screenplay scene for a drama series: a nurse finishes a night shift and finds her car will not start
+    in the rain.'
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Screenplay craft reference covering format, three-act
+    and sequence structure, scene construction, dialogue subtext, A/B/C story weaving and series bibles.'

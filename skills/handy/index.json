@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 624,
+  "count": 625,
   "categories": [
     {
       "id": "writing",
@@ -11,7 +11,7 @@
     {
       "id": "creative-writing",
       "title": "Storytelling and creative writing",
-      "count": 46
+      "count": 47
     },
     {
       "id": "marketing",
@@ -1192,6 +1192,23 @@
         "I want to understand a concept through an allegorical story.",
         "Can you do a Allegorical Story for me?",
         "Use the allegorical-story skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "book-screenplay",
+      "name": "Book Screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/book-screenplay",
+      "description": "Screenplay craft reference covering format, three-act and sequence structure, scene construction, dialogue subtext, A/B/C story weaving and series bibles. Use when the user writes or revises a screenplay or series bible.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I write or revises a screenplay, scene or series bible.",
+        "Can you do a Book Screenplay for me?",
+        "Use the book-screenplay skill on my request."
       ],
       "speech_friendly": true
     },
