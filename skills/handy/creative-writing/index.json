@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "creative-writing",
   "title": "Storytelling and creative writing",
-  "count": 33,
+  "count": 34,
   "skills": [
     {
       "id": "adapt-screenplay",
@@ -222,6 +222,23 @@
         "I need a worldbuilding capability for setting, geography, institutions, cultures, economics, technology/magic rules, history.",
         "Can you do a Leeway worldbuilding for me?",
         "Use the leeway-worldbuilding skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "medium-story",
+      "name": "Medium story",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/medium-story",
+      "description": "Full Medium article pipeline using native Hermes tools. Research → write → 4 parallel output agents → git commit/push. Markdown is the deliverable; HTML is opt-in. Includes pre-flight infrastructure verification, revisor-methodology fact-checking, an anti-AI-slop writing pass (banned vocabulary, structural variety, accuracy rules), a mandatory AI-generated illustration reusing the recurring series character, and a mandatory step linking your own repositories. Use when the user needs a full Medium article pipeline using native Hermes tools.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a full Medium article pipeline using native Hermes tools.",
+        "Can you do a Medium story for me?",
+        "Use the medium-story skill on my request."
       ],
       "speech_friendly": true
     },
