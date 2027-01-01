@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "creative-writing",
   "title": "Storytelling and creative writing",
-  "count": 40,
+  "count": 41,
   "skills": [
     {
       "id": "adapt-screenplay",
@@ -205,6 +205,23 @@
         "I starting a new book, restructuring the spine of an existing one or asks for planning or outline work.",
         "Can you do a Fiction Outline for me?",
         "Use the fiction-outline skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "game-story",
+      "name": "Game Story",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/game-story",
+      "description": "Creates, extracts, audits or rewrites a game's story: premise, cast, antagonist, world, tone, and the beat map tied to missions and progression. Use when the user asks to write or review a game story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to write, extract, audit or rewrite a game's story.",
+        "Can you do a Game Story for me?",
+        "Use the game-story skill on my request."
       ],
       "speech_friendly": true
     },
