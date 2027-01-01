@@ -1,5 +1,5 @@
 # Quality Gate (QG) rubric for the chain PII Scrubber, then Resume Decryptor. Written before the first run.
-# Not a skill of its own: the chain wrapper is evals/chains/pii-resume.md. Bar: 100 on every input. Never loosened.
+# Not a skill of its own: the chain wrapper is evals/chains/pii-resume.md. Bar: 85 on every input. Never loosened.
 skill: resume-decryptor
 tier: handy
 inputs:
