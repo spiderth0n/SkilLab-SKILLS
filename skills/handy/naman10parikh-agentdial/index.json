@@ -1,0 +1,187 @@
+{
+  "tier": "handy",
+  "category": "naman10parikh-agentdial",
+  "title": "Discovered in naman10parikh/agentdial",
+  "count": 11,
+  "skills": [
+    {
+      "id": "design-systems",
+      "name": "Design Systems",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-agentdial/design-systems",
+      "description": "The full design process - brief, direction, type, colour, components, audit. Use when designing or reviewing a page, brand or design system, not for small CSS fixes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing or reviewing a page, brand or design system, not for small CSS fixes.",
+        "Can you do a Design Systems for me?",
+        "Use the design-systems skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "give-agent-identity",
+      "name": "Give Agent Identity",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-agentdial/give-agent-identity",
+      "description": "Give an AI agent one identity and make it reachable on Telegram, Discord, Slack, SMS, WhatsApp, email or voice with AgentDial. Use when someone says 'let people message my agent', 'give my agent a phone number or a Telegram bot', or 'put my agent on Slack', and the agent already answers over HTTP.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with someone says \"let people message my agent\", \"give my agent a phone number or a Telegram bot\"."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "handoff-naman10parikh",
+      "name": "Handoff Naman10parikh",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-agentdial/handoff-naman10parikh",
+      "description": "Saves the session to .claude/handoff.md so the next one can carry on. Use when ending with work left, switching task, low on context, or after the chat was shortened.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with ending with work left, switching task, low on context, or after the chat was shortened.",
+        "Can you do a Handoff Naman10parikh for me?",
+        "Use the handoff-naman10parikh skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "harness-review",
+      "name": "Harness Review",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-agentdial/harness-review",
+      "description": "Review an agent's harness (scaffold) for quality, token efficiency, and correctness. Based on harness engineering research. Use when the user needs a review an agent's harness (scaffold) for quality, token efficiency, and correctness.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a review an agent's harness (scaffold) for quality, token efficiency, and correctness.",
+        "Can you do a Harness Review for me?",
+        "Use the harness-review skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "llm-council-critique",
+      "name": "LLM Council Critique",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-agentdial/llm-council-critique",
+      "description": "A blunt check of finished work against what was asked, from six views. Use when the user repeats a request, says the result misses the point, or asks for the council.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I repeat a request, says the result misses the point, or asks for the council.",
+        "Can you do a LLM Council Critique for me?",
+        "Use the llm-council-critique skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "llm-council-critique-naman10parikh",
+      "name": "LLM Council Critique Naman10parikh",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-agentdial/llm-council-critique-naman10parikh",
+      "description": "Run a 6-hat brutal LLM Council self-critique on any deliverable, session output, or status update. Surfaces what's actually missing, where the work is shallow, and what was tabled-for-later. Use BEFORE re-attacking a problem the maintainer has flagged twice. Encodes the Karpathy LLM Council pattern from CP82 ralph loop iterations 2 and 3 — applying the council BEFORE the next attack saves three iterations. Use it BEFORE re-attacking a problem the maintainer has flagged twice.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help BEFORE re-attacking a problem the maintainer has flagged twice.",
+        "Can you do a LLM Council Critique Naman10parikh for me?",
+        "Use the llm-council-critique-naman10parikh skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "recall",
+      "name": "Recall",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-agentdial/recall",
+      "description": "Searches this repository's saved notes and lessons. Use when asked what we already know or decided, or before repeating past research.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked what we already know or decided, or before repeating past research."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "self-improve-naman10parikh",
+      "name": "Self Improve Naman10parikh",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-agentdial/self-improve-naman10parikh",
+      "description": "Analyze past session logs to find repeated patterns, forgotten rules, and backtracking moments. Auto-update CLAUDE.md, skills, and rules to address gaps. 'Correct once, never again.'. Use when the user needs a analyze past session logs to find repeated patterns, forgotten rules, and backtracking moments.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a analyze past session logs to find repeated patterns, forgotten rules, and backtracking moments.",
+        "Can you do a Self Improve Naman10parikh for me?",
+        "Use the self-improve-naman10parikh skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "skill-creator-naman10parikh",
+      "name": "Skill Creator Naman10parikh",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-agentdial/skill-creator-naman10parikh",
+      "description": "Auto-generate new skills from learnings, approved patterns, and repeated user preferences. The meta-skill that makes the harness self-improving. Core to AutoLab. Use when the user needs a auto-generate new skills from learnings, approved patterns, and repeated user preferences.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a auto-generate new skills from learnings, approved patterns, and repeated user preferences.",
+        "Can you do a Skill Creator Naman10parikh for me?",
+        "Use the skill-creator-naman10parikh skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "sprint",
+      "name": "Sprint",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-agentdial/sprint",
+      "description": "Plan a focused development sprint. Breaks large goals into 2-hour chunks with dependencies and parallelization opportunities. Use when the user needs a plan a focused development sprint.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a plan a focused development sprint."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "start",
+      "name": "Start",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-agentdial/start",
+      "description": "Picks up where the last session stopped and does the next step. Use when the user types /start.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I type /start."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

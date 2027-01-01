@@ -100,4 +100,5 @@ If you are an upstream author and want something changed or removed, open an iss
 
 | Source | Commit | Licence | Copyright | Skills |
 | --- | --- | --- | --- | ---: |
-| [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 42df6aa0b2b4 | MIT | Atlas-Agents-Hub | 35 |
+| [naman10parikh/agentdial](https://github.com/naman10parikh/agentdial) | 12523ee85232 | MIT | naman10parikh | 25 |
+| [naman10parikh/penny](https://github.com/naman10parikh/penny) | 3fd5c18e173f | MIT | naman10parikh | 8 |

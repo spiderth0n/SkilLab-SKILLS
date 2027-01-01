@@ -1,7 +1,7 @@
 {
   "tier": "coding",
   "description": "Software engineering, one skill per language, framework or engineering practice.",
-  "count": 547,
+  "count": 562,
   "categories": [
     {
       "id": "python",
@@ -182,6 +182,16 @@
       "id": "atlas-agents-hub-muse-hub",
       "title": "Discovered in Atlas-Agents-Hub/muse-hub",
       "count": 14
+    },
+    {
+      "id": "naman10parikh-agentdial",
+      "title": "Discovered in naman10parikh/agentdial",
+      "count": 12
+    },
+    {
+      "id": "naman10parikh-penny",
+      "title": "Discovered in naman10parikh/penny",
+      "count": 3
     }
   ],
   "skills": [
@@ -7992,6 +8002,257 @@
       "license": "CC0-1.0",
       "triggers": [
         "I build Apple platform UI with SwiftUI."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "add-channel-adapter",
+      "name": "Add Channel Adapter",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/add-channel-adapter",
+      "description": "Wire a new communication platform into agentdial as an AIP channel — one inbound normalizer + one outbound formatter that collapse the platform into GatewayMessage / GatewayResponse, with no change to the agent backend. Use when the maintainer says 'add support for <platform>' (e.g. Matrix, LINE, Messenger, Mastodon) or a new channel appears in the connector registry.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with the maintainer says \"add support for <platform>\" (e.",
+        "Act as my Add Channel Adapter and take a look at this.",
+        "Use the add-channel-adapter skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "add-mcp-tool",
+      "name": "Add MCP Tool",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/add-mcp-tool",
+      "description": "Expose a new agentdial capability to Claude Code (and any MCP client) through the `agentdial mcp-serve` surface — register a tool in the TOOLS array and wire its handler into the handleToolCall dispatch switch. Use when the maintainer says 'let Claude manage X over MCP', 'add an MCP tool for <capability>', or a new CLI verb needs an agent-callable equivalent.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with the maintainer says \"let Claude manage X over MCP\", \"add an MCP tool for <capability>\".",
+        "Can you do a Add MCP Tool for me?",
+        "Use the add-mcp-tool skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "agent-safety",
+      "name": "Agent Safety",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/agent-safety",
+      "description": "Safety lines for agents, MCP servers and outside code. Use when building A skill that serves users, adding an MCP server, or adopting a tip from outside.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building A skill that serves users, adding an MCP server, or adopting a tip from outside."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "design-systems-naman10parikh",
+      "name": "Design Systems Naman10parikh",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/design-systems-naman10parikh",
+      "description": "V3 design harness — discovery brief gate, DFS pipeline, 12-dimension binary audit, OKLCH colors, jakub.kr micro-details. Produces world-class designs for any vertical. Use when the user needs a v3 design harness — discovery brief gate, DFS pipeline, 12-dimension binary audit, OKLCH colors, jakub.kr micro-details.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a v3 design harness — discovery brief gate, DFS pipeline, 12-dimension binary audit, OKLCH colors, jakub.kr micro-details.",
+        "Can you do a Design Systems Naman10parikh for me?",
+        "Use the design-systems-naman10parikh skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ecosystem-reference",
+      "name": "Ecosystem Reference",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/ecosystem-reference",
+      "description": "Quick-access directory of Claude Code ecosystem repos, skills, plugins, MCPs, and patterns. Use when improving the harness.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with improving the harness.",
+        "Can you do a Ecosystem Reference for me?",
+        "Use the ecosystem-reference skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "frontend-design-naman10parikh",
+      "name": "Frontend Design Naman10parikh",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/frontend-design-naman10parikh",
+      "description": "Create distinctive, production-grade frontend interfaces with high design quality. Use this skill when the user asks to build web components, pages, artifacts, posters, or applications (examples include websites, landing pages, dashboards, React components, HTML/CSS layouts, or when styling/beautifying any web UI). Generates creative, polished code and UI design that avoids generic AI aesthetics.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to build web components, pages, artifacts, posters.",
+        "Can you do a Frontend Design Naman10parikh for me?",
+        "Use the frontend-design-naman10parikh skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "integrate-resources",
+      "name": "Integrate Resources",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/integrate-resources",
+      "description": "Process new resources dropped into resources/unread/. Extracts Claude Code tips, tools, patterns and updates the setup guide, skills, hooks, and knowledge catalog. Use when the user needs a process new resources dropped into resources/unread/.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a process new resources dropped into resources/unread/.",
+        "Can you do a Integrate Resources for me?",
+        "Use the integrate-resources skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mcp-setup",
+      "name": "MCP Setup",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/mcp-setup",
+      "description": "Self-install MCP servers to expand Claude's capabilities. Read the catalog, install the server, wire it into .mcp.json, and test. Use when the user needs a self-install MCP servers to expand Claude's capabilities.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a self-install MCP servers to expand Claude's capabilities.",
+        "Can you do a MCP Setup for me?",
+        "Use the mcp-setup skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "oss-project-scaffold",
+      "name": "Oss Project Scaffold",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/oss-project-scaffold",
+      "description": "Scaffold a new OSS CLI project with package.json, tsconfig, README template, Vitest, CI, and LICENSE. The standardized starting point for all Energy OSS tools. Use when the user needs a scaffold a new OSS CLI project with package.json, tsconfig, README template, Vitest, CI, and LICENSE.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a scaffold a new OSS CLI project with package.json, tsconfig, README template, Vitest, CI, and LICENSE.",
+        "Can you do a Oss Project Scaffold for me?",
+        "Use the oss-project-scaffold skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "playwright-cli-naman10parikh",
+      "name": "Playwright CLI Naman10parikh",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/playwright-cli-naman10parikh",
+      "description": "Automates browser interactions for web testing, form filling, screenshots, and data extraction. Use when the user needs to navigate websites, interact with web pages, fill forms, take screenshots, test web applications, or extract information from web pages.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need to navigate websites, interact with web pages, fill forms, take screenshots, test web applications, or extract information from web pages.",
+        "Can you do a Playwright CLI Naman10parikh for me?",
+        "Use the playwright-cli-naman10parikh skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "troubleshoot-naman10parikh",
+      "name": "Troubleshoot Naman10parikh",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/troubleshoot-naman10parikh",
+      "description": "Multi-layer error recovery. Uses docs, web search, context7, learnings, and browser to unblock errors instead of failing repeatedly. Use when the user needs a multi-layer error recovery.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a multi-layer error recovery.",
+        "Can you do a Troubleshoot Naman10parikh for me?",
+        "Use the troubleshoot-naman10parikh skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ux-audit",
+      "name": "UX Audit",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-agentdial/ux-audit",
+      "description": "Systematic UX audit for Spark and Energy platform. Checks component consistency, accessibility, duplicate elements, responsive layout, and interaction patterns. Run before any demo or commit. Use when the user needs a systematic UX audit for Spark and Energy platform.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a systematic UX audit for Spark and Energy platform."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "integrate-resources-naman10parikh",
+      "name": "Integrate Resources Naman10parikh",
+      "category": "naman10parikh-penny",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-penny/integrate-resources-naman10parikh",
+      "description": "Process new resources dropped into resources/unread/. Extracts Claude Code tips, tools, patterns and updates the setup guide, skills, hooks, and knowledge catalog. Use when the user needs a process new resources dropped into resources/unread/.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a process new resources dropped into resources/unread/.",
+        "Can you do a Integrate Resources Naman10parikh for me?",
+        "Use the integrate-resources-naman10parikh skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "mcp-setup-naman10parikh",
+      "name": "MCP Setup Naman10parikh",
+      "category": "naman10parikh-penny",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-penny/mcp-setup-naman10parikh",
+      "description": "Self-install MCP servers to expand Claude's capabilities. Read the catalog, install the server, wire it into .mcp.json, and test. Use when the user needs a self-install MCP servers to expand Claude's capabilities.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a self-install MCP servers to expand Claude's capabilities.",
+        "Can you do a MCP Setup Naman10parikh for me?",
+        "Use the mcp-setup-naman10parikh skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ux-audit-naman10parikh",
+      "name": "UX Audit Naman10parikh",
+      "category": "naman10parikh-penny",
+      "version": "1.0.0",
+      "path": "skills/coding/naman10parikh-penny/ux-audit-naman10parikh",
+      "description": "Systematic UX audit for Spark and Energy platform. Checks component consistency, accessibility, duplicate elements, responsive layout, and interaction patterns. Run before any demo or commit. Use when the user needs a systematic UX audit for Spark and Energy platform.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a systematic UX audit for Spark and Energy platform.",
+        "Can you do a UX Audit Naman10parikh for me?",
+        "Use the ux-audit-naman10parikh skill on my request."
       ],
       "speech_friendly": false
     },

@@ -1,0 +1,76 @@
+{
+  "tier": "handy",
+  "category": "naman10parikh-penny",
+  "title": "Discovered in naman10parikh/penny",
+  "count": 4,
+  "skills": [
+    {
+      "id": "agent-spend-credential",
+      "name": "Agent Spend Credential",
+      "category": "naman10parikh-penny",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-penny/agent-spend-credential",
+      "description": "Give an agent the ability to spend money with bounded blast radius — the payments-equivalent of 'least agency.' Use when issuing a scoped spend credential for an agent, designing the 'let my agent pay' consent UX, or choosing between card-rail SPT and x402. The on-thesis core of penny.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with issuing a scoped spend credential for an agent, designing the \"let my agent pay\" consent UX.",
+        "Can you do a Agent Spend Credential for me?",
+        "Use the agent-spend-credential skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "harness-review-naman10parikh",
+      "name": "Harness Review Naman10parikh",
+      "category": "naman10parikh-penny",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-penny/harness-review-naman10parikh",
+      "description": "Review an agent's harness (scaffold) for quality, token efficiency, and correctness. Based on harness engineering research. Use when the user needs a review an agent's harness (scaffold) for quality, token efficiency, and correctness.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a review an agent's harness (scaffold) for quality, token efficiency, and correctness.",
+        "Can you do a Harness Review Naman10parikh for me?",
+        "Use the harness-review-naman10parikh skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "llm-council-critique-naman10parikh-2",
+      "name": "LLM Council Critique Naman10parikh 2",
+      "category": "naman10parikh-penny",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-penny/llm-council-critique-naman10parikh-2",
+      "description": "Run a 6-hat brutal LLM Council self-critique on any deliverable, session output, or status update. Surfaces what's actually missing, where the work is shallow, and what was tabled-for-later. Use BEFORE re-attacking a problem the chairman has flagged twice. Encodes the Karpathy LLM Council pattern from CP82 ralph loop iterations 2 and 3 — applying the council BEFORE the next attack saves three iterations. Use it BEFORE re-attacking a problem the chairman has flagged twice.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help BEFORE re-attacking a problem the chairman has flagged twice.",
+        "Can you do a LLM Council Critique Naman10parikh 2 for me?",
+        "Use the llm-council-critique-naman10parikh-2 skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "model-routing-naman10parikh",
+      "name": "Model Routing Naman10parikh",
+      "category": "naman10parikh-penny",
+      "version": "1.0.0",
+      "path": "skills/handy/naman10parikh-penny/model-routing-naman10parikh",
+      "description": "Adaptive budget-aware model routing. Manages 4-tier system to maximize $200/mo Max plan usage across full weekly cycle. Run when starting sessions, hitting usage warnings, or optimizing sub-agent costs. Use when starting sessions, hitting usage warnings, or optimizing sub-agent costs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with starting sessions, hitting usage warnings, or optimizing sub-agent costs.",
+        "Can you do a Model Routing Naman10parikh for me?",
+        "Use the model-routing-naman10parikh skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

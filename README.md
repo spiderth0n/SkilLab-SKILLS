@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1384 skills**: handy 578, coding 547, architecture 230, sentinel 29. 12 flagship templates, 71 original, 1313 imported with attribution.
+**1417 skills**: handy 593, coding 562, architecture 233, sentinel 29. 12 flagship templates, 71 original, 1346 imported with attribution.
 
-### Handy (578)
+### Handy (593)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -82,8 +82,10 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Imported from smkalami/skills](skills/handy/smkalami-skills/) | 1 | prompt-decorators |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/handy/talentos-ai-ai-agent-skills/) | 14 | acl-paper-figures, annotation-project, citation-audit, citation-verification |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/handy/atlas-agents-hub-muse-hub/) | 20 | 00-andruia-consultant, 10-andruia-skill-smith, 20-andruia-niche-intelligence, 3-statement-model |
+| [Discovered in naman10parikh/agentdial](skills/handy/naman10parikh-agentdial/) | 11 | design-systems, give-agent-identity, handoff-naman10parikh, harness-review |
+| [Discovered in naman10parikh/penny](skills/handy/naman10parikh-penny/) | 4 | agent-spend-credential, harness-review-naman10parikh, llm-council-critique-naman10parikh-2, model-routing-naman10parikh |
 
-### Coding (547)
+### Coding (562)
 
 Software engineering, one skill per language, framework or engineering practice.
 
@@ -125,8 +127,10 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Imported from obra/superpowers](skills/coding/obra-superpowers/) | 9 | diagnosing-superpowers, finishing-a-development-branch, receiving-code-review, requesting-code-review |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/coding/atlas-agents-hub-muse-hub/) | 14 | 1password, 3d-web-experience, 3dsmax-rendering, 3dsmax-scripting |
+| [Discovered in naman10parikh/agentdial](skills/coding/naman10parikh-agentdial/) | 12 | add-channel-adapter, add-mcp-tool, agent-safety, design-systems-naman10parikh |
+| [Discovered in naman10parikh/penny](skills/coding/naman10parikh-penny/) | 3 | integrate-resources-naman10parikh, mcp-setup-naman10parikh, ux-audit-naman10parikh |
 
-### Architecture (230)
+### Architecture (233)
 
 System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.
 
@@ -157,6 +161,8 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from smkalami/skills](skills/architecture/smkalami-skills/) | 2 | evo-search, tournament-search |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
+| [Discovered in naman10parikh/agentdial](skills/architecture/naman10parikh-agentdial/) | 2 | architect, memory |
+| [Discovered in naman10parikh/penny](skills/architecture/naman10parikh-penny/) | 1 | memory-naman10parikh |
 
 ### Sentinel (29)
 
