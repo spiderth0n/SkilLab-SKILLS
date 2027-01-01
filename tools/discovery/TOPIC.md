@@ -46,3 +46,29 @@ Python: `from topic_pipeline import run_pipeline; run_pipeline(topic, work, qg_t
 plateaus below the threshold because its outputs are cut off at 768 tokens. The rubric, judge, model, temperature and
 seeds never change. The run writes `scores.md` (every tuned skill's alone and chained scores and its gap to 100) and
 `topic-result.json` in the work folder.
+
+## Scorecard and tuner (sentinel skills)
+
+Stage 7 uses the two sentinel skills in `skills/sentinel/meta/`:
+
+1. **skill-scorecard** scores each built candidate with QG alone and chained (seeds 42/43/44) and reports the min,
+   mean and per-seed scores, pass or fail against the threshold (default 100), and the failure reasons
+   (off-task, truncation or looping, missing Next options).
+2. A candidate below the bar goes to **skill-tuner**, which works on a copy: content variants, then bounded
+   "full example reply" blocks. A pass counts only when it passes again on a second verification run. It stops
+   when a variant is verified, or after 6 iterations without a new best score. The rubric, judge, model and seeds
+   never change.
+3. The tuned copy is **re-scored** with the scorecard. It is imported only if the tuner verified it and the re-score
+   passes. Otherwise it is **pending**: moved to `<work>/pending/<id>` (its rubric to `<work>/pending/rubrics/`),
+   listed as `pending` in `scores.md`, and never put in the pull request.
+
+Each tuned row carries `scorecard_before` and `scorecard_after`, and the report ends with `next_options`.
+
+```
+python -m tools.discovery scorecard <skill folder or id> --threshold 80 --chain-with narrative
+python -m tools.discovery tune-skill <skill folder or id> --threshold 80 --out tuned/<id>
+```
+
+Python: `from scorecard import scorecard` and `from tuner import tune_skill` (tools/discovery on sys.path).
+MCP (`python tools/mcp_server.py`): tools `skill_scorecard` and `skill_tuner`. This repo has no HTTP server for the
+pipeline; the Router serves MCP tools over HTTP, so these two are reachable there once the Router lists them.

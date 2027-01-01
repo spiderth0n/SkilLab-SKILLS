@@ -121,6 +121,10 @@ def main(argv: list[str] | None = None) -> int:
         else:
             for k, v in res["stages"].items():
                 print("%s: %s" % (k, json.dumps(v, ensure_ascii=False, default=str)[:3000]))
+            if res.get("next_options"):
+                print("Next options:")
+                for i, o in enumerate(res["next_options"], 1):
+                    print("%d. %s" % (i, o))
         if a.open_pr and a.stage == "tune":
             branch = a.pr_branch or "discover/%s-skills" % res["topic"]
             print("pr:", topic_pipeline.open_pr(res, branch))

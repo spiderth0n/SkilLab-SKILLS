@@ -345,9 +345,22 @@ def run_pipeline(topic_path: Path, work: Path, stage: str = "tune", max_candidat
     (work / "scores.md").write_text(scores_table(report), encoding="utf-8")
     subprocess.run([sys.executable, "tools/build_manifest.py"], cwd=ROOT, capture_output=True)
     report["skills"] = passed
+    report["next_options"] = pipeline_next_options(passed, dropped)
     report["sources"] = [r["source"] for r in passed if r.get("source")]
     (work / "topic-result.json").write_text(json.dumps(report, indent=1, default=str), encoding="utf-8")
     return report
+
+
+def pipeline_next_options(passed: list, pending: list) -> list[str]:
+    """Conversational next options after the scorecard -> tuner -> re-score stage."""
+    opts = []
+    if passed:
+        opts.append("Open ONE review pull request with the %d passing skill(s) (--open-pr)" % len(passed))
+    if pending:
+        opts.append("Review the %d pending skill(s) in pending/ and their before/after scorecards" % len(pending))
+        opts.append("Add a skill-specific bounded example reply and run: python -m tools.discovery tune-skill <pending skill>")
+    opts.append("Score any skill again: python -m tools.discovery scorecard <skill> --threshold <n>")
+    return opts[:4]
 
 
 def scores_table(report: dict) -> str:
