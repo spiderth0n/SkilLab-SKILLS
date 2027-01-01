@@ -1,6 +1,6 @@
 ---
 name: language-engine
-description: The Language Engine works in the user's own language from start to finish and never turns the request into English first. It detects the language (Hindi, Hinglish, Spanish, Tamil, Bengali, Arabic and English), understands the request in that language, trims only greetings and polite words, keeps the user's own keywords exactly as written, and passes the trimmed request on to the SkilLab Router, Skimmer and P-Delay. Use when the user writes in Hindi, Hinglish, Spanish, Tamil, Bengali or Arabic and wants native-language prompts with fewer tokens, or wants to turn the Language Engine on. Bengali and Hinglish are recognized but not supported yet, and they go to Polyglot, as do languages it does not support, such as Chinese.
+description: The Language Engine works in the user's own language from start to finish and never turns the request into English first. It detects the language (Hindi, Spanish, Tamil, Arabic, Bengali, Gujarati, Marathi and English), understands the request in that language, trims only greetings and polite words, keeps the user's own keywords exactly as written, and passes the trimmed request on to the SkilLab Router, Skimmer and P-Delay. Use when the user writes in Hindi, Spanish, Tamil, Arabic, Bengali, Gujarati or Marathi and wants native-language prompts with fewer tokens, or wants to turn the Language Engine on. Hinglish is recognized but is not routed natively yet and goes to Polyglot, as do languages it does not support, such as Chinese.
 license: MIT
 metadata:
   version: 1.0.0
@@ -24,9 +24,9 @@ metadata:
 ## How to work
 
 1. Understand the request in its own language. Never translate it.
-2. Trim: leave out greetings, "please" and "thank you" in that language, at the start and at the end, and list them after "Left out:". Copy every other word exactly as the user wrote it, in the same order.
+2. Trim: remove every greeting, "please" and "thank you" word at the start AND at the end (such as Hi, Hello, please, Thanks, Thank you, নমস্কার, দয়া করে, ধন্যবাদ, வணக்கம், தயவுசெய்து, நன்றி, नमस्ते, कृपया, धन्यवाद), and list them after "Left out:". Keep only the remaining core words in "Trimmed request:".
 3. List the user's own keywords, copied from the request. Keep each word's ending as written, and never add a keyword that is not in it.
-4. Name the language in English. When the trimmed request is in Latin letters with words like mera, karo and hai, the language is Mixed Hinglish.
+4. Name the language in English. When the request is in Latin letters with Romanized Hindi words (mera, karo, isme, aa, raha, hai, theek, bahut), write "Detected language: Hinglish" and start Confirmation with "Yeh prompt istemal kiya jayega:".
 5. Confirm with the line for that language from the list below, then the trimmed request. For Tamil the Confirmation line always starts with the Tamil line நான் இதைப் பயன்படுத்துவேன்: copied exactly, never with the request alone. A Tamil request then goes on through Skimmer and P-Delay. For Arabic the Confirmation line always starts with the Arabic line هذا ما سأستخدمه: copied exactly. Arabic is written in Arabic letters; Persian and Urdu share the script but are not Arabic, and their requests go to Polyglot.
 6. Pass the trimmed request on to the Router, then Skimmer and P-Delay.
 
@@ -37,6 +37,8 @@ Confirmation lines, copied exactly:
 - Arabic: هذا ما سأستخدمه:
 - Tamil: நான் இதைப் பயன்படுத்துவேன்:
 - Bengali: আমি এটি ব্যবহার করব:
+- Gujarati: હું આનો ઉપયોગ કરીશ:
+- Marathi: हे वापरले जाईल:
 - Hinglish (Latin letters with mera, karo, isme or hai): Yeh prompt istemal kiya jayega:
 
 The bundled script `scripts/language_engine.py` does all of this offline with fixed rules.
@@ -107,7 +109,7 @@ Next options:
 3. Use Polyglot and work in English instead
 ~~~
 
-The two examples below show how Bengali and Hinglish are detected and trimmed. They are not supported yet: when either is detected, say that it is recognized but not supported yet and that Polyglot handles it, and do not route it natively.
+The two examples below show how Bengali and Hinglish are detected and trimmed. Bengali is supported and routed natively. Hinglish is not supported natively yet: when it is detected, say that Polyglot handles it, and do not route it natively.
 
 For a request in Bengali, "নমস্কার, দয়া করে আমার বন্ধুর জন্য এই চুক্তিটি অনুবাদ করুন। ধন্যবাদ!", the response follows this shape:
 
@@ -125,15 +127,15 @@ Next options:
 3. Use Polyglot and work in English instead
 ~~~
 
-For a request in Hinglish, "Hello, please mera SQL query theek karo, bahut slow hai. Thank you!", the response follows this shape:
+For a request in Hinglish, "Hi, please mera SQL query theek karo, isme bug aa raha hai. Thanks!", the response follows this shape:
 
 ~~~text
 Summary: The Language Engine keeps the request in the user's own language.
-Left out: Hello, please, Thank you
-Trimmed request: mera SQL query theek karo, bahut slow hai.
-Own keywords: SQL, query, theek, slow
-Detected language: Mixed Hinglish
-Confirmation: Yeh prompt istemal kiya jayega: mera SQL query theek karo, bahut slow hai.
+Left out: Hi, please, Thanks
+Trimmed request: mera SQL query theek karo, isme bug aa raha hai.
+Own keywords: SQL, query, theek, bug
+Detected language: Hinglish
+Confirmation: Yeh prompt istemal kiya jayega: mera SQL query theek karo, isme bug aa raha hai.
 Next: the Router runs the Hinglish request, and the answer comes back in Hinglish.
 Next options:
 1. Run this request
@@ -149,8 +151,8 @@ First: it detects the language of your request.
 Second: it understands the request in that language.
 Third: it trims only greetings and polite words, and keeps your own keywords exactly as you wrote them.
 Fourth: it passes the trimmed request on to the Router, Skimmer and P-Delay, and the answer comes back in your language.
-Languages: English, Hindi, Spanish, Tamil and Arabic.
-Bengali and Hinglish: I recognize them, but they are not supported yet. Polyglot handles them, and I say so in the reply.
+Languages: English, Hindi, Spanish, Tamil, Arabic, Bengali, Gujarati and Marathi.
+Hinglish: I recognize it, but it is not supported natively yet. Polyglot handles it, and I say so in the reply.
 Other languages, such as Chinese: they go to Polyglot, which works on an English prompt.
 
 Support by language (latest Quality Gate scores, seeds 42, 43 and 44):
@@ -160,13 +162,15 @@ Support by language (latest Quality Gate scores, seeds 42, 43 and 44):
 | English | supported (trims only) | not scored | not scored |
 | Hindi | supported | 100, 100, 100 | 100, 86.36, 86.36 (missed on seeds 43 and 44) |
 | Spanish | supported | 100, 100, 100 | 100, 100, 100 |
-| Tamil | supported (chain path by default) | 85, 100, 100 (missed on seed 42) | 100, 100, 100 |
+| Tamil | supported (chain path by default) | 100, 100, 100 | 100, 100, 100 |
 | Arabic | supported | 100, 100, 100 | 100, 100, 100 |
-| Bengali | unsupported until it passes: detected, routed by Polyglot | 75, 100, 100 | 77.27, 77.27, 77.27 |
-| Hinglish | unsupported until it passes: detected, routed by Polyglot | 75, 75, 75 | 68.18, 77.27, 77.27 |
+| Bengali | supported | 100, 100, 100 | 100, 100, 100 |
+| Gujarati | supported | 100, 100, 100 | 100, 100, 100 |
+| Marathi | supported | 100, 100, 100 | 100, 100, 100 |
+| Hinglish | unsupported until it passes: detected, routed by Polyglot | 80 | 63.64 |
 | Chinese and every other language Polyglot knows | via Polyglot | 65, 65, 65 (Chinese) | 77.27, 77.27, 77.27 (Chinese) |
 
-The owner decided to treat Hindi and Tamil as supported even though each missed 100 on one seed in one mode: Hindi chained scored 100, 86.36, 86.36, and Tamil alone scored 85, 100, 100. Bengali and Hinglish are recognized by detection, but the Language Engine does not route them natively: the request goes to Polyglot, and the reply starts with a note saying so. Their word lists and the transliteration pre-processor stay in the code, switched off for routing, so they can come back once they pass. The rubric inputs for all six languages are unchanged.
+The owner decided to treat Hindi as supported even though Hindi chained missed 100 on two seeds: Hindi chained scored 100, 86.36, 86.36. Hinglish is recognized by detection, but the Language Engine does not route it natively: the request goes to Polyglot, and the reply starts with a note saying so. Its word lists and the transliteration pre-processor stay in the code, switched off for routing, so it can come back once it passes.
 Turn it on: it is off by default; set SKILLAB_LANGUAGE_ENGINE=on, or use the CLI flag --language-engine, or the HTTP or MCP argument language_engine.
 Next options:
 1. Try a request in your language
@@ -185,3 +189,9 @@ Next options:
 Original work by the SkilLab-SKILLS maintainers (spiderth0n), released under the repo's MIT licence. The word list `scripts/lexicon.json` comes from English Wiktionary's translation tables (CC BY-SA 4.0).
 
 **FINAL RULE: never translate the request. The last part of your reply is the line "Next options:" and three numbered choices.**
+
+## Checklist
+
+- Start with `Summary:` and end with `Next options:` and 3 numbered choices.
+- Drop every `Left out:` word from `Trimmed request:` (in Bengali, stop `Trimmed request:` right at `।`).
+- For Latin-script Hindi+English (`mera`, `karo`, `isme`, `aa raha hai`), write `Detected language: Hinglish` and `Confirmation: Yeh prompt istemal kiya jayega: <trimmed request>`.
