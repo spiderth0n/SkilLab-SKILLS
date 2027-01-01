@@ -1,0 +1,38 @@
+{
+  "tier": "architecture",
+  "category": "naman10parikh-agentdial",
+  "title": "Discovered in naman10parikh/agentdial",
+  "count": 2,
+  "skills": [
+    {
+      "id": "architect",
+      "name": "Architect",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/architecture/naman10parikh-agentdial/architect",
+      "description": "Use when making architectural decisions for the Energy/NRG platform. Loads architecture from VISION.md and debates trade-offs using Socratic thinking.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with making architectural decisions for the Energy/NRG platform."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "memory",
+      "name": "Memory",
+      "category": "naman10parikh-agentdial",
+      "version": "1.0.0",
+      "path": "skills/architecture/naman10parikh-agentdial/memory",
+      "description": "Search, store, compress, and recall memories across the Energy platform. Semantic search over LEARNINGS.md, daily logs, vault notes, and rules. Use when the user needs a search, store, compress, and recall memories across the Energy platform.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a search, store, compress, and recall memories across the Energy platform."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+skill: give-agent-identity
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with someone says "let people message my agent", "give my agent a phone number or a Telegram bot".
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Give an AI agent one identity and make it reachable on
+    Telegram, Discord, Slack, SMS, WhatsApp, email or voice with AgentDial.'

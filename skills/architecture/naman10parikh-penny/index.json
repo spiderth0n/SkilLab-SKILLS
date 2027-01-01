@@ -1,0 +1,25 @@
+{
+  "tier": "architecture",
+  "category": "naman10parikh-penny",
+  "title": "Discovered in naman10parikh/penny",
+  "count": 1,
+  "skills": [
+    {
+      "id": "memory-naman10parikh",
+      "name": "Memory Naman10parikh",
+      "category": "naman10parikh-penny",
+      "version": "1.0.0",
+      "path": "skills/architecture/naman10parikh-penny/memory-naman10parikh",
+      "description": "Search, store, compress, and recall memories across the Energy platform. Semantic search over LEARNINGS.md, daily logs, vault notes, and rules. Use when the user needs a search, store, compress, and recall memories across the Energy platform.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a search, store, compress, and recall memories across the Energy platform.",
+        "Can you do a Memory Naman10parikh for me?",
+        "Use the memory-naman10parikh skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}
