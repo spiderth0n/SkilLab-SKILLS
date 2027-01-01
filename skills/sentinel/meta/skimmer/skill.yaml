@@ -1,0 +1,120 @@
+id: skimmer
+name: Skimmer (Personal Keyword Skimming)
+version: 1.0.0
+tier: sentinel
+category: meta
+description: Skimmer skims a user's prompt down to the keywords that user actually used, dropping filler, pleasantries and repeated phrases while keeping every content keyword in the user's own order and wording, adding no new words. Where a style-twin profile exists it uses the user's personal keyword patterns from the captured corpus to decide what is theirs and keep it. It returns the skimmed prompt and the list of kept keywords, and is deterministic. Use when the user asks to skim, condense, shorten or clean up a prompt to its essential keywords without losing their own words or intent, or to configure Skimmer.
+flagship: false
+origin: original
+license: MIT
+triggers:
+  positive:
+  - I need help with skimming a prompt down to its essential keywords.
+  - Can you do a Skimmer (Personal Keyword Skimming) for me?
+  - Skim my prompt down to my own keywords without losing my wording.
+  - Condense this prompt to its essential keywords and keep my personal keyword patterns.
+  negative:
+  - What's the capital of France?
+  - Write a haiku about the monsoon
+  - Tell me a joke about penguins
+input_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - request
+  properties:
+    request:
+      type: string
+      minLength: 1
+      description: What the user wants, in their own words.
+    context:
+      type: string
+      description: Background, pasted material or prior conversation.
+    constraints:
+      type: array
+      items:
+        type: string
+      description: Limits to respect.
+    profile:
+      type: string
+      description: Optional style-twin profile with the user's personal keyword patterns.
+  additionalProperties: true
+output_schema:
+  $schema: https://json-schema.org/draft/2020-12/schema
+  type: object
+  required:
+  - summary
+  - response
+  - next_options
+  properties:
+    summary:
+      type: string
+      description: One or two speech-ready sentences.
+    response:
+      type: string
+      description: The main deliverable, in Markdown.
+    assumptions:
+      type: array
+      items:
+        type: string
+    next_options:
+      type: array
+      items:
+        type: string
+      minItems: 1
+      maxItems: 4
+  additionalProperties: true
+failure_modes:
+- id: keyword-loss
+  description: A content word the user used is dropped.
+  mitigation: Only drop known filler; when unsure, keep the word.
+- id: rewording
+  description: The skimmed prompt uses synonyms or new words.
+  mitigation: Never add or replace words; only remove filler.
+- id: order-change
+  description: Words are reordered or regrouped.
+  mitigation: Keep the user's order and pattern.
+- id: generic-keywords
+  description: The user's personal terms are treated as filler.
+  mitigation: Keep words that match the style-twin personal keyword patterns.
+- id: nondeterminism
+  description: The same prompt gives different results.
+  mitigation: Use fixed rules only, no sampling.
+prompt_template:
+  template: 'You are working as: Skimmer (Personal Keyword Skimming) (SkilLab sentinel/meta).
+
+
+    Follow the instructions in SKILL.md for this skill.
+
+
+    Request: {{request}}
+
+
+    Context: {{context}}
+
+
+    Constraints: {{constraints}}
+
+
+    Return the output in the documented shape, mark assumptions, and end with 2-3 next options.
+
+    '
+  variables:
+  - name: request
+    required: true
+    description: The user's request.
+  - name: context
+    required: false
+    description: Background or pasted material.
+  - name: constraints
+    required: false
+    description: Limits to respect.
+speech:
+  friendly: true
+  hints:
+  - Say the result in one or two sentences; keep lists for the screen.
+next_options:
+- Skim another prompt.
+- Use the style-twin personal keyword patterns.
+- Combine Skimmer with P-Delay, or turn Skimmer off.
+source: null
