@@ -1,0 +1,77 @@
+# Quality Gate (QG) rubric for p-delay. Format: evals/golden/README.md
+skill: p-delay
+tier: handy
+inputs:
+- id: explain-and-defaults
+  prompt: 'What is P-Delay (Professional Delay) and what are its three benefits? What are the default delays for the handy,
+    coding, architecture and sentinel tiers, and how can I override them or turn P-Delay off?'
+- id: coding-delay
+  prompt: 'Add a professional delay before my coding skills run. How long is the default delay for the coding tier, and
+    which override wins if I also pass a per-request delay?'
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: perceived-significance
+  kind: contains_any
+  value:
+  - significance
+  - deliberate
+  - considered
+  weight: 2
+- id: pacing-when-busy
+  kind: contains_any
+  value:
+  - pacing
+  - busy
+  - natural
+  weight: 2
+- id: throttle-backpressure
+  kind: contains_any
+  value:
+  - throttle
+  - backpressure
+  - rate-limit
+  - rate limit
+  weight: 2
+- id: tier-defaults
+  kind: contains
+  value:
+  - '400'
+  - '800'
+  - '1500'
+  weight: 2
+  inputs: [explain-and-defaults]
+- id: coding-default
+  kind: contains
+  value: '800'
+  weight: 2
+  inputs: [coding-delay]
+- id: overrides-and-off
+  kind: contains_any
+  value:
+  - override
+  - per-request
+  - per request
+  - SKILLAB_PDELAY
+  weight: 1
+- id: no-token-restoration-claim
+  kind: not_contains
+  value:
+  - restores tokens
+  - restores the tokens
+  - recovers tokens
+  - token recovery
+  weight: 1
+- id: right-answer
+  kind: judge
+  weight: 3
+  value: The response explains P-Delay as a configurable pause before a skill runs and gives its three benefits (a considered
+    response seems more deliberate or significant, pacing makes gaps read as natural when the system is busy, and a throttle
+    or backpressure window that spreads out bursts and helps avoid quota or rate-limit exhaustion), without claiming the
+    delay itself restores or recovers tokens.
