@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "creative-writing",
   "title": "Storytelling and creative writing",
-  "count": 43,
+  "count": 44,
   "skills": [
     {
       "id": "adapt-screenplay",
@@ -522,6 +522,21 @@
         "I ask to write a short story, a novel, a scene or creative fiction.",
         "Act as my Story Writer and take a look at this.",
         "Use the story-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "storybook",
+      "name": "Storybook",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/storybook",
+      "description": "Build component stories with proper args, controls, decorators, and testing patterns. Use when the user needs a build component stories with proper args, controls, decorators, and testing patterns.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a build component stories with proper args, controls, decorators, and testing patterns."
       ],
       "speech_friendly": true
     },
