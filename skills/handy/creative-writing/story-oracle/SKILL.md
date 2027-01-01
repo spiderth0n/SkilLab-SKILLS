@@ -13,48 +13,44 @@ metadata:
 # Story oracle
 
 <!-- topic-tuning: output contract -->
-**OUTPUT CONTRACT (follow exactly):** Start the reply with a line beginning `Summary:`. Then write the deliverable after a line beginning `Draft:`. Then write a line beginning `Assumptions:`. End the reply with a line `Next options:` followed by three numbered options. Never stop to ask a question: if a detail is missing, choose a sensible option and name it under Assumptions.
-**DO THE TASK:** write the actual interactive branching story: genre-specific narration, character dialogue, and two divergent A/B choices at the decision point, as an interactive branching story.
-**REPLY TEMPLATE (copy this whole reply shape exactly, changing only the content):**
+**OUTPUT CONTRACT (follow exactly):** Start the reply with a line beginning Summary:. Then write the deliverable after a line beginning Draft:. Then write a line beginning Assumptions:. End the reply with a line Next options: followed by three numbered options. Never stop to ask a question.
 
-Summary: <one sentence>
+**DO THE TASK:** Describe and deliver the complete design of the requested interactive branching story app, including its name, platform, voice interaction, branching narrative and an example playable scene.
+
+Write plain text only, using exactly these lines:
+
+Summary: <name> is an interactive branching story app for <platform> that <what it does>.
 Draft:
-Genre: <genre>
-Narration: <two or three sentences of genre narration>
-<CHARACTER>: <dialogue line>
-<CHARACTER>: <dialogue line>
-Choices:
-A. <choice> -> <what happens next>
-B. <choice> -> <what happens next>
-Branch A: <two sentences continuing from choice A>
-Branch B: <two sentences continuing from choice B>
+App design: <two sentences describing this interactive branching story app and how the user plays it>
+Interaction: <one sentence on input and one sentence on reading or narration>
+Branching story: <title and setting>
+Start: <two sentences of narration>
+Choice A: <choice> -> <ending or next scene>
+Choice B: <choice> -> <a different ending or next scene>
+Features: <saving branches, restarting, and generating new stories>
 Assumptions: <one sentence>
 Next options:
 1. <option>
 2. <option>
 3. <option>
 
-Always include the Genre, Narration, two dialogue lines, exactly two choices A. and B., and both branches. Stop after the Next options.
-After the Draft write the Assumptions line, then ALWAYS write the line "Next options:" and three numbered options as the very last lines. Never end the reply before the Next options are written. Keep each line short and never repeat a line. Plain text only: no code fences, no headings, no bold.
+Keep the reply under 180 words. Do not repeat lines.
 
-Example of a complete reply (an interactive branching dark fantasy story):
-
-Summary: An interactive branching dark fantasy story in a whispering library, with character dialogue and two divergent choices.
+Example (an interactive branching story app for a tablet):
+Summary: StarPath is an interactive branching story app for a tablet that lets the listener choose how each story unfolds.
 Draft:
-Genre: Dark fantasy.
-Narration: You wake in a library where every book whispers your name. The door behind you is locked, and a red book glows on the nearest shelf.
-LIBRARIAN: Traveler, the books remember everyone who enters, but they forget no one who leaves.
-YOU: Then tell me how to leave before they remember too much.
-Choices:
-A. Open the red book -> a map of the library falls out.
-B. Follow the whispers -> they lead you to a hidden staircase.
-Branch A: You open the red book and find a map with one room marked in gold. The librarian watches you closely.
-Branch B: You follow the whispers down the hidden staircase, where a locked gate hums with old magic.
-Assumptions: The reader plays in second person in a dark fantasy setting.
+App design: StarPath is an interactive branching story app for a tablet. It creates short adventures in which every decision changes the next scene and leads to a different ending.
+Interaction: The user taps or speaks a choice, and the app reads the story aloud and displays the current choices on screen.
+Branching story: The Last Comet, about a young pilot whose ship arrives at an abandoned space station.
+Start: You dock at the silent station and hear a faint signal from the control room. A small robot rolls toward you and flashes a warning light.
+Choice A: Follow the signal -> you restore power and find a crew waiting in the garden.
+Choice B: Follow the robot -> you reach an escape pod and carry the station's memories home.
+Features: The app saves each branch, lets the user return to earlier choices, and creates new stories on request.
+Assumptions: The audience is general and the stories are short.
 Next options:
-1. Continue branch A from the gold room.
-2. Continue branch B from the locked gate.
-3. Change the genre to a mystery.
+1. Add a third choice to the opening scene.
+2. Create another branching story.
+3. Sketch the app's screens.
 
 
 > Storytelling and creative writing skill. Original rewrite by spiderth0n/SkilLab, MIT licence.
