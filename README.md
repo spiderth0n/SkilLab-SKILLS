@@ -39,7 +39,7 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1384 skills**: handy 578, coding 547, architecture 230, sentinel 29. 12 flagship templates, 71 original, 1313 imported with attribution.
+**1386 skills**: handy 578, coding 547, architecture 230, sentinel 31. 12 flagship templates, 73 original, 1313 imported with attribution.
 
 ### Handy (578)
 
@@ -158,7 +158,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
 
-### Sentinel (29)
+### Sentinel (31)
 
 Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.
 
@@ -168,7 +168,7 @@ Healer skills that find where other skills fail and propose reviewed patches, pl
 | [Hallucination healers](skills/sentinel/hallucination/) | 3 | **hallucination-healer-architecture**, hallucination-healer-coding, hallucination-healer-handy |
 | [Format-loss healers](skills/sentinel/format-loss/) | 3 | **format-loss-healer-coding**, format-loss-healer-architecture, format-loss-healer-handy |
 | [Context-overflow healers](skills/sentinel/context-overflow/) | 3 | context-overflow-healer-architecture, context-overflow-healer-coding, context-overflow-healer-handy |
-| [Self-expanding healer](skills/sentinel/meta/) | 7 | **self-expanding-healer**, cost-sentinel, drift-detector, hallucination-fix |
+| [Self-expanding healer](skills/sentinel/meta/) | 9 | **self-expanding-healer**, cost-sentinel, drift-detector, hallucination-fix |
 | [Imported from MengTo/Skills](skills/sentinel/mengto-skills/) | 7 | 3d-falling-leaves, 3d-underwater-god-rays, atmosphere-background, background-grid-webgl |
 | [Security healers](skills/sentinel/security/) | 3 | audit-log, malskill, pii-scrubber |
 

@@ -12,6 +12,7 @@ TIERS = {
 CATEGORIES: dict[str, dict] = {
     # handy
     "handy/writing": {"title": "Writing and editing", "label": "Draft"},
+    "handy/creative-writing": {"title": "Storytelling and creative writing", "label": "Draft"},
     "handy/marketing": {"title": "Marketing and growth", "label": "Plan"},
     "handy/sales": {"title": "Sales and commercial", "label": "Plan"},
     "handy/finance": {"title": "Finance and accounting", "label": "Analysis", "advice": "financial"},

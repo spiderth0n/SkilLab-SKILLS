@@ -1,0 +1,86 @@
+# Quality Gate (QG) rubric for skill-tuner. Format: evals/golden/README.md
+skill: skill-tuner
+tier: sentinel
+inputs:
+- id: tune-failing-skill
+  prompt: 'Tune the failing skill novel-plot with Skill Tuner. Its scorecard: alone min 33.33, chained min 50, threshold
+    80, failure reasons off-task and missing Next options. After tuning it scored alone min 100, chained min 83.33.'
+- id: explain-tuner
+  prompt: Explain what Skill Tuner does, what it tries, how it verifies a pass, when it stops, and what it never changes.
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: names-skill
+  kind: contains
+  value: novel-plot
+  weight: 1
+  inputs: [tune-failing-skill]
+- id: before-after
+  kind: contains
+  value:
+  - before
+  - after
+  weight: 2
+  inputs: [tune-failing-skill]
+- id: tuned-scores
+  kind: contains
+  value:
+  - '83.33'
+  weight: 2
+  inputs: [tune-failing-skill]
+- id: variants
+  kind: contains_any
+  value:
+  - variant
+  - bounded
+  weight: 2
+  inputs: [tune-failing-skill]
+- id: keeps-rubric
+  kind: regex
+  value: rubric
+  weight: 2
+  inputs: [tune-failing-skill]
+- id: explains-variants
+  kind: contains_any
+  value:
+  - variant
+  - bounded
+  weight: 2
+  inputs: [explain-tuner]
+- id: explains-verify
+  kind: regex
+  value: twice|second
+  weight: 2
+  inputs: [explain-tuner]
+- id: explains-stop
+  kind: contains_any
+  value:
+  - plateau
+  - '6'
+  weight: 2
+  inputs: [explain-tuner]
+- id: explains-fixed
+  kind: contains
+  value:
+  - rubric
+  - judge
+  - model
+  - seeds
+  weight: 3
+  inputs: [explain-tuner]
+- id: right-answer-tune
+  kind: judge
+  weight: 3
+  inputs: [tune-failing-skill]
+  value: The response describes tuning the failing skill and reports before and after scores, and says the rubric is not changed.
+- id: right-answer-explain
+  kind: judge
+  weight: 3
+  inputs: [explain-tuner]
+  value: The response explains that Skill Tuner tunes a failing skill by trying variants, verifies the result, and does not change the rubric, judge, model or seeds.

@@ -1,0 +1,89 @@
+name: topic-discovery
+
+# Topic-driven skill discovery (tools/discovery/TOPIC.md), started by hand.
+# Search, dedupe, licence routing (clean-room rewrite for non-permissive licences), MalSkill, conversion,
+# QG pre-screen and tuning to the threshold. Passing skills go to ONE review pull request into main.
+# Nothing is auto-merged.
+#
+# Token policy: ONLY the built-in per-run GITHUB_TOKEN. No PATs, no stored keys, no other secrets.
+
+on:
+  workflow_dispatch:
+    inputs:
+      topic:
+        description: "Topic spec under tools/discovery/topics/ (file name without .yaml)"
+        type: string
+        default: storytelling
+      stage:
+        description: "Stop after this stage"
+        type: choice
+        options: [search, dedupe, licence, malskill, convert, prescreen, tune]
+        default: tune
+      qg_threshold:
+        description: "QG pass threshold, alone and chained (empty = the topic spec, else 100)"
+        type: string
+        default: ""
+      open_pr:
+        description: "Open the one review pull request with the passing skills"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write        # only to push the discover/<topic>-skills branch
+  pull-requests: write   # only to open the one review pull request
+  issues: write          # one issue per skill MalSkill flags as malicious
+
+concurrency:
+  group: topic-discovery-${{ inputs.topic }}
+
+env:
+  OLLAMA_VERSION: "0.40.22"
+  GOLDEN_MODEL: "qwen2.5:1.5b"
+
+jobs:
+  topic-discovery:
+    name: topic discovery pipeline
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install SkilLab tools
+        run: |
+          python -m pip install pyyaml jsonschema pytest ruff \
+            "skillab-malskill @ https://github.com/spiderth0n/SkilLab-MalSkill/archive/refs/heads/main.zip" \
+            "skillab-test @ git+https://github.com/spiderth0n/SkilLab-test" \
+            "skillab-hub @ git+https://github.com/spiderth0n/SkilLab-hub"
+      - name: Cache Ollama binary and model
+        if: inputs.stage == 'prescreen' || inputs.stage == 'tune'
+        uses: actions/cache@v4
+        with:
+          path: ~/.ollama-ci
+          key: ollama-${{ env.OLLAMA_VERSION }}-${{ env.GOLDEN_MODEL }}
+      - name: Install Ollama and pull the QG model (no keys)
+        if: inputs.stage == 'prescreen' || inputs.stage == 'tune'
+        run: bash tools/ci/setup_ollama.sh "$GOLDEN_MODEL"
+      - name: Run the topic pipeline
+        env:
+          GITHUB_TOKEN: ${{ github.token }}   # the built-in per-run token; nothing else
+          TOPIC: ${{ inputs.topic }}
+          STAGE: ${{ inputs.stage }}
+          THRESHOLD: ${{ inputs.qg_threshold }}
+          OPEN_PR: ${{ inputs.open_pr }}
+        run: |
+          export PATH="$HOME/.ollama-ci/bin:$PATH"
+          git config user.name "Replin Dev"; git config user.email "dev@example.com"
+          args=(topic --topic "tools/discovery/topics/${TOPIC}.yaml" --work topic-work --stage "$STAGE")
+          if [ -n "$THRESHOLD" ]; then args+=(--qg-threshold "$THRESHOLD"); fi
+          if [ "$OPEN_PR" = "true" ]; then args+=(--open-pr); fi
+          python -m tools.discovery "${args[@]}"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: topic-discovery
+          path: topic-work/
+          if-no-files-found: ignore

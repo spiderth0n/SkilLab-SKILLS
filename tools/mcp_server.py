@@ -26,6 +26,15 @@ TOOLS = [
      "inputSchema": {"type": "object", "required": ["query"], "properties": {"query": {"type": "string"}, "limit": {"type": "integer"}}}},
     {"name": "get_skill", "description": "Return a skill's SKILL.md and structured definition by id.",
      "inputSchema": {"type": "object", "required": ["id"], "properties": {"id": {"type": "string"}}}},
+    {"name": "skill_scorecard", "description": "skill-scorecard (sentinel): QG scorecard of one skill, alone and chained across seeds 42/43/44: min, mean, per seed, pass/fail against a threshold (default 100), failure reasons and next options.",
+     "inputSchema": {"type": "object", "required": ["skill"], "properties": {
+         "skill": {"type": "string", "description": "skill folder or catalog skill id"},
+         "threshold": {"type": "number"}, "chain_with": {"type": "string"}, "rubric": {"type": "string"},
+         "model": {"type": "string", "description": "default ollama:qwen2.5:1.5b; 'fake' for offline checks"}}}},
+    {"name": "skill_tuner", "description": "skill-tuner (sentinel): tune a failing skill on a copy until its scorecard passes (verified twice, stops after 6 plateaued iterations). Never changes the rubric, judge, model or seeds. Returns the tuned skill path plus before and after scorecards.",
+     "inputSchema": {"type": "object", "required": ["skill"], "properties": {
+         "skill": {"type": "string"}, "threshold": {"type": "number"}, "chain_with": {"type": "string"},
+         "rubric": {"type": "string"}, "model": {"type": "string"}, "out": {"type": "string"}}}},
     {"name": "route_request", "description": "Suggest the best skills for a natural-language request (keyword preview of SPEEK routing).",
      "inputSchema": {"type": "object", "required": ["request"], "properties": {"request": {"type": "string"}, "limit": {"type": "integer"}}}},
 ]
@@ -71,6 +80,24 @@ def call(name: str, args: dict) -> dict:
         if not s:
             raise ValueError("no skill with id %r" % args.get("id"))
         return {"skill": s, "skill_md": (ROOT / s["path"] / "SKILL.md").read_text(encoding="utf-8")}
+    if name in ("skill_scorecard", "skill_tuner"):
+        sys.path.insert(0, str(ROOT / "tools" / "discovery"))
+        import scorecard
+        import topic
+
+        gen = topic.gen_settings()
+        model = args.get("model") or topic.MODEL
+        common = dict(threshold=float(args.get("threshold", 100.0)), partner=args.get("chain_with", "pii-scrubber") or None,
+                      rubric=args.get("rubric"), gen=gen, model=model)
+        if name == "skill_scorecard":
+            card = scorecard.scorecard(args.get("skill", ""), **common)
+            card["text"] = scorecard.render(card)
+            return card
+        import tuner
+
+        res = tuner.tune_skill(args.get("skill", ""), out=args.get("out"), log=lambda m: None, **common)
+        res["text"] = tuner.render(res)
+        return res
     raise ValueError("unknown tool %r" % name)
 
 
