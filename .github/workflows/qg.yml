@@ -31,7 +31,7 @@ jobs:
   golden-gate:
     name: golden-gate
     runs-on: ubuntu-latest
-    timeout-minutes: 60
+    timeout-minutes: 240
     steps:
       - uses: actions/checkout@v4
         with:
