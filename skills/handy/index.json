@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 617,
+  "count": 618,
   "categories": [
     {
       "id": "writing",
@@ -11,7 +11,7 @@
     {
       "id": "creative-writing",
       "title": "Storytelling and creative writing",
-      "count": 39
+      "count": 40
     },
     {
       "id": "marketing",
@@ -1595,6 +1595,23 @@
         "I give a character profile or personal description and asks for a short story about that person.",
         "Can you do a Story About a Person for me?",
         "Use the story-about-person skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "story-architect-skill",
+      "name": "Story architect skill",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/story-architect-skill",
+      "description": "Engineer fiction-writing projects for Claude Code from idea through final manuscript. Use when initializing or adopting a short story, novella, novel, or serial project; designing characters, worlds, plots, timelines, scenes, prose, or revisions; reviewing chapters; checking continuity, clues, promises, and payoffs; or maintaining structured story files, project commands, context packs, and writing progress.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with initializing or adopting a short story, novella, novel.",
+        "Can you do a Story architect skill for me?",
+        "Use the story-architect-skill skill on my request."
       ],
       "speech_friendly": true
     },
