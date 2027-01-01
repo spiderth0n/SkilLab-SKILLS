@@ -1,0 +1,57 @@
+name: Skill Sync
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "skills/**"
+      - "skills.manifest.json"
+  create:
+  schedule:
+    - cron: "30 20 * * *"  # 02:00 IST nightly
+  workflow_dispatch:
+    inputs:
+      target_branch:
+        description: "Optional single branch to sync (empty = all active branches)"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: skill-sync-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    if: github.event_name != 'create' || github.event.ref_type == 'branch'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies
+        run: python -m pip install pyyaml jsonschema
+      - name: Configure git author
+        run: |
+          git config user.name "Replin Dev"
+          git config user.email "dev@example.com"
+      - name: Sync master skills and doc counts via PRs
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TARGET_INPUT: ${{ inputs.target_branch }}
+          CREATED_REF: ${{ github.event_name == 'create' && github.event.ref || '' }}
+        run: |
+          if [ -n "$TARGET_INPUT" ]; then
+            python tools/sync_skills.py --target "$TARGET_INPUT"
+          elif [ -n "$CREATED_REF" ]; then
+            python tools/sync_skills.py --target "$CREATED_REF"
+          else
+            python tools/sync_skills.py
+          fi
