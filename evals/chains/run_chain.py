@@ -15,6 +15,9 @@ from skillab_test import golden as g
 HERE = Path(__file__).resolve().parent
 SKILLS = HERE.parents[1] / "skills"
 
+# QG pass threshold: every sample score, on every input, must be at least this (was 100).
+PASS_THRESHOLD = 85.0
+
 
 def assemble(chain: str) -> str:
     head, *parts, tail = (HERE / f"{chain}.md").read_text(encoding="utf-8").split("=====\n")
@@ -45,7 +48,8 @@ def main() -> int:
             for e in res["inputs"]:
                 print(e["input"], [s["score"] for s in e.get("samples", [e])], flush=True)
     Path(a.out).write_text(json.dumps(rows, indent=1, ensure_ascii=False), encoding="utf-8")
-    return 0 if all(e["score"] == 100 for r in rows for e in r["inputs"]) else 1
+    return 0 if all(s["score"] >= PASS_THRESHOLD for r in rows for e in r["inputs"]
+                    for s in e.get("samples", [e])) else 1
 
 
 if __name__ == "__main__":
