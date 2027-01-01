@@ -102,7 +102,7 @@ If you are an upstream author and want something changed or removed, open an iss
 | --- | --- | --- | --- | ---: |
 | [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 42df6aa0b2b4 | MIT | Atlas-Agents-Hub | 35 |
 | [20Youssef10/NovelForge](https://github.com/20Youssef10/NovelForge) | ddfb46055ce5 | MIT | ShinZero | 1 |
-| [4citeB4U/LeeWay-Agent-Skills](https://github.com/4citeB4U/LeeWay-Agent-Skills) | 28d5a68e4561 | MIT | Leeway Industries | 1 |
+| [4citeB4U/LeeWay-Agent-Skills](https://github.com/4citeB4U/LeeWay-Agent-Skills) | 28d5a68e4561 | MIT | Leeway Industries | 2 |
 | [Dragoon0x/10x-branding](https://github.com/Dragoon0x/10x-branding) | bf1ba0e841ba | MIT | 10x branding | 1 |
 | [Eicbro3ding/pi-write](https://github.com/Eicbro3ding/pi-write) | d39171d7987a | MIT | Eicbro3ding | 1 |
 | [alonegg/novel-suite](https://github.com/alonegg/novel-suite) | 0ba506707fb2 | MIT | novel-suite contributors | 1 |
