@@ -361,3 +361,7 @@ End most replies by offering choices like these:
 ## Source and licence
 
 Adapted from awesome-genmedia/skills, file lyrics-generation/SKILL.md, at commit e4e641e21e59. Licence: MIT. Copyright each::labs. See LICENSE.txt or the repo's licenses/ folder.
+
+## Additional guidance
+
+For related requests, see [references/songwriting-techniques.md](references/songwriting-techniques.md). Follow the output instructions above.
