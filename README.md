@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1410 skills**: handy 593, coding 562, architecture 233, sentinel 22. 12 flagship templates, 58 original, 1352 imported with attribution.
+**1423 skills**: handy 598, coding 562, architecture 234, sentinel 29. 12 flagship templates, 71 original, 1352 imported with attribution.
 
-### Handy (593)
+### Handy (598)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -52,12 +52,12 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Sales and commercial](skills/handy/sales/) | 14 | channel-economics, cold-email, commercial-forecaster, contract-and-proposal-writer |
 | [Finance and accounting](skills/handy/finance/) | 11 | **invoice-drafting**, accounting-advisor, budget-planner, business-investment-advisor |
 | [Legal and compliance](skills/handy/legal-compliance/) | 12 | agreement-review, freelancer-legal-risk, gdpr-ccpa-compliance, general-counsel-advisor |
-| [HR and recruiting](skills/handy/hr-recruiting/) | 15 | **resume-tailoring**, candidate-comparison, career-counselor, cover-letter-writer |
+| [HR and recruiting](skills/handy/hr-recruiting/) | 16 | **resume-tailoring**, candidate-comparison, career-counselor, cover-letter-writer |
 | [Operations and project management](skills/handy/operations/) | 16 | business-analyst, capacity-planner, confluence-expert, event-logistics |
 | [Education and tutoring](skills/handy/education/) | 18 | concept-map, debate-coach, explain-terms, flashcards |
 | [Design and creative](skills/handy/design/) | 13 | algorithmic-art, apple-hig-expert, brand-guidelines, cinematic-shot-prompting |
 | [Data and analysis](skills/handy/data-analysis/) | 8 | ab-test-analysis, chart-recommender, cohort-analysis, data-analyst |
-| [Productivity](skills/handy/productivity/) | 10 | **meeting-summarization**, convert-to-markdown, decision-logger, deep-work |
+| [Productivity](skills/handy/productivity/) | 14 | **meeting-summarization**, convert-to-markdown, decision-logger, deep-work |
 | [Customer support and success](skills/handy/customer-support/) | 6 | churn-prevention, complaint-deescalation, customer-success-manager, knowledge-base-article |
 | [Research](skills/handy/research/) | 27 | academic-paper, claim-analysis, clinical-research, compare-and-contrast |
 | [Health and fitness (general information)](skills/handy/health-fitness/) | 7 | desk-worker-fitness, health-info-explainer, healthcare-admin, meal-planning |
@@ -82,9 +82,6 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Imported from smkalami/skills](skills/handy/smkalami-skills/) | 1 | prompt-decorators |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/handy/talentos-ai-ai-agent-skills/) | 14 | acl-paper-figures, annotation-project, citation-audit, citation-verification |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/handy/atlas-agents-hub-muse-hub/) | 20 | 00-andruia-consultant, 10-andruia-skill-smith, 20-andruia-niche-intelligence, 3-statement-model |
-| [Discovered in davigaborim/claude-skills-ptbr](skills/handy/davigaborim-claude-skills-ptbr/) | 3 | passar-o-bastao, sem-cara-de-ia, viagem-grande |
-| [Discovered in NEOCHATAI/Super-Motion-Kit](skills/handy/neochatai-super-motion-kit/) | 2 | ace-music, beat-map |
-| [Discovered in fnadalrod/tintero-skills](skills/handy/fnadalrod-tintero-skills/) | 15 | ai-contributions-report, argument-check, capture-source, explain-topic |
 
 ### Coding (562)
 
@@ -128,12 +125,8 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Imported from obra/superpowers](skills/coding/obra-superpowers/) | 9 | diagnosing-superpowers, finishing-a-development-branch, receiving-code-review, requesting-code-review |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/coding/atlas-agents-hub-muse-hub/) | 14 | 1password, 3d-web-experience, 3dsmax-rendering, 3dsmax-scripting |
-| [Discovered in idamadam/diff-anything](skills/coding/idamadam-diff-anything/) | 1 | diff-anything |
-| [Discovered in NEOCHATAI/Super-Motion-Kit](skills/coding/neochatai-super-motion-kit/) | 4 | explainer-studio, niche-adapter, render-polish, videostyles |
-| [Discovered in fnadalrod/tintero-skills](skills/coding/fnadalrod-tintero-skills/) | 7 | continuity-review, exercise-sheets, goal-cascade, practice-exams |
-| [Discovered in inkatze/planwright](skills/coding/inkatze-planwright/) | 3 | builder, drain, execute-task |
 
-### Architecture (233)
+### Architecture (234)
 
 System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.
 
@@ -142,7 +135,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Security architecture](skills/architecture/security/) | 21 | **security-architecture**, access-lifecycle, ad-security-reviewer, ai-security |
 | [Cloud architecture](skills/architecture/cloud/) | 6 | aws-solution-architect, azure-cloud-architect, azure-infra-engineer, cloud-architect |
 | [Infrastructure architecture](skills/architecture/infrastructure/) | 9 | infrastructure-architecture, m365-admin, network-engineer, network-troubleshooting |
-| [Solution architecture](skills/architecture/solution/) | 11 | architect-reviewer, architecture-decision-record, design-document, design-review |
+| [Solution architecture](skills/architecture/solution/) | 12 | architect-reviewer, architecture-decision-record, balance, design-document |
 | [Enterprise architecture](skills/architecture/enterprise/) | 2 | capability-mapping, enterprise-architecture |
 | [Data and AI architecture](skills/architecture/data/) | 4 | data-architecture, llm-architect, migration-architect, rag-architect |
 | [Reliability and incident response](skills/architecture/reliability/) | 8 | chaos-engineer, incident-commander, incident-responder, launch-readiness-auditor |
@@ -164,10 +157,8 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from smkalami/skills](skills/architecture/smkalami-skills/) | 2 | evo-search, tournament-search |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
-| [Discovered in NEOCHATAI/Super-Motion-Kit](skills/architecture/neochatai-super-motion-kit/) | 1 | launch-film |
-| [Discovered in fnadalrod/tintero-skills](skills/architecture/fnadalrod-tintero-skills/) | 3 | character-and-world-sheets, outlines-and-flowmaps, timelines-grids-maps |
 
-### Sentinel (22)
+### Sentinel (29)
 
 Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.
 
@@ -177,9 +168,9 @@ Healer skills that find where other skills fail and propose reviewed patches, pl
 | [Hallucination healers](skills/sentinel/hallucination/) | 3 | **hallucination-healer-architecture**, hallucination-healer-coding, hallucination-healer-handy |
 | [Format-loss healers](skills/sentinel/format-loss/) | 3 | **format-loss-healer-coding**, format-loss-healer-architecture, format-loss-healer-handy |
 | [Context-overflow healers](skills/sentinel/context-overflow/) | 3 | context-overflow-healer-architecture, context-overflow-healer-coding, context-overflow-healer-handy |
-| [Self-expanding healer](skills/sentinel/meta/) | 1 | **self-expanding-healer** |
+| [Self-expanding healer](skills/sentinel/meta/) | 7 | **self-expanding-healer**, cost-sentinel, drift-detector, hallucination-fix |
 | [Imported from MengTo/Skills](skills/sentinel/mengto-skills/) | 7 | 3d-falling-leaves, 3d-underwater-god-rays, atmosphere-background, background-grid-webgl |
-| [Security healers](skills/sentinel/security/) | 2 | audit-log, malskill |
+| [Security healers](skills/sentinel/security/) | 3 | audit-log, malskill, pii-scrubber |
 
 **Bold** = flagship template. Full list with descriptions: [docs/CATALOG.md](docs/CATALOG.md).
 <!-- END GENERATED: tiers -->

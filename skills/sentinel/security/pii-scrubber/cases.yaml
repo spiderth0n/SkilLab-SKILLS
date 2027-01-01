@@ -1,0 +1,44 @@
+# SkilLab-test cases for pii-scrubber. They pass offline with the fake model;
+# run e.g. skillab-test test skills/sentinel/security/pii-scrubber --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need help with removing personal data from this message.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+- id: second-request
+  prompt: 'Scrub the emails and phone numbers before this goes to the log.'
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+triggers:
+- id: positive-1
+  prompt: Can you do a PII Scrubber (Personal Data Out Before Logs And Providers) for me?
+  expect_skill: true
+- id: positive-2
+  prompt: 'Mask the personal details in this transcript before we send it to a model provider.'
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null
