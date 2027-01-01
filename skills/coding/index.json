@@ -177,6 +177,11 @@
       "id": "talentos-ai-ai-agent-skills",
       "title": "Imported from TalentOS-AI/ai-agent-skills",
       "count": 2
+    },
+    {
+      "id": "atlas-agents-hub-muse-hub",
+      "title": "Discovered in Atlas-Agents-Hub/muse-hub",
+      "count": 14
     }
   ],
   "skills": [

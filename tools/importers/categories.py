@@ -115,6 +115,11 @@ CATEGORIES: dict[str, dict] = {
     "architecture/talentos-ai-ai-agent-skills": {"title": "Imported from TalentOS-AI/ai-agent-skills", "label": "Design"},
     "sentinel/mengto-skills": {"title": "Imported from MengTo/Skills", "label": "Findings"},
     # END GENERATED: batch2 categories
+    # BEGIN GENERATED: discovery categories
+    "handy/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Result"},
+    "coding/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Code"},
+    "architecture/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Design"},
+    # END GENERATED: discovery categories
     "sentinel/security": {"title": "Security healers", "label": "Verdict"},
 }
 

@@ -81,6 +81,7 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Imported from obra/superpowers](skills/handy/obra-superpowers/) | 5 | brainstorming, dispatching-parallel-agents, executing-plans, using-superpowers |
 | [Imported from smkalami/skills](skills/handy/smkalami-skills/) | 1 | prompt-decorators |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/handy/talentos-ai-ai-agent-skills/) | 14 | acl-paper-figures, annotation-project, citation-audit, citation-verification |
+| [Discovered in Atlas-Agents-Hub/muse-hub](skills/handy/atlas-agents-hub-muse-hub/) | 20 | 00-andruia-consultant, 10-andruia-skill-smith, 20-andruia-niche-intelligence, 3-statement-model |
 
 ### Coding (547)
 
@@ -123,6 +124,7 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Imported from Nightflight6/open-agent-skills](skills/coding/nightflight6-open-agent-skills/) | 1 | search-intent-research |
 | [Imported from obra/superpowers](skills/coding/obra-superpowers/) | 9 | diagnosing-superpowers, finishing-a-development-branch, receiving-code-review, requesting-code-review |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
+| [Discovered in Atlas-Agents-Hub/muse-hub](skills/coding/atlas-agents-hub-muse-hub/) | 14 | 1password, 3d-web-experience, 3dsmax-rendering, 3dsmax-scripting |
 
 ### Architecture (230)
 
@@ -154,6 +156,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from obra/superpowers](skills/architecture/obra-superpowers/) | 1 | subagent-driven-development |
 | [Imported from smkalami/skills](skills/architecture/smkalami-skills/) | 2 | evo-search, tournament-search |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
+| [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
 
 ### Sentinel (29)
 
