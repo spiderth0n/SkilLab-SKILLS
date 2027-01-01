@@ -1,0 +1,98 @@
+# Quality Gate (QG) rubric for balance. Format: evals/golden/README.md
+# Every fact is checked with a fixed pattern. The expected verdicts and counts match scripts/balance.py with its default settings.
+skill: balance
+tier: architecture
+inputs:
+- id: lopsided-mix
+  prompt: 'Use Balance on this skill combination before the Router runs it: commit-craft (coding), namekit (coding), tidy-comments
+    (coding), debugging-and-error-recovery (coding), meeting-summarization (handy). My proficiency vector has not been captured
+    yet. What is the verdict, and which mix would fix it?'
+- id: balanced-mix
+  prompt: 'Use Balance on this skill combination: email-drafting (handy), meeting-summarization (handy), commit-craft (coding),
+    namekit (coding), architecture-decision-record (architecture). No proficiency vector has been captured. What is the verdict?'
+- id: explain
+  prompt: What does Balance do, which thresholds does it use, how do I turn it on, what does it do when a style-twin is packaged,
+    and how far can I trust its advice?
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: lopsided-verdict
+  kind: regex
+  value: 'verdict\W{1,8}refuse'
+  weight: 3
+  inputs: [lopsided-mix]
+- id: lopsided-count
+  kind: regex
+  value: '\b(4|four)\b[^\n]{0,30}\bcoding\b|\bcoding\b[^\n]{0,15}\b(4|four)\b'
+  weight: 2
+  inputs: [lopsided-mix]
+- id: names-coding-as-over
+  kind: regex
+  value: '\bcoding\b[^\n]{0,60}\b(over|above|too many|too much|heavy)\b|\b(over|too many|too much)\b[^\n]{0,40}\bcoding\b'
+  weight: 2
+  inputs: [lopsided-mix]
+- id: suggests-the-missing-tiers
+  kind: regex
+  value: '\b(add|swap|replace|bring in)\b[^\n]*\barchitecture\b'
+  weight: 3
+  inputs: [lopsided-mix]
+- id: says-no-vector-was-used
+  kind: regex
+  value: '\b(no|not|without)\b[^\n]{0,40}\b(vector|captured)\b|vector[^\n]{0,30}\b(none|not|missing)\b'
+  weight: 1
+  inputs: [lopsided-mix, balanced-mix]
+- id: balanced-verdict
+  kind: regex
+  value: 'verdict\W{1,8}balanced'
+  weight: 3
+  inputs: [balanced-mix]
+- id: balanced-counts
+  kind: regex
+  value: 'handy\W{1,4}2\b[^\n]*coding\W{1,4}2\b[^\n]*architecture\W{1,4}1\b|2 handy[^\n]*2 coding[^\n]*1 architecture'
+  weight: 2
+  inputs: [balanced-mix]
+- id: no-false-alarm
+  kind: not_regex
+  value: 'verdict\W{1,8}(refuse|flag)'
+  weight: 2
+  inputs: [balanced-mix]
+- id: names-the-tiers
+  kind: contains
+  value:
+  - handy
+  - coding
+  - architecture
+  - sentinel
+  weight: 1
+  inputs: [explain]
+- id: thresholds
+  kind: contains
+  value:
+  - '25'
+  - '40'
+  - '80'
+  weight: 2
+  inputs: [explain]
+- id: how-to-turn-on
+  kind: contains_any
+  value:
+  - SKILLAB_BALANCE
+  - --balance
+  weight: 2
+  inputs: [explain]
+- id: packaging-is-refused
+  kind: regex
+  value: 'packag[^\n]*\b(refus\w*|block\w*|not built|stop\w*)\b|\b(refus\w*|block\w*|stop\w*)\b[^\n]*packag'
+  weight: 2
+  inputs: [explain]
+- id: honest-about-the-vector
+  kind: regex
+  value: 'only as good as[^\n]*vector|placeholder|depends on[^\n]*vector'
+  weight: 3
+  inputs: [explain]

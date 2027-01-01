@@ -1,0 +1,26 @@
+skill: a2a-protocol
+tier: architecture
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I want to create an A2A-compliant agent, build an Agent Card, implement task management, connect agents across frameworks,
+    set up agent discovery.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Builds Agent2Agent (A2A) servers and clients, the open
+    protocol (originally from Google, now under the Linux Foundation) that lets AI agents from different frameworks call each
+    other.'

@@ -1,0 +1,36 @@
+# SkilLab-test cases for acceptance-orchestrator. They pass offline with the fake model;
+# run e.g. skillab-test test skills/coding/atlas-agents-hub-muse-hub/acceptance-orchestrator --model claude --judge claude for a real check.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need help with a coding task should be driven end-to-end from issue intake through implementation, review, deployment.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Code:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+triggers:
+- id: positive-1
+  prompt: Act as my Acceptance Orchestrator and take a look at this.
+  expect_skill: true
+- id: positive-2
+  prompt: Use the acceptance-orchestrator skill on my request.
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null

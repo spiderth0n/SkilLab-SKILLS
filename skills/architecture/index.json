@@ -1,7 +1,7 @@
 {
   "tier": "architecture",
   "description": "System, security, cloud, data and enterprise architecture, plus fetch modes, interviews and assistants.",
-  "count": 228,
+  "count": 230,
   "categories": [
     {
       "id": "security",
@@ -21,7 +21,7 @@
     {
       "id": "solution",
       "title": "Solution architecture",
-      "count": 11
+      "count": 12
     },
     {
       "id": "enterprise",
@@ -122,6 +122,11 @@
       "id": "talentos-ai-ai-agent-skills",
       "title": "Imported from TalentOS-AI/ai-agent-skills",
       "count": 1
+    },
+    {
+      "id": "atlas-agents-hub-muse-hub",
+      "title": "Discovered in Atlas-Agents-Hub/muse-hub",
+      "count": 1
     }
   ],
   "skills": [
@@ -156,6 +161,23 @@
         "I suspect phishing, a scam or a compromised account, or asks a practical security question.",
         "Act as my Security Assistant and take a look at this.",
         "Use the security-assistant skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "a2a-protocol",
+      "name": "A2a Protocol",
+      "category": "atlas-agents-hub-muse-hub",
+      "version": "1.0.0",
+      "path": "skills/architecture/atlas-agents-hub-muse-hub/a2a-protocol",
+      "description": "Builds Agent2Agent (A2A) servers and clients, the open protocol (originally from Google, now under the Linux Foundation) that lets AI agents from different frameworks call each other. Use when the user wants to create an A2A-compliant agent, build an Agent Card, implement task management, connect agents across frameworks, set up agent discovery, handle streaming responses, implement push notifications, or orchestrate multi-agent workflows. Trigger words: a2a, agent to agent, agent2agent, a2a protocol, a2a server, a2a client, agent card, agent interoperability, agent collaboration, multi-agent, agent discovery, a2a sdk, a2a task.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I want to create an A2A-compliant agent, build an Agent Card, implement task management, connect agents across frameworks, set up agent discovery.",
+        "Can you do a A2a Protocol for me?",
+        "Use the a2a-protocol skill on my request."
       ],
       "speech_friendly": true
     },
@@ -3799,6 +3821,25 @@
         "I want an ADR written or a technical decision documented.",
         "Can you do a Architecture Decision Record for me?",
         "Use the architecture-decision-record skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "balance",
+      "name": "Balance (Skill Mix Check)",
+      "category": "solution",
+      "version": "1.0.0",
+      "path": "skills/architecture/solution/balance",
+      "description": "Balance checks a proposed combination of skills before the Router commits to it. It counts the skills per tier (handy, coding, architecture, sentinel), compares the mix with target shares from the user's style-twin proficiency vector, gives a verdict (balanced, flag or refuse) and suggests a corrective mix, such as swapping two coding skills for one architecture and one sentinel skill. It is also the check every style-twin package has to pass. Use when the user asks whether a set of skills is balanced, too heavy on coding or missing a tier, wants a better mix, or wants to configure Balance.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with checking whether my skill combination is balanced.",
+        "Can you do a Balance (Skill Mix Check) for me?",
+        "Is this mix of skills too heavy on coding, and what would balance it?",
+        "Suggest a corrective mix for this skill combination.",
+        "How do I turn on the Balance skill mix check for a combination of skills?"
       ],
       "speech_friendly": true
     },

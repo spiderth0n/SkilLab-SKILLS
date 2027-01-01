@@ -1,0 +1,25 @@
+skill: ably
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with a user asks to "add realtime updates", "push live notifications to the browser", "show who is online".
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Ably is a hosted realtime messaging service: clients
+    publish and subscribe to named channels over WebSockets, see who is present, replay message history, and resume after
+    a dropped connection.'
