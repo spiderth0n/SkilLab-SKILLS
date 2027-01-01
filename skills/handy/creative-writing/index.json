@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "creative-writing",
   "title": "Storytelling and creative writing",
-  "count": 35,
+  "count": 34,
   "skills": [
     {
       "id": "adapt-screenplay",
@@ -271,23 +271,6 @@
       "license": "CC0-1.0",
       "triggers": [
         "I ask to write a novel or plan a novel's story."
-      ],
-      "speech_friendly": true
-    },
-    {
-      "id": "outline-story",
-      "name": "Outline Story",
-      "category": "creative-writing",
-      "version": "1.0.0",
-      "path": "skills/handy/creative-writing/outline-story",
-      "description": "Outlines a story in a chosen structure (three-act, save-the-cat, hero's journey or kishotenketsu) with beats, subplots and turning points, and flags every link where events follow by coincidence instead of cause. Use it before drafting a story.",
-      "flagship": false,
-      "origin": "imported",
-      "license": "CC0-1.0",
-      "triggers": [
-        "I need help before drafting a story, when the user asks for a plot outline or beat sheet.",
-        "Can you do a Outline Story for me?",
-        "Use the outline-story skill on my request."
       ],
       "speech_friendly": true
     },
