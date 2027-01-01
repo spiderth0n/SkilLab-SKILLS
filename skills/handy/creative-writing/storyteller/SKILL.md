@@ -103,3 +103,7 @@ End most replies by offering choices like these:
 ## Source and licence
 
 Adapted from botlearn-ai/botlearn-skills, file skills/storyteller/SKILL.md, at commit 8b5a275655f5. Licence: MIT. Copyright BotLearn. See LICENSE.txt or the repo's licenses/ folder.
+
+## Additional guidance
+
+For related requests, see [references/parameter-based-stories.md](references/parameter-based-stories.md). Follow the output instructions above.
