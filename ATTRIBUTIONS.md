@@ -128,3 +128,4 @@ If you are an upstream author and want something changed or removed, open an iss
 | [ciberjohn/Hermes-Skills](https://github.com/ciberjohn/Hermes-Skills) | c1d3e2592821 | MIT | João Silva | 1 |
 | [hermes-hq/hodios-dist](https://github.com/hermes-hq/hodios-dist) | 88b52b644545 | CC0-1.0 | hermes-hq | 1 |
 | [awesome-genmedia/skills](https://github.com/awesome-genmedia/skills) | e4e641e21e59 | MIT | each::labs | 1 |
+| [derekslinz/PAI_Silenced](https://github.com/derekslinz/PAI_Silenced) | badf02f22c18 | MIT | Daniel Miessler | 1 |

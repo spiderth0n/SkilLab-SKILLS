@@ -1,0 +1,27 @@
+skill: writestory
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need a constructs fiction across seven simultaneous narrative layers (Meaning, Character Change, Plot, Mystery,
+    World, Relationships.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Constructs fiction across seven simultaneous narrative
+    layers (Meaning, Character Change, Plot, Mystery, World, Relationships, Prose) powered by Will Storr''s Science of Storytelling,
+    Pressfield''s structure framework (Concept/Hook/Clothesline/Theme-as-question/Villain/Gift), and Mark Forsyth''s Elements
+    of Eloquence for rhetorical figures.'
