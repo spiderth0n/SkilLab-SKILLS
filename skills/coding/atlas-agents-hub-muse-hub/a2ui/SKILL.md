@@ -1,7 +1,7 @@
 ---
 name: a2ui
 description: Lets an AI agent describe a user interface as declarative JSON that a client renders with its own trusted components. Use when a user asks to generate forms, cards or dashboards from an agent, wants A skill to return UI instead of text, asks about the A2UI protocol, createSurface or updateComponents messages, catalogs, data binding, or the Lit, Angular, React and Flutter renderers. Covers the v0.9 message format, validating payloads and the official packages.
-license: MIT
+license: Apache-2.0
 metadata:
   version: 1.0.0
   tags: coding, atlas-agents-hub-muse-hub, atlas-agents-hub-muse-hub
@@ -9,13 +9,13 @@ metadata:
   category: atlas-agents-hub-muse-hub
   origin: imported
   source_url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/a2ui
-  source_license: MIT
+  source_license: Apache-2.0
   source_author: Muse AI Agent Presets contributors
 ---
 
 # A2ui
 
-> Discovered in Atlas-Agents-Hub/muse-hub skill, imported from [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/a2ui) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
+> Discovered in Atlas-Agents-Hub/muse-hub skill, imported from [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/a2ui) (Apache-2.0, by Muse AI Agent Presets contributors) and normalised for SkilLab.
 
 ## When to use
 
@@ -200,4 +200,4 @@ End most replies by offering choices like these:
 
 ## Source and licence
 
-Adapted from Atlas-Agents-Hub/muse-hub, file collections/library/skills/a2ui/SKILL.md, at commit 42df6aa0b2b4. Licence: MIT. Copyright Muse AI Agent Presets contributors. See LICENSE.txt or the repo's licenses/ folder.
+Adapted from Atlas-Agents-Hub/muse-hub, file collections/library/skills/a2ui/SKILL.md, at commit 42df6aa0b2b4. Licence: Apache-2.0. Copyright Muse AI Agent Presets contributors. See LICENSE.txt or the repo's licenses/ folder.

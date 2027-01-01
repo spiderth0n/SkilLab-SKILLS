@@ -1,7 +1,7 @@
 ---
 name: actix-web
 description: Actix Web is a high-performance async web framework for Rust. It provides type-safe extractors, routing, middleware and a built-in test harness for building fast, memory-safe HTTP APIs. Use when a user asks to build a Rust REST API, add an Actix handler or middleware, handle errors with ResponseError, share a database pool, or test an Actix service.
-license: MIT
+license: Apache-2.0
 metadata:
   version: 1.0.0
   tags: coding, atlas-agents-hub-muse-hub, atlas-agents-hub-muse-hub
@@ -9,13 +9,13 @@ metadata:
   category: atlas-agents-hub-muse-hub
   origin: imported
   source_url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/actix-web
-  source_license: MIT
+  source_license: Apache-2.0
   source_author: Muse AI Agent Presets contributors
 ---
 
 # Actix Web
 
-> Discovered in Atlas-Agents-Hub/muse-hub skill, imported from [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/actix-web) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
+> Discovered in Atlas-Agents-Hub/muse-hub skill, imported from [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/actix-web) (Apache-2.0, by Muse AI Agent Presets contributors) and normalised for SkilLab.
 
 ## When to use
 
@@ -338,4 +338,4 @@ End most replies by offering choices like these:
 
 ## Source and licence
 
-Adapted from Atlas-Agents-Hub/muse-hub, file collections/library/skills/actix-web/SKILL.md, at commit 42df6aa0b2b4. Licence: MIT. Copyright Muse AI Agent Presets contributors. See LICENSE.txt or the repo's licenses/ folder.
+Adapted from Atlas-Agents-Hub/muse-hub, file collections/library/skills/actix-web/SKILL.md, at commit 42df6aa0b2b4. Licence: Apache-2.0. Copyright Muse AI Agent Presets contributors. See LICENSE.txt or the repo's licenses/ folder.

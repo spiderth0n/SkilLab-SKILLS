@@ -9,7 +9,7 @@ description: Aceternity UI is a collection of animated React components (3D card
   component', or 'glowing background' in a React or Next.js app.
 flagship: false
 origin: imported
-license: MIT
+license: Apache-2.0
 triggers:
   positive:
   - I need help with someone asks for "animated hero section", "3D tilt card", "spotlight effect", "moving border button",
@@ -153,5 +153,5 @@ source:
   url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/aceternity-ui
   path: collections/library/skills/aceternity-ui/SKILL.md
   commit: 42df6aa0b2b4
-  license: MIT
+  license: Apache-2.0
   author: Muse AI Agent Presets contributors

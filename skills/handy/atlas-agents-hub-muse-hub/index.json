@@ -143,7 +143,7 @@
       "description": "Audit web pages and components for WCAG 2.2 accessibility compliance. Use when a user asks to check accessibility, find a11y issues, audit for WCAG compliance, fix screen reader problems, check color contrast, ensure keyboard navigation works, or prepare for accessibility regulations like the European Accessibility Act or ADA.",
       "flagship": false,
       "origin": "imported",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "triggers": [
         "I need help with a user asks to check accessibility, find a11y issues, audit for WCAG compliance, fix screen reader problems, check color contrast.",
         "Act as my Accessibility Auditor and take a look at this.",

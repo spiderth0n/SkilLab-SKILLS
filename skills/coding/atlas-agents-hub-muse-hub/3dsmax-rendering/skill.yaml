@@ -9,7 +9,7 @@ description: 'Scripts and configures production rendering in Autodesk 3ds Max wi
   farm, add render passes for compositing, or cut render time for archviz and product shots.'
 flagship: false
 origin: imported
-license: MIT
+license: Apache-2.0
 triggers:
   positive:
   - I need help with a user asks to set up a production render, render several cameras in one batch, render from the command
@@ -155,5 +155,5 @@ source:
   url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/3dsmax-rendering
   path: collections/library/skills/3dsmax-rendering/SKILL.md
   commit: 42df6aa0b2b4
-  license: MIT
+  license: Apache-2.0
   author: Muse AI Agent Presets contributors
