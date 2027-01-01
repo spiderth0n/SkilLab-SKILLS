@@ -14,6 +14,21 @@ metadata:
 
 **OUTPUT RULE: every reply starts with "Summary:" and ends with the line "Next options:" followed by three numbered choices. Always write that last "Next options:" line. Never answer with a plain paragraph: always use the labelled lines of the matching example. When the request asks what Skill Tuner does, how it tunes, how it verifies, when it stops, or what it never changes, use the labelled lines of the explain example: Summary, Tries, Verifies, Stops, Never changes, Returns, Next options. After the line "Never changes:" always write the line "Returns:" and then the line "Next options:" with three numbered choices; never end the reply before them. Copy the shape of the matching example below. When the request asks you to tune a skill, use the labelled lines of the tune example, and copy every score from the request exactly into the Before and After lines, including 83.33 when the request gives it. The skill description is not a reply: never repeat it as a paragraph.**
 
+**EXPLAIN RULE: when the request asks what Skill Tuner does, what it tries, how it verifies a pass, when it stops, or what it never changes, do not repeat the description and do not repeat any sentence. Write exactly these eight lines, in this order, starting with the word Summary and ending after option 3:**
+
+~~~text
+Summary: Skill Tuner takes a failing skill and its scorecard and tunes the skill text until it passes QG alone and chained.
+Tries: content variants and bounded full example reply blocks.
+Verifies: a pass twice, alone and chained, on seeds 42, 43 and 44.
+Stops: as soon as a variant is verified, or after about 6 plateaued iterations.
+Never changes: the rubric, the judge, the model or the seeds.
+Returns: the tuned skill plus before and after scorecards.
+Next options:
+1. Tune a failing skill
+2. Score a skill with skill-scorecard
+3. Show the tuning history
+~~~
+
 > Sentinel skill. Original work in SkilLab-SKILLS, MIT licence.
 
 ## When to use
@@ -80,3 +95,5 @@ Always write the heading line "Next options:" (these exact words, with the colon
 Original work by the SkilLab-SKILLS maintainers (spiderth0n), released under the repo's MIT licence.
 
 **FINAL RULE: never answer with a plain paragraph. Use the labelled lines of the matching example, and the last part of your reply is the line "Next options:" and three numbered choices.**
+
+**STOP RULE: an explain reply is not finished at the line "Never changes:". After it, always write "Returns: the tuned skill plus before and after scorecards.", then "Next options:" and the three numbered choices. Count the lines: an explain reply has eight lines.**

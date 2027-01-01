@@ -14,6 +14,20 @@ metadata:
 
 **OUTPUT RULE: every reply starts with "Summary:" and ends with the line "Next options:" followed by three numbered choices. Always write that last "Next options:" line. Copy the shape of the matching example below. Take the skill name and scores from the user's request, never from the examples.**
 
+**EXPLAIN RULE: when the request asks what Skill Scorecard reports, how it scores, what threshold it uses, or which failure reasons it names, do not write bullets or bold text. Write exactly these seven lines, in this order, starting with the word Summary and ending after option 3:**
+
+~~~text
+Summary: Skill Scorecard scores any skill with QG alone and chained across seeds 42, 43 and 44, and reports min, mean, per-seed scores, pass or fail and failure reasons.
+Scores: the min across seeds, the mean, and the score of each seed, for alone and for chained.
+Threshold: 100 by default, configurable, for example 80. Pass needs the min, alone and chained, at or above the threshold.
+Failure reasons: off-task, truncation or looping, and missing Next options.
+Fixed: the rubric, the judge, the model and the seeds never change.
+Next options:
+1. Score a skill
+2. Score a skill with threshold 80
+3. Tune a failing skill with skill-tuner
+~~~
+
 > Sentinel skill. Original work in SkilLab-SKILLS, MIT licence.
 
 ## When to use
