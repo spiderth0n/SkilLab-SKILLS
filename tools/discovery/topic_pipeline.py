@@ -276,29 +276,72 @@ def run_pipeline(topic_path: Path, work: Path, stage: str = "tune", max_candidat
         report["built"] = built
         return report
 
-    # 7. tune
+    # 7. tune: scorecard -> (below the bar) skill-tuner -> re-score; import only if it passes, else pending
+    import scorecard as SC
+    import tuner as TU
+
     passed, dropped = [], []
     for c in built:
         rubric = ROOT / "evals" / "rubrics" / (c["id"] + ".yaml")
-        res = T.tune(c["dest"], rubric, spec["chain_with"], work, log=log, threshold=threshold, gen=gen)
+        partner = spec["chain_with"]
+        card = SC.scorecard(c["dest"], threshold=threshold, partner=partner, rubric=rubric, gen=gen)
+        log("  scorecard %s: %s alone min %.1f chained min %.1f" % (
+            c["id"], "PASS" if card["passed"] else "below bar", card["alone"]["min"],
+            (card["chained"] or card["alone"])["min"]))
+        if card["passed"]:
+            res = {"passed": True, "variant": "original", "iterations": 0, "plateaued": False,
+                   "alone": card["alone"], "chained": card["chained"] or card["alone"], "history": [],
+                   "truncated": False, "max_tokens": gen.get("max_tokens", T.DEFAULT_MAX_TOKENS)}
+            tuned = None
+        else:
+            tuned = TU.tune_skill(c["dest"], card=card, threshold=threshold, partner=partner, rubric=rubric,
+                                  out=work / "tuned" / c["id"], gen=gen, log=log)
+            if tuned["passed"]:
+                shutil.rmtree(c["dest"])
+                shutil.copytree(tuned["tuned_path"], c["dest"])
+            final = SC.scorecard(c["dest"], threshold=threshold, partner=partner, rubric=rubric, gen=gen)
+            ok = bool(tuned["passed"] and final["passed"])
+            limit = gen.get("max_tokens", T.DEFAULT_MAX_TOKENS)
+            ch = final["chained"] or final["alone"]
+            res = {"passed": ok, "variant": tuned["variant"], "iterations": tuned["iterations"],
+                   "plateaued": tuned["plateaued"], "alone": final["alone"], "chained": ch, "history": tuned["history"],
+                   "truncated": (not ok) and (final["alone"].get("max_words", 0) >= 0.75 * limit
+                                             or ch.get("max_words", 0) >= 0.75 * limit),
+                   "max_tokens": limit}
+            res["scorecard_before"] = SC.compact(card)
+            res["scorecard_after"] = SC.compact(final)
+        if card["passed"]:
+            res["scorecard_before"] = SC.compact(card)
+            res["scorecard_after"] = SC.compact(card)
         row = {"id": c["id"], "key": c["key"], "route": c["route"], "license": c["license"],
                "source": c.get("source") if c["route"] == "import" else None,
                "prescreen": c["prescreen"], **{k: res[k] for k in ("passed", "variant", "iterations", "plateaued")},
                "alone": res["alone"]["score"], "chained": res["chained"]["score"], "history": res["history"],
                "alone_samples": res["alone"].get("samples"), "chained_samples": res["chained"].get("samples"),
+               "alone_min": res["alone"].get("min"), "chained_min": res["chained"].get("min"),
+               "scorecard_before": res.get("scorecard_before"), "scorecard_after": res.get("scorecard_after"),
                "truncated": res["truncated"], "max_tokens": res["max_tokens"], "threshold": threshold,
                "gap_to_100": round(100 - min(res["alone"]["score"], res["chained"]["score"]), 2)}
         if c.get("similarity"):
             row["similarity"] = c["similarity"]
-        (passed if res["passed"] else dropped).append(row)
         if not res["passed"]:
-            shutil.rmtree(c["dest"], ignore_errors=True)
+            row["status"] = "pending"
+            pend = work / "pending" / c["id"]
+            pend.parent.mkdir(parents=True, exist_ok=True)
+            if pend.exists():
+                shutil.rmtree(pend)
+            shutil.move(str(c["dest"]), str(pend))
             if rubric.exists():
-                rubric.unlink()
-        log("  tune %s: %s alone %.1f chained %.1f" % (c["id"], "PASS" if res["passed"] else "drop",
+                pend_r = work / "pending" / "rubrics"
+                pend_r.mkdir(parents=True, exist_ok=True)
+                shutil.move(str(rubric), str(pend_r / rubric.name))
+        else:
+            row["status"] = "pass"
+        (passed if res["passed"] else dropped).append(row)
+        log("  tune %s: %s alone %.1f chained %.1f" % (c["id"], "PASS" if res["passed"] else "pending",
                                                     res["alone"]["score"], res["chained"]["score"]))
     passed = passed[:T.MAX_PR_SKILLS]
-    report["stages"]["tune"] = {"threshold": threshold, "passed": passed, "dropped": dropped}
+    report["stages"]["tune"] = {"threshold": threshold, "passed": passed, "pending": dropped, "dropped": dropped}
     (work / "scores.md").write_text(scores_table(report), encoding="utf-8")
     subprocess.run([sys.executable, "tools/build_manifest.py"], cwd=ROOT, capture_output=True)
     report["skills"] = passed
@@ -318,7 +361,7 @@ def scores_table(report: dict) -> str:
         lines.append("| `%s` | %s | %s | %s | %.1f | %.1f | %.1f | %d | pass |" % (
             r["id"], r["route"], r["license"], r["variant"], r["alone"], r["chained"], r["gap_to_100"], r["iterations"]))
     for r in tune.get("dropped", []):
-        lines.append("| `%s` | %s | %s | %s | %.1f | %.1f | %.1f | %d | dropped%s |" % (
+        lines.append("| `%s` | %s | %s | %s | %.1f | %.1f | %.1f | %d | pending%s |" % (
             r["id"], r["route"], r["license"], r["variant"], r["alone"], r["chained"], r["gap_to_100"], r["iterations"],
             ", truncated" if r.get("truncated") else ""))
     return "\n".join(lines) + "\n"

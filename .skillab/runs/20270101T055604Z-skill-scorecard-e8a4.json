@@ -1,0 +1,411 @@
+{
+  "schema": "skillab-test/result@1",
+  "tool_version": "0.1.0",
+  "kind": "cases",
+  "run_id": "20270101T055604Z-skill-scorecard-e8a4",
+  "created_at": "2027-01-01T05:56:04Z",
+  "created_ns": 1798782964957145105,
+  "skill": {
+    "name": "skill-scorecard",
+    "description": "Skill Scorecard scores any skill with QG (Quality Gate) alone and chained across seeds 42, 43 and 44, and reports a scorecard with the min, mean and per-seed scores, pass or fail against a threshold (default 100, configurable, for example 80), the failure reasons (off-task, truncation or looping, missing Next options) and next options. Use when the user asks to score a skill, check whether a skill passes QG, or get a scorecard before importing or tuning a skill.",
+    "path": "/workspace/gb80/skills/skills/sentinel/meta/skill-scorecard",
+    "files": [
+      "SKILL.md",
+      "cases.yaml",
+      "skill.yaml"
+    ],
+    "cases_file": "/workspace/gb80/skills/skills/sentinel/meta/skill-scorecard/cases.yaml"
+  },
+  "pool": [
+    "skill-scorecard"
+  ],
+  "models": [
+    "fake"
+  ],
+  "judge": "fake",
+  "executed_scripts": true,
+  "cases": [
+    {
+      "id": "core-request",
+      "prompt": "I need help with scoring a skill with QG.",
+      "model": "fake",
+      "runs": 1,
+      "passed": 0,
+      "pass_rate": 0.0,
+      "expect": {
+        "uses_skill": true,
+        "output_contains": [
+          "Summary:",
+          "Next options:"
+        ]
+      },
+      "expect_not": {
+        "output_contains": [
+          "Traceback"
+        ]
+      },
+      "attempts": [
+        {
+          "passed": false,
+          "checks": [
+            {
+              "name": "uses_skill skill-scorecard",
+              "passed": false,
+              "detail": "the agent never loaded the skill",
+              "step": 1,
+              "skipped": false,
+              "negated": false
+            },
+            {
+              "name": "output_contains 'Summary:'",
+              "passed": false,
+              "detail": "not found in final output (108 chars)",
+              "step": 1,
+              "skipped": false,
+              "negated": false
+            },
+            {
+              "name": "output_contains 'Next options:'",
+              "passed": false,
+              "detail": "not found in final output (108 chars)",
+              "step": 1,
+              "skipped": false,
+              "negated": false
+            },
+            {
+              "name": "not output_contains 'Traceback'",
+              "passed": true,
+              "detail": "not found in final output (108 chars)",
+              "step": null,
+              "skipped": false,
+              "negated": true
+            }
+          ],
+          "first_failing_step": 1,
+          "trace": {
+            "steps": [
+              {
+                "type": "model",
+                "text": "I can answer this directly without a skill. (fake model reply to: I need help with scoring a skill with QG.)",
+                "tool_calls": [],
+                "ms": 0.1,
+                "index": 1
+              }
+            ],
+            "final_output": "I can answer this directly without a skill. (fake model reply to: I need help with scoring a skill with QG.)",
+            "error": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "off-topic",
+      "prompt": "What's the capital of France?",
+      "model": "fake",
+      "runs": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "expect": {
+        "uses_skill": false
+      },
+      "expect_not": {},
+      "attempts": [
+        {
+          "passed": true,
+          "checks": [
+            {
+              "name": "uses_skill any skill",
+              "passed": true,
+              "detail": "skill not used",
+              "step": null,
+              "skipped": false,
+              "negated": false
+            }
+          ],
+          "first_failing_step": null,
+          "trace": {
+            "steps": [
+              {
+                "type": "model",
+                "text": "I can answer this directly without a skill. (fake model reply to: What's the capital of France?)",
+                "tool_calls": [],
+                "ms": 0.1,
+                "index": 1
+              }
+            ],
+            "final_output": "I can answer this directly without a skill. (fake model reply to: What's the capital of France?)",
+            "error": null
+          },
+          "error": null
+        }
+      ]
+    },
+    {
+      "id": "scorecard-request",
+      "prompt": "Score this skill alone and chained and give me the scorecard.",
+      "model": "fake",
+      "runs": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "expect": {
+        "uses_skill": true,
+        "output_contains": [
+          "Next options:"
+        ]
+      },
+      "expect_not": {
+        "output_contains": [
+          "Traceback"
+        ]
+      },
+      "attempts": [
+        {
+          "passed": true,
+          "checks": [
+            {
+              "name": "uses_skill skill-scorecard",
+              "passed": true,
+              "detail": "used skill-scorecard",
+              "step": 2,
+              "skipped": false,
+              "negated": false
+            },
+            {
+              "name": "output_contains 'Next options:'",
+              "passed": true,
+              "detail": "found in final output (528 chars)",
+              "step": null,
+              "skipped": false,
+              "negated": false
+            },
+            {
+              "name": "not output_contains 'Traceback'",
+              "passed": true,
+              "detail": "not found in final output (528 chars)",
+              "step": null,
+              "skipped": false,
+              "negated": true
+            }
+          ],
+          "first_failing_step": null,
+          "trace": {
+            "steps": [
+              {
+                "type": "model",
+                "text": "",
+                "tool_calls": [
+                  {
+                    "id": "call_1",
+                    "name": "use_skill",
+                    "arguments": {
+                      "name": "skill-scorecard"
+                    }
+                  }
+                ],
+                "ms": 0.1,
+                "index": 1
+              },
+              {
+                "type": "tool",
+                "tool": "use_skill",
+                "arguments": {
+                  "name": "skill-scorecard"
+                },
+                "result": "# Skill: skill-scorecard\n\n# Skill Scorecard (QG Score For Any Skill)\n\n**OUTPUT RULE: every reply starts with \"Summary:\" and ends with the line \"Next options:\" followed by three numbered choices. Always write that last \"Next options:\" line. Copy the shape of the matching example below. Take the skill name and scores from the user's request, never from the examples.**\n\n> Sentinel skill. Original work in SkilLab-SKILLS, MIT licence.\n\n## When to use\n\n- Use when the user asks to score a skill with QG, check whether a skill passes, or get a scorecard before import or tuning.\n- Not for: changing a failing skill (skill-tuner does that) or checking a skill for malicious intent (MalSkill does that).\n\n## How to score\n\n1. Run QG on the skill alone and chained after its partner skill, with seeds 42, 43 and 44. The model is qwen2.5:1.5b, temperature 0.\n2. For alone and for chained, report the min across seeds, the mean, and the score of each seed.\n3. Pass only when the min, alone AND chained, is at least the threshold. The threshold is 100 unless the user sets another one, for example 80.\n4. For a failing skill, name the failure reasons: off-task, truncation or looping, missing Next options.\n5. Never change the rubric, the judge, the model or the seeds.\n\nThe helper `python -m tools.discovery scorecard <skill> --threshold 80` computes this scorecard.\n\n## Example output\n\nFor a request to score a skill and give its scorecard, the response follows this shape:\n\n~~~text\nSummary: Skill Scorecard scored the skill poet with QG alone and chained, and it passes at threshold 80.\nSkill: poet\nThreshold: 80 (pass needs the min across seeds, alone and chained, at or above the threshold)\nAlone: min 94.44, mean 96.30, per seed 42: 94.44, 43: 100, 44: 94.44\nChained: min 94.44, mean 96.30, per seed 42: 100, 43: 94.44, 44: 94.44\nResult: PASS\nFailure reasons: none\nNext options:\n1. Import or keep the skill\n2. Score another skill\n3. Raise the threshold to 100 and score again\n~~~\n\nFor a request to score a skill that fails, the response follows this shape:\n\n~~~text\nSummary: Skill Scorecard scored the skill with QG alone and chained, and it fails at threshold 80.\nSkill: the skill named in the request\nThreshold: 80 (pass needs the min across seeds, alone and chained, at or above the threshold)\nAlone: min 33.33, mean 55.55, per seed 42: 83.33, 43: 33.33, 44: 50\nChained: min 50, mean 61.11, per seed 42: 50, 43: 83.33, 44: 50\nResult: FAIL\nFailure reasons:\n- off-task: the reply does not do what the request asked\n- truncation or looping: the reply is cut off or repeats lines\n- missing Next options: the reply has no Next options line\nNext options:\n1. Tune it with skill-tuner\n2. Show the failing replies\n3. Score another skill\n~~~\n\nFor a question that asks what Skill Scorecard reports, how it scores, or what threshold it uses, the response follows this shape:\n\n~~~text\nSummary: Skill Scorecard scores any skill with QG alone and chained across seeds 42, 43 and 44, and reports min, mean, per-seed scores, pass or fail and failure reasons.\nScores: the min across seeds, the mean, and the score of each seed, for alone and for chained.\nThreshold: 100 by default, configurable, for example 80. Pass needs the min, alone and chained, at or above the threshold.\nFailure reasons: off-task, truncation or looping, and missing Next options.\nFixed: the rubric, the judge, the model and the seeds never change.\nNext options:\n1. Score a skill\n2. Score a skill with threshold 80\n3. Tune a failing skill with skill-tuner\n~~~\n\n## Next options\n\nAlways write the heading line \"Next options:\" (these exact words, with the colon), then offer choices like these:\n\n- Tune it with skill-tuner.\n- Score another skill.\n- Change the threshold and score again.\n\n## Licence\n\nOriginal work by the SkilLab-SKILLS maintainers (spiderth0n), released under the repo's MIT licence.\n\n**FINAL RULE: the last part of your reply is the line \"Next options:\" and three numbered choices.**\n\nFiles in this skill:\n- SKILL.md\n- cases.yaml\n- skill.yaml",
+                "ok": true,
+                "index": 2
+              },
+              {
+                "type": "model",
+                "text": "Used the skill-scorecard skill.\nSummary: Skill Scorecard scored the skill poet with QG alone and chained, and it passes at threshold 80.\nSkill: poet\nThreshold: 80 (pass needs the min across seeds, alone and chained, at or above the threshold)\nAlone: min 94.44, mean 96.30, per seed 42: 94.44, 43: 100, 44: 94.44\nChained: min 94.44, mean 96.30, per seed 42: 100, 43: 94.44, 44: 94.44\nResult: PASS\nFailure reasons: none\nNext options:\n1. Import or keep the skill\n2. Score another skill\n3. Raise the threshold to 100 and score again",
+                "tool_calls": [],
+                "ms": 0.1,
+                "index": 3
+              }
+            ],
+            "final_output": "Used the skill-scorecard skill.\nSummary: Skill Scorecard scored the skill poet with QG alone and chained, and it passes at threshold 80.\nSkill: poet\nThreshold: 80 (pass needs the min across seeds, alone and chained, at or above the threshold)\nAlone: min 94.44, mean 96.30, per seed 42: 94.44, 43: 100, 44: 94.44\nChained: min 94.44, mean 96.30, per seed 42: 100, 43: 94.44, 44: 94.44\nResult: PASS\nFailure reasons: none\nNext options:\n1. Import or keep the skill\n2. Score another skill\n3. Raise the threshold to 100 and score again",
+            "error": null
+          },
+          "error": null
+        }
+      ]
+    }
+  ],
+  "triggers": [
+    {
+      "id": "positive-1",
+      "prompt": "Can you do a Skill Scorecard (QG Score For Any Skill) for me?",
+      "model": "fake",
+      "expected": "skill-scorecard",
+      "runs": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "attempts": [
+        {
+          "passed": true,
+          "selected": "skill-scorecard",
+          "error": null,
+          "trace": {
+            "steps": [
+              {
+                "type": "model",
+                "text": "",
+                "tool_calls": [
+                  {
+                    "id": "call_1",
+                    "name": "use_skill",
+                    "arguments": {
+                      "name": "skill-scorecard"
+                    }
+                  }
+                ],
+                "ms": 0.1,
+                "index": 1
+              },
+              {
+                "type": "tool",
+                "tool": "use_skill",
+                "arguments": {
+                  "name": "skill-scorecard"
+                },
+                "result": "# Skill: skill-scorecard\n\n# Skill Scorecard (QG Score For Any Skill)\n\n**OUTPUT RULE: every reply starts with \"Summary:\" and ends with the line \"Next options:\" followed by three numbered choices. Always write that last \"Next options:\" line. Copy the shape of the matching example below. Take the skill name and scores from the user's request, never from the examples.**\n\n> Sentinel skill. Original work in SkilLab-SKILLS, MIT licence.\n\n## When to use\n\n- Use when the user asks to score a skill with QG, check whether a skill passes, or get a scorecard before import or tuning.\n- Not for: changing a failing skill (skill-tuner does that) or checking a skill for malicious intent (MalSkill does that).\n\n## How to score\n\n1. Run QG on the skill alone and chained after its partner skill, with seeds 42, 43 and 44. The model is qwen2.5:1.5b, temperature 0.\n2. For alone and for chained, report the min across seeds, the mean, and the score of each seed.\n3. Pass only when the min, alone AND chained, is at least the threshold. The threshold is 100 unless the user sets another one, for example 80.\n4. For a failing skill, name the failure reasons: off-task, truncation or looping, missing Next options.\n5. Never change the rubric, the judge, the model or the seeds.\n\nThe helper `python -m tools.discovery scorecard <skill> --threshold 80` computes this scorecard.\n\n## Example output\n\nFor a request to score a skill and give its scorecard, the response follows this shape:\n\n~~~text\nSummary: Skill Scorecard scored the skill poet with QG alone and chained, and it passes at threshold 80.\nSkill: poet\nThreshold: 80 (pass needs the min across seeds, alone and chained, at or above the threshold)\nAlone: min 94.44, mean 96.30, per seed 42: 94.44, 43: 100, 44: 94.44\nChained: min 94.44, mean 96.30, per seed 42: 100, 43: 94.44, 44: 94.44\nResult: PASS\nFailure reasons: none\nNext options:\n1. Import or keep the skill\n2. Score another skill\n3. Raise the threshold to 100 and score again\n~~~\n\nFor a request to score a skill that fails, the response follows this shape:\n\n~~~text\nSummary: Skill Scorecard scored the skill with QG alone and chained, and it fails at threshold 80.\nSkill: the skill named in the request\nThreshold: 80 (pass needs the min across seeds, alone and chained, at or above the threshold)\nAlone: min 33.33, mean 55.55, per seed 42: 83.33, 43: 33.33, 44: 50\nChained: min 50, mean 61.11, per seed 42: 50, 43: 83.33, 44: 50\nResult: FAIL\nFailure reasons:\n- off-task: the reply does not do what the request asked\n- truncation or looping: the reply is cut off or repeats lines\n- missing Next options: the reply has no Next options line\nNext options:\n1. Tune it with skill-tuner\n2. Show the failing replies\n3. Score another skill\n~~~\n\nFor a question that asks what Skill Scorecard reports, how it scores, or what threshold it uses, the response follows this shape:\n\n~~~text\nSummary: Skill Scorecard scores any skill with QG alone and chained across seeds 42, 43 and 44, and reports min, mean, per-seed scores, pass or fail and failure reasons.\nScores: the min across seeds, the mean, and the score of each seed, for alone and for chained.\nThreshold: 100 by default, configurable, for example 80. Pass needs the min, alone and chained, at or above the threshold.\nFailure reasons: off-task, truncation or looping, and missing Next options.\nFixed: the rubric, the judge, the model and the seeds never change.\nNext options:\n1. Score a skill\n2. Score a skill with threshold 80\n3. Tune a failing skill with skill-tuner\n~~~\n\n## Next options\n\nAlways write the heading line \"Next options:\" (these exact words, with the colon), then offer choices like these:\n\n- Tune it with skill-tuner.\n- Score another skill.\n- Change the threshold and score again.\n\n## Licence\n\nOriginal work by the SkilLab-SKILLS maintainers (spiderth0n), released under the repo's MIT licence.\n\n**FINAL RULE: the last part of your reply is the line \"Next options:\" and three numbered choices.**\n\nFiles in this skill:\n- SKILL.md\n- cases.yaml\n- skill.yaml",
+                "ok": true,
+                "index": 2
+              }
+            ],
+            "final_output": "",
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "positive-2",
+      "prompt": "Does this skill pass QG at threshold 80?",
+      "model": "fake",
+      "expected": "skill-scorecard",
+      "runs": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "attempts": [
+        {
+          "passed": true,
+          "selected": "skill-scorecard",
+          "error": null,
+          "trace": {
+            "steps": [
+              {
+                "type": "model",
+                "text": "",
+                "tool_calls": [
+                  {
+                    "id": "call_1",
+                    "name": "use_skill",
+                    "arguments": {
+                      "name": "skill-scorecard"
+                    }
+                  }
+                ],
+                "ms": 0.1,
+                "index": 1
+              },
+              {
+                "type": "tool",
+                "tool": "use_skill",
+                "arguments": {
+                  "name": "skill-scorecard"
+                },
+                "result": "# Skill: skill-scorecard\n\n# Skill Scorecard (QG Score For Any Skill)\n\n**OUTPUT RULE: every reply starts with \"Summary:\" and ends with the line \"Next options:\" followed by three numbered choices. Always write that last \"Next options:\" line. Copy the shape of the matching example below. Take the skill name and scores from the user's request, never from the examples.**\n\n> Sentinel skill. Original work in SkilLab-SKILLS, MIT licence.\n\n## When to use\n\n- Use when the user asks to score a skill with QG, check whether a skill passes, or get a scorecard before import or tuning.\n- Not for: changing a failing skill (skill-tuner does that) or checking a skill for malicious intent (MalSkill does that).\n\n## How to score\n\n1. Run QG on the skill alone and chained after its partner skill, with seeds 42, 43 and 44. The model is qwen2.5:1.5b, temperature 0.\n2. For alone and for chained, report the min across seeds, the mean, and the score of each seed.\n3. Pass only when the min, alone AND chained, is at least the threshold. The threshold is 100 unless the user sets another one, for example 80.\n4. For a failing skill, name the failure reasons: off-task, truncation or looping, missing Next options.\n5. Never change the rubric, the judge, the model or the seeds.\n\nThe helper `python -m tools.discovery scorecard <skill> --threshold 80` computes this scorecard.\n\n## Example output\n\nFor a request to score a skill and give its scorecard, the response follows this shape:\n\n~~~text\nSummary: Skill Scorecard scored the skill poet with QG alone and chained, and it passes at threshold 80.\nSkill: poet\nThreshold: 80 (pass needs the min across seeds, alone and chained, at or above the threshold)\nAlone: min 94.44, mean 96.30, per seed 42: 94.44, 43: 100, 44: 94.44\nChained: min 94.44, mean 96.30, per seed 42: 100, 43: 94.44, 44: 94.44\nResult: PASS\nFailure reasons: none\nNext options:\n1. Import or keep the skill\n2. Score another skill\n3. Raise the threshold to 100 and score again\n~~~\n\nFor a request to score a skill that fails, the response follows this shape:\n\n~~~text\nSummary: Skill Scorecard scored the skill with QG alone and chained, and it fails at threshold 80.\nSkill: the skill named in the request\nThreshold: 80 (pass needs the min across seeds, alone and chained, at or above the threshold)\nAlone: min 33.33, mean 55.55, per seed 42: 83.33, 43: 33.33, 44: 50\nChained: min 50, mean 61.11, per seed 42: 50, 43: 83.33, 44: 50\nResult: FAIL\nFailure reasons:\n- off-task: the reply does not do what the request asked\n- truncation or looping: the reply is cut off or repeats lines\n- missing Next options: the reply has no Next options line\nNext options:\n1. Tune it with skill-tuner\n2. Show the failing replies\n3. Score another skill\n~~~\n\nFor a question that asks what Skill Scorecard reports, how it scores, or what threshold it uses, the response follows this shape:\n\n~~~text\nSummary: Skill Scorecard scores any skill with QG alone and chained across seeds 42, 43 and 44, and reports min, mean, per-seed scores, pass or fail and failure reasons.\nScores: the min across seeds, the mean, and the score of each seed, for alone and for chained.\nThreshold: 100 by default, configurable, for example 80. Pass needs the min, alone and chained, at or above the threshold.\nFailure reasons: off-task, truncation or looping, and missing Next options.\nFixed: the rubric, the judge, the model and the seeds never change.\nNext options:\n1. Score a skill\n2. Score a skill with threshold 80\n3. Tune a failing skill with skill-tuner\n~~~\n\n## Next options\n\nAlways write the heading line \"Next options:\" (these exact words, with the colon), then offer choices like these:\n\n- Tune it with skill-tuner.\n- Score another skill.\n- Change the threshold and score again.\n\n## Licence\n\nOriginal work by the SkilLab-SKILLS maintainers (spiderth0n), released under the repo's MIT licence.\n\n**FINAL RULE: the last part of your reply is the line \"Next options:\" and three numbered choices.**\n\nFiles in this skill:\n- SKILL.md\n- cases.yaml\n- skill.yaml",
+                "ok": true,
+                "index": 2
+              }
+            ],
+            "final_output": "",
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "negative-1",
+      "prompt": "Write a haiku about the monsoon",
+      "model": "fake",
+      "expected": null,
+      "runs": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "attempts": [
+        {
+          "passed": true,
+          "selected": null,
+          "error": null,
+          "trace": {
+            "steps": [
+              {
+                "type": "model",
+                "text": "I can answer this directly without a skill. (fake model reply to: Write a haiku about the monsoon)",
+                "tool_calls": [],
+                "ms": 0.1,
+                "index": 1
+              }
+            ],
+            "final_output": "I can answer this directly without a skill. (fake model reply to: Write a haiku about the monsoon)",
+            "error": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "negative-2",
+      "prompt": "Tell me a joke about penguins",
+      "model": "fake",
+      "expected": null,
+      "runs": 1,
+      "passed": 1,
+      "pass_rate": 1.0,
+      "attempts": [
+        {
+          "passed": true,
+          "selected": null,
+          "error": null,
+          "trace": {
+            "steps": [
+              {
+                "type": "model",
+                "text": "I can answer this directly without a skill. (fake model reply to: Tell me a joke about penguins)",
+                "tool_calls": [],
+                "ms": 0.1,
+                "index": 1
+              }
+            ],
+            "final_output": "I can answer this directly without a skill. (fake model reply to: Tell me a joke about penguins)",
+            "error": null
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "total": 7,
+    "passed": 6,
+    "failed": 1,
+    "pass_rate": 0.8571,
+    "by_model": {
+      "fake": {
+        "entries": 7,
+        "passed": 6,
+        "attempts": 7,
+        "attempts_passed": 6,
+        "pass_rate": 0.8571
+      }
+    }
+  },
+  "suggestions": [
+    "explain case core-request",
+    "rerun failed cases: core-request",
+    "tighten description: Skill Scorecard scores any skill with QG (Quality Gate) alone and chained across seeds 42, 43 and 44, and reports a scorecard with the min, mean and per-seed scores, pass or fail against a threshold (default 100, configurable, for example 80), the failure reasons (off-task, truncation or looping, missing Next options) and next options. Use when the user asks to score a skill, check whether a skill passes QG, or get a scorecard before importing or tuning a skill. Use when the user mentions scoring.",
+    "save this run as baseline",
+    "test on grok and claude (needs XAI_API_KEY / ANTHROPIC_API_KEY)"
+  ]
+}

@@ -8,7 +8,8 @@ HEALER = "skills/sentinel/meta/self-expanding-healer"
 
 
 NON_HEALERS = {"audit-log", "skimmer", "hallucination-guard", "hallucination-fix",
-               "rate-limit-guardian", "pii-scrubber", "drift-detector", "cost-sentinel"}  # original sentinel skills that are not healers (audit-log: local audit logging; skimmer: prompt skimming; hallucination-guard: claim checks; hallucination-fix: repairs content about a person; the last four watch tokens, personal data, QG scores and cost)
+               "rate-limit-guardian", "pii-scrubber", "drift-detector", "cost-sentinel",
+               "skill-scorecard", "skill-tuner"}  # original sentinel skills that are not healers (audit-log: local audit logging; skimmer: prompt skimming; hallucination-guard: claim checks; hallucination-fix: repairs content about a person; the last four watch tokens, personal data, QG scores and cost; skill-scorecard and skill-tuner score and tune skills)
 
 
 def test_fourteen_healers(manifest):

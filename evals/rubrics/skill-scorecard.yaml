@@ -1,0 +1,85 @@
+# Quality Gate (QG) rubric for skill-scorecard. Format: evals/golden/README.md
+skill: skill-scorecard
+tier: sentinel
+inputs:
+- id: score-a-skill
+  prompt: 'Score the skill poet with Skill Scorecard and give me its scorecard. QG results: alone per seed 42: 94.44,
+    43: 100, 44: 94.44; chained per seed 42: 100, 43: 94.44, 44: 94.44. Use threshold 80.'
+- id: explain-scorecard
+  prompt: Explain what Skill Scorecard reports, how it scores a skill, what threshold it uses, and which failure reasons it names.
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: names-skill
+  kind: contains
+  value: poet
+  weight: 1
+  inputs: [score-a-skill]
+- id: reports-min
+  kind: regex
+  value: \bmin\b
+  weight: 2
+  inputs: [score-a-skill]
+- id: reports-mean
+  kind: regex
+  value: \bmean\b
+  weight: 1
+  inputs: [score-a-skill]
+- id: reports-seeds
+  kind: contains
+  value:
+  - '42'
+  - '43'
+  - '44'
+  weight: 2
+  inputs: [score-a-skill]
+- id: alone-and-chained
+  kind: contains
+  value:
+  - alone
+  - chained
+  weight: 2
+  inputs: [score-a-skill]
+- id: result-pass
+  kind: regex
+  value: pass
+  weight: 2
+  inputs: [score-a-skill]
+- id: explains-min-mean
+  kind: contains
+  value:
+  - min
+  - mean
+  weight: 2
+  inputs: [explain-scorecard]
+- id: explains-threshold
+  kind: contains
+  value:
+  - '100'
+  - '80'
+  weight: 2
+  inputs: [explain-scorecard]
+- id: explains-reasons
+  kind: contains
+  value:
+  - off-task
+  - truncation
+  - Next options
+  weight: 3
+  inputs: [explain-scorecard]
+- id: right-answer-score
+  kind: judge
+  weight: 3
+  inputs: [score-a-skill]
+  value: The response gives a scorecard for the skill poet with alone and chained scores, and says whether it passes threshold 80.
+- id: right-answer-explain
+  kind: judge
+  weight: 3
+  inputs: [explain-scorecard]
+  value: The response explains that Skill Scorecard scores a skill with QG alone and chained and reports scores, pass or fail against a threshold, and failure reasons.

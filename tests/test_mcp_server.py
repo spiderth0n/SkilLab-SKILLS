@@ -8,7 +8,7 @@ import mcp_server
 def test_tools_list():
     r = mcp_server.handle({"jsonrpc": "2.0", "id": 1, "method": "tools/list"})
     names = {t["name"] for t in r["result"]["tools"]}
-    assert names == {"list_skills", "search_skills", "get_skill", "route_request"}
+    assert names == {"list_skills", "search_skills", "get_skill", "skill_scorecard", "skill_tuner", "route_request"}
 
 
 def call(name, **args):
@@ -29,7 +29,7 @@ def test_route_examples():
 
 def test_list_and_get():
     out = call("list_skills", tier="sentinel")
-    assert out["count"] == 29  # 14 healers (13 + MalSkill) + audit-log (logging Sentinel) + skimmer (prompt skimming) + hallucination-guard (claim checks) + hallucination-fix (corrects or quarantines) + the four watching ones (rate-limit-guardian, pii-scrubber, drift-detector, cost-sentinel) + 7 imported skills tier_cues() sorts into sentinel
+    assert out["count"] == 31  # skill-scorecard + skill-tuner (sentinel meta) + 14 healers (13 + MalSkill) + audit-log (logging Sentinel) + skimmer (prompt skimming) + hallucination-guard (claim checks) + hallucination-fix (corrects or quarantines) + the four watching ones (rate-limit-guardian, pii-scrubber, drift-detector, cost-sentinel) + 7 imported skills tier_cues() sorts into sentinel
     skill = call("get_skill", id="invoice-drafting")
     assert skill["skill"]["tier"] == "handy"
     assert skill["skill_md"].startswith("---")

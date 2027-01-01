@@ -2,7 +2,7 @@
   "tier": "sentinel",
   "category": "meta",
   "title": "Self-expanding healer",
-  "count": 7,
+  "count": 9,
   "skills": [
     {
       "id": "cost-sentinel",
@@ -110,6 +110,42 @@
         "Use the self-expanding-healer skill on my request."
       ],
       "speech_friendly": false
+    },
+    {
+      "id": "skill-scorecard",
+      "name": "Skill Scorecard (QG Score For Any Skill)",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/skill-scorecard",
+      "description": "Skill Scorecard scores any skill with QG (Quality Gate) alone and chained across seeds 42, 43 and 44, and reports a scorecard with the min, mean and per-seed scores, pass or fail against a threshold (default 100, configurable, for example 80), the failure reasons (off-task, truncation or looping, missing Next options) and next options. Use when the user asks to score a skill, check whether a skill passes QG, or get a scorecard before importing or tuning a skill.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with scoring a skill with QG.",
+        "Can you do a Skill Scorecard (QG Score For Any Skill) for me?",
+        "Score this skill alone and chained and give me the scorecard.",
+        "Does this skill pass QG at threshold 80?"
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "skill-tuner",
+      "name": "Skill Tuner (Tune A Failing Skill To Its QG Bar)",
+      "category": "meta",
+      "version": "1.0.0",
+      "path": "skills/sentinel/meta/skill-tuner",
+      "description": "Skill Tuner takes a failing skill and its scorecard and tunes the skill text until it passes QG alone and chained. It tries content variants and bounded full example reply blocks, verifies a pass twice on seeds 42, 43 and 44, and stops after about 6 plateaued iterations. It never changes the rubric, judge, model or seeds, and it returns the tuned skill with before and after scorecards. Use when the user asks to tune, fix or improve a skill that fails QG or its scorecard before import.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with tuning a skill that fails QG.",
+        "Can you do a Skill Tuner (Tune A Failing Skill To Its QG Bar) for me?",
+        "Tune this failing skill until its scorecard passes.",
+        "Improve this skill before import without changing its rubric."
+      ],
+      "speech_friendly": true
     },
     {
       "id": "skimmer",

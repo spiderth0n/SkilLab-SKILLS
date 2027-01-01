@@ -4,6 +4,8 @@
   nightly    the 2 AM IST run: discovery + three-filter chain + one pull request + full-library sweep + issues
   sweep      the full-library sweep only (sanity + MalSkill on every skill)
   topic      topic-driven discovery pipeline (search, dedupe, licence routing, MalSkill, convert, QG, tune)
+  scorecard  skill-scorecard: QG scorecard of one skill, alone and chained (min, mean, per seed, pass/fail)
+  tune-skill skill-tuner: tune a failing skill on a copy until its scorecard passes (rubric never changed)
 """
 
 from __future__ import annotations
@@ -52,6 +54,29 @@ def main(argv: list[str] | None = None) -> int:
     t.add_argument("--open-pr", action="store_true", help="after tuning, push --pr-branch and open ONE review PR into main")
     t.add_argument("--pr-branch", default=None, help="branch for the skills pull request (default discover/<topic>-skills)")
 
+    sc = sub.add_parser("scorecard", help="skill-scorecard: QG scorecard of one skill, alone and chained")
+    sc.add_argument("skill", help="skill folder or catalog skill id")
+    sc.add_argument("--threshold", type=float, default=100.0, help="pass threshold, min across seeds (default 100)")
+    sc.add_argument("--chain-with", default="pii-scrubber", help="partner skill for chained QG (default pii-scrubber)")
+    sc.add_argument("--rubric", type=Path, default=None, help="rubric file (default evals/rubrics/<id>.yaml)")
+    sc.add_argument("--max-tokens", type=int, default=None, help="generation limit (default 768)")
+    sc.add_argument("--model", default=None, help="model spec (default ollama:qwen2.5:1.5b; 'fake' for offline checks)")
+    sc.add_argument("--show-outputs", action="store_true", help="include the replies in the JSON")
+    sc.add_argument("--json", action="store_true", help="print the scorecard as JSON")
+    sc.add_argument("--out", type=Path, default=None, help="also write the scorecard JSON here")
+
+    tu = sub.add_parser("tune-skill", help="skill-tuner: tune a failing skill on a copy until its scorecard passes")
+    tu.add_argument("skill", help="skill folder or catalog skill id")
+    tu.add_argument("--threshold", type=float, default=100.0)
+    tu.add_argument("--chain-with", default="pii-scrubber")
+    tu.add_argument("--rubric", type=Path, default=None)
+    tu.add_argument("--max-tokens", type=int, default=None)
+    tu.add_argument("--model", default=None)
+    tu.add_argument("--out", type=Path, default=None, help="folder for the tuned copy (default <skill>-tuned beside it)")
+    tu.add_argument("--scorecard", type=Path, default=None, help="a scorecard JSON written earlier by 'scorecard --out'")
+    tu.add_argument("--json", action="store_true")
+    tu.add_argument("--report", type=Path, default=None, help="also write the tuning report JSON here")
+
     a = ap.parse_args(argv)
     if a.cmd == "discover":
         import discover
@@ -61,6 +86,30 @@ def main(argv: list[str] | None = None) -> int:
         print(text)
         if a.out:
             a.out.write_text(json.dumps(res, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        return 0
+    if a.cmd in ("scorecard", "tune-skill"):
+        import scorecard
+        import topic
+
+        gen = topic.gen_settings()
+        if a.max_tokens:
+            gen["max_tokens"] = a.max_tokens
+        model = a.model or topic.MODEL
+        if a.cmd == "scorecard":
+            card = scorecard.scorecard(a.skill, threshold=a.threshold, partner=a.chain_with or None, rubric=a.rubric,
+                                       gen=gen, model=model, keep_outputs=a.show_outputs)
+            print(json.dumps(card, indent=2, ensure_ascii=False, default=str) if a.json else scorecard.render(card))
+            if a.out:
+                a.out.write_text(json.dumps(card, indent=2, ensure_ascii=False, default=str) + "\n", encoding="utf-8")
+            return 0
+        import tuner
+
+        card = json.loads(a.scorecard.read_text(encoding="utf-8")) if a.scorecard else None
+        res = tuner.tune_skill(a.skill, card=card, threshold=a.threshold, partner=a.chain_with or None, rubric=a.rubric,
+                               out=a.out, gen=gen, model=model, log=lambda m: print(m, file=sys.stderr))
+        print(json.dumps(res, indent=2, ensure_ascii=False, default=str) if a.json else tuner.render(res))
+        if a.report:
+            a.report.write_text(json.dumps(res, indent=2, ensure_ascii=False, default=str) + "\n", encoding="utf-8")
         return 0
     if a.cmd == "topic":
         import topic_pipeline

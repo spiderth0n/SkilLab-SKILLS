@@ -58,6 +58,84 @@
       ]
     },
     {
+      "name": "skill_scorecard",
+      "description": "skill-scorecard (sentinel): QG scorecard of one skill, alone and chained across seeds 42/43/44: min, mean, per seed, pass/fail against a threshold (default 100), failure reasons and next options.",
+      "parameters": [
+        {
+          "name": "skill",
+          "type": "string",
+          "description": "Skill folder or catalog skill id",
+          "required": true
+        },
+        {
+          "name": "threshold",
+          "type": "number",
+          "description": "Pass threshold (default 100)",
+          "required": false
+        },
+        {
+          "name": "chain_with",
+          "type": "string",
+          "description": "Partner skill for chained QG (default pii-scrubber)",
+          "required": false
+        },
+        {
+          "name": "rubric",
+          "type": "string",
+          "description": "Rubric file (default evals/rubrics/<id>.yaml)",
+          "required": false
+        },
+        {
+          "name": "model",
+          "type": "string",
+          "description": "Model spec (default ollama:qwen2.5:1.5b; 'fake' for offline checks)",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "skill_tuner",
+      "description": "skill-tuner (sentinel): tune a failing skill on a copy until its scorecard passes (verified twice, stops after 6 plateaued iterations). Never changes the rubric, judge, model or seeds. Returns the tuned skill path plus before and after scorecards.",
+      "parameters": [
+        {
+          "name": "skill",
+          "type": "string",
+          "description": "Skill folder or catalog skill id",
+          "required": true
+        },
+        {
+          "name": "threshold",
+          "type": "number",
+          "description": "Pass threshold (default 100)",
+          "required": false
+        },
+        {
+          "name": "chain_with",
+          "type": "string",
+          "description": "Partner skill for chained QG (default pii-scrubber)",
+          "required": false
+        },
+        {
+          "name": "rubric",
+          "type": "string",
+          "description": "Rubric file",
+          "required": false
+        },
+        {
+          "name": "model",
+          "type": "string",
+          "description": "Model spec",
+          "required": false
+        },
+        {
+          "name": "out",
+          "type": "string",
+          "description": "Folder for the tuned copy",
+          "required": false
+        }
+      ]
+    },
+    {
       "name": "route_request",
       "description": "Suggest the best skills for a natural-language request.",
       "parameters": [

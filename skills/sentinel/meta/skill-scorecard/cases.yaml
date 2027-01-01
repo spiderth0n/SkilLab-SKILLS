@@ -1,0 +1,43 @@
+# SkilLab-test cases for skill-scorecard. They pass offline with the fake model.
+defaults:
+  models:
+  - fake
+  runs: 1
+  judge: fake
+cases:
+- id: core-request
+  prompt: I need help with a Skill Scorecard for scoring a skill with QG.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Summary:'
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+- id: off-topic
+  prompt: What's the capital of France?
+  expect:
+    uses_skill: false
+- id: scorecard-request
+  prompt: Score this skill alone and chained and give me the scorecard.
+  expect:
+    uses_skill: true
+    output_contains:
+    - 'Next options:'
+  expect_not:
+    output_contains:
+    - Traceback
+triggers:
+- id: positive-1
+  prompt: Can you do a Skill Scorecard (QG Score For Any Skill) for me?
+  expect_skill: true
+- id: positive-2
+  prompt: Does this skill pass QG at threshold 80?
+  expect_skill: true
+- id: negative-1
+  prompt: Write a haiku about the monsoon
+  expect_skill: null
+- id: negative-2
+  prompt: Tell me a joke about penguins
+  expect_skill: null
