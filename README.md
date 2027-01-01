@@ -39,16 +39,16 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1426 skills**: handy 620, coding 547, architecture 230, sentinel 29. 12 flagship templates, 72 original, 1354 imported with attribution.
+**1427 skills**: handy 621, coding 547, architecture 230, sentinel 29. 12 flagship templates, 73 original, 1354 imported with attribution.
 
-### Handy (620)
+### Handy (621)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
 | Category | Skills | Examples |
 | --- | ---: | --- |
 | [Writing and editing](skills/handy/writing/) | 18 | academic-writing, ai-writing-auditor, clean-text, content-humanizer |
-| [Storytelling and creative writing](skills/handy/creative-writing/) | 42 | adapt-screenplay, allegorical-story, brand-worldbuilding, business-storytelling |
+| [Storytelling and creative writing](skills/handy/creative-writing/) | 43 | adapt-screenplay, allegorical-story, brand-worldbuilding, business-storytelling |
 | [Marketing and growth](skills/handy/marketing/) | 31 | ab-test-setup, ad-creative, aeo-visibility-auditor, analytics-tracking |
 | [Sales and commercial](skills/handy/sales/) | 14 | channel-economics, cold-email, commercial-forecaster, contract-and-proposal-writer |
 | [Finance and accounting](skills/handy/finance/) | 11 | **invoice-drafting**, accounting-advisor, budget-planner, business-investment-advisor |
