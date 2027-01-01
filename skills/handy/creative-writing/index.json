@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "creative-writing",
   "title": "Storytelling and creative writing",
-  "count": 32,
+  "count": 33,
   "skills": [
     {
       "id": "adapt-screenplay",
@@ -120,6 +120,23 @@
         "I need help with a piece of content such as a video script, storyboard, talk or post needs a story that keeps an audience to the end.",
         "Can you do a Content Storytelling for me?",
         "Use the content-storytelling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "dialogue-subtext",
+      "name": "Dialogue Subtext",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/dialogue-subtext",
+      "description": "Rewrites on-the-nose dialogue into exchanges where what is not said matters more than what is, using evasion, indirection, repetition and surface displacement. Use when dialogue states feelings directly or lacks tension.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to add subtext to dialogue or make dialogue do more work.",
+        "Can you do a Dialogue Subtext for me?",
+        "Use the dialogue-subtext skill on my request."
       ],
       "speech_friendly": true
     },

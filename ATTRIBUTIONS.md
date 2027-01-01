@@ -125,3 +125,4 @@ If you are an upstream author and want something changed or removed, open an iss
 | [Sugamdeol/storyloom](https://github.com/Sugamdeol/storyloom) | 5ed53cde92ac | MIT | Sugamdeol | 1 |
 | [fcsouza/agent-skills](https://github.com/fcsouza/agent-skills) | 776c147ce315 | MIT | Fabricio Cavalcante | 1 |
 | [zhangzhangco/film-production-skills](https://github.com/zhangzhangco/film-production-skills) | 47b2a6a43223 | MIT | zhangzhangco | 1 |
+| [sethmblack/paks-skills](https://github.com/sethmblack/paks-skills) | a97079093e4f | MIT | sethmblack | 1 |

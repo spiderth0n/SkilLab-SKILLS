@@ -1,0 +1,25 @@
+skill: dialogue-subtext
+tier: handy
+notes: QG rubric for dialogue-subtext. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: 'Add subtext to this dialogue: ''Do you still love me?'' ''Yes, I still love you, but I am unhappy in our marriage.''
+    ''Why are you unhappy?'' ''Because you work too much and never listen to me.'''
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Rewrites on-the-nose dialogue into exchanges where what
+    is not said matters more than what is, using evasion, indirection, repetition and surface displacement.'
