@@ -4,7 +4,7 @@ description: Design, implement, backfill, audit, and release in-game changelogs 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Build Game Changelog
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/build-game-changelog) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/build-game-changelog) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when Codex needs to add or revise a changelog or version screen in a game, reconstruct release history from deployments and Git, define version-bump rules, keep displayed versions synchronized with live builds, or test change.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

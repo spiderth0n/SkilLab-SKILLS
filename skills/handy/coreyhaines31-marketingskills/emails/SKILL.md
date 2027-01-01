@@ -4,7 +4,7 @@ description: 'When the user wants to create or improve automated email sequences
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, coreyhaines31-marketingskills, coreyhaines31-marketingskills
+  tags: handy, coreyhaines31-marketingskills
   tier: handy
   category: coreyhaines31-marketingskills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Emails
 
-> Imported from coreyhaines31/marketingskills skill, imported from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c/skills/emails) (MIT, by 2025 Corey Haines) and normalised for SkilLab.
+> Imported from [coreyhaines31/marketingskills](https://github.com/coreyhaines31/marketingskills/tree/913b9028f33948979784d5fe012f604d42eb9b7c/skills/emails) (MIT, by 2025 Corey Haines) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user wants to create or improve automated email sequences, or asks what to send, when, or whether an email or flow is working: welcome, onboarding, nurture, and win-back flows.
-- Not for: requests outside imported from coreyhaines31/marketingskills. Say so and suggest a better-suited skill.
+- Not for: requests outside coreyhaines31/marketingskills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

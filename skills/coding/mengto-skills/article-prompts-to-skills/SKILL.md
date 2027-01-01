@@ -4,7 +4,7 @@ description: Convert an article, tutorial, or prompt pack into focused reusable 
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Article Prompts To Skills
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/codex/article-prompts-to-skills) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/codex/article-prompts-to-skills) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks to turn an article's prompts, tutorial sections, design patterns, interactions, or workflow ideas into complete skills rather than leaving them as prose.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

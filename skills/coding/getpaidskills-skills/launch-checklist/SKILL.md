@@ -4,7 +4,7 @@ description: Pre-launch audit for a website or SaaS - checks SEO tags (title, de
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, getpaidskills-skills, getpaidskills-skills
+  tags: coding, getpaidskills-skills
   tier: coding
   category: getpaidskills-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Launch Checklist
 
-> Imported from getpaidskills/skills skill, imported from [getpaidskills/skills](https://github.com/getpaidskills/skills/tree/55b8840c90535f90405923bb2cce5d648158ddb0/skills/launch-checklist) (MIT, by 2026 GetPaid Skills) and normalised for SkilLab.
+> Imported from [getpaidskills/skills](https://github.com/getpaidskills/skills/tree/55b8840c90535f90405923bb2cce5d648158ddb0/skills/launch-checklist) (MIT, by 2026 GetPaid Skills) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user says they are about to launch, ship, go live, submit to Product Hunt or AI directories, or asks "is my site ready", "SEO check", "why is my site not indexed", or wants a launch checklist, or asks whether their p.
-- Not for: requests outside imported from getpaidskills/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside getpaidskills/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

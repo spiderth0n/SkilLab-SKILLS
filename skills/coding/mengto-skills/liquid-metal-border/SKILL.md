@@ -4,7 +4,7 @@ description: Add and tune animated liquid-metal WebGL borders with the React `me
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Liquid Metal Border
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/web-design/liquid-metal-border) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/web-design/liquid-metal-border) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when buttons, icon controls, chips, tabs, cards, or selected surfaces need a metallic active, selected, hover, focus, or premium border; when implementing the MetalFx component from metal.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

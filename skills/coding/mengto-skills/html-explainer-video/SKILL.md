@@ -4,7 +4,7 @@ description: 'Turn a product, a feature or an idea into a finished one-minute ex
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Html Explainer Video
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/media/html-explainer-video) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/media/html-explainer-video) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when someone wants an explainer, a feature video, a product walkthrough, an onboarding video, a how-it-works video or a launch video, wants one in their own brand, or wants it without filming anything.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

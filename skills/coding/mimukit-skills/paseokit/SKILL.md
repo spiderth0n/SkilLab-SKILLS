@@ -4,7 +4,7 @@ description: 'Push the git worktrees your workflow actually creates into Paseo''
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mimukit-skills, mimukit-skills
+  tags: coding, mimukit-skills
   tier: coding
   category: mimukit-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Paseokit
 
-> Imported from mimukit/skills skill, imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/archive/paseokit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
+> Imported from [mimukit/skills](https://github.com/mimukit/skills/tree/70996fdd1f6648abacbbac339dd69d229ad37627/archive/paseokit) (MIT, by 2026 Mukitul Islam Mukit) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user says "paseokit", "sync my worktrees to paseo", "sync all my projects to paseo", "my paseo sidebar is missing worktrees", "paseo doesn't show my worktree", or "where should paseo put new worktrees".
-- Not for: requests outside imported from mimukit/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mimukit/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

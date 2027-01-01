@@ -4,7 +4,7 @@ description: Build Sylva-style dark glass action pills and woodland cards with a
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mengto-skills, mengto-skills
+  tags: handy, mengto-skills
   tier: handy
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Moss Glass Controls
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/ui/moss-glass-controls) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/ui/moss-glass-controls) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a build Sylva-style dark glass action pills and woodland cards with an inset rim, pale icon well and a gradient that travels around the edge on hover.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -4,7 +4,7 @@ description: Generates Open Graph / Twitter (X) share images for every page of a
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, getpaidskills-skills, getpaidskills-skills
+  tags: coding, getpaidskills-skills
   tier: coding
   category: getpaidskills-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Og Image Kit
 
-> Imported from getpaidskills/skills skill, imported from [getpaidskills/skills](https://github.com/getpaidskills/skills/tree/55b8840c90535f90405923bb2cce5d648158ddb0/skills/og-image-kit) (MIT, by 2026 GetPaid Skills) and normalised for SkilLab.
+> Imported from [getpaidskills/skills](https://github.com/getpaidskills/skills/tree/55b8840c90535f90405923bb2cce5d648158ddb0/skills/og-image-kit) (MIT, by 2026 GetPaid Skills) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks for OG images, social share cards, link previews, "my link looks bad on X/Slack/LinkedIn/WeChat", twitter:card, or before launching a site.
-- Not for: requests outside imported from getpaidskills/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside getpaidskills/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

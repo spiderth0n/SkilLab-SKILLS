@@ -4,7 +4,7 @@ description: Use when implementation is complete, all tests pass, and you need t
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, obra-superpowers, obra-superpowers
+  tags: coding, obra-superpowers
   tier: coding
   category: obra-superpowers
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Finishing A Development Branch
 
-> Imported from obra/superpowers skill, imported from [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/finishing-a-development-branch) (MIT, by 2025 Jesse Vincent) and normalised for SkilLab.
+> Imported from [obra/superpowers](https://github.com/obra/superpowers/tree/522986dabe61efd8bee711a6ffe30df679cf6195/skills/finishing-a-development-branch) (MIT, by 2025 Jesse Vincent) and normalised for SkilLab.
 
 ## When to use
 
 - Use when implementation is complete, all tests pass, and you need to decide how to integrate the work.
-- Not for: requests outside imported from obra/superpowers. Say so and suggest a better-suited skill.
+- Not for: requests outside obra/superpowers's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

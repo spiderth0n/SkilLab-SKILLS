@@ -4,7 +4,7 @@ description: Prepares a product for submission to launch platforms and directori
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, getpaidskills-skills, getpaidskills-skills
+  tags: architecture, getpaidskills-skills
   tier: architecture
   category: getpaidskills-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Directory Launch Kit
 
-> Imported from getpaidskills/skills skill, imported from [getpaidskills/skills](https://github.com/getpaidskills/skills/tree/55b8840c90535f90405923bb2cce5d648158ddb0/skills/directory-launch-kit) (MIT, by 2026 GetPaid Skills) and normalised for SkilLab.
+> Imported from [getpaidskills/skills](https://github.com/getpaidskills/skills/tree/55b8840c90535f90405923bb2cce5d648158ddb0/skills/directory-launch-kit) (MIT, by 2026 GetPaid Skills) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks where to launch, how to submit to Product Hunt or AI directories, wants launch copy, a directory list, backlinks, or a launch tracker.
-- Not for: requests outside imported from getpaidskills/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside getpaidskills/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

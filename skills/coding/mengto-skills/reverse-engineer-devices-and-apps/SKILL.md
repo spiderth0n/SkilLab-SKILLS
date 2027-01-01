@@ -4,7 +4,7 @@ description: Find out how a real device or app talks before writing an integrati
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Reverse Engineer Devices And Apps
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/mac-development/reverse-engineer-devices-and-apps) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/mac-development/reverse-engineer-devices-and-apps) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when someone wants to control a smart-home device, speaker, light or appliance from their own app, asks "how does this device's app talk to it", wants to reverse engineer a protocol or integrate a device with no public API, o.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

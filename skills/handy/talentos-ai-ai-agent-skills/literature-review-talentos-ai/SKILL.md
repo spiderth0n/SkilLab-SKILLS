@@ -4,7 +4,7 @@ description: Use when you need a systematic literature search or review on a res
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, talentos-ai-ai-agent-skills, talentos-ai-ai-agent-skills
+  tags: handy, talentos-ai-ai-agent-skills
   tier: handy
   category: talentos-ai-ai-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Literature Review Talentos AI
 
-> Imported from TalentOS-AI/ai-agent-skills skill, imported from [TalentOS-AI/ai-agent-skills](https://github.com/TalentOS-AI/ai-agent-skills/tree/3b167bc71d1247dabca8f4a6ef4aa8175fa7853b/skills/literature-review) (MIT, by 2026 Jimmy Wang) and normalised for SkilLab.
+> Imported from [TalentOS-AI/ai-agent-skills](https://github.com/TalentOS-AI/ai-agent-skills/tree/3b167bc71d1247dabca8f4a6ef4aa8175fa7853b/skills/literature-review) (MIT, by 2026 Jimmy Wang) and normalised for SkilLab.
 
 ## When to use
 
 - Use when you need a systematic literature search or review on a research topic (finding papers, snowballing, building a review matrix) before choosing a topic or writing related work.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -4,7 +4,7 @@ description: Build, extend, or audit production-linked browser map editors for T
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, mengto-skills, mengto-skills
+  tags: handy, mengto-skills
   tier: handy
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Build Game Map Editor
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/build-game-map-editor) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/game-development/build-game-map-editor) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when Codex needs to create a private director view, derive a versioned editor document from authored placements, add outliner, layer, selection, drag, snap, inspector, or camera controls, expose enemy aggro, leash, or patrol.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

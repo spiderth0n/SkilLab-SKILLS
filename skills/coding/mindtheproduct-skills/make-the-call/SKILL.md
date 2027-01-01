@@ -4,7 +4,7 @@ description: A 3-stage practice for clarifying a hard product decision — trans
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mindtheproduct-skills, mindtheproduct-skills
+  tags: coding, mindtheproduct-skills
   tier: coding
   category: mindtheproduct-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Make The Call
 
-> Imported from mindtheproduct/skills skill, imported from [mindtheproduct/skills](https://github.com/mindtheproduct/skills/tree/3fb3d46092c4149d1653fc317aed77d63f2a98ca/make-the-call) (MIT, by 2026 Mind the Product) and normalised for SkilLab.
+> Imported from [mindtheproduct/skills](https://github.com/mindtheproduct/skills/tree/3fb3d46092c4149d1653fc317aed77d63f2a98ca/make-the-call) (MIT, by 2026 Mind the Product) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a a 3-stage practice for clarifying a hard product decision — translate stakeholder asks into the actual problems underneath, stress-test those problems, then pick what matters.
-- Not for: requests outside imported from mindtheproduct/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mindtheproduct/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

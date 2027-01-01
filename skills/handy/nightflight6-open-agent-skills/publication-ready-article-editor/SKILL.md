@@ -4,7 +4,7 @@ description: Edit an existing article draft into accurate, coherent, publication
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, nightflight6-open-agent-skills, nightflight6-open-agent-skills
+  tags: handy, nightflight6-open-agent-skills
   tier: handy
   category: nightflight6-open-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Publication Ready Article Editor
 
-> Imported from Nightflight6/open-agent-skills skill, imported from [Nightflight6/open-agent-skills](https://github.com/Nightflight6/open-agent-skills/tree/0f46355067d30f4ebaa0326bb1d2c3ab06fc1c03/skills/en/publication-ready-article-editor) (MIT, by 2026 Nightflight6) and normalised for SkilLab.
+> Imported from [Nightflight6/open-agent-skills](https://github.com/Nightflight6/open-agent-skills/tree/0f46355067d30f4ebaa0326bb1d2c3ab06fc1c03/skills/en/publication-ready-article-editor) (MIT, by 2026 Nightflight6) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user provides an existing article draft and wants article-level structural editing, substantive editing, line editing, copyediting, proofreading, or final publication QA.
-- Not for: requests outside imported from nightflight6/open-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside nightflight6/open-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

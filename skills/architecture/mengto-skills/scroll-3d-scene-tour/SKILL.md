@@ -4,7 +4,7 @@ description: Turn any Three.js 3D scene into an editorial scroll-driven multi-ch
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, mengto-skills, mengto-skills
+  tags: architecture, mengto-skills
   tier: architecture
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Scroll 3d Scene Tour
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/scroll-3d-scene-tour) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/3d/scroll-3d-scene-tour) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks to scroll through different parts of a 3D site, add scrollytelling camera chapters to a 3D scene, or shift lighting/time-of-day as you scroll.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -4,7 +4,7 @@ description: 'Lookup documented AKS fixes only when the prompt includes an exact
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, microsoft-skills, microsoft-skills
+  tags: coding, microsoft-skills
   tier: coding
   category: microsoft-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Aks Known Issues
 
-> Imported from microsoft/skills skill, imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/aks-skills/skills/aks-known-issues) (MIT, by Microsoft Corporation) and normalised for SkilLab.
+> Imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/aks-skills/skills/aks-known-issues) (MIT, by Microsoft Corporation) and normalised for SkilLab.
 
 ## When to use
 
 - Use for quota errors, code-only or bare wrappers, generic symptoms, incomplete signatures, or failures outside AKS; use aks-troubleshooting or azure-diagnostics.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -4,7 +4,7 @@ description: Make a long-form sponsored YouTube tutorial (20 to 30 minutes, 4K60
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mengto-skills, mengto-skills
+  tags: coding, mengto-skills
   tier: coding
   category: mengto-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Sponsored Tutorial Film
 
-> Imported from MengTo/Skills skill, imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/video-editing/sponsored-tutorial-film) (MIT, by 2026 Meng To) and normalised for SkilLab.
+> Imported from [MengTo/Skills](https://github.com/MengTo/Skills/tree/30252786b11773f8249648198b13e3a5cdf2c408/agent-skills/video-editing/sponsored-tutorial-film) (MIT, by 2026 Meng To) and normalised for SkilLab.
 
 ## When to use
 
 - Use when Meng asks for "the next sponsored video", "a sponsored tutorial", or any stage of one (script, voice, scenes, highlights, the sponsor's product demo, camera, Claude Code segments, sound, render, judges, a fix round or a.
-- Not for: requests outside imported from mengto/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mengto/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

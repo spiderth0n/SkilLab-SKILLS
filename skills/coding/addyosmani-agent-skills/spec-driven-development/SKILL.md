@@ -4,7 +4,7 @@ description: Creates specs before coding. Use when starting a new project, featu
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, addyosmani-agent-skills, addyosmani-agent-skills
+  tags: coding, addyosmani-agent-skills
   tier: coding
   category: addyosmani-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Spec Driven Development
 
-> Imported from addyosmani/agent-skills skill, imported from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/spec-driven-development) (MIT, by 2025 Addy Osmani) and normalised for SkilLab.
+> Imported from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/spec-driven-development) (MIT, by 2025 Addy Osmani) and normalised for SkilLab.
 
 ## When to use
 
 - Use when starting a new project, feature, or significant change and no specification exists yet.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

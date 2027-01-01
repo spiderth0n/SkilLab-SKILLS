@@ -4,7 +4,7 @@ description: 'Ably is a hosted realtime messaging service: clients publish and s
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, atlas-agents-hub-muse-hub, atlas-agents-hub-muse-hub
+  tags: coding, atlas-agents-hub-muse-hub
   tier: coding
   category: atlas-agents-hub-muse-hub
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Ably
 
-> Discovered in Atlas-Agents-Hub/muse-hub skill, imported from [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/ably) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
+> Discovered in [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/ably) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
 
 ## When to use
 
 - Use when a user asks to "add realtime updates", "push live notifications to the browser", "show who is online", "add a chat room with typing indicators", "publish from a serverless function", or "authenticate Ably clients without.
-- Not for: requests outside discovered in atlas-agents-hub/muse-hub. Say so and suggest a better-suited skill.
+- Not for: requests outside atlas-agents-hub/muse-hub's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

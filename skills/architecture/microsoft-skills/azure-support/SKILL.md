@@ -4,7 +4,7 @@ description: 'Run a structured Azure support session: check Service Health and R
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, microsoft-skills, microsoft-skills
+  tags: architecture, microsoft-skills
   tier: architecture
   category: microsoft-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Azure Support
 
-> Imported from microsoft/skills skill, imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-support/skills/azure-support) (MIT, by Microsoft Corporation) and normalised for SkilLab.
+> Imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-support/skills/azure-support) (MIT, by Microsoft Corporation) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a run a structured Azure support session: check Service Health and Resource Health for outages, hand off diagnosis to azure-diagnostics and azure-quotas, score whether only Microsoft can resolve it, keep a session record, and prepare an approved support request.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

@@ -4,7 +4,7 @@ description: 'Picks the form that explains best and applies the house explanatio
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, mblode-agent-skills, mblode-agent-skills
+  tags: architecture, mblode-agent-skills
   tier: architecture
   category: mblode-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Eli5
 
-> Imported from mblode/agent-skills skill, imported from [mblode/agent-skills](https://github.com/mblode/agent-skills/tree/63e973e12d9bac2f69f10a7cda2bec2fbd399c5a/skills/eli5) (MIT, by 2026 Matthew Blode) and normalised for SkilLab.
+> Imported from [mblode/agent-skills](https://github.com/mblode/agent-skills/tree/63e973e12d9bac2f69f10a7cda2bec2fbd399c5a/skills/eli5) (MIT, by 2026 Matthew Blode) and normalised for SkilLab.
 
 ## When to use
 
 - Use when asked for "ELI5", "plain English", "re-pitch that", "stop using jargon", "explain it in STE100", "draw me a diagram of how this works", "make an interactive explainer", or "make a 3b1b style video on X".
-- Not for: requests outside imported from mblode/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mblode/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

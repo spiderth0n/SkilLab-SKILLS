@@ -4,7 +4,7 @@ description: Breaks work into ordered tasks. Use when you have a spec or clear r
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, addyosmani-agent-skills, addyosmani-agent-skills
+  tags: handy, addyosmani-agent-skills
   tier: handy
   category: addyosmani-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Planning And Task Breakdown
 
-> Imported from addyosmani/agent-skills skill, imported from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/planning-and-task-breakdown) (MIT, by 2025 Addy Osmani) and normalised for SkilLab.
+> Imported from [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills/tree/57d90c8b288b6d87787e6451f24af6e095ef4488/skills/planning-and-task-breakdown) (MIT, by 2025 Addy Osmani) and normalised for SkilLab.
 
 ## When to use
 
 - Use when you have a spec or clear requirements and need to break work into implementable tasks.
-- Not for: requests outside imported from addyosmani/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside addyosmani/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

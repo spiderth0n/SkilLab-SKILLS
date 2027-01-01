@@ -4,7 +4,7 @@ description: Activates a structured decorator framework that modifies how Claude
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, smkalami-skills, smkalami-skills
+  tags: handy, smkalami-skills
   tier: handy
   category: smkalami-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Prompt Decorators
 
-> Imported from smkalami/skills skill, imported from [smkalami/skills](https://github.com/smkalami/skills/tree/1f180f3d0f2f8a726fcd01eac447b5deafe9449d/skills/prompt-decorators) (MIT, by 2026 Mostapha Kalami Heris) and normalised for SkilLab.
+> Imported from [smkalami/skills](https://github.com/smkalami/skills/tree/1f180f3d0f2f8a726fcd01eac447b5deafe9449d/skills/prompt-decorators) (MIT, by 2026 Mostapha Kalami Heris) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks to activate, list, or clear decorators, references the prompt decorator framework, or uses phrases like "use decorator", "apply +++", or "what decorators are available".
-- Not for: requests outside imported from smkalami/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside smkalami/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

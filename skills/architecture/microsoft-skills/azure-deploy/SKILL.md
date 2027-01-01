@@ -4,7 +4,7 @@ description: 'Execute Azure deployments for ALREADY-PREPARED applications that h
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, microsoft-skills, microsoft-skills
+  tags: architecture, microsoft-skills
   tier: architecture
   category: microsoft-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Azure Deploy
 
-> Imported from microsoft/skills skill, imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-deploy) (MIT, by Microsoft Corporation) and normalised for SkilLab.
+> Imported from [microsoft/skills](https://github.com/microsoft/skills/tree/a50fc3f32c922763fef923d8ce4623fd5badbf73/.github/plugins/azure-skills/skills/azure-deploy) (MIT, by Microsoft Corporation) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user asks to CREATE a new application — use azure-prepare instead.
-- Not for: requests outside imported from microsoft/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside microsoft/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

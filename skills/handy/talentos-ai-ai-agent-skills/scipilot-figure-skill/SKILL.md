@@ -4,7 +4,7 @@ description: 'Use as a visualization advisor before or while revising scientific
 license: MIT
 metadata:
   version: 1.0.0
-  tags: handy, talentos-ai-ai-agent-skills, talentos-ai-ai-agent-skills
+  tags: handy, talentos-ai-ai-agent-skills
   tier: handy
   category: talentos-ai-ai-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Scipilot Figure Skill
 
-> Imported from TalentOS-AI/ai-agent-skills skill, imported from [TalentOS-AI/ai-agent-skills](https://github.com/TalentOS-AI/ai-agent-skills/tree/3b167bc71d1247dabca8f4a6ef4aa8175fa7853b/skills/scipilot-figure-skill) (MIT, by 2026 Jimmy Wang) and normalised for SkilLab.
+> Imported from [TalentOS-AI/ai-agent-skills](https://github.com/TalentOS-AI/ai-agent-skills/tree/3b167bc71d1247dabca8f4a6ef4aa8175fa7853b/skills/scipilot-figure-skill) (MIT, by 2026 Jimmy Wang) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a use as a visualization advisor before or while revising scientific data figures: chart-type choice, anti-pattern interception (dual Y, pie, rainbow, truncated axes, mean bars with tiny n), and visual self-check checklists.
-- Not for: requests outside imported from talentos-ai/ai-agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside talentos-ai/ai-agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

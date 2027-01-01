@@ -4,7 +4,7 @@ description: 'Solves complex, open-ended problems using an evolutionary search m
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, smkalami-skills, smkalami-skills
+  tags: architecture, smkalami-skills
   tier: architecture
   category: smkalami-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Evo Search
 
-> Imported from smkalami/skills skill, imported from [smkalami/skills](https://github.com/smkalami/skills/tree/1f180f3d0f2f8a726fcd01eac447b5deafe9449d/skills/evo-search) (MIT, by 2026 Mostapha Kalami Heris) and normalised for SkilLab.
+> Imported from [smkalami/skills](https://github.com/smkalami/skills/tree/1f180f3d0f2f8a726fcd01eac447b5deafe9449d/skills/evo-search) (MIT, by 2026 Mostapha Kalami Heris) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user wants to explore a solution space deeply, asks for the "best" answer to a subjective or multi-dimensional problem, wants to evaluate competing approaches and distill the strongest, or uses any of these triggers:.
-- Not for: requests outside imported from smkalami/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside smkalami/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

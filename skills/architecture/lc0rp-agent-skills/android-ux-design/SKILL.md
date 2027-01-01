@@ -4,7 +4,7 @@ description: Create strong native Android UI/UX inside Codex or GPT. Use this sk
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, lc0rp-agent-skills, lc0rp-agent-skills
+  tags: architecture, lc0rp-agent-skills
   tier: architecture
   category: lc0rp-agent-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Android UX Design
 
-> Imported from lc0rp/agent-skills skill, imported from [lc0rp/agent-skills](https://github.com/lc0rp/agent-skills/tree/ea65d6de52ef2122c4090295f86d13d1c0374fd6/android-ux-design) (MIT, by 2026 Luke (lc0rp)) and normalised for SkilLab.
+> Imported from [lc0rp/agent-skills](https://github.com/lc0rp/agent-skills/tree/ea65d6de52ef2122c4090295f86d13d1c0374fd6/android-ux-design) (MIT, by 2026 Luke (lc0rp)) and normalised for SkilLab.
 
 ## When to use
 
 - Use when building or redesigning Android screens, Jetpack Compose interfaces, Material 3 themes, adaptive layouts, large-screen flows, settings surfaces, onboarding, dashboards, forms, or any Android-native experience where gener.
-- Not for: requests outside imported from lc0rp/agent-skills. Say so and suggest a better-suited skill.
+- Not for: requests outside lc0rp/agent-skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

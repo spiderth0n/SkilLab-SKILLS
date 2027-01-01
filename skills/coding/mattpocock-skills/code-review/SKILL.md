@@ -4,7 +4,7 @@ description: 'Review the changes since a fixed point (commit, branch, tag, or me
 license: MIT
 metadata:
   version: 1.0.0
-  tags: coding, mattpocock-skills, mattpocock-skills
+  tags: coding, mattpocock-skills
   tier: coding
   category: mattpocock-skills
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Code Review
 
-> Imported from mattpocock/skills skill, imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/code-review) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
+> Imported from [mattpocock/skills](https://github.com/mattpocock/skills/tree/0cf239c83ccd814b53e8d526dd7bef0e9a49aca3/skills/engineering/code-review) (MIT, by 2026 Matt Pocock) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to "review since X".
-- Not for: requests outside imported from mattpocock/skills. Say so and suggest a better-suited skill.
+- Not for: requests outside mattpocock/skills's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 

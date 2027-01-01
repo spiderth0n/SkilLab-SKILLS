@@ -4,7 +4,7 @@ description: 'Comprehensive design skill: brand identity, design tokens, UI styl
 license: MIT
 metadata:
   version: 1.0.0
-  tags: architecture, nextlevelbuilder-ui-ux-pro-max-skill, nextlevelbuilder-ui-ux-pro-max-skill
+  tags: architecture, nextlevelbuilder-ui-ux-pro-max-skill
   tier: architecture
   category: nextlevelbuilder-ui-ux-pro-max-skill
   origin: imported
@@ -15,12 +15,12 @@ metadata:
 
 # Design
 
-> Imported from nextlevelbuilder/ui-ux-pro-max-skill skill, imported from [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/4c3e245ba35b05be63768977a7e185acb95d77d4/.claude/skills/design) (MIT, by 2024 Next Level Builder) and normalised for SkilLab.
+> Imported from [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/tree/4c3e245ba35b05be63768977a7e185acb95d77d4/.claude/skills/design) (MIT, by 2024 Next Level Builder) and normalised for SkilLab.
 
 ## When to use
 
 - Use when the user needs a comprehensive design skill: brand identity, design tokens, UI styling, logo generation (55 styles, Gemini, Atlas Cloud, MuAPI, or MartLLM AI), corporate identity program (50 deliverables, CIP mockups), HTML presentations (Chart.js), banner design (22 styles, social/ads/web/print), icon design (15 styles, SVG, Gemini 3.1 Pro), social photos (HTML→screenshot, multi-platform).
-- Not for: requests outside imported from nextlevelbuilder/ui-ux-pro-max-skill. Say so and suggest a better-suited skill.
+- Not for: requests outside nextlevelbuilder/ui-ux-pro-max-skill's skills. Say so and suggest a better-suited skill.
 
 ## Inputs
 
