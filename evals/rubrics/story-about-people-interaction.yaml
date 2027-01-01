@@ -1,0 +1,25 @@
+skill: story-about-people-interaction
+tier: handy
+notes: QG rubric for story-about-people-interaction. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: 'Write a story about how these two people would interact: ```Person A: bold, impatient, loves debate. Person B:
+    quiet, patient, avoids conflict but holds strong opinions.```'
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Profiles two people psychologically and writes a fictional
+    story driven by their interaction, with the most realistic outcome of their meeting.'

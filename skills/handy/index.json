@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 622,
+  "count": 623,
   "categories": [
     {
       "id": "writing",
@@ -11,7 +11,7 @@
     {
       "id": "creative-writing",
       "title": "Storytelling and creative writing",
-      "count": 44
+      "count": 45
     },
     {
       "id": "marketing",
@@ -1611,6 +1611,23 @@
         "I say format this as a screenplay, write a script scene or turn my story into a screenplay.",
         "Can you do a Screenplay Format for me?",
         "Use the screenplay-format skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "story-about-people-interaction",
+      "name": "Story About People Interaction",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/story-about-people-interaction",
+      "description": "Profiles two people psychologically and writes a fictional story driven by their interaction, with the most realistic outcome of their meeting. Use when the user describes two people and asks for a story about how they would interact.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I describe two people and asks for a story about how they would interact.",
+        "Can you do a Story About People Interaction for me?",
+        "Use the story-about-people-interaction skill on my request."
       ],
       "speech_friendly": true
     },
