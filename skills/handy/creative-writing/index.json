@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "creative-writing",
   "title": "Storytelling and creative writing",
-  "count": 41,
+  "count": 42,
   "skills": [
     {
       "id": "adapt-screenplay",
@@ -222,6 +222,22 @@
         "I ask to write, extract, audit or rewrite a game's story.",
         "Can you do a Game Story for me?",
         "Use the game-story skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "interactive-fiction",
+      "name": "Interactive fiction",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/interactive-fiction",
+      "description": "可选项驱动的互动小说创作完整规范：支持穿越/自创/创世/随机开局，内置视角一致性、字数区间、选项机制、存档系统与角色卡体系。当用户想玩、想写互动小说，或说「加载小说包」「开个互动小说」「选项小说」「互动故事」时使用。. Use when the user needs a 可选项驱动的互动小说创作完整规范：支持穿越/自创/创世/随机开局，内置视角一致性、字数区间、选项机制、存档系统与角色卡体系。当用户想玩、想写互动小说，或说「加载小说包」「开个互动小说」「选项小说」「互动故事」时使用。.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "Can you do a Interactive fiction for me?",
+        "Use the interactive-fiction skill on my request."
       ],
       "speech_friendly": true
     },
