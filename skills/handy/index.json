@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 609,
+  "count": 610,
   "categories": [
     {
       "id": "writing",
@@ -11,7 +11,7 @@
     {
       "id": "creative-writing",
       "title": "Storytelling and creative writing",
-      "count": 31
+      "count": 32
     },
     {
       "id": "marketing",
@@ -1572,6 +1572,23 @@
       "license": "MIT",
       "triggers": [
         "I need a create catchy explanatory stories for posts, Slidev videos or both."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "structure-screenplay",
+      "name": "Structure screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/structure-screenplay",
+      "description": "Convert screenplays, treatments, scene drafts, or narrative prose into traceable scenes, units, beats, rhythm data, and production facts. Use when a film-production workflow needs structured story evidence, resumable breakdown stages, or a reliable upstream artifact for story planning, asset design, and shot planning.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a film-production workflow needs structured story evidence, resumable breakdown stages.",
+        "Can you do a Structure screenplay for me?",
+        "Use the structure-screenplay skill on my request."
       ],
       "speech_friendly": true
     },
