@@ -1,0 +1,25 @@
+skill: brand-worldbuilding
+tier: handy
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with a brand has correct assets but no presence, when every campaign restarts from zero.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Turn strategy and identity into a living world — recurring
+    behaviors, rituals, environments, narrative patterns, product moments, and cultural cues that make a brand recognizable
+    through what it does.'

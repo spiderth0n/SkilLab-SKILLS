@@ -1,0 +1,25 @@
+skill: story-about-person
+tier: handy
+notes: QG rubric for story-about-person. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: 'Write a short story about this person: ```Ravi is a shy, careful accountant who fears disappointing people. He
+    double-checks everything and avoids conflict, but secretly dreams of painting.```'
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Writes a realistic, character-driven short story from
+    a psychological profile or personal description, showing the person facing everyday problems and the strategies they use.'

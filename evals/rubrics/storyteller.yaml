@@ -1,0 +1,24 @@
+skill: storyteller
+tier: handy
+notes: QG rubric for storyteller. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: Write a short story, about 250 words, about a lighthouse keeper who finds a message in a bottle.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Writes fiction and stories with clear narrative structure,
+    layered characters, emotional rhythm and a genre-appropriate voice, from premise to complete draft.'

@@ -1,0 +1,24 @@
+skill: allegorical-story
+tier: handy
+notes: QG rubric for allegorical-story. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: I want to understand patience. Explain it using an allegorical story.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Explains a concept indirectly through an allegorical
+    story that never names the concept, then adds a short explanation mapping the story to the concept.'

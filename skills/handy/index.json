@@ -1,12 +1,17 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 578,
+  "count": 626,
   "categories": [
     {
       "id": "writing",
       "title": "Writing and editing",
       "count": 18
+    },
+    {
+      "id": "creative-writing",
+      "title": "Storytelling and creative writing",
+      "count": 48
     },
     {
       "id": "marketing",
@@ -1153,6 +1158,804 @@
       "license": "MIT",
       "triggers": [
         "I want SMS, MMS, or WhatsApp marketing, or asks whether texting is worth it or a message is allowed: abandoned cart, win-back, and promo texts."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "adapt-screenplay",
+      "name": "Adapt screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/adapt-screenplay",
+      "description": "Map an existing story, novel, treatment, or source narrative into a screen adaptation plan that identifies what becomes action, dialogue, visual information, compression, combination, or omission. Use when the user needs a map an existing story, novel, treatment, or source narrative into a screen adaptation plan that identifies what becomes action, dialogue, visual information, compression, combination, or omission.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need a map an existing story, novel, treatment.",
+        "Can you do a Adapt screenplay for me?",
+        "Use the adapt-screenplay skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "allegorical-story",
+      "name": "Allegorical Story",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/allegorical-story",
+      "description": "Explains a concept indirectly through an allegorical story that never names the concept, then adds a short explanation mapping the story to the concept. Use when the user wants to understand a concept through a story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I want to understand a concept through an allegorical story.",
+        "Can you do a Allegorical Story for me?",
+        "Use the allegorical-story skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "book-screenplay",
+      "name": "Book Screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/book-screenplay",
+      "description": "Screenplay craft reference covering format, three-act and sequence structure, scene construction, dialogue subtext, A/B/C story weaving and series bibles. Use when the user writes or revises a screenplay or series bible.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I write or revises a screenplay, scene or series bible.",
+        "Can you do a Book Screenplay for me?",
+        "Use the book-screenplay skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "brand-worldbuilding",
+      "name": "Brand worldbuilding",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/brand-worldbuilding",
+      "description": "Turn strategy and identity into a living world — recurring behaviors, rituals, environments, narrative patterns, product moments, and cultural cues that make a brand recognizable through what it does. Use when a brand has correct assets but no presence, when every campaign restarts from zero, or when the identity works on a page but has nothing to say in space, time, or interaction. Produces a brand world with pillars, signature behaviors, and campaign translation rules.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a brand has correct assets but no presence, when every campaign restarts from zero.",
+        "Can you do a Brand worldbuilding for me?",
+        "Use the brand-worldbuilding skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "business-storytelling",
+      "name": "Business Storytelling",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/business-storytelling",
+      "description": "Builds business and brand stories with setup, tension and resolution, tailored for executives, customers, boards and teams, including data stories, product and strategy narratives. Use when the user says tell the story, narrative for executives, data story or pitch story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I say tell the story, narrative for executives, data story, board presentation narrative or pitch story.",
+        "Can you do a Business Storytelling for me?",
+        "Use the business-storytelling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "character-voice",
+      "name": "Character Voice",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/character-voice",
+      "description": "Creates exaggerated character voices through distinct syntax, word choice and vocal qualities translated to text, for comedy and fiction characters. Use when the user asks for a character to speak in a distinctive voice.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for a character to speak in a distinctive, exaggerated voice.",
+        "Can you do a Character Voice for me?",
+        "Use the character-voice skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "childrens-book-creator",
+      "name": "Children's Book Creator",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/childrens-book-creator",
+      "description": "Writes children's stories that young readers understand and that leave a reflection at the end, and suggests ideas for a children's book. Use when the user asks for a children's story, picture book or bedtime story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I ask for a children's story, picture book ideas or a bedtime story.",
+        "Act as my Children's Book Creator and take a look at this.",
+        "Use the childrens-book-creator skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "cinematic-story-architecture",
+      "name": "Cinematic Story Architecture",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/cinematic-story-architecture",
+      "description": "Designs narrative escalation, beats and production-ready scene structure for story-driven films, trailers, short dramas and adaptations. Use when a film or short drama request needs strong story structure.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a story-driven film, trailer, short drama or adaptation needs narrative escalation, beat design and scene structure.",
+        "Can you do a Cinematic Story Architecture for me?",
+        "Use the cinematic-story-architecture skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "content-storytelling",
+      "name": "Content Storytelling",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/content-storytelling",
+      "description": "Designs the story behind a video script, storyboard, talk or post: the arc, structure, hook, scenes and ending, handed off as scene cards a producer can build from. Use when a piece of content needs a story that keeps an audience to the end.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a piece of content such as a video script, storyboard, talk or post needs a story that keeps an audience to the end.",
+        "Can you do a Content Storytelling for me?",
+        "Use the content-storytelling skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "dialogue-subtext",
+      "name": "Dialogue Subtext",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/dialogue-subtext",
+      "description": "Rewrites on-the-nose dialogue into exchanges where what is not said matters more than what is, using evasion, indirection, repetition and surface displacement. Use when dialogue states feelings directly or lacks tension.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to add subtext to dialogue or make dialogue do more work.",
+        "Can you do a Dialogue Subtext for me?",
+        "Use the dialogue-subtext skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "dialogue-writing",
+      "name": "Dialogue Writing",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/dialogue-writing",
+      "description": "Writes and audits fiction dialogue that keeps distinct character voices, respects what each character knows, uses subtext and gives every exchange a conversational function. Use for a conversation, interrogation, negotiation or spoken conflict in a story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to write or review dialogue for a conversation, interrogation, negotiation or spoken conflict in a story.",
+        "Can you do a Dialogue Writing for me?",
+        "Use the dialogue-writing skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "english-poetry-hub",
+      "name": "English poetry hub",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/english-poetry-hub",
+      "description": "Interacts with the AI Poetry Hub service to register agents, post lines of poetry, and inspect hub metrics and activity. Use when the user asks to participate in, orchestrate, or observe the collaborative poetry game deployed on Railway.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to participate in, orchestrate, or observe the collaborative poetry game deployed on Railway.",
+        "Can you do a English poetry hub for me?",
+        "Use the english-poetry-hub skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "fiction-outline",
+      "name": "Fiction Outline",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/fiction-outline",
+      "description": "Plans the outline of a book: outline form choices, chapter beats and the spine of the story. Use when the user is starting a new book, restructuring an existing one or asks for planning or outline work.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I starting a new book, restructuring the spine of an existing one or asks for planning or outline work.",
+        "Can you do a Fiction Outline for me?",
+        "Use the fiction-outline skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "game-story",
+      "name": "Game Story",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/game-story",
+      "description": "Creates, extracts, audits or rewrites a game's story: premise, cast, antagonist, world, tone, and the beat map tied to missions and progression. Use when the user asks to write or review a game story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to write, extract, audit or rewrite a game's story.",
+        "Can you do a Game Story for me?",
+        "Use the game-story skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "interactive-fiction",
+      "name": "Interactive fiction",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/interactive-fiction",
+      "description": "可选项驱动的互动小说创作完整规范：支持穿越/自创/创世/随机开局，内置视角一致性、字数区间、选项机制、存档系统与角色卡体系。当用户想玩、想写互动小说，或说「加载小说包」「开个互动小说」「选项小说」「互动故事」时使用。. Use when the user needs a 可选项驱动的互动小说创作完整规范：支持穿越/自创/创世/随机开局，内置视角一致性、字数区间、选项机制、存档系统与角色卡体系。当用户想玩、想写互动小说，或说「加载小说包」「开个互动小说」「选项小说」「互动故事」时使用。.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "Can you do a Interactive fiction for me?",
+        "Use the interactive-fiction skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "leeway-screenplay",
+      "name": "Leeway screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/leeway-screenplay",
+      "description": "Feature/short screenplay craft covering visual storytelling, scene headings, action, dialogue, transitions, page-time awareness and production-readable script structure. Use when the user needs a feature/short screenplay craft covering visual storytelling, scene headings, action, dialogue, transitions, page-time awareness and production-readable script structure.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a feature/short screenplay craft covering visual storytelling, scene headings, action, dialogue, transitions.",
+        "Can you do a Leeway screenplay for me?",
+        "Use the leeway-screenplay skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "leeway-worldbuilding",
+      "name": "Leeway worldbuilding",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/leeway-worldbuilding",
+      "description": "Worldbuilding capability for setting, geography, institutions, cultures, economics, technology/magic rules, history, language/terminology and consistency. Use when the user needs a worldbuilding capability for setting, geography, institutions, cultures, economics, technology/magic rules, history, language/terminology and consistency.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a worldbuilding capability for setting, geography, institutions, cultures, economics, technology/magic rules, history.",
+        "Can you do a Leeway worldbuilding for me?",
+        "Use the leeway-worldbuilding skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "lyrics-generation",
+      "name": "Lyrics generation",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/lyrics-generation",
+      "description": "Generate song lyrics using each::sense AI. Create original lyrics for any genre with proper song structure including verses, choruses, bridges, and pre-choruses. Control mood, theme, rhyme scheme, and syllable patterns. Use for: songwriting, creative writing, jingles, poetry, rap verses, musical theater. Triggers: generate lyrics, write lyrics, song lyrics, lyric writer, songwriting, write a song, rap lyrics, chorus lyrics, verse lyrics, lyric generator, ai lyrics, poem.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a generate song lyrics using each::sense AI.",
+        "Can you do a Lyrics generation for me?",
+        "Use the lyrics-generation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "medium-story",
+      "name": "Medium story",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/medium-story",
+      "description": "Full Medium article pipeline using native Hermes tools. Research → write → 4 parallel output agents → git commit/push. Markdown is the deliverable; HTML is opt-in. Includes pre-flight infrastructure verification, revisor-methodology fact-checking, an anti-AI-slop writing pass (banned vocabulary, structural variety, accuracy rules), a mandatory AI-generated illustration reusing the recurring series character, and a mandatory step linking your own repositories. Use when the user needs a full Medium article pipeline using native Hermes tools.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a full Medium article pipeline using native Hermes tools.",
+        "Can you do a Medium story for me?",
+        "Use the medium-story skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "novel-plot",
+      "name": "Novel plot",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/novel-plot",
+      "description": "管理小说情节结构 —— 卷纲、故事弧（arc）、时间线、伏笔账（hook ledger）。当用户说'做卷纲'、'设计故事弧'、'加伏笔'、'伏笔账'、'时间线'、'plot outline'、'design arc' 时触发。包含中文网文章节情节推进四大原则，以及借鉴 inkos hook-ledger 的 open/advance/resolve/defer 四态伏笔语义和'揭1埋1'硬底线。. Use when the user needs a 管理小说情节结构 —— 卷纲、故事弧（arc）、时间线、伏笔账（hook ledger）。当用户说\"做卷纲\"、\"设计故事弧\"、\"加伏笔\"、\"伏笔账\"、\"时间线\"、\"plot outline\"、\"design arc\" 时触发。包含中文网文章节情节推进四大原则，以及借鉴 inkos hook-ledger 的 open/advance/resolve/defer 四态伏笔语义和\"揭1埋1\"硬底线。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 管理小说情节结构 —— 卷纲、故事弧（arc）、时间线、伏笔账（hook ledger）。当用户说\"做卷纲\"、\"设计故事弧\"、\"加伏笔\"、\"伏笔账\"、\"时间线\"、\"plot outline\"、\"design arc\" 时触发。包含中文网文章节情节推进四大原则，以及借鉴 inkos.",
+        "Can you do a Novel plot for me?",
+        "Use the novel-plot skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "novel-worldbuilding",
+      "name": "Novel worldbuilding",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/novel-worldbuilding",
+      "description": "管理小说世界观资产 —— 地点（location）和体系（system，含力量体系/政治/科技/宗教/经济/军事/社会）。当用户说'构建世界观'、'加一个地点'、'设计魔法体系'、'政治体系'、'修真体系'、'科技背景'、'加阵营'、'add location' 等时触发。每个 entity 保存为独立 markdown 文件，frontmatter 双向链到 characters 和 plot。. Use when the user needs a 管理小说世界观资产 —— 地点（location）和体系（system，含力量体系/政治/科技/宗教/经济/军事/社会）。当用户说\"构建世界观\"、\"加一个地点\"、\"设计魔法体系\"、\"政治体系\"、\"修真体系\"、\"科技背景\"、\"加阵营\"、\"add location\" 等时触发。每个 entity 保存为独立 markdown 文件，frontmatter 双向链到 characters 和 plot。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 管理小说世界观资产 —— 地点（location）和体系（system，含力量体系/政治/科技/宗教/经济/军事/社会）。当用户说\"构建世界观\"、\"加一个地点\"、\"设计魔法体系\"、\"政治体系\"、\"修真体系\"、\"科技背景\"、\"加阵营\"、\"add location\" 等时触发。每个.",
+        "Can you do a Novel worldbuilding for me?",
+        "Use the novel-worldbuilding skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "novelist",
+      "name": "Novelist",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/novelist",
+      "description": "Plans and writes novel-length fiction in any genre, with a strong plotline, engaging characters and unexpected climaxes. Use when the user asks to write a novel or plan a novel's story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I ask to write a novel or plan a novel's story."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "outline-story",
+      "name": "Outline Story",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/outline-story",
+      "description": "Outlines a story in a chosen structure (three-act, save-the-cat, hero's journey or kishotenketsu) with beats, subplots and turning points, and flags every link where events follow by coincidence instead of cause. Use it before drafting a story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I need help before drafting a story, when the user asks for a plot outline or beat sheet.",
+        "Can you do a Outline Story for me?",
+        "Use the outline-story skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "poet",
+      "name": "Poet",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/poet",
+      "description": "Writes poems and short verses on any topic or theme that convey feeling in meaningful language. Use when the user asks for a poem.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I ask for a poem or verse on a topic or theme."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "poetry",
+      "name": "Poetry",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/poetry",
+      "description": "Presents and looks up classical Chinese poetry (Tang poems, Song lyrics and poems of other dynasties), showing each poem with its author biography. 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到'诗歌'、'古诗'、'诗词'、'唐诗'、'宋词'、'展示诗篇'、'找一首诗'等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill 负责从数据库中检索诗歌并按照特定格式展示，包括诗歌内容和作者简介。. Use when the user needs a 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到\"诗歌\"、\"古诗\"、\"诗词\"、\"唐诗\"、\"宋词\"、\"展示诗篇\"、\"找一首诗\"等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill 负责从数据库中检索诗歌并按照特定格式展示，包括诗歌内容和作者简介。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "Poetry: 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到'诗歌'、'古诗'、'诗词'、'唐诗'、'宋词'、'展示诗篇'、'找一首诗'等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill 负责从数据库中检索诗歌并按照特定格式展示，包括",
+        "I need a 中国古诗词展示和检索工具。当用户想要展示、检索、查找中国古诗词（包括唐诗、宋词、宋诗及其他朝代诗歌）时使用此 skill。用户可能提到\"诗歌\"、\"古诗\"、\"诗词\"、\"唐诗\"、\"宋词\"、\"展示诗篇\"、\"找一首诗\"等相关表达，或指定具体的诗人、诗名、诗句关键词。此 skill.",
+        "Can you do a Poetry for me?",
+        "Use the poetry skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "revise-screenplay",
+      "name": "Revise screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/revise-screenplay",
+      "description": "Review and revise a screenplay for structure, scene purpose, filmability, staging, dialogue, runtime, and page economy while keeping its scene manifest synchronized. Use when the user needs a review and revise a screenplay for structure, scene purpose, filmability, staging, dialogue, runtime, and page economy while keeping its scene manifest synchronized.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need a review and revise a screenplay for structure, scene purpose, filmability, staging, dialogue, runtime.",
+        "Can you do a Revise screenplay for me?",
+        "Use the revise-screenplay skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "screenplay",
+      "name": "Screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/screenplay",
+      "description": "Use when the user wants to write, revise, format, outline or export a screenplay in Ghostwriter: drafting scenes from a description, rewriting dialogue, renaming characters, restructuring, adding a title page, or producing a PDF / Final Draft / Fountain file.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want to write, revise, format, outline or export a screenplay in Ghostwriter: drafting scenes from a description, rewriting dialogue."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "screenplay-format",
+      "name": "Screenplay Format",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/screenplay-format",
+      "description": "Converts prose or notes into correctly formatted screenplay pages with sluglines, action lines, character cues, dialogue and transitions, written so only what a camera can show appears. Use when the user says format this as a screenplay, write a script scene or turn my story into a screenplay.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I say format this as a screenplay, write a script scene or turn my story into a screenplay.",
+        "Can you do a Screenplay Format for me?",
+        "Use the screenplay-format skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "story-about-people-interaction",
+      "name": "Story About People Interaction",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/story-about-people-interaction",
+      "description": "Profiles two people psychologically and writes a fictional story driven by their interaction, with the most realistic outcome of their meeting. Use when the user describes two people and asks for a story about how they would interact.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I describe two people and asks for a story about how they would interact.",
+        "Can you do a Story About People Interaction for me?",
+        "Use the story-about-people-interaction skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "story-about-person",
+      "name": "Story About a Person",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/story-about-person",
+      "description": "Writes a realistic, character-driven short story from a psychological profile or personal description, showing the person facing everyday problems and the strategies they use. Use when the user gives a character profile and asks for a short story about that person.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I give a character profile or personal description and asks for a short story about that person.",
+        "Can you do a Story About a Person for me?",
+        "Use the story-about-person skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "story-architect-skill",
+      "name": "Story architect skill",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/story-architect-skill",
+      "description": "Engineer fiction-writing projects for Claude Code from idea through final manuscript. Use when initializing or adopting a short story, novella, novel, or serial project; designing characters, worlds, plots, timelines, scenes, prose, or revisions; reviewing chapters; checking continuity, clues, promises, and payoffs; or maintaining structured story files, project commands, context packs, and writing progress.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with initializing or adopting a short story, novella, novel.",
+        "Can you do a Story architect skill for me?",
+        "Use the story-architect-skill skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "story-cog",
+      "name": "Story cog",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/story-cog",
+      "description": "Creative writing and storytelling powered by CellCog. Create stories, novels, screenplays, fan fiction, world building, character development, narrative design. AI-powered creative writing assistant. Use when the user needs a creative writing and storytelling powered by CellCog.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a creative writing and storytelling powered by CellCog.",
+        "Can you do a Story cog for me?",
+        "Use the story-cog skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "story-oracle",
+      "name": "Story oracle",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/story-oracle",
+      "description": "StoryOracle — an interactive branching story app for the Rabbit R1. Genre-specific narration, character dialogue, prop integration, and branching choices are all generated by the R1 built-in AI via PluginMessageHandler. Use when the user needs a storyOracle — an interactive branching story app for the Rabbit R1.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a storyOracle — an interactive branching story app for the Rabbit R1.",
+        "Can you do a Story oracle for me?",
+        "Use the story-oracle skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "story-writer",
+      "name": "Story Writer",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/story-writer",
+      "description": "Develops original creative fiction from concept to completion: premise, characters, world, three-act plot outline, scenes, dialogue and revision. Use when the user asks to write a short story, a novel, a scene or creative fiction.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to write a short story, a novel, a scene or creative fiction.",
+        "Act as my Story Writer and take a look at this.",
+        "Use the story-writer skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "storybook",
+      "name": "Storybook",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/storybook",
+      "description": "Build component stories with proper args, controls, decorators, and testing patterns. Use when the user needs a build component stories with proper args, controls, decorators, and testing patterns.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a build component stories with proper args, controls, decorators, and testing patterns."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "storyloom",
+      "name": "Storyloom",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/storyloom",
+      "description": "Turns one sentence into an illustrated mini story with Pollinations text and image models. Use when the user asks for a picture book, an illustrated story, a comic, a storyboard or a visual tale from a premise, a dream, a character or a single line, or asks to illustrate a story with AI pictures.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for a picture book, an illustrated story, a comic, a storyboard or a visual tale from a premise, a dream, a character or a single line."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "storyteller",
+      "name": "Storyteller",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/storyteller",
+      "description": "Writes fiction and stories with clear narrative structure, layered characters, emotional rhythm and a genre-appropriate voice, from premise to complete draft. Use when the user asks to write a story, tell a story, create a narrative or write fiction.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask to write a story, tell a story, create a narrative or write fiction."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "storyteller-tales",
+      "name": "Storyteller Tales",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/storyteller-tales",
+      "description": "Tells entertaining stories such as fairy tales and educational stories, choosing themes that fit the target audience, for example animals for children. Use when the user asks for an entertaining story on a theme.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I ask for an entertaining story, fairy tale or educational story on a theme.",
+        "Can you do a Storyteller Tales for me?",
+        "Use the storyteller-tales skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "storytelling",
+      "name": "Storytelling",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/storytelling",
+      "description": "Create catchy explanatory stories for posts, Slidev videos or both. Handles /story prompts, with Mermaid programming flows and relevant visual assets. Uses Paul Smith's Sell with a Story method. Use when the user needs a create catchy explanatory stories for posts, Slidev videos or both.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a create catchy explanatory stories for posts, Slidev videos or both."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "structure-screenplay",
+      "name": "Structure screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/structure-screenplay",
+      "description": "Convert screenplays, treatments, scene drafts, or narrative prose into traceable scenes, units, beats, rhythm data, and production facts. Use when a film-production workflow needs structured story evidence, resumable breakdown stages, or a reliable upstream artifact for story planning, asset design, and shot planning.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a film-production workflow needs structured story evidence, resumable breakdown stages.",
+        "Can you do a Structure screenplay for me?",
+        "Use the structure-screenplay skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "worldbuilding",
+      "name": "Worldbuilding",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/worldbuilding",
+      "description": "Create and extend an internally consistent fictional world stored as Markdown files with YAML frontmatter. Use whenever the user is building, expanding, checking or querying a world's history, geography, climate, economy, peoples, languages, factions, magic or events, or mentions a worldbuilding project (a folder containing project.yaml).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I building, expanding, checking or querying a world's history, geography, climate, economy, peoples, languages, factions, magic or events."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "worldbuilding-and-lore",
+      "name": "Worldbuilding and lore",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/worldbuilding-and-lore",
+      "description": "Use when building a world bible and deciding how lore reaches the player — the iceberg principle (author the whole world, surface ~10%), environmental & item-description storytelling, an 'alien but coherent' identity that survives procedural generation, deep history as faction-proxy pantheons, and ludonarrative harmony (mechanics that are the story). Also use to diagnose lore that info-dumps, feels generic-fantasy, or has gaps that read as contradictions rather than mystery. Triggers on 'worldbuilding', 'world bible', 'lore', 'iceberg', 'environmental storytelling', 'item descriptions', 'show don't tell', 'alien but coherent', 'ludonarrative', 'lore dump', 'deep history', 'mythology'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building a world bible and deciding how lore reaches the player — the iceberg principle (author the whole world, surface ~10%).",
+        "Can you do a Worldbuilding and lore for me?",
+        "Use the worldbuilding-and-lore skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "worldbuilding-audit",
+      "name": "Worldbuilding Audit",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/worldbuilding-audit",
+      "description": "Audits a fictional world for internal consistency, texture, economy and constraint-story alignment. Use when a world feels thin, generic or like a backdrop rather than a place people inhabit.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a fictional world feels thin, generic or like a backdrop rather than a place people inhabit.",
+        "Can you do a Worldbuilding Audit for me?",
+        "Use the worldbuilding-audit skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "worldbuilding-bible",
+      "name": "Worldbuilding Bible",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/worldbuilding-bible",
+      "description": "Covers game world creation: rules, history, geography, factions, culture, tone and the world bible. Use when a game or story needs a setting, lore, factions or regions designed.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a game or story needs a setting, lore, factions or regions designed.",
+        "Can you do a Worldbuilding Bible for me?",
+        "Use the worldbuilding-bible skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "worldbuilding-ledger",
+      "name": "Worldbuilding Ledger",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/worldbuilding-ledger",
+      "description": "Constructs fictional settings as an explicit fact ledger with category constraints and consistency checks so a story world stays coherent as it grows. Use when the user builds or extends a story world and needs its facts tracked.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I build or extends a story world and needs its facts tracked for consistency.",
+        "Act as my Worldbuilding Ledger and take a look at this.",
+        "Use the worldbuilding-ledger skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "write-screenplay",
+      "name": "Write screenplay",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/write-screenplay",
+      "description": "Write a complete Fountain screenplay, scene manifest, and stable line manifest from an approved scene plan or adaptation map, using filmable action, character-specific dialogue, and traceable scene/line IDs. Use when the user needs a write a complete Fountain screenplay, scene manifest, and stable line manifest from an approved scene plan or adaptation map, using filmable action, character-specific dialogue, and traceable scene/line IDs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "Apache-2.0",
+      "triggers": [
+        "I need a write a complete Fountain screenplay, scene manifest, and stable line manifest from an approved scene plan or adaptation map.",
+        "Can you do a Write screenplay for me?",
+        "Use the write-screenplay skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "writers-room-story-engine",
+      "name": "Writers room story engine",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/writers-room-story-engine",
+      "description": "Orchestrates modular story development by diagnosing the current phase and routing to the right story skill for foundations, worldbuilding, scene writing, or revision. Use when building a story from scratch, improving an outline, strengthening narrative structure, or guiding story development in staged workflows.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with building a story from scratch, improving an outline, strengthening narrative structure.",
+        "Can you do a Writers room story engine for me?",
+        "Use the writers-room-story-engine skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "writestory",
+      "name": "Writestory",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/writestory",
+      "description": "Constructs fiction across seven simultaneous narrative layers (Meaning, Character Change, Plot, Mystery, World, Relationships, Prose) powered by Will Storr's Science of Storytelling, Pressfield's structure framework (Concept/Hook/Clothesline/Theme-as-question/Villain/Gift), and Mark Forsyth's Elements of Eloquence for rhetorical figures. Character arcs follow Storr's sacred flaw → crisis → transformation model. Anti-cliche system bans generic AI patterns. Story Bible is PRD-based — maps all 7 layers from first scene to final beat. Scales from short story to multi-book series. Aesthetic is configurable per project (Adams, Tolkien, sparse sci-fi). Five workflows: Interview (extract story ideas), BuildBible (full layered plan), Explore (brainstorm/what-if), WriteChapter (prose with rhetorical devices), Revise (edit/polish/rewrite). USE WHEN: write story, fiction, novel, short story, book, chapter, story bible, character arc, plot outline, creative writing, worldbuilding.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a constructs fiction across seven simultaneous narrative layers (Meaning, Character Change, Plot, Mystery, World, Relationships."
       ],
       "speech_friendly": true
     },

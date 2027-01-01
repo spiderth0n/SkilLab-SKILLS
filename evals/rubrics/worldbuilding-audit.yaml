@@ -1,0 +1,25 @@
+skill: worldbuilding-audit
+tier: handy
+notes: QG rubric for worldbuilding-audit. Written once before tuning; never loosened.
+inputs:
+- id: core
+  prompt: 'Audit this fictional world: a kingdom where dragons deliver mail, magic is banned but everyone uses it freely,
+    and the desert city has many rivers and fishing boats.'
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Audits a fictional world for internal consistency, texture,
+    economy and constraint-story alignment.'

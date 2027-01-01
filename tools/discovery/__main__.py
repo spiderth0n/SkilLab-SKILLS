@@ -3,6 +3,7 @@
   discover   on demand: list new MIT skill repos on GitHub (deduped against the catalog), no writes to GitHub
   nightly    the 2 AM IST run: discovery + three-filter chain + one pull request + full-library sweep + issues
   sweep      the full-library sweep only (sanity + MalSkill on every skill)
+  topic      topic-driven discovery pipeline (search, dedupe, licence routing, MalSkill, convert, QG, tune)
 """
 
 from __future__ import annotations
@@ -39,6 +40,18 @@ def main(argv: list[str] | None = None) -> int:
     s = sub.add_parser("sweep", help="sanity + MalSkill on every skill in the library")
     s.add_argument("--json", action="store_true")
 
+    t = sub.add_parser("topic", help="topic-driven discovery: search, dedupe, licence routing, MalSkill, convert, QG pre-screen, tune")
+    t.add_argument("--topic", type=Path, required=True, help="topic spec YAML")
+    t.add_argument("--work", type=Path, default=Path("topic-work"), help="cache, QG outputs and topic-result.json")
+    t.add_argument("--stage", choices=["search", "dedupe", "licence", "malskill", "convert", "prescreen", "tune"],
+                   default="tune", help="stop after this stage (default: tune)")
+    t.add_argument("--max-candidates", type=int, default=60)
+    t.add_argument("--qg-threshold", type=float, default=None,
+                   help="QG pass threshold, alone and chained (default: the topic spec's qg_threshold, else 100)")
+    t.add_argument("--json", action="store_true", help="print the report as JSON")
+    t.add_argument("--open-pr", action="store_true", help="after tuning, push --pr-branch and open ONE review PR into main")
+    t.add_argument("--pr-branch", default=None, help="branch for the skills pull request (default discover/<topic>-skills)")
+
     a = ap.parse_args(argv)
     if a.cmd == "discover":
         import discover
@@ -48,6 +61,20 @@ def main(argv: list[str] | None = None) -> int:
         print(text)
         if a.out:
             a.out.write_text(json.dumps(res, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+        return 0
+    if a.cmd == "topic":
+        import topic_pipeline
+
+        res = topic_pipeline.run_pipeline(a.topic, a.work, stage=a.stage, max_candidates=a.max_candidates,
+                                          qg_threshold=a.qg_threshold)
+        if a.json:
+            print(json.dumps(res, indent=2, ensure_ascii=False, default=str))
+        else:
+            for k, v in res["stages"].items():
+                print("%s: %s" % (k, json.dumps(v, ensure_ascii=False, default=str)[:3000]))
+        if a.open_pr and a.stage == "tune":
+            branch = a.pr_branch or "discover/%s-skills" % res["topic"]
+            print("pr:", topic_pipeline.open_pr(res, branch))
         return 0
     if a.cmd == "sweep":
         import nightly

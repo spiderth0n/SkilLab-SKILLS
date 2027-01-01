@@ -17,9 +17,9 @@ Full licence texts are in [licenses/](licenses/). [docs/CATALOG.md](docs/CATALOG
 | --- | --- | --- | --- | ---: |
 | [VoltAgent/awesome-claude-code-subagents](https://github.com/VoltAgent/awesome-claude-code-subagents) | d58092e | MIT | VoltAgent and contributors | 148 |
 | [alirezarezvani/claude-skills](https://github.com/alirezarezvani/claude-skills) | 40b19f3 | MIT | Alireza Rezvani and contributors | 167 |
-| [danielmiessler/fabric](https://github.com/danielmiessler/fabric) (patterns) | 0ba0e07 | MIT | Daniel Miessler and contributors | 74 |
+| [danielmiessler/fabric](https://github.com/danielmiessler/fabric) (patterns) | 0ba0e07 | MIT | Daniel Miessler and contributors | 75 |
 | [PatrickJS/awesome-cursorrules](https://github.com/PatrickJS/awesome-cursorrules) | b044f95 | CC0-1.0 | PatrickJS and contributors | 47 |
-| [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) (prompts.csv) | 0b5fb18 | CC0-1.0 | Fatih Kadir Akın and contributors | 35 |
+| [f/awesome-chatgpt-prompts](https://github.com/f/awesome-chatgpt-prompts) (prompts.csv) | 0b5fb18 | CC0-1.0 | Fatih Kadir Akın and contributors | 40 |
 | [anthropics/skills](https://github.com/anthropics/skills) | c82f95b | Apache-2.0 (per skill) | Anthropic | 7 |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 57d90c8 | MIT | 2025 Addy Osmani | 26 |
 | [blader/humanizer](https://github.com/blader/humanizer) | a7d8ee0 | MIT | 2025 Siqi Chen | 1 |
@@ -101,3 +101,33 @@ If you are an upstream author and want something changed or removed, open an iss
 | Source | Commit | Licence | Copyright | Skills |
 | --- | --- | --- | --- | ---: |
 | [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 42df6aa0b2b4 | MIT | Atlas-Agents-Hub | 35 |
+| [20Youssef10/NovelForge](https://github.com/20Youssef10/NovelForge) | ddfb46055ce5 | MIT | ShinZero | 1 |
+| [4citeB4U/LeeWay-Agent-Skills](https://github.com/4citeB4U/LeeWay-Agent-Skills) | 28d5a68e4561 | MIT | Leeway Industries | 2 |
+| [Dragoon0x/10x-branding](https://github.com/Dragoon0x/10x-branding) | bf1ba0e841ba | MIT | 10x branding | 1 |
+| [Eicbro3ding/pi-write](https://github.com/Eicbro3ding/pi-write) | d39171d7987a | MIT | Eicbro3ding | 1 |
+| [alonegg/novel-suite](https://github.com/alonegg/novel-suite) | 0ba506707fb2 | MIT | novel-suite contributors | 2 |
+| [badgids/Story-Film-Skills](https://github.com/badgids/Story-Film-Skills) | 5ec9daf3950a | Apache-2.0 | badgids | 3 |
+| [modbender/skill-library-mcp](https://github.com/modbender/skill-library-mcp) | d9c8fe903b5b | MIT | skill-library-mcp contributors | 1 |
+| [nevpit/ghostwriter](https://github.com/nevpit/ghostwriter) | 90a9f5364e68 | MIT | Nevio Salvatore | 1 |
+| [nolanx-ai/nolanx.ai](https://github.com/nolanx-ai/nolanx.ai) | 973671342926 | MIT | NolanX | 1 |
+| [rade-nugroho/Agentic-Enteprises-Skill](https://github.com/rade-nugroho/Agentic-Enteprises-Skill) | 526df1c1377e | MIT | daemon | 1 |
+| [eddiebelaval/squire](https://github.com/eddiebelaval/squire) | 0e30f7889566 | MIT | id8Labs LLC | 1 |
+| [botlearn-ai/botlearn-skills](https://github.com/botlearn-ai/botlearn-skills) | 8b5a275655f5 | MIT | BotLearn | 1 |
+| [oyenet1/skill-bank](https://github.com/oyenet1/skill-bank) | 55b4b79dac75 | MIT | Bowofade Oyerinde / Bonifade Technologies | 1 |
+| [gofastercloud/worldbuilder](https://github.com/gofastercloud/worldbuilder) | 0513ca0dbae5 | MIT | Dave Barton | 1 |
+| [SamoTech/skills-tree](https://github.com/SamoTech/skills-tree) | e05261ab97fa | MIT | Ossama Hashim (https://github.com/SamoTech) | 1 |
+| [jackterror/writers-room-story-engine](https://github.com/jackterror/writers-room-story-engine) | f146ab0a7778 | MIT | Jack Dalrymple | 1 |
+| [diaryofamademan/skills](https://github.com/diaryofamademan/skills) | 42cac0dc75ed | MIT | Ian Balina | 1 |
+| [Lucki74/draggy](https://github.com/Lucki74/draggy) | 66c63e835134 | Apache-2.0 | The Draggy authors | 1 |
+| [lihaizhong/ai-agent-upgrade](https://github.com/lihaizhong/ai-agent-upgrade) | f8f3aee75346 | Apache-2.0 | lihaizhong | 1 |
+| [rondorkerin/gamestack](https://github.com/rondorkerin/gamestack) | 0419358df314 | MIT | Arcos Labs | 1 |
+| [Sugamdeol/storyloom](https://github.com/Sugamdeol/storyloom) | 5ed53cde92ac | MIT | Sugamdeol | 1 |
+| [fcsouza/agent-skills](https://github.com/fcsouza/agent-skills) | 776c147ce315 | MIT | Fabricio Cavalcante | 1 |
+| [zhangzhangco/film-production-skills](https://github.com/zhangzhangco/film-production-skills) | 47b2a6a43223 | MIT | zhangzhangco | 1 |
+| [sethmblack/paks-skills](https://github.com/sethmblack/paks-skills) | a97079093e4f | MIT | sethmblack | 2 |
+| [ciberjohn/Hermes-Skills](https://github.com/ciberjohn/Hermes-Skills) | c1d3e2592821 | MIT | João Silva | 1 |
+| [hermes-hq/hodios-dist](https://github.com/hermes-hq/hodios-dist) | 88b52b644545 | CC0-1.0 | hermes-hq | 1 |
+| [awesome-genmedia/skills](https://github.com/awesome-genmedia/skills) | e4e641e21e59 | MIT | each::labs | 1 |
+| [derekslinz/PAI_Silenced](https://github.com/derekslinz/PAI_Silenced) | badf02f22c18 | MIT | Daniel Miessler | 1 |
+| [narrastory/story-architect-skill](https://github.com/narrastory/story-architect-skill) | 55ac32b4c325 | MIT | Story Architect Skill contributors | 1 |
+| [drazenbebic/skills](https://github.com/drazenbebic/skills) | fd9a054f1283 | MIT | Drazen Bebic | 1 |
