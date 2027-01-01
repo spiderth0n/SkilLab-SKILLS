@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "creative-writing",
   "title": "Storytelling and creative writing",
-  "count": 47,
+  "count": 48,
   "skills": [
     {
       "id": "adapt-screenplay",
@@ -522,6 +522,23 @@
         "I need help with initializing or adopting a short story, novella, novel.",
         "Can you do a Story architect skill for me?",
         "Use the story-architect-skill skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "story-cog",
+      "name": "Story cog",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/story-cog",
+      "description": "Creative writing and storytelling powered by CellCog. Create stories, novels, screenplays, fan fiction, world building, character development, narrative design. AI-powered creative writing assistant. Use when the user needs a creative writing and storytelling powered by CellCog.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need a creative writing and storytelling powered by CellCog.",
+        "Can you do a Story cog for me?",
+        "Use the story-cog skill on my request."
       ],
       "speech_friendly": true
     },
