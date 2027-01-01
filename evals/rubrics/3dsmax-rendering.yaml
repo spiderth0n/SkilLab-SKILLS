@@ -1,0 +1,26 @@
+skill: 3dsmax-rendering
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with a user asks to set up a production render, render several cameras in one batch, render from the
+    command line or on a render farm.
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Scripts and configures production rendering in Autodesk
+    3ds Max with the V-Ray and Corona renderers: output size and files, render elements, denoising, light mix, batch and command-line
+    rendering, and network rendering.'

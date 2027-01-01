@@ -1,0 +1,26 @@
+skill: aceternity-ui
+tier: coding
+notes: 'SCAFFOLD: replace the input with a concrete, realistic request and make the judge criteria specific before shipping.'
+inputs:
+- id: core
+  prompt: I need help with someone asks for "animated hero section", "3D tilt card", "spotlight effect", "moving border button",
+    "Aceternity component".
+criteria:
+- id: summary-line
+  kind: contains
+  value: 'Summary:'
+  weight: 1
+- id: next-options
+  kind: contains
+  value: Next options
+  weight: 1
+- id: substantive
+  kind: min_words
+  value: 60
+  weight: 1
+- id: on-task
+  kind: judge
+  weight: 3
+  value: 'The response actually does the task this skill exists for: Aceternity UI is a collection of animated React components
+    (3D cards, spotlight, background beams, moving borders, wavy backgrounds) built with Tailwind CSS and the motion library,
+    installed into your project as source through the shadcn CLI.'
