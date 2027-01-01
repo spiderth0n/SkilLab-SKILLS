@@ -1,0 +1,99 @@
+# Quality Gate (QG) rubric for polyglot. Format: evals/golden/README.md
+# Every fact is checked with a fixed pattern; the small judge model is unreliable on yes/no questions about other languages.
+skill: polyglot
+tier: handy
+inputs:
+- id: hindi-request
+  prompt: 'Use Polyglot on this request: "कृपया मुझे एक नए ग्राहक के लिए ईमेल लिखने में मदद करें। धन्यवाद!" Show the detected
+    language, the standardized English prompt, and the confirmation line in my language.'
+- id: spanish-request
+  prompt: 'Use Polyglot on this request: "Hola, ¿podrías revisar mi función de Python para encontrar errores? ¡Gracias!" Show
+    the detected language, the standardized English prompt, and the confirmation line in my language.'
+- id: explain-and-chain
+  prompt: What does Polyglot do with a request that is not in English, step by step? Which languages can it detect, how do I
+    turn it on, and how do I chain it with Skimmer and P-Delay?
+criteria:
+- id: summary-line
+  kind: regex
+  value: ^\W{0,4}summary\b
+  weight: 1
+- id: next-options
+  kind: regex
+  value: next options
+  weight: 1
+- id: detects-hindi
+  kind: regex
+  value: \bhindi\b
+  weight: 2
+  inputs: [hindi-request]
+- id: detects-spanish
+  kind: regex
+  value: \bspanish\b
+  weight: 2
+  inputs: [spanish-request]
+- id: hindi-standard-prompt
+  kind: regex
+  value: 'standardi[sz]ed[^\n:]*:\s*[^\n]*(e-?mail[^\n]*(customer|client)|(customer|client)[^\n]*e-?mail)'
+  weight: 3
+  inputs: [hindi-request]
+- id: spanish-standard-prompt
+  kind: regex
+  value: 'standardi[sz]ed[^\n:]*:\s*[^\n]*(python[^\n]*function|function[^\n]*python)'
+  weight: 3
+  inputs: [spanish-request]
+- id: spanish-keywords-kept
+  kind: regex
+  value: 'standardi[sz]ed[^\n:]*:\s*[^\n]*\b(errors?|bugs?|mistakes?)\b'
+  weight: 1
+  inputs: [spanish-request]
+- id: filler-trimmed
+  kind: not_regex
+  value: 'standardi[sz]ed[^\n:]*:\s*[^\n]*\b(hello|hi|please|thanks|thank you)\b'
+  weight: 1
+  inputs: [hindi-request, spanish-request]
+- id: hindi-confirmation
+  kind: regex
+  value: 'confirmation[^\n:]*:\s*[^\n]*[\u0900-\u097F]{2,}'
+  weight: 3
+  inputs: [hindi-request]
+- id: spanish-confirmation
+  kind: regex
+  value: 'confirmation[^\n:]*:\s*[^\n]*\b(voy a|usar|usaré|utilizar|utilizaré)\b'
+  weight: 3
+  inputs: [spanish-request]
+- id: explains-router
+  kind: regex
+  value: \brouter\b
+  weight: 2
+  inputs: [explain-and-chain]
+- id: explains-translate-back
+  kind: regex
+  value: 'back\b[^\n]{0,60}\blanguage|(original|your|user.s) (own )?language'
+  weight: 2
+  inputs: [explain-and-chain]
+- id: explains-confirmation
+  kind: regex
+  value: \bconfirm
+  weight: 1
+  inputs: [explain-and-chain]
+- id: names-languages
+  kind: contains
+  value:
+  - Hindi
+  - Spanish
+  - Chinese
+  - Arabic
+  weight: 1
+  inputs: [explain-and-chain]
+- id: how-to-turn-on
+  kind: contains_any
+  value:
+  - SKILLAB_POLYGLOT
+  - --polyglot
+  weight: 2
+  inputs: [explain-and-chain]
+- id: chain-order
+  kind: regex
+  value: 'polyglot[^\n]{0,40}skimmer[^\n]{0,40}p-?delay'
+  weight: 2
+  inputs: [explain-and-chain]
