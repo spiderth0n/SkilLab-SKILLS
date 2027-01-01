@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "creative-writing",
   "title": "Storytelling and creative writing",
-  "count": 37,
+  "count": 38,
   "skills": [
     {
       "id": "adapt-screenplay",
@@ -239,6 +239,23 @@
         "I need a worldbuilding capability for setting, geography, institutions, cultures, economics, technology/magic rules, history.",
         "Can you do a Leeway worldbuilding for me?",
         "Use the leeway-worldbuilding skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "lyrics-generation",
+      "name": "Lyrics generation",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/lyrics-generation",
+      "description": "Generate song lyrics using each::sense AI. Create original lyrics for any genre with proper song structure including verses, choruses, bridges, and pre-choruses. Control mood, theme, rhyme scheme, and syllable patterns. Use for: songwriting, creative writing, jingles, poetry, rap verses, musical theater. Triggers: generate lyrics, write lyrics, song lyrics, lyric writer, songwriting, write a song, rap lyrics, chorus lyrics, verse lyrics, lyric generator, ai lyrics, poem.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a generate song lyrics using each::sense AI.",
+        "Can you do a Lyrics generation for me?",
+        "Use the lyrics-generation skill on my request."
       ],
       "speech_friendly": true
     },
