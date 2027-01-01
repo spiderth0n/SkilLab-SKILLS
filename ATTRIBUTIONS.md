@@ -105,7 +105,7 @@ If you are an upstream author and want something changed or removed, open an iss
 | [4citeB4U/LeeWay-Agent-Skills](https://github.com/4citeB4U/LeeWay-Agent-Skills) | 28d5a68e4561 | MIT | Leeway Industries | 2 |
 | [Dragoon0x/10x-branding](https://github.com/Dragoon0x/10x-branding) | bf1ba0e841ba | MIT | 10x branding | 1 |
 | [Eicbro3ding/pi-write](https://github.com/Eicbro3ding/pi-write) | d39171d7987a | MIT | Eicbro3ding | 1 |
-| [alonegg/novel-suite](https://github.com/alonegg/novel-suite) | 0ba506707fb2 | MIT | novel-suite contributors | 1 |
+| [alonegg/novel-suite](https://github.com/alonegg/novel-suite) | 0ba506707fb2 | MIT | novel-suite contributors | 2 |
 | [badgids/Story-Film-Skills](https://github.com/badgids/Story-Film-Skills) | 5ec9daf3950a | Apache-2.0 | badgids | 3 |
 | [modbender/skill-library-mcp](https://github.com/modbender/skill-library-mcp) | d9c8fe903b5b | MIT | skill-library-mcp contributors | 1 |
 | [nevpit/ghostwriter](https://github.com/nevpit/ghostwriter) | 90a9f5364e68 | MIT | Nevio Salvatore | 1 |
@@ -124,5 +124,6 @@ If you are an upstream author and want something changed or removed, open an iss
 | [Sugamdeol/storyloom](https://github.com/Sugamdeol/storyloom) | 5ed53cde92ac | MIT | Sugamdeol | 1 |
 | [fcsouza/agent-skills](https://github.com/fcsouza/agent-skills) | 776c147ce315 | MIT | Fabricio Cavalcante | 1 |
 | [zhangzhangco/film-production-skills](https://github.com/zhangzhangco/film-production-skills) | 47b2a6a43223 | MIT | zhangzhangco | 1 |
-| [sethmblack/paks-skills](https://github.com/sethmblack/paks-skills) | a97079093e4f | MIT | sethmblack | 1 |
+| [sethmblack/paks-skills](https://github.com/sethmblack/paks-skills) | a97079093e4f | MIT | sethmblack | 2 |
 | [ciberjohn/Hermes-Skills](https://github.com/ciberjohn/Hermes-Skills) | c1d3e2592821 | MIT | João Silva | 1 |
+| [hermes-hq/hodios-dist](https://github.com/hermes-hq/hodios-dist) | 88b52b644545 | CC0-1.0 | hermes-hq | 1 |

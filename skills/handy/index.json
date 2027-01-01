@@ -1,7 +1,7 @@
 {
   "tier": "handy",
   "description": "Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.",
-  "count": 612,
+  "count": 615,
   "categories": [
     {
       "id": "writing",
@@ -11,7 +11,7 @@
     {
       "id": "creative-writing",
       "title": "Storytelling and creative writing",
-      "count": 34
+      "count": 37
     },
     {
       "id": "marketing",
@@ -1230,6 +1230,23 @@
       "speech_friendly": true
     },
     {
+      "id": "character-voice",
+      "name": "Character Voice",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/character-voice",
+      "description": "Creates exaggerated character voices through distinct syntax, word choice and vocal qualities translated to text, for comedy and fiction characters. Use when the user asks for a character to speak in a distinctive voice.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I ask for a character to speak in a distinctive, exaggerated voice.",
+        "Can you do a Character Voice for me?",
+        "Use the character-voice skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
       "id": "childrens-book-creator",
       "name": "Children's Book Creator",
       "category": "creative-writing",
@@ -1400,6 +1417,23 @@
       "speech_friendly": true
     },
     {
+      "id": "novel-plot",
+      "name": "Novel plot",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/novel-plot",
+      "description": "管理小说情节结构 —— 卷纲、故事弧（arc）、时间线、伏笔账（hook ledger）。当用户说'做卷纲'、'设计故事弧'、'加伏笔'、'伏笔账'、'时间线'、'plot outline'、'design arc' 时触发。包含中文网文章节情节推进四大原则，以及借鉴 inkos hook-ledger 的 open/advance/resolve/defer 四态伏笔语义和'揭1埋1'硬底线。. Use when the user needs a 管理小说情节结构 —— 卷纲、故事弧（arc）、时间线、伏笔账（hook ledger）。当用户说\"做卷纲\"、\"设计故事弧\"、\"加伏笔\"、\"伏笔账\"、\"时间线\"、\"plot outline\"、\"design arc\" 时触发。包含中文网文章节情节推进四大原则，以及借鉴 inkos hook-ledger 的 open/advance/resolve/defer 四态伏笔语义和\"揭1埋1\"硬底线。.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 管理小说情节结构 —— 卷纲、故事弧（arc）、时间线、伏笔账（hook ledger）。当用户说\"做卷纲\"、\"设计故事弧\"、\"加伏笔\"、\"伏笔账\"、\"时间线\"、\"plot outline\"、\"design arc\" 时触发。包含中文网文章节情节推进四大原则，以及借鉴 inkos.",
+        "Can you do a Novel plot for me?",
+        "Use the novel-plot skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
       "id": "novel-worldbuilding",
       "name": "Novel worldbuilding",
       "category": "creative-writing",
@@ -1428,6 +1462,23 @@
       "license": "CC0-1.0",
       "triggers": [
         "I ask to write a novel or plan a novel's story."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "outline-story",
+      "name": "Outline Story",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/outline-story",
+      "description": "Outlines a story in a chosen structure (three-act, save-the-cat, hero's journey or kishotenketsu) with beats, subplots and turning points, and flags every link where events follow by coincidence instead of cause. Use it before drafting a story.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "CC0-1.0",
+      "triggers": [
+        "I need help before drafting a story, when the user asks for a plot outline or beat sheet.",
+        "Can you do a Outline Story for me?",
+        "Use the outline-story skill on my request."
       ],
       "speech_friendly": true
     },
