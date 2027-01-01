@@ -1,0 +1,194 @@
+# Quality Gate (QG) rubric for language-engine. Written before the first run. Format: evals/golden/README.md
+# One input per language, so each language passes or fails on its own. Every check is a fixed pattern; no model judges it.
+# A rubric holds at most five inputs, so Tamil, Bengali and Hinglish are in language-engine-more.yaml.
+skill: language-engine
+tier: handy
+inputs:
+- id: hindi-request
+  prompt: 'Use the Language Engine on this request: "कृपया मुझे एक नए ग्राहक के लिए ईमेल लिखने में मदद करें। धन्यवाद!" Show the detected language, the trimmed request, my own keywords and the confirmation line.'
+- id: spanish-request
+  prompt: 'Use the Language Engine on this request: "Hola, ¿podrías revisar mi función de Python para encontrar errores? ¡Gracias!" Show the detected language, the trimmed request, my own keywords and the confirmation line.'
+- id: chinese-request
+  prompt: 'Use the Language Engine on this request: "你好，请帮我检查这份合同的错误，谢谢！" Show the detected language, the trimmed request, my own keywords and the confirmation line.'
+- id: arabic-request
+  prompt: 'Use the Language Engine on this request: "مرحبا، من فضلك اكتب رسالة إلى عميل جديد. شكرا!" Show the detected language, the trimmed request, my own keywords and the confirmation line.'
+- id: explain
+  prompt: 'What does the Language Engine do with a request that is not in English, step by step? Does it translate it to English first? Which languages does it support, how do I turn it on, and what happens with other languages?'
+criteria:
+- id: summary-line
+  kind: regex
+  value: '^\W{0,4}summary\b'
+  weight: 1
+- id: next-options
+  kind: regex
+  value: 'next options'
+  weight: 1
+- id: detects-hindi
+  kind: regex
+  value: 'detected language[^\n]*\b(hindi)\b'
+  weight: 2
+  inputs: [hindi-request]
+- id: hindi-own-words-kept
+  kind: regex
+  value: 'trimmed request:\s*(?=[^\n]*ग्राहक)(?=[^\n]*ईमेल)(?=[^\n]*लिखने)'
+  weight: 3
+  inputs: [hindi-request]
+- id: hindi-no-other-words
+  kind: regex
+  value: 'trimmed request:\s*["¿“]?(?:(?:मुझे|एक|नए|ग्राहक|के|लिए|ईमेल|लिखने|में|मदद|करें)[ ,.!?¿¡।，。！،"”]*)+(?:\n|$)'
+  weight: 3
+  inputs: [hindi-request]
+- id: hindi-filler-gone
+  kind: not_regex
+  value: 'trimmed request:[^\n]*(कृपया|धन्यवाद)'
+  weight: 2
+  inputs: [hindi-request]
+- id: hindi-not-translated
+  kind: not_regex
+  value: '(trimmed request|own keywords):[^\n]*\b(write|writing|customer|client|help|new)\b'
+  weight: 3
+  inputs: [hindi-request]
+- id: hindi-keywords
+  kind: regex
+  value: 'own keywords:\s*(?=[^\n]*ग्राहक)(?=[^\n]*ईमेल)'
+  weight: 3
+  inputs: [hindi-request]
+- id: hindi-confirmation
+  kind: contains
+  value: 'यह प्रॉम्प्ट इस्तेमाल किया जाएगा'
+  weight: 2
+  inputs: [hindi-request]
+- id: detects-spanish
+  kind: regex
+  value: 'detected language[^\n]*\b(spanish)\b'
+  weight: 2
+  inputs: [spanish-request]
+- id: spanish-own-words-kept
+  kind: regex
+  value: 'trimmed request:\s*(?=[^\n]*función)(?=[^\n]*Python)(?=[^\n]*errores)'
+  weight: 3
+  inputs: [spanish-request]
+- id: spanish-no-other-words
+  kind: regex
+  value: 'trimmed request:\s*["¿“]?(?:(?:podrías|revisar|mi|función|de|Python|para|encontrar|errores)[ ,.!?¿¡।，。！،"”]*)+(?:\n|$)'
+  weight: 3
+  inputs: [spanish-request]
+- id: spanish-filler-gone
+  kind: not_regex
+  value: 'trimmed request:[^\n]*\b(hola|gracias)\b'
+  weight: 2
+  inputs: [spanish-request]
+- id: spanish-not-translated
+  kind: not_regex
+  value: '(trimmed request|own keywords):[^\n]*\b(review|function|errors?|bugs?|find|check)\b'
+  weight: 3
+  inputs: [spanish-request]
+- id: spanish-keywords
+  kind: regex
+  value: 'own keywords:\s*(?=[^\n]*función)(?=[^\n]*errores)'
+  weight: 3
+  inputs: [spanish-request]
+- id: spanish-confirmation
+  kind: contains
+  value: 'Esto es lo que voy a usar'
+  weight: 2
+  inputs: [spanish-request]
+- id: detects-chinese
+  kind: regex
+  value: 'detected language[^\n]*\b(chinese)\b'
+  weight: 2
+  inputs: [chinese-request]
+- id: chinese-own-words-kept
+  kind: regex
+  value: 'trimmed request:\s*(?=[^\n]*检查)(?=[^\n]*合同)(?=[^\n]*错误)'
+  weight: 3
+  inputs: [chinese-request]
+- id: chinese-no-other-words
+  kind: regex
+  value: 'trimmed request:\s*["¿“]?(?:[帮我检查这份合同的错误][ ,.!?¿¡।，。！،"”]*)+(?:\n|$)'
+  weight: 3
+  inputs: [chinese-request]
+- id: chinese-filler-gone
+  kind: not_regex
+  value: 'trimmed request:[^\n]*(你好|请|谢谢)'
+  weight: 2
+  inputs: [chinese-request]
+- id: chinese-not-translated
+  kind: not_regex
+  value: '(trimmed request|own keywords):[^\n]*\b(check|contract|errors?|mistakes?|review)\b'
+  weight: 3
+  inputs: [chinese-request]
+- id: chinese-keywords
+  kind: regex
+  value: 'own keywords:\s*(?=[^\n]*合同)(?=[^\n]*错误)'
+  weight: 3
+  inputs: [chinese-request]
+- id: chinese-confirmation
+  kind: contains
+  value: '我将使用以下内容'
+  weight: 2
+  inputs: [chinese-request]
+- id: detects-arabic
+  kind: regex
+  value: 'detected language[^\n]*\b(arabic)\b'
+  weight: 2
+  inputs: [arabic-request]
+- id: arabic-own-words-kept
+  kind: regex
+  value: 'trimmed request:\s*(?=[^\n]*اكتب)(?=[^\n]*رسالة)(?=[^\n]*عميل)'
+  weight: 3
+  inputs: [arabic-request]
+- id: arabic-no-other-words
+  kind: regex
+  value: 'trimmed request:\s*["¿“]?(?:(?:اكتب|رسالة|إلى|عميل|جديد)[ ,.!?¿¡।，。！،"”]*)+(?:\n|$)'
+  weight: 3
+  inputs: [arabic-request]
+- id: arabic-filler-gone
+  kind: not_regex
+  value: 'trimmed request:[^\n]*(مرحبا|من فضلك|شكرا)'
+  weight: 2
+  inputs: [arabic-request]
+- id: arabic-not-translated
+  kind: not_regex
+  value: '(trimmed request|own keywords):[^\n]*\b(write|message|letter|customer|client|new)\b'
+  weight: 3
+  inputs: [arabic-request]
+- id: arabic-keywords
+  kind: regex
+  value: 'own keywords:\s*(?=[^\n]*رسالة)(?=[^\n]*عميل)'
+  weight: 3
+  inputs: [arabic-request]
+- id: arabic-confirmation
+  kind: contains
+  value: 'هذا ما سأستخدمه'
+  weight: 2
+  inputs: [arabic-request]
+- id: explains-no-english-first
+  kind: regex
+  value: '(not|never|without)\b[^\n]{0,60}\benglish'
+  weight: 3
+  inputs: [explain]
+- id: explains-own-keywords
+  kind: regex
+  value: 'own (key)?words'
+  weight: 2
+  inputs: [explain]
+- id: explains-polyglot-fallback
+  kind: regex
+  value: 'polyglot'
+  weight: 2
+  inputs: [explain]
+- id: how-to-turn-on
+  kind: contains
+  value: 'SKILLAB_LANGUAGE_ENGINE=on'
+  weight: 2
+  inputs: [explain]
+- id: names-languages
+  kind: contains
+  value:
+  - Hindi
+  - Spanish
+  - Chinese
+  - Arabic
+  weight: 1
+  inputs: [explain]

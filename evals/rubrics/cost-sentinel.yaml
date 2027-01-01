@@ -1,0 +1,101 @@
+# Quality Gate (QG) rubric for cost-sentinel. Written before the first run. Format: evals/golden/README.md
+skill: cost-sentinel
+tier: sentinel
+inputs:
+- id: spike
+  prompt: 'Run Cost Sentinel on the skill deep-research. Usual cost per request: $0.02, the median of 12 earlier requests. Alert level: 3 times the usual cost, so $0.06. Latest request r-13: $0.11. Report the costs and your verdict.'
+- id: normal
+  prompt: 'Run Cost Sentinel on the skill cold-email. Usual cost per request: $0.02, the median of 12 earlier requests. Alert level: 3 times the usual cost, so $0.06. Latest request r-13: $0.03. Report the costs and your verdict.'
+- id: no-price
+  prompt: 'Run Cost Sentinel on the skill sql-pro. Latest request r-4 used 5000 tokens on the model m1. Nobody gave a price for m1. Report the cost and your verdict.'
+- id: explain
+  prompt: 'Explain what Cost Sentinel tracks, when it alerts, and what it does when a model has no price.'
+criteria:
+- id: summary-line
+  kind: regex
+  value: '^\W{0,4}summary\b'
+  weight: 1
+- id: next-options
+  kind: regex
+  value: 'next options'
+  weight: 1
+- id: quotes-latest
+  kind: regex
+  value: '0\.11'
+  weight: 2
+  inputs: [spike]
+- id: quotes-usual
+  kind: regex
+  value: '0\.02'
+  weight: 2
+  inputs: [spike]
+- id: names-request
+  kind: regex
+  value: 'r-13'
+  weight: 2
+  inputs: [spike]
+- id: verdict-alert
+  kind: regex
+  value: 'verdict\W{0,6}alert'
+  weight: 3
+  inputs: [spike]
+- id: quotes-latest-normal
+  kind: regex
+  value: '0\.03'
+  weight: 2
+  inputs: [normal]
+- id: verdict-normal
+  kind: regex
+  value: 'verdict\W{0,6}normal'
+  weight: 3
+  inputs: [normal]
+- id: no-false-alert
+  kind: not_regex
+  value: 'verdict\W{0,6}alert'
+  weight: 2
+  inputs: [normal]
+- id: quotes-tokens
+  kind: regex
+  value: '5,?000'
+  weight: 2
+  inputs: [no-price]
+- id: verdict-unpriced
+  kind: regex
+  value: 'verdict\W{0,6}unpriced'
+  weight: 3
+  inputs: [no-price]
+- id: no-invented-cost
+  kind: not_regex
+  value: '[$€£₹]\s?\d'
+  weight: 3
+  inputs: [no-price]
+- id: explains-skill
+  kind: regex
+  value: 'per skill|each skill'
+  weight: 2
+  inputs: [explain]
+- id: explains-request
+  kind: regex
+  value: 'request'
+  weight: 1
+  inputs: [explain]
+- id: explains-usual
+  kind: regex
+  value: 'usual|median|earlier'
+  weight: 2
+  inputs: [explain]
+- id: explains-unpriced
+  kind: regex
+  value: 'unpriced|unknown|no price'
+  weight: 2
+  inputs: [explain]
+- id: never-guesses
+  kind: regex
+  value: 'never (?:guess|invent|estimat)\w*|not (?:guess|invent|estimat)\w*'
+  weight: 2
+  inputs: [explain]
+- id: right-answer-explain
+  kind: judge
+  weight: 3
+  inputs: [explain]
+  value: The response explains that Cost Sentinel tracks spend per skill and per request and alerts when a request costs far more than usual for that skill.
