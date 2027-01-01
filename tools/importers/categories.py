@@ -119,14 +119,6 @@ CATEGORIES: dict[str, dict] = {
     "handy/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Result"},
     "coding/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Code"},
     "architecture/atlas-agents-hub-muse-hub": {"title": "Discovered in Atlas-Agents-Hub/muse-hub", "label": "Design"},
-    "handy/dstkwll-atlas": {"title": "Discovered in dstkwll/atlas", "label": "Result"},
-    "coding/dstkwll-atlas": {"title": "Discovered in dstkwll/atlas", "label": "Code"},
-    "architecture/dstkwll-atlas": {"title": "Discovered in dstkwll/atlas", "label": "Design"},
-    "handy/career-ops-hq-career-ops": {"title": "Discovered in career-ops-hq/career-ops", "label": "Result"},
-    "coding/career-ops-hq-career-ops": {"title": "Discovered in career-ops-hq/career-ops", "label": "Code"},
-    "handy/ai-gtm-co-revenue-skills": {"title": "Discovered in ai-gtm-co/revenue-skills", "label": "Result"},
-    "coding/ai-gtm-co-revenue-skills": {"title": "Discovered in ai-gtm-co/revenue-skills", "label": "Code"},
-    "architecture/ai-gtm-co-revenue-skills": {"title": "Discovered in ai-gtm-co/revenue-skills", "label": "Design"},
     # END GENERATED: discovery categories
     "sentinel/security": {"title": "Security healers", "label": "Verdict"},
 }
