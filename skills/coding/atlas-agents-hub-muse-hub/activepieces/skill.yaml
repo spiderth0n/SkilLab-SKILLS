@@ -8,7 +8,7 @@ description: Activepieces is an open-source workflow automation platform with a 
   with a no-code builder, build a custom integration piece, or set up open-source business automation.
 flagship: false
 origin: imported
-license: MIT
+license: Apache-2.0
 triggers:
   positive:
   - I need help with a user asks to self-host a Zapier or n8n alternative, automate workflows with a no-code builder, build
@@ -152,5 +152,5 @@ source:
   url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/activepieces
   path: collections/library/skills/activepieces/SKILL.md
   commit: 42df6aa0b2b4
-  license: MIT
+  license: Apache-2.0
   author: Muse AI Agent Presets contributors

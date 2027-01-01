@@ -1,7 +1,7 @@
 ---
 name: aceternity-ui
 description: Aceternity UI is a collection of animated React components (3D cards, spotlight, background beams, moving borders, wavy backgrounds) built with Tailwind CSS and the motion library, installed into your project as source through the shadcn CLI. Use when someone asks for 'animated hero section', '3D tilt card', 'spotlight effect', 'moving border button', 'Aceternity component', or 'glowing background' in a React or Next.js app.
-license: MIT
+license: Apache-2.0
 metadata:
   version: 1.0.0
   tags: coding, atlas-agents-hub-muse-hub
@@ -9,13 +9,13 @@ metadata:
   category: atlas-agents-hub-muse-hub
   origin: imported
   source_url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/aceternity-ui
-  source_license: MIT
+  source_license: Apache-2.0
   source_author: Muse AI Agent Presets contributors
 ---
 
 # Aceternity UI
 
-> Discovered in [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/aceternity-ui) (MIT, by Muse AI Agent Presets contributors) and normalised for SkilLab.
+> Discovered in [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/aceternity-ui) (Apache-2.0, by Muse AI Agent Presets contributors) and normalised for SkilLab.
 
 ## When to use
 
@@ -209,4 +209,4 @@ End most replies by offering choices like these:
 
 ## Source and licence
 
-Adapted from Atlas-Agents-Hub/muse-hub, file collections/library/skills/aceternity-ui/SKILL.md, at commit 42df6aa0b2b4. Licence: MIT. Copyright Muse AI Agent Presets contributors. See LICENSE.txt or the repo's licenses/ folder.
+Adapted from Atlas-Agents-Hub/muse-hub, file collections/library/skills/aceternity-ui/SKILL.md, at commit 42df6aa0b2b4. Licence: Apache-2.0. Copyright Muse AI Agent Presets contributors. See LICENSE.txt or the repo's licenses/ folder.

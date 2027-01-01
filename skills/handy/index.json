@@ -385,7 +385,7 @@
       "description": "Audit web pages and components for WCAG 2.2 accessibility compliance. Use when a user asks to check accessibility, find a11y issues, audit for WCAG compliance, fix screen reader problems, check color contrast, ensure keyboard navigation works, or prepare for accessibility regulations like the European Accessibility Act or ADA.",
       "flagship": false,
       "origin": "imported",
-      "license": "MIT",
+      "license": "Apache-2.0",
       "triggers": [
         "I need help with a user asks to check accessibility, find a11y issues, audit for WCAG compliance, fix screen reader problems, check color contrast.",
         "Act as my Accessibility Auditor and take a look at this.",
@@ -8494,7 +8494,7 @@
       "category": "productivity",
       "version": "1.0.0",
       "path": "skills/handy/productivity/language-engine",
-      "description": "The Language Engine works in the user's own language from start to finish and never turns the request into English first. It detects the language (Hindi, Hinglish, Spanish, Tamil, Bengali, Arabic and English), understands the request in that language, trims only greetings and polite words, keeps the user's own keywords exactly as written, and passes the trimmed request on to the SkilLab Router, Skimmer and P-Delay. Use when the user writes in Hindi, Hinglish, Spanish, Tamil, Bengali or Arabic and wants native-language prompts with fewer tokens, or wants to turn the Language Engine on. Bengali and Hinglish are recognized but not supported yet, and they go to Polyglot, as do languages it does not support, such as Chinese.",
+      "description": "The Language Engine works in the user's own language from start to finish and never turns the request into English first. It detects the language (Hindi, Spanish, Tamil, Arabic, Bengali, Gujarati, Marathi and English), understands the request in that language, trims only greetings and polite words, keeps the user's own keywords exactly as written, and passes the trimmed request on to the SkilLab Router, Skimmer and P-Delay. Use when the user writes in Hindi, Spanish, Tamil, Arabic, Bengali, Gujarati or Marathi and wants native-language prompts with fewer tokens, or wants to turn the Language Engine on. Hinglish is recognized but is not routed natively yet and goes to Polyglot, as do languages it does not support, such as Chinese.",
       "flagship": false,
       "origin": "original",
       "license": "MIT",

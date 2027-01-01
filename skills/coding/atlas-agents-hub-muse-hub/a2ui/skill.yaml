@@ -9,7 +9,7 @@ description: Lets an AI agent describe a user interface as declarative JSON that
   and Flutter renderers. Covers the v0.9 message format, validating payloads and the official packages.
 flagship: false
 origin: imported
-license: MIT
+license: Apache-2.0
 triggers:
   positive:
   - I need help with a user asks to generate forms, cards or dashboards from an agent, wants A skill to return UI instead
@@ -153,5 +153,5 @@ source:
   url: https://github.com/Atlas-Agents-Hub/muse-hub/tree/42df6aa0b2b4740580a13e5a92c4391a3961b5ca/collections/library/skills/a2ui
   path: collections/library/skills/a2ui/SKILL.md
   commit: 42df6aa0b2b4
-  license: MIT
+  license: Apache-2.0
   author: Muse AI Agent Presets contributors
