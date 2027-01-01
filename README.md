@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1377 skills**: handy 575, coding 547, architecture 230, sentinel 25. 12 flagship templates, 64 original, 1313 imported with attribution.
+**1384 skills**: handy 578, coding 547, architecture 230, sentinel 29. 12 flagship templates, 71 original, 1313 imported with attribution.
 
-### Handy (575)
+### Handy (578)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -52,12 +52,12 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Sales and commercial](skills/handy/sales/) | 14 | channel-economics, cold-email, commercial-forecaster, contract-and-proposal-writer |
 | [Finance and accounting](skills/handy/finance/) | 11 | **invoice-drafting**, accounting-advisor, budget-planner, business-investment-advisor |
 | [Legal and compliance](skills/handy/legal-compliance/) | 12 | agreement-review, freelancer-legal-risk, gdpr-ccpa-compliance, general-counsel-advisor |
-| [HR and recruiting](skills/handy/hr-recruiting/) | 15 | **resume-tailoring**, candidate-comparison, career-counselor, cover-letter-writer |
+| [HR and recruiting](skills/handy/hr-recruiting/) | 16 | **resume-tailoring**, candidate-comparison, career-counselor, cover-letter-writer |
 | [Operations and project management](skills/handy/operations/) | 16 | business-analyst, capacity-planner, confluence-expert, event-logistics |
 | [Education and tutoring](skills/handy/education/) | 18 | concept-map, debate-coach, explain-terms, flashcards |
 | [Design and creative](skills/handy/design/) | 13 | algorithmic-art, apple-hig-expert, brand-guidelines, cinematic-shot-prompting |
 | [Data and analysis](skills/handy/data-analysis/) | 8 | ab-test-analysis, chart-recommender, cohort-analysis, data-analyst |
-| [Productivity](skills/handy/productivity/) | 12 | **meeting-summarization**, convert-to-markdown, decision-logger, deep-work |
+| [Productivity](skills/handy/productivity/) | 14 | **meeting-summarization**, convert-to-markdown, decision-logger, deep-work |
 | [Customer support and success](skills/handy/customer-support/) | 6 | churn-prevention, complaint-deescalation, customer-success-manager, knowledge-base-article |
 | [Research](skills/handy/research/) | 27 | academic-paper, claim-analysis, clinical-research, compare-and-contrast |
 | [Health and fitness (general information)](skills/handy/health-fitness/) | 7 | desk-worker-fitness, health-info-explainer, healthcare-admin, meal-planning |
@@ -158,7 +158,7 @@ System, security, cloud, data and enterprise architecture, plus fetch modes, int
 | [Imported from TalentOS-AI/ai-agent-skills](skills/architecture/talentos-ai-ai-agent-skills/) | 1 | openai-agents-sdk-sandbox |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/architecture/atlas-agents-hub-muse-hub/) | 1 | a2a-protocol |
 
-### Sentinel (25)
+### Sentinel (29)
 
 Healer skills that find where other skills fail and propose reviewed patches, plus MalSkill, which flags malicious skills for the operator's Fix it. Nothing is auto-merged.
 
@@ -168,9 +168,9 @@ Healer skills that find where other skills fail and propose reviewed patches, pl
 | [Hallucination healers](skills/sentinel/hallucination/) | 3 | **hallucination-healer-architecture**, hallucination-healer-coding, hallucination-healer-handy |
 | [Format-loss healers](skills/sentinel/format-loss/) | 3 | **format-loss-healer-coding**, format-loss-healer-architecture, format-loss-healer-handy |
 | [Context-overflow healers](skills/sentinel/context-overflow/) | 3 | context-overflow-healer-architecture, context-overflow-healer-coding, context-overflow-healer-handy |
-| [Self-expanding healer](skills/sentinel/meta/) | 4 | **self-expanding-healer**, hallucination-fix, hallucination-guard, skimmer |
+| [Self-expanding healer](skills/sentinel/meta/) | 7 | **self-expanding-healer**, cost-sentinel, drift-detector, hallucination-fix |
 | [Imported from MengTo/Skills](skills/sentinel/mengto-skills/) | 7 | 3d-falling-leaves, 3d-underwater-god-rays, atmosphere-background, background-grid-webgl |
-| [Security healers](skills/sentinel/security/) | 2 | audit-log, malskill |
+| [Security healers](skills/sentinel/security/) | 3 | audit-log, malskill, pii-scrubber |
 
 **Bold** = flagship template. Full list with descriptions: [docs/CATALOG.md](docs/CATALOG.md).
 <!-- END GENERATED: tiers -->
