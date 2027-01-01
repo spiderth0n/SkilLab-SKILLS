@@ -2,7 +2,7 @@
   "tier": "handy",
   "category": "creative-writing",
   "title": "Storytelling and creative writing",
-  "count": 45,
+  "count": 46,
   "skills": [
     {
       "id": "adapt-screenplay",
@@ -665,6 +665,23 @@
         "I need help with building a world bible and deciding how lore reaches the player — the iceberg principle (author the whole world, surface ~10%).",
         "Can you do a Worldbuilding and lore for me?",
         "Use the worldbuilding-and-lore skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "worldbuilding-audit",
+      "name": "Worldbuilding Audit",
+      "category": "creative-writing",
+      "version": "1.0.0",
+      "path": "skills/handy/creative-writing/worldbuilding-audit",
+      "description": "Audits a fictional world for internal consistency, texture, economy and constraint-story alignment. Use when a world feels thin, generic or like a backdrop rather than a place people inhabit.",
+      "flagship": false,
+      "origin": "original",
+      "license": "MIT",
+      "triggers": [
+        "I need help with a fictional world feels thin, generic or like a backdrop rather than a place people inhabit.",
+        "Can you do a Worldbuilding Audit for me?",
+        "Use the worldbuilding-audit skill on my request."
       ],
       "speech_friendly": true
     },
