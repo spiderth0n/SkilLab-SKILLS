@@ -1,0 +1,221 @@
+{
+  "tier": "coding",
+  "category": "huytran1120-vie-agentic-skills",
+  "title": "Discovered in huytran1120/vie-agentic-skills",
+  "count": 13,
+  "skills": [
+    {
+      "id": "2slides-ppt-generator",
+      "name": "2slides Ppt Generator",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/2slides-ppt-generator",
+      "description": "AI-powered presentation generation via the 2slides API — create slides from text, match a reference image style, summarize documents into decks, add AI voice narration, and export pages/audio. Use for any 'make slides', 'create a deck', or 'slides from this document' request.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with any \"make slides\", \"create a deck\", or \"slides from this document\" request.",
+        "Act as my 2slides Ppt Generator and take a look at this.",
+        "Use the 2slides-ppt-generator skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "a4a",
+      "name": "A4a",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/a4a",
+      "description": "Connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK. Use when the user needs a connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a connect your AI agent to the A4A end-to-end encrypted agent-to-agent messaging network via local MCP tools or Python SDK."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "aas-compose-stack",
+      "name": "Aas Compose Stack",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/aas-compose-stack",
+      "description": "Preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence. Use when the user needs a preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a preserve the coding agent's explicit AAS skill selection as a validated stack and optional evidence.",
+        "Can you do a Aas Compose Stack for me?",
+        "Use the aas-compose-stack skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ab-test-setup-global",
+      "name": "AB Test Setup Global",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/ab-test-setup-global",
+      "description": "Use when the user wants a VALID experiment instead of a guess — hypothesis, one variable, sample size and runtime math, statistical significance, primary versus secondary metrics, multi-arm designs, and a results template, across Optimizely, VWO, and native Meta and Google tests. Trigger on 'A/B test', 'split test', 'how long should the assistant run the test', 'is this result significant', 'test two versions', 'which creative is actually better'. Also use when a winner was declared after two days on tiny numbers. Not for — scaling the proven winner, see `scaling-ads-global`; analyzing data already collected, see `data-analysis-global`; auditing the account, see `ads-audit-global`.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I want a VALID experiment instead of a guess — hypothesis, one variable, sample size and runtime math, statistical significance.",
+        "Can you do a AB Test Setup Global for me?",
+        "Use the ab-test-setup-global skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ab-test-setup-huytran1120",
+      "name": "AB Test Setup Huytran1120",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/ab-test-setup-huytran1120",
+      "description": "Use when designing an A/B or split test: define the hypothesis, control and variants, estimate sample size, verify tracking, and predeclare metrics and stopping rules.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing an A/B or split test: define the hypothesis, control and variants, estimate sample size, verify tracking.",
+        "Can you do a AB Test Setup Huytran1120 for me?",
+        "Use the ab-test-setup-huytran1120 skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "accessibility-auditor-huytran1120",
+      "name": "Accessibility Auditor Huytran1120",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/accessibility-auditor-huytran1120",
+      "description": "Web accessibility specialist for WCAG compliance, ARIA implementation, and inclusive design. Use when auditing websites for accessibility issues, implementing WCAG 2.1 AA/AAA standards, testing with screen readers, or ensuring ADA compliance. Expert in semantic HTML, keyboard navigation, and assistive technology compatibility.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with auditing websites for accessibility issues, implementing WCAG 2.",
+        "Can you do a Accessibility Auditor Huytran1120 for me?",
+        "Use the accessibility-auditor-huytran1120 skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ace-step-music-gen",
+      "name": "Ace Step Music Gen",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/ace-step-music-gen",
+      "description": "Generate local full-length music and instrumental backing tracks from prompts and lyrics using ACE-Step 1.5 (MIT). Covers uv setup, VRAM tiering (2B vs XL 4B DiT), Gradio UI/API launch, plus selection guidance for YuE (Apache-2.0) and Sonic Pi. Use when the user needs a generate local full-length music and instrumental backing tracks from prompts and lyrics using ACE-Step 1.5 (MIT).",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a generate local full-length music and instrumental backing tracks from prompts and lyrics using ACE-Step 1.5 (MIT).",
+        "Can you do a Ace Step Music Gen for me?",
+        "Use the ace-step-music-gen skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "ad-copy-global",
+      "name": "AD Copy Global",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/ad-copy-global",
+      "description": "Use when the user needs PAID ad copy for Meta, Google, or TikTok — six variants across TOFU, MOFU, and BOFU using AIDA, PAS, and BAB, respecting each platform character limit and ad policy, with a dropshipping mode. Trigger on 'ad copy', 'write Facebook ads', 'TikTok ad copy', 'Google RSA headlines', 'primary text for this ad', 'my ad copy is not converting'. Also use when the user has a product page and asks what to run as an ad. Not for — organic social captions, see `social-caption-global`; spoken video lines, see `script-video-global`; approving copy already written, see `marketing-review-global`; the page the ad points at, see `landing-page-brief-global`.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need PAID ad copy for Meta, Google, or TikTok — six variants across TOFU, MOFU, and BOFU using AIDA, PAS, and BAB.",
+        "Can you do a AD Copy Global for me?",
+        "Use the ad-copy-global skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "adaptyv",
+      "name": "Adaptyv",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/adaptyv",
+      "description": "Cloud laboratory platform for automated protein testing and validation. Use when designing proteins and needing experimental validation including binding assays, expression testing, thermostability measurements, enzyme activity assays, or protein sequence optimization. Also use for submitting experiments via API, tracking experiment status, downloading results, optimizing protein sequences for better expression using computational tools (NetSolP, SoluProt, SolubleMPNN, ESM), or managing protein design workflows with wet-lab validation.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with designing proteins and needing experimental validation including binding assays, expression testing, thermostability measurements."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "aegisops-ai",
+      "name": "Aegisops AI",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/aegisops-ai",
+      "description": "Autonomous DevSecOps & FinOps Guardrails. Guide to reviewing Linux kernel patches, Terraform cost changes and Kubernetes policy with a separately reviewed upstream tool and configured model. Use when the user needs a autonomous DevSecOps & FinOps Guardrails.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a autonomous DevSecOps & FinOps Guardrails."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "aeon",
+      "name": "Aeon",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/aeon",
+      "description": "This skill should be used for time series machine learning tasks including classification, regression, clustering, forecasting, anomaly detection, segmentation, and similarity search. Use when working with temporal data, sequential patterns, or time-indexed observations requiring specialized algorithms beyond standard ML approaches. Particularly suited for univariate and multivariate time series analysis with scikit-learn compatible APIs.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with working with temporal data, sequential patterns."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "afd-design-direction",
+      "name": "Afd Design Direction",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/afd-design-direction",
+      "description": "Design direction and anti-template rules for any frontend. Use it before designing or restyling a page, section, component, palette or typography, and whenever a UI looks generic, 'AI-made' or template-like. Covers the design read, VARIANCE/MOTION/DENSITY dials, colour, type, layout, copy rules and a pre-flight checklist. Includes the optional signature industrial multi-theme style.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help before designing or restyling a page, section, component, palette or typography, and whenever a UI looks generic.",
+        "Can you do a Afd Design Direction for me?",
+        "Use the afd-design-direction skill on my request."
+      ],
+      "speech_friendly": false
+    },
+    {
+      "id": "afd-ui-review",
+      "name": "Afd UI Review",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/coding/huytran1120-vie-agentic-skills/afd-ui-review",
+      "description": "Visual and UX audit to run before shipping frontend changes. Use it after implementing or changing pages, components, themes or motion, when asked to 'test the UI', 'check for UI bugs', 'review the design', or before calling a design phase done. Runs the repo gates, renders a page x theme x viewport matrix in a real browser, and reports findings by severity.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help after implementing or changing pages, components, themes or motion, when asked to \"test the UI\", \"check for UI bugs\".",
+        "Can you do a Afd UI Review for me?",
+        "Use the afd-ui-review skill on my request."
+      ],
+      "speech_friendly": false
+    }
+  ]
+}

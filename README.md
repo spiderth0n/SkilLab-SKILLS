@@ -39,9 +39,9 @@ Counts are generated from the skill folders by `tools/build_manifest.py`. The fu
 
 <!-- BEGIN GENERATED: tiers -->
 
-**1384 skills**: handy 578, coding 547, architecture 230, sentinel 29. 12 flagship templates, 71 original, 1313 imported with attribution.
+**1410 skills**: handy 591, coding 560, architecture 230, sentinel 29. 12 flagship templates, 71 original, 1339 imported with attribution.
 
-### Handy (578)
+### Handy (591)
 
 Everyday professional work: writing, marketing, sales, finance, legal, HR, operations, education, design, data, research, health.
 
@@ -82,8 +82,9 @@ Everyday professional work: writing, marketing, sales, finance, legal, HR, opera
 | [Imported from smkalami/skills](skills/handy/smkalami-skills/) | 1 | prompt-decorators |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/handy/talentos-ai-ai-agent-skills/) | 14 | acl-paper-figures, annotation-project, citation-audit, citation-verification |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/handy/atlas-agents-hub-muse-hub/) | 20 | 00-andruia-consultant, 10-andruia-skill-smith, 20-andruia-niche-intelligence, 3-statement-model |
+| [Discovered in huytran1120/vie-agentic-skills](skills/handy/huytran1120-vie-agentic-skills/) | 13 | 2d-games, aas-discover, aas-review-stack, abc-xyz-segmentation |
 
-### Coding (547)
+### Coding (560)
 
 Software engineering, one skill per language, framework or engineering practice.
 
@@ -125,6 +126,7 @@ Software engineering, one skill per language, framework or engineering practice.
 | [Imported from obra/superpowers](skills/coding/obra-superpowers/) | 9 | diagnosing-superpowers, finishing-a-development-branch, receiving-code-review, requesting-code-review |
 | [Imported from TalentOS-AI/ai-agent-skills](skills/coding/talentos-ai-ai-agent-skills/) | 2 | acl-latex-paper, state-path-tool-menus |
 | [Discovered in Atlas-Agents-Hub/muse-hub](skills/coding/atlas-agents-hub-muse-hub/) | 14 | 1password, 3d-web-experience, 3dsmax-rendering, 3dsmax-scripting |
+| [Discovered in huytran1120/vie-agentic-skills](skills/coding/huytran1120-vie-agentic-skills/) | 13 | 2slides-ppt-generator, a4a, aas-compose-stack, ab-test-setup-global |
 
 ### Architecture (230)
 

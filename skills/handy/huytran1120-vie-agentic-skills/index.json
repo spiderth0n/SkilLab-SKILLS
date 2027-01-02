@@ -1,0 +1,225 @@
+{
+  "tier": "handy",
+  "category": "huytran1120-vie-agentic-skills",
+  "title": "Discovered in huytran1120/vie-agentic-skills",
+  "count": 13,
+  "skills": [
+    {
+      "id": "2d-games",
+      "name": "2d Games",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/2d-games",
+      "description": "2D game development principles. Sprites, tilemaps, physics, camera. Use when the user needs a 2D game development principles.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a 2D game development principles."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "aas-discover",
+      "name": "Aas Discover",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/aas-discover",
+      "description": "Discover AAS skills for an explicit task and compare their complete instructions without installing them. Use when the user needs a discover AAS skills for an explicit task and compare their complete instructions without installing them.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a discover AAS skills for an explicit task and compare their complete instructions without installing them.",
+        "Act as my Aas Discover and take a look at this.",
+        "Use the aas-discover skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "aas-review-stack",
+      "name": "Aas Review Stack",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/aas-review-stack",
+      "description": "Review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes. Use when the user needs a review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a review AAS stack manifests, preview plans and selection evidence in Workbench without applying changes.",
+        "Can you do a Aas Review Stack for me?",
+        "Use the aas-review-stack skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "abc-xyz-segmentation",
+      "name": "Abc Xyz Segmentation",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/abc-xyz-segmentation",
+      "description": "Segment a SKU portfolio on value (ABC) and demand variability (XYZ), produce the 9-box with a planning policy per cell, and reallocate planner attention accordingly. Use when the user mentions ABC analysis, inventory segmentation, SKU rationalization, stok segmentasyonu, envanter sınıflandırma, or asks which items deserve forecasting effort. Differentiator - ABC alone is treated as half an answer; policy lives in the value x variability combination.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention ABC analysis, inventory segmentation, SKU rationalization, stok segmentasyonu, envanter sınıflandırma.",
+        "Can you do a Abc Xyz Segmentation for me?",
+        "Use the abc-xyz-segmentation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "academic-cv-builder",
+      "name": "Academic Cv Builder",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/academic-cv-builder",
+      "description": "Format CVs for academic positions, including publications, grants, teaching, and research experience. Use when the user mentions academic CV, faculty job, tenure-track, postdoc, PhD, research position, or needs to list publications, grants, conferences, or teaching.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I mention academic CV, faculty job, tenure-track, postdoc, PhD, research position, or needs to list publications, grants, conferences, or teaching.",
+        "Act as my Academic Cv Builder and take a look at this.",
+        "Use the academic-cv-builder skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "access-review",
+      "name": "Access Review",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/access-review",
+      "description": "Conduct periodic access reviews and certifications. Implement access governance and recertification workflows. Use when managing access compliance.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with managing access compliance.",
+        "Can you do a Access Review for me?",
+        "Use the access-review skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "accessibility",
+      "name": "Accessibility",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/accessibility",
+      "description": "Audit and improve web accessibility following WCAG 2.1 guidelines. Use when asked to 'improve accessibility', 'a11y audit', 'WCAG compliance', 'screen reader support', 'keyboard navigation', or 'make accessible'.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with asked to \"improve accessibility\", \"a11y audit\", \"WCAG compliance\", \"screen reader support\", \"keyboard navigation\"."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "account-structure",
+      "name": "Account Structure",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/account-structure",
+      "description": "Dùng khi cần dung cau truc tai khoan quang cao truoc khi bat campaign — phan tang campaign/adset/ad, naming convention de doc data ve sau, CBO hay ABO, va so luong adset hop ly. Kích hoạt khi người dùng nhắc 'cau truc campaign', 'naming convention ads', 'chia adset the nao', 'CBO hay ABO', 'setup tai khoan ads', 'to chuc campaign'. Không dùng cho — ra soat tai khoan dang chay thi dung skill audit-ads-performance; phan bo ngan sach theo kenh thi dung skill media-plan. Use when the user needs a dùng khi cần dung cau truc tai khoan quang cao truoc khi bat campaign — phan tang campaign/adset/ad, naming convention de doc data ve sau, CBO hay ABO, va so luong adset hop ly.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a dùng khi cần dung cau truc tai khoan quang cao truoc khi bat campaign — phan tang campaign/adset/ad, naming convention de doc data ve sau.",
+        "Can you do a Account Structure for me?",
+        "Use the account-structure skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "account-structure-global",
+      "name": "Account Structure Global",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/account-structure-global",
+      "description": "Use when an ad account HIERARCHY needs designing or cleaning up — campaign, ad set, and ad structure by objective, a naming convention that keeps data readable, CBO versus ABO by stage, how many ad sets and creatives to run, and the minimum daily budget an ad set needs to exit learning. Trigger on 'account structure', 'campaign structure', 'naming convention', 'how many ad sets should the assistant run', 'CBO or ABO', 'our account is a mess of duplicated campaigns'. Not for — scoring an existing account against 84 checkpoints, see `ads-audit-global`; pixel and conversion setup, see `tracking-setup-global`; budget across channels, see `media-plan-global`; scaling a winner, see `scaling-ads-global`.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with an ad account HIERARCHY needs designing or cleaning up — campaign, ad set, and ad structure by objective.",
+        "Can you do a Account Structure Global for me?",
+        "Use the account-structure-global skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "advanced-evaluation",
+      "name": "Advanced Evaluation",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/advanced-evaluation",
+      "description": "Design LLM-as-judge rubrics, direct scores and pairwise comparisons. Use for judge models, evals, position bias and calibration against human labels.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need help with judge models, evals, position bias and calibration against human labels.",
+        "Can you do a Advanced Evaluation for me?",
+        "Use the advanced-evaluation skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "advogado-criminal",
+      "name": "Advogado Criminal",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/advogado-criminal",
+      "description": "Assistente de pesquisa informativa, sem credenciais profissionais, sobre em Maria da Penha, violencia domestica, feminicidio, direito penal brasileiro, medidas protetivas, inquerito policial e acao penal. Use when the user needs a assistente de pesquisa informativa, sem credenciais profissionais, sobre em Maria da Penha, violencia domestica, feminicidio, direito penal brasileiro, medidas protetivas, inquerito policial e acao penal.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a assistente de pesquisa informativa, sem credenciais profissionais, sobre em Maria da Penha, violencia domestica, feminicidio.",
+        "Can you do a Advogado Criminal for me?",
+        "Use the advogado-criminal skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "advogado-especialista",
+      "name": "Advogado Especialista",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/advogado-especialista",
+      "description": "Apoio a pesquisa juridica brasileira, organizacao de fatos e minutas, com verificacao em fontes oficiais e revisao profissional para casos concretos. Use when the user needs a apoio a pesquisa juridica brasileira, organizacao de fatos e minutas, com verificacao em fontes oficiais e revisao profissional para casos concretos.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a apoio a pesquisa juridica brasileira, organizacao de fatos e minutas.",
+        "Can you do a Advogado Especialista for me?",
+        "Use the advogado-especialista skill on my request."
+      ],
+      "speech_friendly": true
+    },
+    {
+      "id": "aesthetic-direction-framework",
+      "name": "Aesthetic Direction Framework",
+      "category": "huytran1120-vie-agentic-skills",
+      "version": "1.0.0",
+      "path": "skills/handy/huytran1120-vie-agentic-skills/aesthetic-direction-framework",
+      "description": "Define the sensory identity of a game — how it looks, sounds, and feels in service of the vision and pillars. The bridge between design intent and sensory execution. Use this skill when: (1) establishing the visual, audio, and tactile identity for a new project, (2) a game 'feels wrong' and the sensory layer may be misaligned with mechanics or vision, (3) pillar changes require aesthetic re-evaluation (bidirectional with Skill 2), (4) defining art direction or audio direction pillars, (5) establishing game feel targets (juice, responsiveness, weight), (6) ensuring sensory coherence across all elements, (7) defining component aesthetics for tabletop (table presence, material quality). Co-equal with Design Pillars (Skill 2) at Tier 2. Medium-agnostic.",
+      "flagship": false,
+      "origin": "imported",
+      "license": "MIT",
+      "triggers": [
+        "I need a define the sensory identity of a game — how it looks, sounds, and feels in service of the vision and pillars.",
+        "Can you do a Aesthetic Direction Framework for me?",
+        "Use the aesthetic-direction-framework skill on my request."
+      ],
+      "speech_friendly": true
+    }
+  ]
+}
