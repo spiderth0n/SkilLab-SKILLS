@@ -100,4 +100,4 @@ If you are an upstream author and want something changed or removed, open an iss
 
 | Source | Commit | Licence | Copyright | Skills |
 | --- | --- | --- | --- | ---: |
-| [Atlas-Agents-Hub/muse-hub](https://github.com/Atlas-Agents-Hub/muse-hub) | 42df6aa0b2b4 | MIT | Atlas-Agents-Hub | 35 |
+| [huytran1120/vie-agentic-skills](https://github.com/huytran1120/vie-agentic-skills) | 51a20b930e2a | MIT | huytran1120 | 26 |
